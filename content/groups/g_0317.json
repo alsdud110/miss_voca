@@ -1,0 +1,194 @@
+{
+  "id": "g_0317",
+  "title": "virtual / virtuous",
+  "members": [
+    "w_virtual#s1",
+    "w_virtuous#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 virtue에서 나왔지만 뜻이 크게 갈렸다. virtual은 \"가상의, 사실상의\"이고, virtuous는 virtue(미덕)의 뜻을 살린 \"덕이 있는\"이다.",
+  "comparison": [
+    {
+      "member": "w_virtual#s1",
+      "point": "가상의, 사실상의"
+    },
+    {
+      "member": "w_virtuous#s1",
+      "point": "도덕적으로 훌륭한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0317_m1",
+      "type": "meaning_choice",
+      "target": "w_virtuous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "덕이 있는",
+          "isAnswer": true,
+          "from": "w_virtuous#s1",
+          "rationale": "정답. 도덕적으로 바르고 훌륭하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "가상의",
+          "isAnswer": false,
+          "from": "w_virtual#s1",
+          "rationale": "끝만 다른 virtual의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "사실상의",
+          "isAnswer": false,
+          "from": "w_virtual#s1",
+          "rationale": "virtual의 또 다른 뜻이다. virtuous에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "노련한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 virtuoso(거장)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "virtuous는 virtue(미덕)를 갖춘 \"덕이 있는\"이다. virtual은 \"가상의, 사실상의\"로 뜻이 갈렸다.",
+      "example": {
+        "en": "The story is about a virtuous king who helped the poor.",
+        "ko": "이 이야기는 가난한 사람들을 도운 덕 있는 왕에 관한 것이다.",
+        "surface": "virtuous"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0317_c1",
+      "type": "cloze_choice",
+      "target": "w_virtual#s1",
+      "stem": {
+        "en": "We took a ____ tour of the museum on our computer.",
+        "ko": "우리는 컴퓨터로 박물관 가상 투어를 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "virtual",
+          "isAnswer": true,
+          "from": "w_virtual#s1",
+          "rationale": "정답. 컴퓨터로 체험하는 \"가상의\" 투어다."
+        },
+        {
+          "id": "b",
+          "text": "virtuous",
+          "isAnswer": false,
+          "from": "w_virtuous#s1",
+          "rationale": "\"덕이 있는\"이라서 투어를 꾸미기에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "vital",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"필수적인\"이라서 컴퓨터로 한 투어라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "viral",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"바이러스의, 입소문 난\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "on our computer(컴퓨터로)가 단서다. 실제로 가지 않고 하는 것은 virtual이고, virtuous는 \"덕이 있는\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0317_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0317_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

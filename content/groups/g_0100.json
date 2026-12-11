@@ -1,0 +1,194 @@
+{
+  "id": "g_0100",
+  "title": "gorilla / guerrilla",
+  "members": [
+    "w_gorilla#s1",
+    "w_guerrilla#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 영어 발음이 같다. gorilla는 동물 \"고릴라\", guerrilla는 정규군이 아닌 소규모 무장 대원 \"게릴라\"다.",
+  "comparison": [
+    {
+      "member": "w_gorilla#s1",
+      "point": "동물: 고릴라 (go-)"
+    },
+    {
+      "member": "w_guerrilla#s1",
+      "point": "무장 대원: 게릴라 (guer-, r 두 개)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0100_m1",
+      "type": "meaning_choice",
+      "target": "w_guerrilla#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "게릴라",
+          "isAnswer": true,
+          "from": "w_guerrilla#s1",
+          "rationale": "정답. 정규군이 아닌 소규모 무장 대원이다."
+        },
+        {
+          "id": "b",
+          "text": "고릴라",
+          "isAnswer": false,
+          "from": "w_gorilla#s1",
+          "rationale": "발음이 같은 gorilla의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "용병",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "싸우는 사람이라는 뜻에서 떠올리기 쉽지만 mercenary의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "경비원",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 guard(경비원)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "guerrilla는 소규모 무장 대원 \"게릴라\"이다. 발음이 같은 gorilla는 동물 \"고릴라\"이다.",
+      "example": {
+        "en": "The guerrillas hid in the mountains for years.",
+        "ko": "게릴라들은 몇 년 동안 산속에 숨어 지냈다.",
+        "surface": "guerrillas"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0100_c1",
+      "type": "cloze_choice",
+      "target": "w_gorilla#s1",
+      "stem": {
+        "en": "The ____ at the zoo ate a banana and beat its chest.",
+        "ko": "동물원의 고릴라가 바나나를 먹고 제 가슴을 두드렸다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "gorilla",
+          "isAnswer": true,
+          "from": "w_gorilla#s1",
+          "rationale": "정답. 동물원에 있고 가슴을 두드리는 동물은 gorilla다."
+        },
+        {
+          "id": "b",
+          "text": "guerrilla",
+          "isAnswer": false,
+          "from": "w_guerrilla#s1",
+          "rationale": "사람인 \"게릴라\"라서 동물원과 its가 가리키는 대상과 맞지 않는다. 발음이 같은 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "guard",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"경비원\"은 사람이라 its chest와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "guide",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"안내원\"은 사람이라 its chest와 맞지 않는다."
+        }
+      ],
+      "explanation": "at the zoo와 its chest가 단서다. 동물은 gorilla이고, 발음이 같은 guerrilla는 사람인 \"게릴라\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0100_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0100_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "id": "g_0464",
+  "title": "vinyl / plastic",
+  "members": [
+    "w_vinyl#s1",
+    "w_vinyl#s2",
+    "w_plastic#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서는 얇은 봉지나 랩을 \"비닐\"이라고 부른다. 영어로 이것은 plastic(plastic bag, plastic wrap)이다. vinyl은 PVC 같은 특정 수지나 LP 레코드를 가리킨다.",
+  "comparison": [
+    {
+      "member": "w_vinyl#s1",
+      "point": "PVC 같은 특정 합성수지"
+    },
+    {
+      "member": "w_vinyl#s2",
+      "point": "LP 레코드 (on vinyl)"
+    },
+    {
+      "member": "w_plastic#s1",
+      "point": "플라스틱, 비닐봉지·랩 같은 얇은 것도 포함"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0464_c1",
+      "type": "cloze_choice",
+      "target": "w_plastic#s1",
+      "stem": {
+        "en": "Cover the bowl with ____ wrap and put it in the fridge.",
+        "ko": "그릇을 비닐 랩으로 덮어서 냉장고에 넣어라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "plastic",
+          "isAnswer": true,
+          "from": "w_plastic#s1",
+          "rationale": "정답. 음식을 덮는 랩은 plastic wrap이다."
+        },
+        {
+          "id": "b",
+          "text": "vinyl",
+          "isAnswer": false,
+          "from": "w_vinyl#s1",
+          "rationale": "한국어 \"비닐 랩\"에서 떠올린 함정이다. 음식용 랩은 vinyl wrap이라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "nylon",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"나일론\"이라서 음식용 랩에 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "rubber",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"고무\"라서 음식용 랩에 쓰지 않는다."
+        }
+      ],
+      "explanation": "그릇을 덮고 냉장고에 넣는 랩이 단서다. 한국어로 \"비닐 랩\"이지만 영어로는 plastic wrap이다. vinyl은 특정 수지나 LP 레코드를 가리킨다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0464_m1",
+      "type": "meaning_choice",
+      "target": "w_vinyl#s2",
+      "context": "He still buys his favorite albums on vinyl.",
+      "options": [
+        {
+          "id": "a",
+          "text": "LP 레코드",
+          "isAnswer": true,
+          "from": "w_vinyl#s2",
+          "rationale": "정답. on vinyl은 \"LP판으로\"라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "비닐봉지",
+          "isAnswer": false,
+          "from": "w_plastic#s1",
+          "rationale": "한국어 \"비닐\"에서 떠올린 함정이다. 비닐봉지는 plastic bag이다."
+        },
+        {
+          "id": "c",
+          "text": "카세트테이프",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 음반 형식인 cassette(카세트테이프)에서 떠올리기 쉬운 오답이다. vinyl은 카세트테이프를 뜻하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "포장지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국어 \"비닐 포장\"에서 떠올리기 쉬운 오답이다. vinyl은 포장지를 뜻하지 않는다."
+        }
+      ],
+      "explanation": "albums(앨범)를 on vinyl로 산다고 했으니 LP 레코드다. 한국어 \"비닐봉지\"는 영어로 plastic bag이다.",
+      "example": {
+        "en": "My dad keeps his old jazz records on vinyl.",
+        "ko": "아빠는 옛 재즈 음반을 LP 레코드로 간직하고 있다.",
+        "surface": "vinyl"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0464_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0464_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "W: \"바이올린\"은 문맥(albums on vinyl)에서 보자마자 지워짐"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 약한 오답 교체: 바이올린 → 카세트테이프(같은 음반 형식이라 문맥에서도 그럴듯함)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0312",
+  "title": "meat / meet",
+  "members": [
+    "w_meat#s1",
+    "w_meet#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같고 철자도 a와 e 한 글자만 다르다. meat는 \"고기\", meet는 \"만나다\"이다.",
+  "comparison": [
+    {
+      "member": "w_meat#s1",
+      "point": "명사: 고기"
+    },
+    {
+      "member": "w_meet#s1",
+      "point": "동사: 만나다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0312_m1",
+      "type": "meaning_choice",
+      "target": "w_meet#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "만나다",
+          "isAnswer": true,
+          "from": "w_meet#s1",
+          "rationale": "정답. 사람을 마주하거나 약속해서 보는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "고기를 굽다",
+          "isAnswer": false,
+          "from": "w_meat#s1",
+          "rationale": "발음이 같은 meat(고기)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "녹다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 melt(녹다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "의미하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mean(의미하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "meet는 \"만나다\"이다. 발음이 같은 meat는 \"고기\"다.",
+      "example": {
+        "en": "Let's meet in front of the station at six.",
+        "ko": "6시에 역 앞에서 만나자.",
+        "surface": "meet"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0312_m2",
+      "type": "meaning_choice",
+      "target": "w_meat#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "고기",
+          "isAnswer": true,
+          "from": "w_meat#s1",
+          "rationale": "정답. 먹을거리로 쓰는 동물의 살이다."
+        },
+        {
+          "id": "b",
+          "text": "만남",
+          "isAnswer": false,
+          "from": "w_meet#s1",
+          "rationale": "발음이 같은 meet(만나다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "식사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 meal(식사)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "짝",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mate(짝)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "meat는 먹는 \"고기\"다. 발음이 같은 meet는 \"만나다\"라는 동사다.",
+      "example": {
+        "en": "My brother doesn't eat meat, so he ordered a salad.",
+        "ko": "형은 고기를 먹지 않아서 샐러드를 시켰다.",
+        "surface": "meat"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0312_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0312_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

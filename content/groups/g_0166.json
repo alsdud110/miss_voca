@@ -1,0 +1,195 @@
+{
+  "id": "g_0166",
+  "title": "dairy / diary",
+  "members": [
+    "w_dairy#s1",
+    "w_diary#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "i와 a의 자리만 바뀌었다. dairy(-air-)는 우유로 만든 \"유제품\", diary(-iar-)는 \"일기\"다.",
+  "comparison": [
+    {
+      "member": "w_dairy#s1",
+      "point": "우유·치즈 같은 유제품, 낙농"
+    },
+    {
+      "member": "w_diary#s1",
+      "point": "날마다 적는 일기"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0166_m1",
+      "type": "meaning_choice",
+      "target": "w_dairy#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "유제품",
+          "isAnswer": true,
+          "from": "w_dairy#s1",
+          "rationale": "정답. 우유와 우유로 만든 식품이다."
+        },
+        {
+          "id": "b",
+          "text": "일기",
+          "isAnswer": false,
+          "from": "w_diary#s1",
+          "rationale": "i와 a 자리가 바뀐 diary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "매일의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 daily(매일의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "요정",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fairy(요정)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "dairy는 \"유제품\"이다. i와 a 자리가 바뀐 diary는 \"일기\"다.",
+      "example": {
+        "en": "She cannot eat dairy, so she drinks soy milk instead.",
+        "ko": "그녀는 유제품을 먹지 못해서 대신 두유를 마신다.",
+        "surface": "dairy"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0166_m2",
+      "type": "meaning_choice",
+      "target": "w_diary#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "일기",
+          "isAnswer": true,
+          "from": "w_diary#s1",
+          "rationale": "정답. 날마다 겪은 일을 적는 기록이다."
+        },
+        {
+          "id": "b",
+          "text": "유제품",
+          "isAnswer": false,
+          "from": "w_dairy#s1",
+          "rationale": "i와 a 자리가 바뀐 dairy의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "매일의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 daily(매일의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사전",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 dictionary(사전)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "diary는 \"일기\"다. i와 a 자리가 바뀐 dairy는 \"유제품\"이다.",
+      "example": {
+        "en": "I have kept a diary since I was ten years old.",
+        "ko": "나는 열 살 때부터 일기를 써 왔다.",
+        "surface": "diary"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0166_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0166_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

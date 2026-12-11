@@ -1,0 +1,194 @@
+{
+  "id": "g_0278",
+  "title": "knight / night",
+  "members": [
+    "w_knight#s1",
+    "w_night#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "knight의 k는 소리가 나지 않아 night와 발음이 같다. knight는 \"기사\", night는 \"밤\"이다.",
+  "comparison": [
+    {
+      "member": "w_knight#s1",
+      "point": "중세의 기사 (k는 묵음)"
+    },
+    {
+      "member": "w_night#s1",
+      "point": "밤"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0278_m1",
+      "type": "meaning_choice",
+      "target": "w_knight#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기사",
+          "isAnswer": true,
+          "from": "w_knight#s1",
+          "rationale": "정답. 중세에 말을 타고 싸우던 무사다."
+        },
+        {
+          "id": "b",
+          "text": "밤",
+          "isAnswer": false,
+          "from": "w_night#s1",
+          "rationale": "발음이 같은 night의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "매듭",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "묵음 k로 시작하는 knot(매듭)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "칼",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "묵음 k로 시작하는 knife(칼)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "knight는 중세의 \"기사\"이다. k가 묵음이라 발음이 night(밤)와 같다.",
+      "example": {
+        "en": "The brave knight rode his horse to the castle.",
+        "ko": "용감한 기사가 말을 타고 성으로 갔다.",
+        "surface": "knight"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0278_c1",
+      "type": "cloze_choice",
+      "target": "w_night#s1",
+      "stem": {
+        "en": "I stayed up all ____ studying, so I feel tired this morning.",
+        "ko": "밤새 공부하느라 깨어 있어서 오늘 아침에 피곤하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "night",
+          "isAnswer": true,
+          "from": "w_night#s1",
+          "rationale": "정답. stay up all night는 \"밤을 새우다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "knight",
+          "isAnswer": false,
+          "from": "w_knight#s1",
+          "rationale": "발음이 같지만 \"기사\"라서 all 뒤에서 시간을 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "knot",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"매듭\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "light",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"빛\"이라 밤을 새웠다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "stayed up(자지 않고 깨어 있었다)과 tired this morning이 단서다. 시간은 night(밤)이고 knight는 \"기사\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0278_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0278_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0553",
+  "title": "protest / protect",
+  "members": [
+    "w_protest#s1",
+    "w_protect#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "s와 c 한 글자만 다르다. protest는 \"항의하다\", protect는 \"보호하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_protest#s1",
+      "point": "항의하다 (-test)"
+    },
+    {
+      "member": "w_protect#s1",
+      "point": "보호하다 (-tect)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0553_m1",
+      "type": "meaning_choice",
+      "target": "w_protest#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "항의하다",
+          "isAnswer": true,
+          "from": "w_protest#s1",
+          "rationale": "정답. 옳지 않다고 여기는 일에 반대 뜻을 드러낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "보호하다",
+          "isAnswer": false,
+          "from": "w_protect#s1",
+          "rationale": "protect의 뜻이다. s와 c 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "시험하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "test가 단어 안에 들어 있어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "약속하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "promise와 pro-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "protest는 \"항의하다\"다. c가 들어간 protect는 \"보호하다\"다.",
+      "example": {
+        "en": "Workers protested against the low wages.",
+        "ko": "노동자들은 낮은 임금에 항의했다.",
+        "surface": "protested"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0553_m2",
+      "type": "meaning_choice",
+      "target": "w_protect#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "보호하다",
+          "isAnswer": true,
+          "from": "w_protect#s1",
+          "rationale": "정답. 해를 입지 않게 지킨다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "항의하다",
+          "isAnswer": false,
+          "from": "w_protest#s1",
+          "rationale": "protest의 뜻이다. s와 c 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "탐지하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "detect와 -tect가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "연결하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "connect와 끝 -ect가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "protect는 \"보호하다\"다. s가 들어간 protest는 \"항의하다\"다.",
+      "example": {
+        "en": "Sunscreen protects your skin from the sun.",
+        "ko": "자외선 차단제는 햇빛으로부터 피부를 보호한다.",
+        "surface": "protects"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0553_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0553_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

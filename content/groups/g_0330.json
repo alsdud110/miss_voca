@@ -1,0 +1,200 @@
+{
+  "id": "g_0330",
+  "title": "character (등장인물·문자)",
+  "members": [
+    "w_character#s1",
+    "w_character#s2",
+    "w_character#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"성격\"으로만 알기 쉽다. character는 소설·영화의 \"등장인물\"이나 글자 하나하나인 \"문자\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_character#s1",
+      "point": "사람의 성격"
+    },
+    {
+      "member": "w_character#s2",
+      "point": "소설·영화의 등장인물"
+    },
+    {
+      "member": "w_character#s3",
+      "point": "글자, 문자 (한 자 한 자)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0330_m1",
+      "type": "meaning_choice",
+      "target": "w_character#s2",
+      "context": "The main character of the novel is a young doctor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "등장인물",
+          "isAnswer": true,
+          "from": "w_character#s2",
+          "rationale": "정답. 소설 속에 나오는 인물이다."
+        },
+        {
+          "id": "b",
+          "text": "성격",
+          "isAnswer": false,
+          "from": "w_character#s1",
+          "rationale": "아는 뜻 \"성격\"에서 떠올린 함정이다. 성격이 의사일 수는 없다."
+        },
+        {
+          "id": "c",
+          "text": "문자",
+          "isAnswer": false,
+          "from": "w_character#s3",
+          "rationale": "character의 다른 뜻이지만 의사(doctor)라는 사람과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "배우",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "이야기 속 인물이라 떠올리기 쉽지만 actor의 뜻이다. 소설에는 배우가 없다."
+        }
+      ],
+      "explanation": "main character of the novel(소설의 주요 ~)이 단서다. 이때 character는 \"등장인물\"이다.",
+      "example": {
+        "en": "Which character in the movie did you like best?",
+        "ko": "그 영화에서 어느 등장인물이 가장 좋았니?",
+        "surface": "character"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0330_m2",
+      "type": "meaning_choice",
+      "target": "w_character#s3",
+      "context": "Your password must be at least eight characters long.",
+      "options": [
+        {
+          "id": "a",
+          "text": "문자",
+          "isAnswer": true,
+          "from": "w_character#s3",
+          "rationale": "정답. 글자나 기호 하나하나를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "성격",
+          "isAnswer": false,
+          "from": "w_character#s1",
+          "rationale": "아는 뜻 \"성격\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "등장인물",
+          "isAnswer": false,
+          "from": "w_character#s2",
+          "rationale": "character의 다른 뜻이지만 비밀번호와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "단어",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "글자와 혼동하기 쉽지만 word의 뜻이다. 비밀번호 길이는 글자 수로 센다."
+        }
+      ],
+      "explanation": "비밀번호의 길이(long)를 세는 단위이므로 character는 \"문자\"다. 사람의 \"성격\"과는 관계가 없다.",
+      "example": {
+        "en": "This old book is written in Chinese characters.",
+        "ko": "이 오래된 책은 한자로 쓰여 있다.",
+        "surface": "characters"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0330_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0330_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0237",
+  "title": "bald / bold",
+  "members": [
+    "w_bald#s1",
+    "w_bold#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "a와 o 한 글자만 다르다. bald는 머리카락이 없는 \"대머리의\", bold는 겁 없는 \"대담한\"이다.",
+  "comparison": [
+    {
+      "member": "w_bald#s1",
+      "point": "머리카락이 없는 (a)"
+    },
+    {
+      "member": "w_bold#s1",
+      "point": "겁 없이 과감한 (o)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0237_m1",
+      "type": "meaning_choice",
+      "target": "w_bald#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "대머리의",
+          "isAnswer": true,
+          "from": "w_bald#s1",
+          "rationale": "정답. 머리카락이 없는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "대담한",
+          "isAnswer": false,
+          "from": "w_bold#s1",
+          "rationale": "o 한 글자만 다른 bold의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "굵은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "bold의 다른 뜻(굵은 글씨)에서 온 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "늙은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "대머리에서 나이를 떠올린 함정이다. bald의 뜻이 아니다."
+        }
+      ],
+      "explanation": "bald는 \"대머리의\"이다. o가 들어간 bold는 \"대담한\"이다.",
+      "example": {
+        "en": "My uncle went bald in his thirties.",
+        "ko": "삼촌은 30대에 대머리가 됐다.",
+        "surface": "bald"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0237_m2",
+      "type": "meaning_choice",
+      "target": "w_bold#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "대담한",
+          "isAnswer": true,
+          "from": "w_bold#s1",
+          "rationale": "정답. 겁 없이 과감한 것이다."
+        },
+        {
+          "id": "b",
+          "text": "대머리의",
+          "isAnswer": false,
+          "from": "w_bald#s1",
+          "rationale": "a 한 글자만 다른 bald의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "금발의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 blond의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "밋밋한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 bland의 뜻이다."
+        }
+      ],
+      "explanation": "bold는 겁 없이 과감한 \"대담한\"이다. a가 들어간 bald는 \"대머리의\"이다.",
+      "example": {
+        "en": "Quitting her job to start a company was a bold move.",
+        "ko": "직장을 그만두고 회사를 차린 것은 대담한 결정이었다.",
+        "surface": "bold"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0237_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0237_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

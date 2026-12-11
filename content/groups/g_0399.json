@@ -1,0 +1,201 @@
+{
+  "id": "g_0399",
+  "title": "move (감동시키다·이사하다)",
+  "members": [
+    "w_move#s1",
+    "w_move#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "move를 \"움직이다\"로만 알기 쉽다. 사람의 마음을 \"감동시키다\", 사는 곳을 옮겨 \"이사하다\"로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_move#s1",
+      "point": "동사: 사는 곳을 옮기다, 이사하다"
+    },
+    {
+      "member": "w_move#s2",
+      "point": "동사: 마음을 움직이다, 감동시키다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0399_m1",
+      "type": "meaning_choice",
+      "target": "w_move#s2",
+      "context": "Her speech moved everyone in the room to tears.",
+      "options": [
+        {
+          "id": "a",
+          "text": "감동시키다",
+          "isAnswer": true,
+          "from": "w_move#s2",
+          "rationale": "정답. 연설이 사람들의 마음을 울려 눈물짓게 했다."
+        },
+        {
+          "id": "b",
+          "text": "이사하다",
+          "isAnswer": false,
+          "from": "w_move#s1",
+          "rationale": "move의 다른 뜻이지만 연설이 주어일 때는 쓸 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "놀라게 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "감정과 관련된 문맥에서 떠올리기 쉽지만 to tears(눈물)와 이어지는 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "화나게 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "move는 moved to anger처럼 어떤 감정을 일으킨다는 뜻으로도 쓰지만, 여기서는 to tears(눈물)가 붙어 화가 아니라 감동이다."
+        }
+      ],
+      "explanation": "연설(Her speech)이 사람들을 눈물(to tears)짓게 했으므로 move는 \"감동시키다\"이다. 사는 곳을 옮기는 \"이사하다\"와는 다른 쓰임이다.",
+      "example": {
+        "en": "I was deeply moved by the story of the lost dog.",
+        "ko": "나는 길 잃은 개의 이야기에 깊이 감동했다.",
+        "surface": "moved"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0399_m2",
+      "type": "meaning_choice",
+      "target": "w_move#s1",
+      "context": "We are moving to Busan next month because of my dad's job.",
+      "options": [
+        {
+          "id": "a",
+          "text": "이사하다",
+          "isAnswer": true,
+          "from": "w_move#s1",
+          "rationale": "정답. 아버지의 일 때문에 사는 곳을 부산으로 옮긴다."
+        },
+        {
+          "id": "b",
+          "text": "감동시키다",
+          "isAnswer": false,
+          "from": "w_move#s2",
+          "rationale": "move의 다른 뜻이지만 목적어가 없고 to Busan이 뒤따라 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "출장 가다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "아버지의 일이라는 문맥에서 떠올리기 쉽지만 move의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "여행하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "도시 이름에서 떠올리기 쉽지만 travel의 뜻이다."
+        }
+      ],
+      "explanation": "move to + 장소는 사는 곳을 옮기는 \"이사하다\"이다. 사람을 목적어로 받으면 \"감동시키다\"가 된다.",
+      "example": {
+        "en": "They moved to a bigger apartment last year.",
+        "ko": "그들은 작년에 더 큰 아파트로 이사했다.",
+        "surface": "moved"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0399_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: move A to anger처럼 감정을 일으키는 쓰임이 있어 \"move의 뜻이 아니다\" 단정은 틀림. to tears로 가르게 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 화나게 하다 오답 해설 단정 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0399_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

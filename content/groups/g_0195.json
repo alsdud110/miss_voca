@@ -1,0 +1,193 @@
+{
+  "id": "g_0195",
+  "title": "ambiguous / vague",
+  "members": [
+    "w_ambiguous#s1",
+    "w_vague#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"애매한\"으로 외우기 쉽다. ambiguous는 두 가지 이상으로 읽히는 것, vague는 내용이 흐릿해 자세하지 않은 것이다.",
+  "comparison": [
+    {
+      "member": "w_ambiguous#s1",
+      "point": "두 가지 이상으로 해석되는 (중의적인)"
+    },
+    {
+      "member": "w_vague#s1",
+      "point": "내용이 흐릿하고 자세하지 않은 (막연한)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0195_c1",
+      "type": "cloze_choice",
+      "target": "w_ambiguous#s1",
+      "stem": {
+        "en": "The headline is ____ because it can be read in two different ways.",
+        "ko": "그 기사 제목은 두 가지로 읽힐 수 있어서 중의적이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "ambiguous",
+          "isAnswer": true,
+          "from": "w_ambiguous#s1",
+          "rationale": "정답. 두 가지로 읽힌다는 것이 곧 \"중의적인\"이다."
+        },
+        {
+          "id": "b",
+          "text": "vague",
+          "isAnswer": false,
+          "from": "w_vague#s1",
+          "rationale": "내용이 흐릿하고 자세하지 않다는 뜻이다. 해석이 둘로 갈린다는 이유와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "ambitious",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"야심 찬\"이라 제목을 설명하는 이유와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "anonymous",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"익명의\"라서 두 가지로 읽힌다는 이유와 이어지지 않는다."
+        }
+      ],
+      "explanation": "because 뒤의 \"두 가지로 읽힐 수 있다\"가 단서다. 해석이 둘 이상으로 갈리는 것은 ambiguous다. vague는 내용이 흐릿한 것이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0195_c2",
+      "type": "cloze_choice",
+      "target": "w_vague#s1",
+      "stem": {
+        "en": "He only had a ____ idea of where the hotel was, so we got lost.",
+        "ko": "그는 호텔이 어디 있는지 막연하게만 알고 있어서 우리는 길을 잃었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "vague",
+          "isAnswer": true,
+          "from": "w_vague#s1",
+          "rationale": "정답. a vague idea는 \"막연한 생각\", 곧 자세히 모른다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "ambiguous",
+          "isAnswer": false,
+          "from": "w_ambiguous#s1",
+          "rationale": "두 가지로 해석된다는 뜻이라 호텔 위치를 잘 몰랐다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "vivid",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"생생한\"이라 길을 잃었다는 결과와 반대된다."
+        },
+        {
+          "id": "d",
+          "text": "vacant",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"비어 있는\"이라 idea를 꾸미는 이 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "only와 so we got lost가 단서다. 위치를 자세히 몰랐다는 뜻이라 vague가 맞다. ambiguous는 해석이 둘로 갈릴 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0195_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0195_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

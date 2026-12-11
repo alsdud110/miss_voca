@@ -1,0 +1,194 @@
+{
+  "id": "g_0419",
+  "title": "memorable / memorial",
+  "members": [
+    "w_memorable#s1",
+    "w_memorial#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 memory(기억)와 같은 계열이고 끝만 다르다. memorable은 \"기억할 만한\", memorial은 죽은 사람이나 사건을 기리는 \"기념비\"이다.",
+  "comparison": [
+    {
+      "member": "w_memorable#s1",
+      "point": "형용사: 기억할 만한 (-able)"
+    },
+    {
+      "member": "w_memorial#s1",
+      "point": "명사: 기념비 (-ial)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0419_m1",
+      "type": "meaning_choice",
+      "target": "w_memorable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기억할 만한",
+          "isAnswer": true,
+          "from": "w_memorable#s1",
+          "rationale": "정답. 오래 기억에 남을 만큼 인상적이라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "기념하는",
+          "isAnswer": false,
+          "from": "w_memorial#s1",
+          "rationale": "끝만 다른 memorial(기념비, 기념하는)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "암기한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 계열인 memorize(암기하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기억력이 좋은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "memory(기억)에서 떠올리기 쉬운 오답이다. 사람의 능력을 말하는 뜻은 없다."
+        }
+      ],
+      "explanation": "memorable은 오래 기억에 남을 \"기억할 만한\"이다. 끝이 다른 memorial은 죽은 사람이나 사건을 기리는 \"기념비\"이다.",
+      "example": {
+        "en": "Our trip to the island was truly memorable.",
+        "ko": "그 섬으로 간 여행은 정말 기억할 만했다.",
+        "surface": "memorable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0419_c1",
+      "type": "cloze_choice",
+      "target": "w_memorial#s1",
+      "stem": {
+        "en": "We visited the war ____ to remember the soldiers who died.",
+        "ko": "우리는 전사한 군인들을 기리려고 전쟁 기념비를 찾았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "memorial",
+          "isAnswer": true,
+          "from": "w_memorial#s1",
+          "rationale": "정답. 죽은 군인들을 기리려고 세운 것이 기념비다."
+        },
+        {
+          "id": "b",
+          "text": "memorable",
+          "isAnswer": false,
+          "from": "w_memorable#s1",
+          "rationale": "\"기억할 만한\"이라는 형용사라 찾아가는 장소가 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "memory",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"기억\"이라서 war memory를 방문한다는 말은 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "memoir",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"회고록\"이라서 찾아가는 장소가 될 수 없다."
+        }
+      ],
+      "explanation": "죽은 군인을 기리려고 찾아가는 곳은 기념비라서 memorial이다. memorable은 \"기억할 만한\"이라는 형용사다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0419_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0419_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

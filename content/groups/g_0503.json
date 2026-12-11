@@ -1,0 +1,200 @@
+{
+  "id": "g_0503",
+  "title": "observe (준수하다·말하다)",
+  "members": [
+    "w_observe#s1",
+    "w_observe#s2",
+    "w_observe#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"관찰하다\"로만 알기 쉽다. observe는 법·규칙을 \"준수하다\", 의견을 \"말하다\"라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_observe#s1",
+      "point": "관찰하다"
+    },
+    {
+      "member": "w_observe#s2",
+      "point": "법·규칙을 준수하다"
+    },
+    {
+      "member": "w_observe#s3",
+      "point": "의견을 말하다 (remark)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0503_m1",
+      "type": "meaning_choice",
+      "target": "w_observe#s2",
+      "context": "All drivers must observe the speed limit in school zones.",
+      "options": [
+        {
+          "id": "a",
+          "text": "준수하다",
+          "isAnswer": true,
+          "from": "w_observe#s2",
+          "rationale": "정답. 법이나 규칙을 지킨다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "관찰하다",
+          "isAnswer": false,
+          "from": "w_observe#s1",
+          "rationale": "아는 뜻 \"관찰하다\"에서 떠올린 함정이다. must와 speed limit(제한 속도)에는 지킨다는 뜻이 맞다."
+        },
+        {
+          "id": "c",
+          "text": "보존하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 preserve(보존하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "예약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 reserve(예약하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "목적어가 speed limit(제한 속도)이고 must가 있다. 규칙이 목적어면 observe는 \"준수하다\"이다.",
+      "example": {
+        "en": "Visitors are asked to observe the rules of the library.",
+        "ko": "방문객은 도서관 규칙을 준수해 달라는 요청을 받는다.",
+        "surface": "observe"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0503_m2",
+      "type": "meaning_choice",
+      "target": "w_observe#s3",
+      "context": "\"You look tired today,\" my teacher observed kindly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "말하다",
+          "isAnswer": true,
+          "from": "w_observe#s3",
+          "rationale": "정답. 따옴표 속 말을 전하는 동사로, 의견을 말한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "관찰하다",
+          "isAnswer": false,
+          "from": "w_observe#s1",
+          "rationale": "아는 뜻 \"관찰하다\"에서 떠올린 함정이다. 따옴표 속 말을 한 사람을 나타내는 자리다."
+        },
+        {
+          "id": "c",
+          "text": "준수하다",
+          "isAnswer": false,
+          "from": "w_observe#s2",
+          "rationale": "observe의 다른 뜻이지만 목적어가 규칙·법일 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "봉사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 serve(봉사하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "따옴표 속 말 뒤에 쓰여 그 말을 한 사람을 나타낸다. 이때 observe는 said처럼 \"말하다\"이다.",
+      "example": {
+        "en": "\"It looks like rain,\" he observed, closing the window.",
+        "ko": "\"비가 올 것 같네.\" 그가 창문을 닫으며 말했다.",
+        "surface": "observed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0503_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0503_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

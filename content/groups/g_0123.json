@@ -1,0 +1,195 @@
+{
+  "id": "g_0123",
+  "title": "pleasant / peasant",
+  "members": [
+    "w_pleasant#s1",
+    "w_peasant#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "l 한 글자만 다르다. pleasant는 날씨나 시간이 \"쾌적한\", peasant는 옛날의 가난한 \"농민\"이다.",
+  "comparison": [
+    {
+      "member": "w_pleasant#s1",
+      "point": "형용사: 기분 좋은, 쾌적한 (pl-)"
+    },
+    {
+      "member": "w_peasant#s1",
+      "point": "명사: 옛날의 가난한 농민 (pe-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0123_m1",
+      "type": "meaning_choice",
+      "target": "w_peasant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "농민",
+          "isAnswer": true,
+          "from": "w_peasant#s1",
+          "rationale": "정답. 주로 옛날에 작은 땅을 부치던 가난한 농부를 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "즐거움",
+          "isAnswer": false,
+          "from": "w_pleasant#s1",
+          "rationale": "l 한 글자 차이인 pleasant(쾌적한)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "꿩",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 거의 같은 pheasant의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "승객",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "pa-, pe-로 시작하는 passenger와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "peasant는 옛날의 가난한 \"농민\"이다. l이 들어간 pleasant는 \"쾌적한\"이라 뜻이 전혀 다르다.",
+      "example": {
+        "en": "In the past, most peasants worked on land owned by others.",
+        "ko": "옛날에는 대부분의 농민이 남의 땅에서 일했다.",
+        "surface": "peasants"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0123_m2",
+      "type": "meaning_choice",
+      "target": "w_pleasant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "농민의",
+          "isAnswer": false,
+          "from": "w_peasant#s1",
+          "rationale": "l이 빠진 peasant(농민)에서 떠올린 함정이다."
+        },
+        {
+          "id": "b",
+          "text": "쾌적한",
+          "isAnswer": true,
+          "from": "w_pleasant#s1",
+          "rationale": "정답. 날씨, 장소, 시간 따위가 기분 좋게 느껴진다는 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "현재의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 present의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "유연한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "pl-로 시작하고 모양이 닮은 pliant의 뜻이다."
+        }
+      ],
+      "explanation": "pleasant는 \"쾌적한, 기분 좋은\"이다. l이 빠진 peasant는 \"농민\"이다.",
+      "example": {
+        "en": "The weather was pleasant, so we ate lunch outside.",
+        "ko": "날씨가 쾌적해서 우리는 밖에서 점심을 먹었다.",
+        "surface": "pleasant"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0123_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0123_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

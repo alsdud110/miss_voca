@@ -1,0 +1,195 @@
+{
+  "id": "g_0528",
+  "title": "proof / prove",
+  "members": [
+    "w_proof#s1",
+    "w_prove#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "철자와 소리가 비슷하다. -oof로 끝나는 proof는 명사 \"증거\", -ove로 끝나는 prove는 동사 \"증명하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_proof#s1",
+      "point": "명사: 증거 (-oof)"
+    },
+    {
+      "member": "w_prove#s1",
+      "point": "동사: 증명하다 (-ove)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0528_c1",
+      "type": "cloze_choice",
+      "target": "w_prove#s1",
+      "stem": {
+        "en": "Can you ____ that you were at home last night?",
+        "ko": "어젯밤 집에 있었다는 걸 증명할 수 있니?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "prove",
+          "isAnswer": true,
+          "from": "w_prove#s1",
+          "rationale": "정답. that절을 받아 \"~임을 증명하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "proof",
+          "isAnswer": false,
+          "from": "w_proof#s1",
+          "rationale": "명사 \"증거\"라서 Can you 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "provide",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"제공하다\"라서 that you were at home과 뜻이 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "probe",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"조사하다\"라서 내가 집에 있었음을 보여 달라는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "Can you 뒤에 동사가 와서 \"~임을 증명하다\"가 된다. 동사는 prove, 명사 \"증거\"는 proof다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0528_c2",
+      "type": "cloze_choice",
+      "target": "w_proof#s1",
+      "stem": {
+        "en": "The police have no ____ that he took the money.",
+        "ko": "경찰은 그가 돈을 가져갔다는 증거가 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "proof",
+          "isAnswer": true,
+          "from": "w_proof#s1",
+          "rationale": "정답. have no 뒤 명사 자리의 \"증거\"다."
+        },
+        {
+          "id": "b",
+          "text": "prove",
+          "isAnswer": false,
+          "from": "w_prove#s1",
+          "rationale": "동사 \"증명하다\"라서 have no 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "profit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이익\"이라 that절과 이어져 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "promise",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"약속\"이라 경찰이 가진 것으로 문맥이 맞지 않는다."
+        }
+      ],
+      "explanation": "have no 뒤는 명사 자리이고 경찰이 찾는 것은 \"증거\"다. 명사는 proof, 동사 \"증명하다\"는 prove다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0528_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0528_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "g_0487",
+  "title": "plain / plane",
+  "members": [
+    "w_plain#s1",
+    "w_plain#s2",
+    "w_plane#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. plain은 \"평범한, 꾸밈없는\" 또는 \"평원\", plane은 \"비행기\"다.",
+  "comparison": [
+    {
+      "member": "w_plain#s1",
+      "point": "형용사: 평범한, 꾸밈없는"
+    },
+    {
+      "member": "w_plain#s2",
+      "point": "명사: 평원"
+    },
+    {
+      "member": "w_plane#s1",
+      "point": "명사: 비행기"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0487_m1",
+      "type": "meaning_choice",
+      "target": "w_plane#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "비행기",
+          "isAnswer": true,
+          "from": "w_plane#s1",
+          "rationale": "정답. airplane을 줄인 말로도 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "평원",
+          "isAnswer": false,
+          "from": "w_plain#s2",
+          "rationale": "발음이 같은 plain의 명사 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "행성",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 planet(행성)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "계획",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 plan(계획)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "plane은 \"비행기\"다. 발음이 같은 plain은 \"평범한\" 또는 \"평원\"이다.",
+      "example": {
+        "en": "Our plane landed in Jeju an hour late.",
+        "ko": "우리 비행기는 한 시간 늦게 제주에 착륙했다.",
+        "surface": "plane"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0487_c1",
+      "type": "cloze_choice",
+      "target": "w_plain#s1",
+      "stem": {
+        "en": "She wore a ____ white T-shirt with no pictures or words on it.",
+        "ko": "그녀는 그림도 글자도 없는 무늬 없는 흰 티셔츠를 입었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "plain",
+          "isAnswer": true,
+          "from": "w_plain#s1",
+          "rationale": "정답. 무늬나 꾸밈이 없다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "plane",
+          "isAnswer": false,
+          "from": "w_plane#s1",
+          "rationale": "발음은 같지만 \"비행기\"라서 티셔츠를 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "plan",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"계획\"이라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "plant",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"식물\"이라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "with no pictures or words(그림도 글자도 없는)가 단서다. 꾸밈없는 것은 plain이고, 발음이 같은 plane은 \"비행기\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0487_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0487_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

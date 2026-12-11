@@ -1,0 +1,194 @@
+{
+  "id": "g_0091",
+  "title": "expand / expend",
+  "members": [
+    "w_expand#s1",
+    "w_expend#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "철자가 a와 e 한 글자만 다르다. expand는 크기·범위를 \"확장하다\", expend는 시간·돈·힘을 \"소비하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_expand#s1",
+      "point": "크기·범위를 넓히다: 확장하다"
+    },
+    {
+      "member": "w_expend#s1",
+      "point": "시간·돈·힘을 쓰다: 소비하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0091_m1",
+      "type": "meaning_choice",
+      "target": "w_expend#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "소비하다",
+          "isAnswer": true,
+          "from": "w_expend#s1",
+          "rationale": "정답. 시간이나 돈, 힘을 써 버린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "확장하다",
+          "isAnswer": false,
+          "from": "w_expand#s1",
+          "rationale": "한 글자 다른 expand의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "연장하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 extend(연장하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기대하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 expect(기대하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "expend는 시간·돈·힘을 \"소비하다\"이다. a가 들어간 expand는 \"확장하다\"이다.",
+      "example": {
+        "en": "We expended a lot of energy on the project.",
+        "ko": "우리는 그 프로젝트에 많은 힘을 쏟았다.",
+        "surface": "expended"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0091_c1",
+      "type": "cloze_choice",
+      "target": "w_expand#s1",
+      "stem": {
+        "en": "Most metals ____ when they are heated.",
+        "ko": "대부분의 금속은 열을 받으면 팽창한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "expand",
+          "isAnswer": true,
+          "from": "w_expand#s1",
+          "rationale": "정답. 열을 받아 부피가 커지는 것은 expand다."
+        },
+        {
+          "id": "b",
+          "text": "expend",
+          "isAnswer": false,
+          "from": "w_expend#s1",
+          "rationale": "\"소비하다\"라서 금속이 커진다는 뜻이 되지 않는다. 한 글자 다른 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "expect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"기대하다\"라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "export",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"수출하다\"라서 열을 받는다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "열을 받으면 커진다는 것이 단서다. 크기가 커지는 것은 expand이고, 한 글자 다른 expend는 \"소비하다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0091_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0091_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0089",
+  "title": "sharp / sharply",
+  "members": [
+    "w_sharp#s2",
+    "w_sharply#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly가 붙으면 부사라고 생각해 sharp의 부사 쓰임을 놓친다. 시각 뒤의 sharp는 \"정각에\"이고, sharply는 \"급격히\"이다.",
+  "comparison": [
+    {
+      "member": "w_sharp#s2",
+      "point": "시각 뒤에서: 정각에"
+    },
+    {
+      "member": "w_sharply#s1",
+      "point": "변화가 크고 빠르게: 급격히"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0089_m1",
+      "type": "meaning_choice",
+      "target": "w_sharply#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "급격히",
+          "isAnswer": true,
+          "from": "w_sharply#s1",
+          "rationale": "정답. 짧은 시간에 크게 오르거나 내릴 때 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "정각에",
+          "isAnswer": false,
+          "from": "w_sharp#s2",
+          "rationale": "시각 뒤에 붙는 sharp의 뜻이다. sharply에는 이 뜻이 없다."
+        },
+        {
+          "id": "c",
+          "text": "대략",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시각·수치와 함께 쓰는 about(대략)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "곧",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 shortly(곧)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sharply는 값이나 수가 \"급격히\" 변할 때 쓴다. 시각 뒤에서 \"정각에\"라는 뜻은 -ly 없는 sharp다.",
+      "example": {
+        "en": "House prices fell sharply last year.",
+        "ko": "작년에 집값이 급격히 떨어졌다.",
+        "surface": "sharply"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0089_c1",
+      "type": "cloze_choice",
+      "target": "w_sharp#s2",
+      "stem": {
+        "en": "Please be here at seven o'clock ____; the bus won't wait.",
+        "ko": "7시 정각에 와 주세요. 버스는 기다려 주지 않아요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sharp",
+          "isAnswer": true,
+          "from": "w_sharp#s2",
+          "rationale": "정답. 시각 뒤의 sharp는 \"정각에\"이다."
+        },
+        {
+          "id": "b",
+          "text": "sharply",
+          "isAnswer": false,
+          "from": "w_sharply#s1",
+          "rationale": "\"급격히\"라서 시각 뒤에 붙여 쓰지 않는다. -ly를 붙여 부사로 만든 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "shortly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"곧\"이라서 정해진 시각 뒤에 붙으면 뜻이 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "slightly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"약간\"이라서 버스가 기다리지 않는다는 뒤 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "시각(seven o'clock) 바로 뒤와 버스가 기다리지 않는다는 내용이 단서다. \"정각에\"는 sharp이고, sharply는 \"급격히\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0089_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0089_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

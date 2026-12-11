@@ -1,0 +1,194 @@
+{
+  "id": "g_0355",
+  "title": "bring / take",
+  "members": [
+    "w_bring#s1",
+    "w_take#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 무언가를 가지고 움직이는 동작이다. bring은 말하는 사람 쪽으로 \"가져오다\", take는 다른 곳으로 \"가져가다\"이다.",
+  "comparison": [
+    {
+      "member": "w_bring#s1",
+      "point": "이쪽(말하는 사람 쪽)으로 가져오다"
+    },
+    {
+      "member": "w_take#s1",
+      "point": "저쪽(다른 곳)으로 가져가다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0355_c1",
+      "type": "cloze_choice",
+      "target": "w_bring#s1",
+      "stem": {
+        "en": "Can you ____ me a glass of water from the kitchen?",
+        "ko": "부엌에서 물 한 잔 가져다줄래?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "bring",
+          "isAnswer": true,
+          "from": "w_bring#s1",
+          "rationale": "정답. 부엌에서 말하는 사람(me) 쪽으로 가져오는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "take",
+          "isAnswer": false,
+          "from": "w_take#s1",
+          "rationale": "\"가져가다\"는 다른 곳으로 옮기는 것이라 me 쪽으로 가져오는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "ring",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"전화하다, 울리다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "sing",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"노래하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "me와 from the kitchen이 단서다. 부엌에서 나에게 가져오는 것이므로 bring이다. take는 다른 곳으로 가져가는 것이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0355_m1",
+      "type": "meaning_choice",
+      "target": "w_take#s1",
+      "context": "Don't forget to take an umbrella when you go out.",
+      "options": [
+        {
+          "id": "a",
+          "text": "가져가다",
+          "isAnswer": true,
+          "from": "w_take#s1",
+          "rationale": "정답. 밖에 나갈 때 우산을 지니고 나가는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "가져오다",
+          "isAnswer": false,
+          "from": "w_bring#s1",
+          "rationale": "함께 헷갈리는 bring의 뜻이다. 나가는 사람이 들고 나가는 것이므로 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "빌려주다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "우산이라는 말에서 짐작하기 쉽지만 take의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "펴다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "우산이라는 말에서 짐작하기 쉽지만 take의 뜻이 아니다."
+        }
+      ],
+      "explanation": "나갈 때(when you go out) 들고 나가는 것은 take(가져가다)다. 이쪽으로 가져오는 것은 bring이다.",
+      "example": {
+        "en": "Take this letter to the post office, please.",
+        "ko": "이 편지를 우체국에 가져가 줘.",
+        "surface": "Take"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0355_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0355_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

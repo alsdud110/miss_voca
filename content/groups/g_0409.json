@@ -1,0 +1,194 @@
+{
+  "id": "g_0409",
+  "title": "priceless / worthless",
+  "members": [
+    "w_priceless#s1",
+    "w_worthless#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "worthless(worth + -less)가 \"가치 없는\"이니 priceless(price + -less)도 \"값어치 없는, 공짜인\"으로 짐작하기 쉽다. priceless는 값을 매길 수 없을 만큼 귀중하다는 뜻이다.",
+  "comparison": [
+    {
+      "member": "w_priceless#s1",
+      "point": "값을 매길 수 없을 만큼 귀중한"
+    },
+    {
+      "member": "w_worthless#s1",
+      "point": "가치가 전혀 없는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0409_m1",
+      "type": "meaning_choice",
+      "target": "w_priceless#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "매우 귀중한",
+          "isAnswer": true,
+          "from": "w_priceless#s1",
+          "rationale": "정답. 값을 매길 수 없을 만큼 귀하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "가치 없는",
+          "isAnswer": false,
+          "from": "w_worthless#s1",
+          "rationale": "같은 -less로 끝나는 worthless의 뜻이다. priceless는 반대다."
+        },
+        {
+          "id": "c",
+          "text": "무료의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "price(가격) + -less(없는)로 풀어 \"가격이 없는\"으로 짐작한 오답이다. 무료는 free다."
+        },
+        {
+          "id": "d",
+          "text": "값싼",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-less를 \"적은\"으로 보고 가격이 낮다고 짐작한 오답이다. 값싼 것은 cheap이다."
+        }
+      ],
+      "explanation": "priceless는 값을 매길 수 없을 만큼 귀중하다는 뜻이다. 같은 -less로 끝나도 worthless는 \"가치 없는\"으로 뜻이 반대다.",
+      "example": {
+        "en": "These old family photos are priceless to me.",
+        "ko": "이 오래된 가족사진들은 내게 매우 귀중하다.",
+        "surface": "priceless"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0409_c1",
+      "type": "cloze_choice",
+      "target": "w_worthless#s1",
+      "stem": {
+        "en": "The painting turned out to be a cheap copy, so it was ____.",
+        "ko": "그 그림은 값싼 복제품으로 밝혀져서 가치가 없었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "worthless",
+          "isAnswer": true,
+          "from": "w_worthless#s1",
+          "rationale": "정답. 값싼 복제품이니 가치가 없다."
+        },
+        {
+          "id": "b",
+          "text": "priceless",
+          "isAnswer": false,
+          "from": "w_priceless#s1",
+          "rationale": "\"매우 귀중한\"이라서 값싼 복제품이라는 내용과 반대다."
+        },
+        {
+          "id": "c",
+          "text": "worthy",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~할 만한, 훌륭한\"이라서 so 앞의 내용과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "pricey",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"값비싼\"이라서 값싼 복제품이라는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "cheap copy(값싼 복제품)가 단서다. 가치가 없다는 말은 worthless이고, priceless는 반대로 \"매우 귀중한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0409_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0409_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

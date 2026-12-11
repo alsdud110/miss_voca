@@ -1,0 +1,194 @@
+{
+  "id": "g_0343",
+  "title": "liver / river",
+  "members": [
+    "w_liver#s1",
+    "w_river#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "l과 r 한 글자만 다르고, 한국어 화자에게는 두 소리도 구분이 어렵다. liver는 몸속 장기 \"간\", river는 \"강\"이다.",
+  "comparison": [
+    {
+      "member": "w_liver#s1",
+      "point": "l: 몸속 장기 간"
+    },
+    {
+      "member": "w_river#s1",
+      "point": "r: 흐르는 강"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0343_m1",
+      "type": "meaning_choice",
+      "target": "w_liver#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "간",
+          "isAnswer": true,
+          "from": "w_liver#s1",
+          "rationale": "정답. 몸속 장기 가운데 하나다."
+        },
+        {
+          "id": "b",
+          "text": "강",
+          "isAnswer": false,
+          "from": "w_river#s1",
+          "rationale": "l 대신 r을 쓰는 river의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "심장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 장기라 떠올리기 쉽지만 heart다."
+        },
+        {
+          "id": "d",
+          "text": "폐",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 장기라 떠올리기 쉽지만 lung이다."
+        }
+      ],
+      "explanation": "liver는 장기 \"간\"이다. 첫 글자가 r인 river는 \"강\"이다.",
+      "example": {
+        "en": "Drinking too much can damage your liver.",
+        "ko": "과음은 간을 해칠 수 있다.",
+        "surface": "liver"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0343_c1",
+      "type": "cloze_choice",
+      "target": "w_river#s1",
+      "stem": {
+        "en": "We crossed the ____ by boat.",
+        "ko": "우리는 배를 타고 강을 건넜다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "river",
+          "isAnswer": true,
+          "from": "w_river#s1",
+          "rationale": "정답. 배로 건너는 것은 강이다."
+        },
+        {
+          "id": "b",
+          "text": "liver",
+          "isAnswer": false,
+          "from": "w_liver#s1",
+          "rationale": "한 글자 다른 \"간\"이라서 배로 건널 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "lever",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지렛대\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "diver",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"잠수부\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "crossed ... by boat(배로 건넜다)가 단서다. 배로 건너는 것은 river이고, liver는 \"간\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0343_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0343_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,1120 @@
+[
+ {
+  "id": "q_0164_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "lend",
+  "options": [
+   "1. 돌려주다",
+   "2. 빌리다",
+   "3. 빌려주다",
+   "4. 보내다"
+  ]
+ },
+ {
+  "id": "q_0164_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "I had to ____ some money from my brother to buy the concert ticket.",
+  "options": [
+   "1. lend",
+   "2. owe",
+   "3. borrow",
+   "4. rent"
+  ]
+ },
+ {
+  "id": "q_0165_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "cider",
+  "options": [
+   "1. 사과로 만든 음료",
+   "2. 사과 식초",
+   "3. 레몬 맛 음료",
+   "4. 탄산음료"
+  ]
+ },
+ {
+  "id": "q_0165_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Children should not drink too much sugary ____ such as cola.",
+  "options": [
+   "1. vinegar",
+   "2. cider",
+   "3. sauce",
+   "4. soda"
+  ]
+ },
+ {
+  "id": "q_0166_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "dairy",
+  "options": [
+   "1. 매일의",
+   "2. 일기",
+   "3. 유제품",
+   "4. 요정"
+  ]
+ },
+ {
+  "id": "q_0166_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "diary",
+  "options": [
+   "1. 매일의",
+   "2. 유제품",
+   "3. 일기",
+   "4. 사전"
+  ]
+ },
+ {
+  "id": "q_0167_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "appraise",
+  "options": [
+   "1. 체포하다",
+   "2. 알리다",
+   "3. 평가하다",
+   "4. 칭찬하다"
+  ]
+ },
+ {
+  "id": "q_0167_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Please ____ me of any changes to the schedule as soon as possible.",
+  "options": [
+   "1. appraise",
+   "2. apprise",
+   "3. praise",
+   "4. appease"
+  ]
+ },
+ {
+  "id": "q_0168_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "clown",
+  "options": [
+   "1. 왕관",
+   "2. 광대",
+   "3. 군중",
+   "4. 구름"
+  ]
+ },
+ {
+  "id": "q_0168_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "crown",
+  "options": [
+   "1. 구름",
+   "2. 왕관",
+   "3. 군중",
+   "4. 광대"
+  ]
+ },
+ {
+  "id": "q_0169_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sheep",
+  "options": [
+   "1. 양치기",
+   "2. 양",
+   "3. 배",
+   "4. 잠"
+  ]
+ },
+ {
+  "id": "q_0169_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "ship",
+  "options": [
+   "1. 가게",
+   "2. 엉덩이",
+   "3. 양",
+   "4. 배"
+  ]
+ },
+ {
+  "id": "q_0170_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "launch",
+  "options": [
+   "1. 세탁하다",
+   "2. 웃다",
+   "3. 출시하다",
+   "4. 점심을 먹다"
+  ]
+ },
+ {
+  "id": "q_0170_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "We had ____ at a small restaurant near the office at noon.",
+  "options": [
+   "1. laundry",
+   "2. launch",
+   "3. lunch",
+   "4. lounge"
+  ]
+ },
+ {
+  "id": "q_0171_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "peddle",
+  "options": [
+   "1. 간섭하다",
+   "2. 페달을 밟다",
+   "3. 팔러 다니다",
+   "4. 노를 젓다"
+  ]
+ },
+ {
+  "id": "q_0171_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "She had to ____ hard to ride her bike up the steep hill.",
+  "options": [
+   "1. peddle",
+   "2. meddle",
+   "3. paddle",
+   "4. pedal"
+  ]
+ },
+ {
+  "id": "q_0172_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "idle",
+  "options": [
+   "1. 우상",
+   "2. 놀고 있는",
+   "3. 동일한",
+   "4. 이상적인"
+  ]
+ },
+ {
+  "id": "q_0172_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "idol",
+  "options": [
+   "1. 이상적인",
+   "2. 놀고 있는",
+   "3. 생각",
+   "4. 우상"
+  ]
+ },
+ {
+  "id": "q_0173_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "waist",
+  "options": [
+   "1. 낭비하다",
+   "2. 손목",
+   "3. 허리",
+   "4. 기다리다"
+  ]
+ },
+ {
+  "id": "q_0173_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "waste",
+  "options": [
+   "1. 원하다",
+   "2. 기다리다",
+   "3. 허리",
+   "4. 낭비하다"
+  ]
+ },
+ {
+  "id": "q_0174_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "classic",
+  "context": "Forgetting your passport on the day of a trip is a classic mistake.",
+  "options": [
+   "1. 계급의",
+   "2. 고전 음악의",
+   "3. 고급스러운",
+   "4. 전형적인"
+  ]
+ },
+ {
+  "id": "q_0174_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "She enjoys ____ music such as Mozart and Bach.",
+  "options": [
+   "1. clinical",
+   "2. classic",
+   "3. classified",
+   "4. classical"
+  ]
+ },
+ {
+  "id": "q_0175_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "distinctive",
+  "options": [
+   "1. 독특한",
+   "2. 본능적인",
+   "3. 멀리 있는",
+   "4. 별개의"
+  ]
+ },
+ {
+  "id": "q_0175_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Lions and tigers are two ____ species, even though they look alike in some ways.",
+  "options": [
+   "1. distinct",
+   "2. distinctive",
+   "3. instinctive",
+   "4. extinct"
+  ]
+ },
+ {
+  "id": "q_0176_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "fearsome",
+  "context": "The dragon in the story had fearsome teeth and burning red eyes.",
+  "options": [
+   "1. 두려워하는",
+   "2. 눈물 어린",
+   "3. 겁 없는",
+   "4. 무시무시한"
+  ]
+ },
+ {
+  "id": "q_0176_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The little deer was ____ of the loud noise and ran into the forest.",
+  "options": [
+   "1. cheerful",
+   "2. fearful",
+   "3. tearful",
+   "4. fearsome"
+  ]
+ },
+ {
+  "id": "q_0177_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "My little brother is in the third grade of ____ school.",
+  "options": [
+   "1. eventual",
+   "2. elegant",
+   "3. elementary",
+   "4. elemental"
+  ]
+ },
+ {
+  "id": "q_0177_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "elemental",
+  "context": "The storm showed the elemental power of wind and water.",
+  "options": [
+   "1. 자연력의",
+   "2. 탁월한",
+   "3. 우아한",
+   "4. 초보의"
+  ]
+ },
+ {
+  "id": "q_0178_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "scarcely",
+  "options": [
+   "1. 부족한",
+   "2. 거의 ~않다",
+   "3. 부족하게",
+   "4. 무섭게"
+  ]
+ },
+ {
+  "id": "q_0178_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Water is ____ in the desert, so many plants there store it in their leaves.",
+  "options": [
+   "1. scary",
+   "2. sacred",
+   "3. scarce",
+   "4. scarcely"
+  ]
+ },
+ {
+  "id": "q_0179_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "emphasis",
+  "options": [
+   "1. 단호함",
+   "2. 공감",
+   "3. 강조하다",
+   "4. 강조"
+  ]
+ },
+ {
+  "id": "q_0179_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Teachers often ____ the importance of reading every day.",
+  "options": [
+   "1. emphasis",
+   "2. emphasize",
+   "3. empathize",
+   "4. emphatic"
+  ]
+ },
+ {
+  "id": "q_0180_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Please ____ to this email by Friday.",
+  "options": [
+   "1. restore",
+   "2. respond",
+   "3. respect",
+   "4. response"
+  ]
+ },
+ {
+  "id": "q_0180_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "response",
+  "options": [
+   "1. 응답하다",
+   "2. 존경",
+   "3. 응답",
+   "4. 책임"
+  ]
+ },
+ {
+  "id": "q_0181_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The store is open ____ 9 a.m. and 6 p.m. every day.",
+  "options": [
+   "1. among",
+   "2. amid",
+   "3. between",
+   "4. within"
+  ]
+ },
+ {
+  "id": "q_0181_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The singer is very popular ____ teenagers all over the world.",
+  "options": [
+   "1. beneath",
+   "2. among",
+   "3. between",
+   "4. behind"
+  ]
+ },
+ {
+  "id": "q_0183_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "unexceptionable",
+  "options": [
+   "1. 예외적인",
+   "2. 흠잡을 데 없는",
+   "3. 평범한",
+   "4. 용납할 수 없는"
+  ]
+ },
+ {
+  "id": "q_0183_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "unexceptional",
+  "context": "It was an unexceptional year: nothing very good or very bad happened.",
+  "options": [
+   "1. 예외적인",
+   "2. 흠잡을 데 없는",
+   "3. 용납할 수 없는",
+   "4. 평범한"
+  ]
+ },
+ {
+  "id": "q_0184_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "over",
+  "context": "The game is over, so let's go home now.",
+  "options": [
+   "1. 끝난",
+   "2. 연장된",
+   "3. 위에 있는",
+   "4. 과장하는"
+  ]
+ },
+ {
+  "id": "q_0184_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Don't ____. It was just a small mistake, not a disaster.",
+  "options": [
+   "1. over",
+   "2. overcome",
+   "3. overlook",
+   "4. exaggerate"
+  ]
+ },
+ {
+  "id": "q_0185_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "reception",
+  "context": "Please leave your room key at reception when you check out.",
+  "options": [
+   "1. 접수처",
+   "2. 영수증",
+   "3. 조리법",
+   "4. 앞"
+  ]
+ },
+ {
+  "id": "q_0185_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "If there is a problem with your room, please call ____.",
+  "options": [
+   "1. recipe",
+   "2. front",
+   "3. receipt",
+   "4. reception"
+  ]
+ },
+ {
+  "id": "q_0186_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "fry",
+  "options": [
+   "1. 말리다",
+   "2. 튀기다",
+   "3. 계란 프라이",
+   "4. 날다"
+  ]
+ },
+ {
+  "id": "q_0186_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "For breakfast, I had toast and a ____ with a soft yellow center.",
+  "options": [
+   "1. fried egg",
+   "2. frying pan",
+   "3. fly",
+   "4. fry"
+  ]
+ },
+ {
+  "id": "q_0187_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "mean",
+  "context": "It was mean of him to laugh at her when she fell.",
+  "options": [
+   "1. 평균의",
+   "2. 의미하는",
+   "3. 의미 있는",
+   "4. 심술궂은"
+  ]
+ },
+ {
+  "id": "q_0187_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "mean",
+  "context": "The mean of 2, 4 and 6 is 4.",
+  "options": [
+   "1. 심술",
+   "2. 의미",
+   "3. 수단",
+   "4. 평균"
+  ]
+ },
+ {
+  "id": "q_0188_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "culture",
+  "context": "The scientist grew a culture of bacteria in a dish in the lab.",
+  "options": [
+   "1. 조각품",
+   "2. 문화",
+   "3. 배양",
+   "4. 구조"
+  ]
+ },
+ {
+  "id": "q_0188_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "culture",
+  "context": "Learning a language helps you understand the culture of the people who speak it.",
+  "options": [
+   "1. 미래",
+   "2. 배양",
+   "3. 문화",
+   "4. 조각품"
+  ]
+ },
+ {
+  "id": "q_0189_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "credit",
+  "context": "The coach gave all the credit for the win to his players.",
+  "options": [
+   "1. 공로",
+   "2. 학점",
+   "3. 신조",
+   "4. 신용"
+  ]
+ },
+ {
+  "id": "q_0189_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "credit",
+  "context": "This course is worth three credits, and you need 130 to graduate.",
+  "options": [
+   "1. 신용",
+   "2. 공로",
+   "3. 학점",
+   "4. 신조"
+  ]
+ },
+ {
+  "id": "q_0190_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "fast",
+  "context": "The doctor told me to fast for twelve hours before the blood test.",
+  "options": [
+   "1. 금식하다",
+   "2. 서두르다",
+   "3. 고정하다",
+   "4. 잔치하다"
+  ]
+ },
+ {
+  "id": "q_0190_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "fast",
+  "context": "The old door was stuck fast, and we could not open it.",
+  "options": [
+   "1. 금식하며",
+   "2. 단단히",
+   "3. 빨리",
+   "4. 먼저"
+  ]
+ },
+ {
+  "id": "q_0191_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "bear",
+  "context": "I can't bear the noise from upstairs anymore.",
+  "options": [
+   "1. 지니다",
+   "2. 낳다",
+   "3. 견디다",
+   "4. 드러내다"
+  ]
+ },
+ {
+  "id": "q_0191_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "bear",
+  "context": "The old coin bears the image of a king.",
+  "options": [
+   "1. 벗기다",
+   "2. 낳다",
+   "3. 견디다",
+   "4. 지니다"
+  ]
+ },
+ {
+  "id": "q_0192_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "bear",
+  "options": [
+   "1. 벗기다",
+   "2. 비우다",
+   "3. 드러내다",
+   "4. 견디다"
+  ]
+ },
+ {
+  "id": "q_0192_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "bare",
+  "options": [
+   "1. 드문",
+   "2. 헐벗은",
+   "3. 털이 많은",
+   "4. 견딜 만한"
+  ]
+ },
+ {
+  "id": "q_0193_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "barely",
+  "options": [
+   "1. 드러내 놓고",
+   "2. 맨몸으로",
+   "3. 간신히",
+   "4. 꽤"
+  ]
+ },
+ {
+  "id": "q_0193_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He was so weak that he could ____ stand up.",
+  "options": [
+   "1. barley",
+   "2. fairly",
+   "3. bare",
+   "4. barely"
+  ]
+ },
+ {
+  "id": "q_0194_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "vague",
+  "options": [
+   "1. 생생한",
+   "2. 모호한",
+   "3. 유행하는",
+   "4. 헛된"
+  ]
+ },
+ {
+  "id": "q_0194_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "vogue",
+  "options": [
+   "1. 모호함",
+   "2. 목소리",
+   "3. 유행",
+   "4. 항해"
+  ]
+ },
+ {
+  "id": "q_0195_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The headline is ____ because it can be read in two different ways.",
+  "options": [
+   "1. vague",
+   "2. anonymous",
+   "3. ambitious",
+   "4. ambiguous"
+  ]
+ },
+ {
+  "id": "q_0195_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He only had a ____ idea of where the hotel was, so we got lost.",
+  "options": [
+   "1. vague",
+   "2. vacant",
+   "3. vivid",
+   "4. ambiguous"
+  ]
+ },
+ {
+  "id": "q_0196_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "I can't ____ that he finished the whole pizza by himself.",
+  "options": [
+   "1. relieve",
+   "2. believe",
+   "3. receive",
+   "4. belief"
+  ]
+ },
+ {
+  "id": "q_0196_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Many people hold the ____ that breakfast is the most important meal.",
+  "options": [
+   "1. believe",
+   "2. belief",
+   "3. relief",
+   "4. grief"
+  ]
+ },
+ {
+  "id": "q_0197_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "You can ____ him with your keys; he has never let anyone down.",
+  "options": [
+   "1. trust",
+   "2. count",
+   "3. believe",
+   "4. rely"
+  ]
+ },
+ {
+  "id": "q_0197_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Do you ____ in ghosts?",
+  "options": [
+   "1. believe",
+   "2. trust",
+   "3. relieve",
+   "4. belief"
+  ]
+ },
+ {
+  "id": "q_0198_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sensible",
+  "options": [
+   "1. 민감한",
+   "2. 선정적인",
+   "3. 감상적인",
+   "4. 분별 있는"
+  ]
+ },
+ {
+  "id": "q_0198_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sensitive",
+  "options": [
+   "1. 감상적인",
+   "2. 분별 있는",
+   "3. 민감한",
+   "4. 선정적인"
+  ]
+ },
+ {
+  "id": "q_0199_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "remind",
+  "options": [
+   "1. 다시 생각하다",
+   "2. 상기시키다",
+   "3. 신경 쓰다",
+   "4. 기억하다"
+  ]
+ },
+ {
+  "id": "q_0199_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "remember",
+  "options": [
+   "1. 상기시키다",
+   "2. 제거하다",
+   "3. 기억하다",
+   "4. 남다"
+  ]
+ },
+ {
+  "id": "q_0200_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "fine",
+  "context": "He had to pay a fine because he parked in the wrong place.",
+  "options": [
+   "1. 보증금",
+   "2. 벌금",
+   "3. 좋은 점",
+   "4. 요금"
+  ]
+ },
+ {
+  "id": "q_0200_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "fine",
+  "context": "The sand on this beach is as fine as flour.",
+  "options": [
+   "1. 좋은",
+   "2. 고운",
+   "3. 축축한",
+   "4. 거친"
+  ]
+ },
+ {
+  "id": "q_0201_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "causal",
+  "options": [
+   "1. 대략적인",
+   "2. 인과의",
+   "3. 우연한",
+   "4. 격식 없는"
+  ]
+ },
+ {
+  "id": "q_0201_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "casual",
+  "options": [
+   "1. 치명적인",
+   "2. 인과의",
+   "3. 신중한",
+   "4. 격식 없는"
+  ]
+ },
+ {
+  "id": "q_0202_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "flout",
+  "options": [
+   "1. 어기다",
+   "2. 떠다니다",
+   "3. 아첨하다",
+   "4. 과시하다"
+  ]
+ },
+ {
+  "id": "q_0202_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "She likes to ____ her expensive new watch in front of her friends.",
+  "options": [
+   "1. flout",
+   "2. float",
+   "3. flatter",
+   "4. flaunt"
+  ]
+ },
+ {
+  "id": "q_0203_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "erect",
+  "options": [
+   "1. 지우다",
+   "2. 선출하다",
+   "3. 세우다",
+   "4. 고치다"
+  ]
+ },
+ {
+  "id": "q_0203_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "elect",
+  "options": [
+   "1. 수집하다",
+   "2. 선출하다",
+   "3. 추방하다",
+   "4. 세우다"
+  ]
+ },
+ {
+  "id": "q_0204_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "snack",
+  "options": [
+   "1. 뱀",
+   "2. 간식",
+   "3. 달팽이",
+   "4. 덫"
+  ]
+ },
+ {
+  "id": "q_0204_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "snake",
+  "options": [
+   "1. 뱀",
+   "2. 간식",
+   "3. 덫",
+   "4. 달팽이"
+  ]
+ },
+ {
+  "id": "q_0205_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "boast",
+  "options": [
+   "1. 굽다",
+   "2. 자랑하다",
+   "3. 끌어올리다",
+   "4. 노를 젓다"
+  ]
+ },
+ {
+  "id": "q_0205_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "boost",
+  "options": [
+   "1. 끓이다",
+   "2. 뽐내다",
+   "3. 자랑하다",
+   "4. 끌어올리다"
+  ]
+ },
+ {
+  "id": "q_0206_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sole",
+  "options": [
+   "1. 단단한",
+   "2. 영혼의",
+   "3. 유일한",
+   "4. 엄숙한"
+  ]
+ },
+ {
+  "id": "q_0206_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "soul",
+  "options": [
+   "1. 발바닥",
+   "2. 태양",
+   "3. 영혼",
+   "4. 해결책"
+  ]
+ },
+ {
+  "id": "q_0207_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "incite",
+  "options": [
+   "1. 인용하다",
+   "2. 선동하다",
+   "3. 초대하다",
+   "4. 꿰뚫어 보다"
+  ]
+ },
+ {
+  "id": "q_0207_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "insight",
+  "options": [
+   "1. 통찰력",
+   "2. 고집",
+   "3. 시력",
+   "4. 선동"
+  ]
+ },
+ {
+  "id": "q_0208_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "weak",
+  "options": [
+   "1. 젖은",
+   "2. 약한",
+   "3. 깨어 있는",
+   "4. 주간의"
+  ]
+ },
+ {
+  "id": "q_0208_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "week",
+  "options": [
+   "1. 약점",
+   "2. 일주일",
+   "3. 바퀴",
+   "4. 주말"
+  ]
+ },
+ {
+  "id": "q_0209_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "electronic",
+  "options": [
+   "1. 선거의",
+   "2. 전자의",
+   "3. 우아한",
+   "4. 전기의"
+  ]
+ },
+ {
+  "id": "q_0209_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "electric",
+  "options": [
+   "1. 전기의",
+   "2. 선거의",
+   "3. 전자의",
+   "4. 선별적인"
+  ]
+ },
+ {
+  "id": "q_0210_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "efficient",
+  "options": [
+   "1. 효과적인",
+   "2. 결핍된",
+   "3. 효율적인",
+   "4. 충분한"
+  ]
+ },
+ {
+  "id": "q_0210_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "effective",
+  "options": [
+   "1. 효과적인",
+   "2. 효율적인",
+   "3. 충분한",
+   "4. 정서적인"
+  ]
+ },
+ {
+  "id": "q_0211_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The instructions were so ____ that nobody could build the shelf.",
+  "options": [
+   "1. confused",
+   "2. confident",
+   "3. convincing",
+   "4. confusing"
+  ]
+ },
+ {
+  "id": "q_0211_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "confused",
+  "options": [
+   "1. 갇힌",
+   "2. 혼란스럽게 하는",
+   "3. 확신하는",
+   "4. 혼란스러워하는"
+  ]
+ },
+ {
+  "id": "q_0212_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "temporal",
+  "options": [
+   "1. 현대의",
+   "2. 시간의",
+   "3. 일시적인",
+   "4. 변덕스러운"
+  ]
+ },
+ {
+  "id": "q_0212_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "temporary",
+  "options": [
+   "1. 현대의",
+   "2. 일시적인",
+   "3. 시간의",
+   "4. 변덕스러운"
+  ]
+ },
+ {
+  "id": "q_0213_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "readily",
+  "options": [
+   "1. 선뜻",
+   "2. 소리 내어",
+   "3. 미리 준비하여",
+   "4. 실제로"
+  ]
+ },
+ {
+  "id": "q_0213_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Pack your bags tonight so you're ____ to leave early.",
+  "options": [
+   "1. already",
+   "2. ready",
+   "3. steady",
+   "4. readily"
+  ]
+ },
+ {
+  "id": "q_0214_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Scientists will ____ the water samples in the lab.",
+  "options": [
+   "1. analyst",
+   "2. paralyze",
+   "3. analyze",
+   "4. analysis"
+  ]
+ },
+ {
+  "id": "q_0214_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "A careful ____ of the data showed a clear pattern.",
+  "options": [
+   "1. analyzes",
+   "2. analysis",
+   "3. paralysis",
+   "4. analyze"
+  ]
+ }
+]

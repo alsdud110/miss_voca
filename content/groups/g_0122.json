@@ -1,0 +1,196 @@
+{
+  "id": "g_0122",
+  "title": "steal / steel",
+  "members": [
+    "w_steal#s1",
+    "w_steel#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "발음이 같고 철자도 ea와 ee만 다르다. steal은 동사 \"훔치다\", steel은 명사 \"강철\"이다.",
+  "comparison": [
+    {
+      "member": "w_steal#s1",
+      "point": "동사: 물건을 몰래 가져가다 (ea)"
+    },
+    {
+      "member": "w_steel#s1",
+      "point": "명사: 단단한 금속, 강철 (ee)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0122_m1",
+      "type": "meaning_choice",
+      "target": "w_steel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "도둑",
+          "isAnswer": false,
+          "from": "w_steal#s1",
+          "rationale": "발음이 같은 steal(훔치다)에서 떠올린 함정이다. steel에 이런 뜻은 없다."
+        },
+        {
+          "id": "b",
+          "text": "증기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "steel과 철자가 닮은 steam의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "강철",
+          "isAnswer": true,
+          "from": "w_steel#s1",
+          "rationale": "정답. 철에 탄소를 섞어 단단하게 만든 금속이다."
+        },
+        {
+          "id": "d",
+          "text": "가판대",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "st-로 시작하고 모양이 닮은 stall의 뜻이다."
+        }
+      ],
+      "explanation": "steel은 금속 \"강철\"이다. 발음이 같은 steal은 \"훔치다\"라서 \"도둑\"과 연결하기 쉽다.",
+      "example": {
+        "en": "The bridge is made of steel and concrete.",
+        "ko": "그 다리는 강철과 콘크리트로 만들어졌다.",
+        "surface": "steel"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0122_c1",
+      "type": "cloze_choice",
+      "target": "w_steal#s1",
+      "stem": {
+        "en": "The thief tried to ____ a wallet from my pocket.",
+        "ko": "도둑이 내 주머니에서 지갑을 훔치려 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "steel",
+          "isAnswer": false,
+          "from": "w_steel#s1",
+          "rationale": "발음이 같지만 \"강철\"이라 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "steer",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"조종하다\"라서 지갑을 주머니에서 가져간다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "stall",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(엔진이) 멈추다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "steal",
+          "isAnswer": true,
+          "from": "w_steal#s1",
+          "rationale": "정답. steal A from B는 \"B에서 A를 훔치다\"이다."
+        }
+      ],
+      "explanation": "thief와 from my pocket이 단서다. 몰래 가져가는 것은 steal이고, 발음이 같은 steel은 \"강철\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0122_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0122_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

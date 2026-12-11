@@ -1,0 +1,194 @@
+{
+  "id": "g_0085",
+  "title": "assess / access",
+  "members": [
+    "w_assess#s1",
+    "w_access#s2"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "철자가 ss와 cc만 다르다(a-ss-ess / a-cc-ess). assess는 \"평가하다\", access는 자료나 시스템에 \"접근하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_assess#s1",
+      "point": "가치·상태를 따져 보다: 평가하다"
+    },
+    {
+      "member": "w_access#s2",
+      "point": "자료·시스템에 들어가 이용하다: 접근하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0085_m1",
+      "type": "meaning_choice",
+      "target": "w_assess#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "평가하다",
+          "isAnswer": true,
+          "from": "w_assess#s1",
+          "rationale": "정답. 가치나 상태, 능력을 따져 판단한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "접근하다",
+          "isAnswer": false,
+          "from": "w_access#s2",
+          "rationale": "철자가 닮은 access의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "소유하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 possess(소유하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "주장하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 같은 assert(주장하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "assess는 가치나 상태를 따져 보는 \"평가하다\"이다. ss가 cc로 바뀐 access는 \"접근하다\"이다.",
+      "example": {
+        "en": "The teacher will assess each student's speaking skills.",
+        "ko": "선생님이 학생마다 말하기 실력을 평가할 것이다.",
+        "surface": "assess"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0085_c1",
+      "type": "cloze_choice",
+      "target": "w_access#s2",
+      "stem": {
+        "en": "Without a password, you can't ____ the school's computers.",
+        "ko": "비밀번호가 없으면 학교 컴퓨터에 접속할 수 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "access",
+          "isAnswer": true,
+          "from": "w_access#s2",
+          "rationale": "정답. 비밀번호로 시스템에 들어가는 것은 access다."
+        },
+        {
+          "id": "b",
+          "text": "assess",
+          "isAnswer": false,
+          "from": "w_assess#s1",
+          "rationale": "\"평가하다\"라서 비밀번호가 없다는 조건과 이어지지 않는다. 철자가 닮은 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "possess",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"소유하다\"라서 비밀번호와 관련된 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "assert",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"주장하다\"라서 컴퓨터를 목적어로 쓰는 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "Without a password가 단서다. 비밀번호로 들어가 쓰는 것은 access(접근하다)다. 철자가 닮은 assess는 \"평가하다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0085_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0085_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

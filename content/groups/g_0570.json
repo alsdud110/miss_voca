@@ -1,0 +1,194 @@
+{
+  "id": "g_0570",
+  "title": "mileage / point",
+  "members": [
+    "w_mileage#s1",
+    "w_point#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국에서는 가게나 카드에서 쌓는 적립금을 \"마일리지\"라고 부르기도 한다. 영어 mileage는 주로 \"주행 거리\"이고, 가게 적립금은 (reward) points다.",
+  "comparison": [
+    {
+      "member": "w_mileage#s1",
+      "point": "차가 달린 거리, 주행 거리"
+    },
+    {
+      "member": "w_point#s1",
+      "point": "가게·카드에서 쌓는 적립 포인트"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0570_m1",
+      "type": "meaning_choice",
+      "target": "w_mileage#s1",
+      "context": "This used car has low mileage, so it is in good condition.",
+      "options": [
+        {
+          "id": "a",
+          "text": "주행 거리",
+          "isAnswer": true,
+          "from": "w_mileage#s1",
+          "rationale": "정답. 중고차가 지금까지 달린 거리가 짧다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "적립 포인트",
+          "isAnswer": false,
+          "from": "w_point#s1",
+          "rationale": "한국식 \"마일리지\"에서 온 함정이다. 적립 포인트는 points다."
+        },
+        {
+          "id": "c",
+          "text": "이정표",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "milestone과 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "판매 가격",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "중고차 문맥에서 떠올리기 쉽지만 mileage의 뜻이 아니다."
+        }
+      ],
+      "explanation": "중고차의 mileage는 \"주행 거리\"다. 적게 달려서 상태가 좋다는 뜻이다. 가게에서 쌓는 적립금은 영어로 points다.",
+      "example": {
+        "en": "The car has a mileage of only 20,000 miles.",
+        "ko": "그 차의 주행 거리는 2만 마일밖에 되지 않는다.",
+        "surface": "mileage"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0570_c1",
+      "type": "cloze_choice",
+      "target": "w_point#s1",
+      "stem": {
+        "en": "This café gives you one ____ per coffee, and ten of them get you a free drink.",
+        "ko": "이 카페는 커피 한 잔에 포인트 1점을 주고, 10점을 모으면 음료 한 잔이 무료다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "point",
+          "isAnswer": true,
+          "from": "w_point#s1",
+          "rationale": "정답. 한 잔마다 하나씩 받아 열 개를 모으는 적립 포인트다."
+        },
+        {
+          "id": "b",
+          "text": "mileage",
+          "isAnswer": false,
+          "from": "w_mileage#s1",
+          "rationale": "한국식 \"마일리지\"를 옮긴 함정이다. mileage는 \"주행 거리\"라 이렇게 세지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "tip",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "카페와 관련된 \"팁\"이지만 손님이 받아서 모으는 것이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "price",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 \"가격\"이라 열 개를 모은다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "커피마다 하나씩 받아 모아서 음료로 바꾸는 것은 적립 point다. 한국에서 \"마일리지\"라고도 부르지만 영어 mileage는 \"주행 거리\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0570_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0570_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

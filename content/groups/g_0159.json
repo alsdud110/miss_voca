@@ -1,0 +1,194 @@
+{
+  "id": "g_0159",
+  "title": "coast / cost",
+  "members": [
+    "w_coast#s1",
+    "w_cost#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "a 한 글자만 다르다. coast는 바다와 맞닿은 \"해안\", cost는 드는 돈인 \"비용\"이다.",
+  "comparison": [
+    {
+      "member": "w_coast#s1",
+      "point": "바다와 맞닿은 땅(해안)"
+    },
+    {
+      "member": "w_cost#s1",
+      "point": "무엇을 하는 데 드는 돈(비용)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0159_m1",
+      "type": "meaning_choice",
+      "target": "w_coast#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "해안",
+          "isAnswer": true,
+          "from": "w_coast#s1",
+          "rationale": "정답. 바다와 맞닿은 땅이다."
+        },
+        {
+          "id": "b",
+          "text": "비용",
+          "isAnswer": false,
+          "from": "w_cost#s1",
+          "rationale": "a 한 글자 빠진 cost의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "외투",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 coat(외투)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "주인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 host(주인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "coast는 바다와 맞닿은 \"해안\"이다. a가 빠진 cost는 \"비용\"이다.",
+      "example": {
+        "en": "We drove along the coast and stopped at a small fishing village.",
+        "ko": "우리는 해안을 따라 차를 몰다가 작은 어촌에 들렀다.",
+        "surface": "coast"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0159_c1",
+      "type": "cloze_choice",
+      "target": "w_cost#s1",
+      "stem": {
+        "en": "The ____ of living in big cities keeps rising every year.",
+        "ko": "대도시의 생활비는 해마다 계속 오른다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cost",
+          "isAnswer": true,
+          "from": "w_cost#s1",
+          "rationale": "정답. the cost of living은 \"생활비\"이다."
+        },
+        {
+          "id": "b",
+          "text": "coast",
+          "isAnswer": false,
+          "from": "w_coast#s1",
+          "rationale": "\"해안\"이라 of living과 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "coat",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"외투\"라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "cast",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"출연진, 깁스\"라 of living과 이어지지 않는다."
+        }
+      ],
+      "explanation": "keeps rising(계속 오른다)이 단서다. 오르는 것은 돈이므로 \"비용\"인 cost이고, coast는 \"해안\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0159_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0159_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

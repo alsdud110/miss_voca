@@ -1,0 +1,194 @@
+{
+  "id": "g_0441",
+  "title": "inestimable / negligible",
+  "members": [
+    "w_inestimable#s1",
+    "w_negligible#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "in-을 부정으로 보고 \"평가할 가치도 없는\"으로 짐작하기 쉽다. 실제로는 값을 헤아릴 수 없을 만큼 \"더없이 귀중한\"이다. 정말로 하찮은 것은 negligible이다.",
+  "comparison": [
+    {
+      "member": "w_inestimable#s1",
+      "point": "값을 헤아릴 수 없을 만큼 귀중하다"
+    },
+    {
+      "member": "w_negligible#s1",
+      "point": "무시해도 될 만큼 작다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0441_m1",
+      "type": "meaning_choice",
+      "target": "w_inestimable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "더없이 귀중한",
+          "isAnswer": true,
+          "from": "w_inestimable#s1",
+          "rationale": "정답. 값을 헤아릴 수 없을 만큼 크다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "미미한",
+          "isAnswer": false,
+          "from": "w_negligible#s1",
+          "rationale": "in-을 부정으로 읽어 \"하찮은\"으로 짐작한 함정이다. 이 뜻은 negligible이다."
+        },
+        {
+          "id": "c",
+          "text": "가치 없는",
+          "isAnswer": false,
+          "from": "w_valueless#s1",
+          "rationale": "같은 방향의 착각이다. \"가치 없는\"은 valueless다."
+        },
+        {
+          "id": "d",
+          "text": "부정확한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "estimate(추정)에 in-이 붙어 \"추정이 틀린\"으로 짐작하기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "inestimable은 헤아릴 수 없을 만큼 \"더없이 귀중한\"이다. in-을 부정으로 읽으면 반대로 짐작하게 된다. 정말 하찮은 것은 negligible이다.",
+      "example": {
+        "en": "Her support during my illness was of inestimable value.",
+        "ko": "내가 아플 때 그녀가 보내 준 도움은 더없이 귀중했다.",
+        "surface": "inestimable"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0441_c1",
+      "type": "cloze_choice",
+      "target": "w_inestimable#s1",
+      "stem": {
+        "en": "His advice in my first year was of ____ value; I could not have managed without it.",
+        "ko": "첫해에 그가 해 준 조언은 더없이 귀중했다. 그 조언이 없었다면 나는 버티지 못했을 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "inestimable",
+          "isAnswer": true,
+          "from": "w_inestimable#s1",
+          "rationale": "정답. of inestimable value는 \"더없이 귀중한\"이다."
+        },
+        {
+          "id": "b",
+          "text": "negligible",
+          "isAnswer": false,
+          "from": "w_negligible#s1",
+          "rationale": "\"미미한\"이라서 그 조언 없이는 버티지 못했다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "inevitable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"피할 수 없는\"이라서 value와 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "inedible",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"먹을 수 없는\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "\"그 조언 없이는 버티지 못했다\"가 단서다. 가치가 아주 크다는 뜻이므로 inestimable이다. negligible은 반대로 \"미미한\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0441_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0441_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

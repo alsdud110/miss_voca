@@ -1,0 +1,240 @@
+{
+  "id": "g_0008",
+  "title": "hard / hardly",
+  "members": [
+    "w_hard#s1",
+    "w_hardly#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "-ly를 붙이면 \"열심히\"가 될 것 같지만 hard가 이미 부사 \"열심히\"다. -ly가 붙은 hardly는 \"거의 ~않다\"로 뜻이 달라진다.",
+  "comparison": [
+    {
+      "member": "w_hard#s1",
+      "point": "부사: 열심히"
+    },
+    {
+      "member": "w_hardly#s1",
+      "point": "부사: 거의 ~않다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0008_m1",
+      "type": "meaning_choice",
+      "target": "w_hardly#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "거의 ~않다",
+          "isAnswer": true,
+          "from": "w_hardly#s1",
+          "rationale": "정답. 정도가 아주 낮다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "열심히",
+          "isAnswer": false,
+          "from": "w_hard#s1",
+          "rationale": "부사 hard의 뜻이다. -ly를 붙여 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "딱딱하게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "형용사 hard(딱딱한)에서 짐작하기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "최근에",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "late에 -ly가 붙은 lately(최근에)처럼, -ly가 붙어 뜻이 바뀌는 다른 짝에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "hardly는 \"거의 ~않다\"이다. \"열심히\"는 -ly 없는 hard다.",
+      "example": {
+        "en": "I could hardly hear him over the music.",
+        "ko": "음악 소리 때문에 그의 말이 거의 들리지 않았다.",
+        "surface": "hardly"
+      },
+      "difficulty": "basic",
+      "rev": 3,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0008_c1",
+      "type": "cloze_choice",
+      "target": "w_hard#s1",
+      "stem": {
+        "en": "He worked ____ all day and was exhausted by evening.",
+        "ko": "그는 하루 종일 열심히 일해서 저녁에는 녹초가 됐다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "hard",
+          "isAnswer": true,
+          "from": "w_hard#s1",
+          "rationale": "정답. 부사 hard가 \"열심히\"이다."
+        },
+        {
+          "id": "b",
+          "text": "hardly",
+          "isAnswer": false,
+          "from": "w_hardly#s1",
+          "rationale": "\"거의 일하지 않았다\"가 되어 녹초가 됐다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "barely",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"겨우, 거의 ~않게\"라서 hardly와 같은 이유로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "lightly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"가볍게\"라서 녹초가 됐다는 뒤 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "저녁에 녹초가 됐다(exhausted)는 결과가 단서다. \"열심히\"는 hard이고, hardly는 반대로 \"거의 ~않다\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0008_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 3,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3/X4: hardly에 \"with difficulty or effort\"(Collins 등) 뜻이 사전에 남아 있어 어렵게가 정답 후보가 될 수 있고, \"현대 영어에서 쓰지 않는다\"는 단정이다 → -ly 짝 lately의 최근에로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "분류 affix로 변경, 오답 해설 보완"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 사전에 남은 hardly의 \"힘들게\" 뜻과 겹치는 오답 어렵게를 lately(최근에)로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0008_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "복수 정답 소지 제거: 문장 교체(단서 exhausted), 오답을 부사로 통일"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

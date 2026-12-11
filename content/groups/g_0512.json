@@ -1,0 +1,194 @@
+{
+  "id": "g_0512",
+  "title": "later / latter",
+  "members": [
+    "w_later#s1",
+    "w_latter#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "t 하나가 더 있을 뿐 철자가 같다. later는 \"나중에\", the latter는 둘 중 뒤에 말한 \"후자\"다.",
+  "comparison": [
+    {
+      "member": "w_later#s1",
+      "point": "부사: 나중에 (t 하나)"
+    },
+    {
+      "member": "w_latter#s1",
+      "point": "the latter: 후자 (t 둘)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0512_m1",
+      "type": "meaning_choice",
+      "target": "w_latter#s1",
+      "context": "I like both tea and coffee, but I usually choose the latter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "후자",
+          "isAnswer": true,
+          "from": "w_latter#s1",
+          "rationale": "정답. 앞에 나온 둘 중 뒤의 것(coffee)을 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "나중",
+          "isAnswer": false,
+          "from": "w_later#s1",
+          "rationale": "t 하나인 later(나중에)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "전자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "짝을 이루는 the former의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "사다리",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 ladder에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "the latter는 앞에 나온 둘 중 뒤의 것, 곧 \"후자\"다. 이 문장에서는 coffee를 가리킨다. t가 하나인 later는 \"나중에\"다.",
+      "example": {
+        "en": "Of the two plans, the latter seems cheaper.",
+        "ko": "두 계획 중 후자가 더 싸 보인다.",
+        "surface": "latter"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0512_c1",
+      "type": "cloze_choice",
+      "target": "w_later#s1",
+      "stem": {
+        "en": "I'm busy right now, so I'll call you back ____.",
+        "ko": "지금은 바쁘니까 나중에 다시 전화할게."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "later",
+          "isAnswer": true,
+          "from": "w_later#s1",
+          "rationale": "정답. 지금이 아닌 \"나중에\" 전화하겠다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "latter",
+          "isAnswer": false,
+          "from": "w_latter#s1",
+          "rationale": "\"후자\"라서 전화할 때를 말하는 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lately",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"최근에\"라서 앞으로 할 일과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "latest",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"최신의\"라서 이 자리에 맞지 않는다."
+        }
+      ],
+      "explanation": "right now와 대비되는 앞으로의 때를 말하므로 \"나중에\"인 later가 온다. t가 둘인 latter는 \"후자\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0512_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0512_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

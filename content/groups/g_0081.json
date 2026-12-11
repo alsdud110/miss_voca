@@ -1,0 +1,200 @@
+{
+  "id": "g_0081",
+  "title": "appreciate (가치가 오르다·제대로 이해하다)",
+  "members": [
+    "w_appreciate#s1",
+    "w_appreciate#s2",
+    "w_appreciate#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "appreciate를 '감사하다'로만 알기 쉽다. 사람이 주어면 '제대로 이해하다', 집이나 돈이 주어면 '가치가 오르다'라는 뜻으로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_appreciate#s1",
+      "point": "감사하다 (I appreciate your help)"
+    },
+    {
+      "member": "w_appreciate#s2",
+      "point": "가치가 오르다 (집값·통화 등)"
+    },
+    {
+      "member": "w_appreciate#s3",
+      "point": "제대로 이해하다 (appreciate how ~)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0081_m1",
+      "type": "meaning_choice",
+      "target": "w_appreciate#s2",
+      "context": "Our house has appreciated a lot since we bought it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "가치가 오르다",
+          "isAnswer": true,
+          "from": "w_appreciate#s2",
+          "rationale": "정답. 집의 값이 올랐다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "감사하다",
+          "isAnswer": false,
+          "from": "w_appreciate#s1",
+          "rationale": "아는 뜻 '감사하다'에서 떠올린 함정이다. 주어가 집이라 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "제대로 이해하다",
+          "isAnswer": false,
+          "from": "w_appreciate#s3",
+          "rationale": "appreciate의 다른 뜻이지만 사람이 주어일 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "감상하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "appreciate의 다른 뜻으로 사람이 예술이나 음악을 즐길 때 쓴다. 집이 주어인 이 문장과는 맞지 않는다."
+        }
+      ],
+      "explanation": "주어가 집(house)이고 목적어가 없다. 이때 appreciate는 '가치가 오르다'이고, 가치가 떨어지는 것은 depreciate다.",
+      "example": {
+        "en": "Land in this area has appreciated quickly.",
+        "ko": "이 지역 땅은 가치가 빠르게 올랐다.",
+        "surface": "appreciated"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0081_m2",
+      "type": "meaning_choice",
+      "target": "w_appreciate#s3",
+      "context": "I don't think you appreciate how serious this problem is.",
+      "options": [
+        {
+          "id": "a",
+          "text": "제대로 이해하다",
+          "isAnswer": true,
+          "from": "w_appreciate#s3",
+          "rationale": "정답. 일의 무게를 제대로 알아차린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "감사하다",
+          "isAnswer": false,
+          "from": "w_appreciate#s1",
+          "rationale": "아는 뜻 '감사하다'에서 떠올린 함정이다. how serious 이하를 목적어로 받는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "가치가 오르다",
+          "isAnswer": false,
+          "from": "w_appreciate#s2",
+          "rationale": "appreciate의 다른 뜻이지만 집이나 돈의 값이 오를 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "감상하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "appreciate의 다른 뜻이지만 예술이나 음악을 즐길 때 쓴다."
+        }
+      ],
+      "explanation": "how serious this problem is(이 문제가 얼마나 심각한지)를 목적어로 받는다. 이때 appreciate는 '제대로 이해하다'다.",
+      "example": {
+        "en": "Few people appreciate how hard farmers work.",
+        "ko": "농부들이 얼마나 열심히 일하는지 제대로 이해하는 사람은 드물다.",
+        "surface": "appreciate"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0081_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0081_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

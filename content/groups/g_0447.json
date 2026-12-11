@@ -1,0 +1,195 @@
+{
+  "id": "g_0447",
+  "title": "thread / threat",
+  "members": [
+    "w_thread#s1",
+    "w_threat#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "끝 글자 d와 t만 다르다. thread는 바느질하는 \"실\", threat는 \"위협\"이다.",
+  "comparison": [
+    {
+      "member": "w_thread#s1",
+      "point": "바느질하는 실 (끝이 -d)"
+    },
+    {
+      "member": "w_threat#s1",
+      "point": "해를 끼칠 수 있는 위협 (끝이 -t)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0447_m1",
+      "type": "meaning_choice",
+      "target": "w_threat#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "위협",
+          "isAnswer": true,
+          "from": "w_threat#s1",
+          "rationale": "정답. 해를 끼칠 수 있는 위험이나 협박이다."
+        },
+        {
+          "id": "b",
+          "text": "실",
+          "isAnswer": false,
+          "from": "w_thread#s1",
+          "rationale": "끝 글자만 다른 thread의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "대접",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 treat(대접)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "목구멍",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 throat(목구멍)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "threat는 \"위협\"이다. 끝이 d인 thread는 바느질하는 \"실\"이다.",
+      "example": {
+        "en": "Climate change is a serious threat to many animals.",
+        "ko": "기후 변화는 많은 동물에게 심각한 위협이다.",
+        "surface": "threat"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0447_m2",
+      "type": "meaning_choice",
+      "target": "w_thread#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "실",
+          "isAnswer": true,
+          "from": "w_thread#s1",
+          "rationale": "정답. 바느질에 쓰는 가는 줄이다."
+        },
+        {
+          "id": "b",
+          "text": "위협",
+          "isAnswer": false,
+          "from": "w_threat#s1",
+          "rationale": "끝 글자만 다른 threat의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "바늘",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "실과 함께 쓰는 물건이라 떠올리기 쉽지만 needle의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "목구멍",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 throat(목구멍)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "thread는 바느질하는 \"실\"이다. 끝이 t인 threat는 \"위협\"이다.",
+      "example": {
+        "en": "She sewed the button on with red thread.",
+        "ko": "그녀는 빨간 실로 단추를 달았다.",
+        "surface": "thread"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0447_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0447_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

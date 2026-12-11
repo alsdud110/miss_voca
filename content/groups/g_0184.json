@@ -1,0 +1,206 @@
+{
+  "id": "g_0184",
+  "title": "over / exaggerate",
+  "members": [
+    "w_over#s1",
+    "w_exaggerate#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어 \"오버하다\"는 영어 over에서 왔지만, 영어 over는 동사로 쓰지 않는다. 부풀려 말하는 것은 exaggerate, 지나치게 반응하는 것은 overreact다.",
+  "comparison": [
+    {
+      "member": "w_over#s1",
+      "point": "끝난(The game is over.), 위에, 넘어서"
+    },
+    {
+      "member": "w_exaggerate#s1",
+      "point": "과장하다(한국식 \"오버하다\")"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0184_m1",
+      "type": "meaning_choice",
+      "target": "w_over#s1",
+      "context": "The game is over, so let's go home now.",
+      "options": [
+        {
+          "id": "a",
+          "text": "끝난",
+          "isAnswer": true,
+          "from": "w_over#s1",
+          "rationale": "정답. be over는 \"끝나다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "과장하는",
+          "isAnswer": false,
+          "from": "w_exaggerate#s1",
+          "rationale": "한국어 \"오버하다\"에서 온 함정이다. 그 뜻은 exaggerate다."
+        },
+        {
+          "id": "c",
+          "text": "연장된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "overtime(연장전)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "위에 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "over의 다른 뜻(~ 위에)이지만 이 문장에서는 경기가 끝났다는 뜻이다."
+        }
+      ],
+      "explanation": "The game is over의 over는 \"끝난\"이다. 한국식 \"오버하다\"는 영어로 exaggerate나 overreact다.",
+      "example": {
+        "en": "When the movie was over, everyone stood up and clapped.",
+        "ko": "영화가 끝나자 모두 일어나 박수를 쳤다.",
+        "surface": "over"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "rejected"
+    },
+    {
+      "id": "q_0184_c1",
+      "type": "cloze_choice",
+      "target": "w_exaggerate#s1",
+      "stem": {
+        "en": "Don't ____. It was just a small mistake, not a disaster.",
+        "ko": "과장하지 마. 그건 작은 실수였지 큰일이 아니었어."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "exaggerate",
+          "isAnswer": true,
+          "from": "w_exaggerate#s1",
+          "rationale": "정답. \"과장하다\", 곧 한국식 \"오버하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "over",
+          "isAnswer": false,
+          "from": "w_over#s1",
+          "rationale": "\"오버하지 마\"를 그대로 옮긴 함정이다. over는 동사로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "overlook",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"못 보고 넘어가다\"라서 큰일이 아니라는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "overcome",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"극복하다\"라서 작은 실수였을 뿐이라는 뒤 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "just a small mistake, not a disaster(큰일이 아니라 작은 실수)가 단서다. 일을 부풀리지 말라는 뜻이므로 exaggerate다. over는 동사가 아니다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0184_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "rejected",
+          "notes": "X9: 혼동 요소 없음. '과장하는'은 형태상으로도 바로 지워짐"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "탈락(R01): 'The game is over'의 over는 '게임 오버'로 누구나 아는 뜻이라 '오버하다(과장)' 함정이 작동하지 않는다. 한국식 '오버하다' 혼동은 q_0184_c1이 다룬다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0184_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: overcome은 자동사 용법(We shall overcome)이 있어 '목적어 필요' 단정이 틀림"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: overcome·overlook 해설의 '목적어가 필요하다' 단정을 문장 뜻 기준으로 고침(overcome은 자동사로도 쓴다)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

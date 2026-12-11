@@ -1,0 +1,200 @@
+{
+  "id": "g_0079",
+  "title": "even (평평한·짝수의)",
+  "members": [
+    "w_even#s1",
+    "w_even#s2",
+    "w_even#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "even을 '심지어'로만 알기 쉽다. 형용사로는 '평평한, 고른', 수에 대해서는 '짝수의'라는 뜻으로 쓴다.",
+  "comparison": [
+    {
+      "member": "w_even#s1",
+      "point": "부사: 심지어, ~조차"
+    },
+    {
+      "member": "w_even#s2",
+      "point": "형용사: 평평한, 고른"
+    },
+    {
+      "member": "w_even#s3",
+      "point": "형용사: 짝수의"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0079_m1",
+      "type": "meaning_choice",
+      "target": "w_even#s2",
+      "context": "The floor isn't even, so the table keeps shaking.",
+      "options": [
+        {
+          "id": "a",
+          "text": "평평한",
+          "isAnswer": true,
+          "from": "w_even#s2",
+          "rationale": "정답. 바닥이 울퉁불퉁하지 않고 고르다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "심지어",
+          "isAnswer": false,
+          "from": "w_even#s1",
+          "rationale": "아는 뜻 '심지어'에서 떠올린 함정이다. 여기서는 isn't 뒤에서 바닥의 상태를 나타낸다."
+        },
+        {
+          "id": "c",
+          "text": "짝수의",
+          "isAnswer": false,
+          "from": "w_even#s3",
+          "rationale": "even의 다른 뜻이지만 수에 대해 쓴다. 바닥과는 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "단단한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "바닥과 관련돼 떠올리기 쉽지만 even의 뜻이 아니다."
+        }
+      ],
+      "explanation": "바닥이 even하지 않아 탁자가 흔들린다는 문맥이다. 이때 even은 '평평한'이고, '심지어'는 부사로 쓸 때의 뜻이다.",
+      "example": {
+        "en": "We need an even piece of ground to set up the tent.",
+        "ko": "텐트를 치려면 평평한 땅이 필요하다.",
+        "surface": "even"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0079_m2",
+      "type": "meaning_choice",
+      "target": "w_even#s3",
+      "context": "Two, four and six are all even numbers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "짝수의",
+          "isAnswer": true,
+          "from": "w_even#s3",
+          "rationale": "정답. 2로 나누어떨어지는 수를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "평평한",
+          "isAnswer": false,
+          "from": "w_even#s2",
+          "rationale": "even의 다른 뜻이지만 바닥이나 표면에 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "심지어",
+          "isAnswer": false,
+          "from": "w_even#s1",
+          "rationale": "아는 뜻 '심지어'에서 떠올린 함정이다. 여기서는 numbers를 꾸민다."
+        },
+        {
+          "id": "d",
+          "text": "홀수의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "반대 뜻인 odd(홀수의)와 섞기 쉬운 오답이다. 2, 4, 6은 짝수다."
+        }
+      ],
+      "explanation": "2, 4, 6을 가리키는 even numbers는 '짝수'다. '홀수'는 odd numbers다.",
+      "example": {
+        "en": "Only houses with even numbers are on this side of the street.",
+        "ko": "길의 이쪽에는 짝수 번지 집들만 있다.",
+        "surface": "even"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0079_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0079_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

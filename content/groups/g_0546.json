@@ -1,0 +1,194 @@
+{
+  "id": "g_0546",
+  "title": "service / free",
+  "members": [
+    "w_service#s1",
+    "w_free#s2"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "식당에서 공짜로 주는 것을 \"서비스\"라고 부르지만 영어 service에는 \"공짜\"라는 뜻이 없다. 공짜는 free(또는 on the house)이고, service는 \"봉사, 응대\"다.",
+  "comparison": [
+    {
+      "member": "w_service#s1",
+      "point": "봉사, 손님 응대 (공짜라는 뜻 없음)"
+    },
+    {
+      "member": "w_free#s2",
+      "point": "무료의, 공짜인"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0546_c1",
+      "type": "cloze_choice",
+      "target": "w_free#s2",
+      "stem": {
+        "en": "The dessert is ____ tonight, so you don't have to pay for it.",
+        "ko": "오늘 밤 디저트는 무료라서 돈을 내지 않아도 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "free",
+          "isAnswer": true,
+          "from": "w_free#s2",
+          "rationale": "정답. 돈을 내지 않아도 된다는 단서가 있으니 \"무료의\"다."
+        },
+        {
+          "id": "b",
+          "text": "service",
+          "isAnswer": false,
+          "from": "w_service#s1",
+          "rationale": "한국식 \"서비스예요\"를 옮긴 함정이다. 영어 service에는 \"공짜\"라는 뜻이 없다."
+        },
+        {
+          "id": "c",
+          "text": "fresh",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "free와 철자가 닮았지만 \"신선한\"은 돈을 안 낸다는 뒤 내용과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "freely",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "부사 \"자유롭게\"라서 is 뒤에서 디저트를 설명하지 못한다."
+        }
+      ],
+      "explanation": "돈을 내지 않아도 된다고 하니 \"무료의\" free가 맞다. 한국에서 공짜를 \"서비스\"라고 하지만 영어 service는 \"봉사, 응대\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0546_m1",
+      "type": "meaning_choice",
+      "target": "w_service#s1",
+      "context": "Students must do twenty hours of community service a year.",
+      "options": [
+        {
+          "id": "a",
+          "text": "봉사",
+          "isAnswer": true,
+          "from": "w_service#s1",
+          "rationale": "정답. community service는 지역 사회를 위한 봉사다."
+        },
+        {
+          "id": "b",
+          "text": "무료 제공",
+          "isAnswer": false,
+          "from": "w_free#s2",
+          "rationale": "한국식 \"서비스(공짜)\"에서 온 함정이다. 영어 service에는 이 뜻이 없다."
+        },
+        {
+          "id": "c",
+          "text": "관찰",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "observe(관찰하다)와 철자 -serv-가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "보존",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "conserve(보존하다)와 철자 -serv-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "service는 \"봉사, 응대\"이고 community service는 \"지역 사회 봉사\"다. 한국에서 말하는 공짜 \"서비스\"는 영어로 free나 on the house다.",
+      "example": {
+        "en": "He spent his whole life in service to the poor.",
+        "ko": "그는 가난한 사람들을 위한 봉사로 평생을 보냈다.",
+        "surface": "service"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0546_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0546_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

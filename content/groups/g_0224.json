@@ -1,0 +1,200 @@
+{
+  "id": "g_0224",
+  "title": "due (예정인·마감인)",
+  "members": [
+    "w_due#s1",
+    "w_due#s2",
+    "w_due#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "due를 due to(~ 때문에)로만 알기 쉽다. 혼자 쓰면 \"마감인\"이나 \"예정인\"의 뜻이 많다.",
+  "comparison": [
+    {
+      "member": "w_due#s1",
+      "point": "due to: ~ 때문인"
+    },
+    {
+      "member": "w_due#s2",
+      "point": "제출·지불 기한이 된 (마감인)"
+    },
+    {
+      "member": "w_due#s3",
+      "point": "도착·출산이 예정된 (예정인)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0224_m1",
+      "type": "meaning_choice",
+      "target": "w_due#s3",
+      "context": "Their baby is due in March.",
+      "options": [
+        {
+          "id": "a",
+          "text": "예정인",
+          "isAnswer": true,
+          "from": "w_due#s3",
+          "rationale": "정답. 아기가 3월에 태어날 예정이라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "때문인",
+          "isAnswer": false,
+          "from": "w_due#s1",
+          "rationale": "아는 표현 due to에서 온 함정이다. 여기에는 to가 없다."
+        },
+        {
+          "id": "c",
+          "text": "마감인",
+          "isAnswer": false,
+          "from": "w_due#s2",
+          "rationale": "due의 다른 뜻이지만 아기의 출생에는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "기한이 지난",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "overdue의 뜻이다. due만으로는 이 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "아기가 주어이고 in March가 붙어 \"3월에 태어날 예정\"이다. 이때 due는 \"예정인\"이다.",
+      "example": {
+        "en": "The next train is due in ten minutes.",
+        "ko": "다음 열차는 10분 뒤에 도착할 예정이다.",
+        "surface": "due"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0224_m2",
+      "type": "meaning_choice",
+      "target": "w_due#s2",
+      "context": "Our homework is due tomorrow morning.",
+      "options": [
+        {
+          "id": "a",
+          "text": "마감인",
+          "isAnswer": true,
+          "from": "w_due#s2",
+          "rationale": "정답. 숙제를 내일 아침까지 내야 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "때문인",
+          "isAnswer": false,
+          "from": "w_due#s1",
+          "rationale": "아는 표현 due to에서 온 함정이다. 여기에는 to가 없다."
+        },
+        {
+          "id": "c",
+          "text": "기한이 지난",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "overdue의 뜻이다. 내일 아침이 기한이니 아직 지나지 않았다."
+        },
+        {
+          "id": "d",
+          "text": "끝난",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "숙제가 끝났다는 뜻으로 짐작한 함정이다. due에는 이런 뜻이 없다."
+        }
+      ],
+      "explanation": "숙제가 주어이고 tomorrow morning이 붙어 \"내일 아침까지 내야 한다\"이다. 이때 due는 \"마감인\"이다.",
+      "example": {
+        "en": "The essay is due next Monday.",
+        "ko": "에세이는 다음 주 월요일이 마감이다.",
+        "surface": "due"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0224_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0224_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

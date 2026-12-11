@@ -1,0 +1,200 @@
+{
+  "id": "g_0192",
+  "title": "bare / bear",
+  "members": [
+    "w_bare#s1",
+    "w_bare#s2",
+    "w_bear#s2"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "bare와 bear는 발음이 같다. bare는 \"헐벗은\", 동사로 \"드러내다\"이고, bear는 \"곰\" 말고도 동사로 \"견디다\"이다.",
+  "comparison": [
+    {
+      "member": "w_bare#s1",
+      "point": "형용사: 헐벗은, 덮인 것이 없는"
+    },
+    {
+      "member": "w_bare#s2",
+      "point": "동사: 드러내다"
+    },
+    {
+      "member": "w_bear#s2",
+      "point": "동사: 견디다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0192_m1",
+      "type": "meaning_choice",
+      "target": "w_bear#s2",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "견디다",
+          "isAnswer": true,
+          "from": "w_bear#s2",
+          "rationale": "정답. 고통이나 힘든 상황을 참아 낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "드러내다",
+          "isAnswer": false,
+          "from": "w_bare#s2",
+          "rationale": "소리가 같은 bare의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "벗기다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "bare(벗은, 맨-)에서 떠올린 함정이다. bear에는 이런 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "비우다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "bare(텅 빈)에서 떠올린 함정이다. bear에는 이런 뜻이 없다."
+        }
+      ],
+      "explanation": "동사 bear는 \"견디다\"이다. 발음이 같은 bare는 \"헐벗은\", 동사로 \"드러내다\"라서 철자로 구분해야 한다.",
+      "example": {
+        "en": "He couldn't bear the pain and cried out.",
+        "ko": "그는 통증을 견디지 못하고 소리를 질렀다.",
+        "surface": "bear"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0192_m2",
+      "type": "meaning_choice",
+      "target": "w_bare#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "헐벗은",
+          "isAnswer": true,
+          "from": "w_bare#s1",
+          "rationale": "정답. 덮인 것 없이 드러나 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "견딜 만한",
+          "isAnswer": false,
+          "from": "w_bear#s2",
+          "rationale": "소리가 같은 bear(견디다)에서 온 함정이다. \"견딜 만한\"은 bearable이다."
+        },
+        {
+          "id": "c",
+          "text": "털이 많은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 같은 bear(곰)에서 떠올린 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "드문",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한 글자 다른 rare의 뜻이다."
+        }
+      ],
+      "explanation": "bare는 덮인 것 없이 드러난 \"헐벗은\" 상태다. 발음이 같은 bear는 \"곰\" 또는 \"견디다\"이다.",
+      "example": {
+        "en": "By late November, the trees were bare.",
+        "ko": "11월 말이 되자 나무들은 잎이 다 져서 헐벗었다.",
+        "surface": "bare"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0192_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0192_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

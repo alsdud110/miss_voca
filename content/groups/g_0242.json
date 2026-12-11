@@ -1,0 +1,194 @@
+{
+  "id": "g_0242",
+  "title": "lesson / lessen",
+  "members": [
+    "w_lesson#s1",
+    "w_lessen#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. lesson은 명사 \"교훈, 수업\", lessen은 less(더 적은)에 -en이 붙은 동사 \"줄이다\"이다.",
+  "comparison": [
+    {
+      "member": "w_lesson#s1",
+      "point": "명사: 교훈, 수업 (-on)"
+    },
+    {
+      "member": "w_lessen#s1",
+      "point": "동사: 줄이다 (-en)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0242_m1",
+      "type": "meaning_choice",
+      "target": "w_lessen#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "줄이다",
+          "isAnswer": true,
+          "from": "w_lessen#s1",
+          "rationale": "정답. 양이나 정도를 적게 한다."
+        },
+        {
+          "id": "b",
+          "text": "가르치다",
+          "isAnswer": false,
+          "from": "w_lesson#s1",
+          "rationale": "발음이 같은 lesson(수업)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "귀 기울이다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 listen의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "느슨하게 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-en으로 끝나는 loosen의 뜻이다."
+        }
+      ],
+      "explanation": "lessen은 less에 -en이 붙어 \"줄이다\"이다. 발음이 같은 lesson은 \"교훈, 수업\"이다.",
+      "example": {
+        "en": "Regular exercise can lessen stress.",
+        "ko": "규칙적인 운동은 스트레스를 줄일 수 있다.",
+        "surface": "lessen"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0242_c1",
+      "type": "cloze_choice",
+      "target": "w_lesson#s1",
+      "stem": {
+        "en": "I learned an important ____ from that mistake.",
+        "ko": "나는 그 실수에서 중요한 교훈을 얻었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "lesson",
+          "isAnswer": true,
+          "from": "w_lesson#s1",
+          "rationale": "정답. 실수에서 얻은 교훈이다."
+        },
+        {
+          "id": "b",
+          "text": "lessen",
+          "isAnswer": false,
+          "from": "w_lessen#s1",
+          "rationale": "발음이 같은 동사 \"줄이다\"라서 important 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "listen",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 동사 \"듣다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "lesion",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"병변\"이라 실수에서 얻는 것이 아니다."
+        }
+      ],
+      "explanation": "실수에서 배운 것은 \"교훈\"이므로 lesson이다. 발음이 같은 lessen은 \"줄이다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0242_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0242_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

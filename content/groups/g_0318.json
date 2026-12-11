@@ -1,0 +1,194 @@
+{
+  "id": "g_0318",
+  "title": "rough / roughly",
+  "members": [
+    "w_rough#s1",
+    "w_roughly#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly를 붙이면 \"거칠게\"만 될 것 같지만 roughly는 수량 앞에서 \"대략\"으로 많이 쓴다. rough는 \"거친\"이다.",
+  "comparison": [
+    {
+      "member": "w_rough#s1",
+      "point": "형용사: 거친"
+    },
+    {
+      "member": "w_roughly#s1",
+      "point": "부사: 대략 (수량 앞)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0318_m1",
+      "type": "meaning_choice",
+      "target": "w_roughly#s1",
+      "context": "Roughly half of the students passed the test.",
+      "options": [
+        {
+          "id": "a",
+          "text": "대략",
+          "isAnswer": true,
+          "from": "w_roughly#s1",
+          "rationale": "정답. 수량 앞에서 정확하지 않은 어림을 나타낸다."
+        },
+        {
+          "id": "b",
+          "text": "거칠게",
+          "isAnswer": false,
+          "from": "w_rough#s1",
+          "rationale": "rough(거친)에 -ly를 붙여 짐작한 함정이다. 수량 앞에서는 이렇게 해석되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "철저히",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 thoroughly(철저히)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "거의 ~않게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hardly처럼 -ly가 붙어 뜻이 바뀌는 부사에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "수량(half) 앞의 roughly는 \"대략\"이다. rough의 뜻을 살린 \"거칠게\"는 이 문장에 맞지 않는다.",
+      "example": {
+        "en": "The bridge is roughly 200 meters long.",
+        "ko": "그 다리는 길이가 대략 200미터다.",
+        "surface": "roughly"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0318_c1",
+      "type": "cloze_choice",
+      "target": "w_rough#s1",
+      "stem": {
+        "en": "The sea was too ____ for small boats to go out.",
+        "ko": "바다가 너무 거칠어서 작은 배들은 나갈 수 없었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "rough",
+          "isAnswer": true,
+          "from": "w_rough#s1",
+          "rationale": "정답. 파도가 높아 \"거친\" 바다다."
+        },
+        {
+          "id": "b",
+          "text": "roughly",
+          "isAnswer": false,
+          "from": "w_roughly#s1",
+          "rationale": "부사라서 be동사 뒤에서 바다의 상태를 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "tough",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"질긴, 힘든\"이라서 바다를 꾸미는 말로 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "thorough",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"철저한\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "작은 배가 나갈 수 없었다는 결과가 단서다. 바다가 \"거친\" 것은 rough이고, roughly는 주로 \"대략\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0318_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0318_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

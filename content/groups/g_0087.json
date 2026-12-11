@@ -1,0 +1,194 @@
+{
+  "id": "g_0087",
+  "title": "sweat / sweet",
+  "members": [
+    "w_sweat#s1",
+    "w_sweet#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "모음 한 글자(a/e)만 다르다. sweat는 \"땀\", sweet는 \"달콤한\"이다.",
+  "comparison": [
+    {
+      "member": "w_sweat#s1",
+      "point": "명사: 땀 (-eat)"
+    },
+    {
+      "member": "w_sweet#s1",
+      "point": "형용사: 달콤한 (-eet)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0087_m1",
+      "type": "meaning_choice",
+      "target": "w_sweat#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "땀",
+          "isAnswer": true,
+          "from": "w_sweat#s1",
+          "rationale": "정답. 더울 때나 운동할 때 피부에서 나는 물이다."
+        },
+        {
+          "id": "b",
+          "text": "단맛",
+          "isAnswer": false,
+          "from": "w_sweet#s1",
+          "rationale": "한 글자 다른 sweet(달콤한)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "스웨터",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sweater(스웨터)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "맹세",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 swear(맹세하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sweat는 \"땀\"이다. e가 두 개인 sweet는 \"달콤한\"이다.",
+      "example": {
+        "en": "After the race, his face was covered in sweat.",
+        "ko": "경주가 끝나자 그의 얼굴은 땀범벅이었다.",
+        "surface": "sweat"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0087_c1",
+      "type": "cloze_choice",
+      "target": "w_sweet#s1",
+      "stem": {
+        "en": "I added three spoons of sugar, so the tea is too ____.",
+        "ko": "설탕을 세 숟가락 넣어서 차가 너무 달다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sweet",
+          "isAnswer": true,
+          "from": "w_sweet#s1",
+          "rationale": "정답. 설탕을 많이 넣어 \"달콤한\" 맛이 난다."
+        },
+        {
+          "id": "b",
+          "text": "sweat",
+          "isAnswer": false,
+          "from": "w_sweat#s1",
+          "rationale": "\"땀\"이라서 문장의 뜻이 통하지 않는다. 한 글자 다른 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "sweaty",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"땀에 젖은\"이라서 차를 꾸밀 수 없다. sweat에서 온 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "sour",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"신\"이라서 설탕을 넣었다는 앞 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "설탕을 세 숟가락 넣었다는 것이 단서다. \"달콤한\"은 sweet이고, 한 글자 다른 sweat는 \"땀\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0087_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0087_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

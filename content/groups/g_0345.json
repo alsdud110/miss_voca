@@ -1,0 +1,195 @@
+{
+  "id": "g_0345",
+  "title": "weary / wary",
+  "members": [
+    "w_weary#s1",
+    "w_wary#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "e 한 글자 차이다. weary는 오래 애써서 \"지친\", wary는 위험을 의식해 \"경계하는\"이다.",
+  "comparison": [
+    {
+      "member": "w_weary#s1",
+      "point": "e 있음: 몹시 지친"
+    },
+    {
+      "member": "w_wary#s1",
+      "point": "e 없음: 경계하는, 조심하는 (be wary of)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0345_m1",
+      "type": "meaning_choice",
+      "target": "w_wary#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "경계하는",
+          "isAnswer": true,
+          "from": "w_wary#s1",
+          "rationale": "정답. 위험할 수 있다고 보고 조심한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "지친",
+          "isAnswer": false,
+          "from": "w_weary#s1",
+          "rationale": "e가 들어간 weary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "다양한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 vary·various(다양한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "따뜻한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 warm(따뜻한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "wary는 \"경계하는\"이고 be wary of ~로 자주 쓴다. e가 들어간 weary는 \"지친\"이다.",
+      "example": {
+        "en": "Cats are often wary of strangers.",
+        "ko": "고양이는 낯선 사람을 경계하는 경우가 많다.",
+        "surface": "wary"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0345_m2",
+      "type": "meaning_choice",
+      "target": "w_weary#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "지친",
+          "isAnswer": true,
+          "from": "w_weary#s1",
+          "rationale": "정답. 오래 일하거나 애써서 몹시 피곤하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "경계하는",
+          "isAnswer": false,
+          "from": "w_wary#s1",
+          "rationale": "e가 빠진 wary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "눈물 어린",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 teary(눈물 어린)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "다양한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 vary·various(다양한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "weary는 \"지친\"이다. e가 빠진 wary는 \"경계하는\"이다.",
+      "example": {
+        "en": "The weary workers finally went home at midnight.",
+        "ko": "지친 일꾼들은 자정이 되어서야 집에 갔다.",
+        "surface": "weary"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0345_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0345_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

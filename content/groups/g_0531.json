@@ -1,0 +1,194 @@
+{
+  "id": "g_0531",
+  "title": "comfortable / convenient",
+  "members": [
+    "w_comfortable#s1",
+    "w_convenient#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"편하다\"라고 옮기기 쉽다. comfortable은 몸이나 마음이 \"편안한\", convenient는 쓰기나 시간상 \"편리한\"이다.",
+  "comparison": [
+    {
+      "member": "w_comfortable#s1",
+      "point": "편안한 (몸·마음, 사람이 느끼는 것)"
+    },
+    {
+      "member": "w_convenient#s1",
+      "point": "편리한 (쓰기·시간·위치)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0531_m1",
+      "type": "meaning_choice",
+      "target": "w_convenient#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "편리한",
+          "isAnswer": true,
+          "from": "w_convenient#s1",
+          "rationale": "정답. 쓰기 쉽거나 때·장소가 알맞다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "편안한",
+          "isAnswer": false,
+          "from": "w_comfortable#s1",
+          "rationale": "comfortable의 뜻이다. 몸이나 마음이 편한 것을 말한다."
+        },
+        {
+          "id": "c",
+          "text": "관습적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 conventional에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "확신하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 convinced에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "convenient는 쓰기나 시간상 \"편리한\"이다. 몸·마음이 \"편안한\"은 comfortable이다.",
+      "example": {
+        "en": "The store is open all night, which is very convenient.",
+        "ko": "그 가게는 밤새 문을 열어서 무척 편리하다.",
+        "surface": "convenient"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0531_c1",
+      "type": "cloze_choice",
+      "target": "w_comfortable#s1",
+      "stem": {
+        "en": "I'm not ____ talking about my feelings in front of strangers.",
+        "ko": "나는 낯선 사람 앞에서 내 감정을 이야기하는 게 편하지 않다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "comfortable",
+          "isAnswer": true,
+          "from": "w_comfortable#s1",
+          "rationale": "정답. 사람이 마음이 \"편안한\"지를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "convenient",
+          "isAnswer": false,
+          "from": "w_convenient#s1",
+          "rationale": "\"편리한\"은 보통 사물이나 때를 두고 쓰므로 내 마음이 편하다는 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "comparable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비교할 만한\"이라 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "conventional",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"관습적인\"이라 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "주어 I가 마음이 편한지를 말하는 문장이다. 이때는 comfortable을 쓴다. convenient는 사물·시간이 \"편리한\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0531_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0531_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

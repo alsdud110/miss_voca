@@ -1,0 +1,194 @@
+{
+  "id": "g_0309",
+  "title": "worm / warm",
+  "members": [
+    "w_worm#s1",
+    "w_warm#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "o와 a 한 글자만 다르고 발음도 비슷하게 들린다. worm은 지렁이 같은 \"벌레\"이고, warm은 \"따뜻한\"이다.",
+  "comparison": [
+    {
+      "member": "w_worm#s1",
+      "point": "명사: 지렁이 같은 벌레"
+    },
+    {
+      "member": "w_warm#s1",
+      "point": "형용사: 따뜻한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0309_m1",
+      "type": "meaning_choice",
+      "target": "w_worm#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "벌레",
+          "isAnswer": true,
+          "from": "w_worm#s1",
+          "rationale": "정답. 지렁이처럼 다리 없이 기어다니는 벌레다."
+        },
+        {
+          "id": "b",
+          "text": "온기",
+          "isAnswer": false,
+          "from": "w_warm#s1",
+          "rationale": "한 글자 다른 warm(따뜻한)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "경고",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 warn(경고하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "걱정",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 worry(걱정)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "worm은 지렁이 같은 \"벌레\"다. a로 쓰는 warm은 \"따뜻한\"이다.",
+      "example": {
+        "en": "The bird pulled a worm out of the wet ground.",
+        "ko": "새가 젖은 땅에서 벌레를 끌어냈다.",
+        "surface": "worm"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0309_c1",
+      "type": "cloze_choice",
+      "target": "w_warm#s1",
+      "stem": {
+        "en": "Wear a thick coat to stay ____ outside.",
+        "ko": "밖에서 따뜻하게 지내려면 두꺼운 외투를 입어라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "warm",
+          "isAnswer": true,
+          "from": "w_warm#s1",
+          "rationale": "정답. stay warm은 \"따뜻하게 지내다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "worm",
+          "isAnswer": false,
+          "from": "w_worm#s1",
+          "rationale": "\"벌레\"라는 명사라 stay 뒤에서 상태를 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "warn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"경고하다\"라는 동사라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "worn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"닳은\"이라서 두꺼운 외투를 입는 이유가 되지 않는다."
+        }
+      ],
+      "explanation": "두꺼운 외투(thick coat)가 단서다. \"따뜻한\"은 warm이고, 한 글자 다른 worm은 \"벌레\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0309_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0309_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

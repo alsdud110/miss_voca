@@ -1,0 +1,609 @@
+[
+ {
+  "id": "q_0549_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "restive",
+  "options": [
+   "1. 안절부절못하는",
+   "2. 편안한",
+   "3. 회복시키는",
+   "4. 남아 있는"
+  ]
+ },
+ {
+  "id": "q_0549_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "restful",
+  "options": [
+   "1. 안절부절못하는",
+   "2. 공손한",
+   "3. 편안한",
+   "4. 남아 있는"
+  ]
+ },
+ {
+  "id": "q_0550_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The new rule will not ____ students who are already enrolled.",
+  "options": [
+   "1. reflect",
+   "2. effect",
+   "3. infect",
+   "4. affect"
+  ]
+ },
+ {
+  "id": "q_0550_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The medicine had little ____ on my cough.",
+  "options": [
+   "1. effort",
+   "2. effect",
+   "3. defect",
+   "4. affect"
+  ]
+ },
+ {
+  "id": "q_0551_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "loyal",
+  "options": [
+   "1. 외로운",
+   "2. 합법적인",
+   "3. 왕실의",
+   "4. 충성스러운"
+  ]
+ },
+ {
+  "id": "q_0551_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "royal",
+  "options": [
+   "1. 왕실의",
+   "2. 충성스러운",
+   "3. 시골의",
+   "4. 실제의"
+  ]
+ },
+ {
+  "id": "q_0552_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "mortal",
+  "options": [
+   "1. 불멸의",
+   "2. 도덕적인",
+   "3. 정신적인",
+   "4. 죽을 운명인"
+  ]
+ },
+ {
+  "id": "q_0552_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "moral",
+  "options": [
+   "1. 죽을 운명인",
+   "2. 구두의",
+   "3. 도덕적인",
+   "4. 평범한"
+  ]
+ },
+ {
+  "id": "q_0553_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "protest",
+  "options": [
+   "1. 보호하다",
+   "2. 약속하다",
+   "3. 항의하다",
+   "4. 시험하다"
+  ]
+ },
+ {
+  "id": "q_0553_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "protect",
+  "options": [
+   "1. 보호하다",
+   "2. 항의하다",
+   "3. 탐지하다",
+   "4. 연결하다"
+  ]
+ },
+ {
+  "id": "q_0554_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "commence",
+  "options": [
+   "1. 칭찬하다",
+   "2. 시작하다",
+   "3. 거래하다",
+   "4. 추천하다"
+  ]
+ },
+ {
+  "id": "q_0554_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "commerce",
+  "options": [
+   "1. 시작",
+   "2. 광고",
+   "3. 논평",
+   "4. 상업"
+  ]
+ },
+ {
+  "id": "q_0555_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "brake",
+  "options": [
+   "1. 휴식",
+   "2. 제동 장치",
+   "3. 숨",
+   "4. 빵"
+  ]
+ },
+ {
+  "id": "q_0555_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "After two hours of studying, we took a short ____.",
+  "options": [
+   "1. brick",
+   "2. bread",
+   "3. break",
+   "4. brake"
+  ]
+ },
+ {
+  "id": "q_0556_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "flour",
+  "options": [
+   "1. 바닥",
+   "2. 맛",
+   "3. 꽃",
+   "4. 밀가루"
+  ]
+ },
+ {
+  "id": "q_0556_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "To bake bread, you need ____, water, salt, and yeast.",
+  "options": [
+   "1. flower",
+   "2. flood",
+   "3. floor",
+   "4. flour"
+  ]
+ },
+ {
+  "id": "q_0557_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "reign",
+  "options": [
+   "1. 비",
+   "2. 고삐",
+   "3. 지역",
+   "4. 재위 기간"
+  ]
+ },
+ {
+  "id": "q_0557_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "rein",
+  "options": [
+   "1. 고삐",
+   "2. 순록",
+   "3. 재위 기간",
+   "4. 비"
+  ]
+ },
+ {
+  "id": "q_0558_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "queue",
+  "options": [
+   "1. 신호",
+   "2. 대기 줄",
+   "3. 탐구",
+   "4. 질문"
+  ]
+ },
+ {
+  "id": "q_0558_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "cue",
+  "options": [
+   "1. 신호",
+   "2. 곡선",
+   "3. 치료",
+   "4. 대기 줄"
+  ]
+ },
+ {
+  "id": "q_0559_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "contemptible",
+  "options": [
+   "1. 사색적인",
+   "2. 경멸하는",
+   "3. 동시대의",
+   "4. 경멸할 만한"
+  ]
+ },
+ {
+  "id": "q_0559_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "contemptuous",
+  "options": [
+   "1. 논쟁적인",
+   "2. 연속적인",
+   "3. 경멸하는",
+   "4. 경멸할 만한"
+  ]
+ },
+ {
+  "id": "q_0560_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "enviable",
+  "options": [
+   "1. 부러워하는",
+   "2. 실행 가능한",
+   "3. 부러움을 사는",
+   "4. 불가피한"
+  ]
+ },
+ {
+  "id": "q_0560_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "envious",
+  "options": [
+   "1. 부러움을 사는",
+   "2. 불안해하는",
+   "3. 부러워하는",
+   "4. 호기심 많은"
+  ]
+ },
+ {
+  "id": "q_0561_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "argumentative",
+  "options": [
+   "1. 논쟁을 좋아하는",
+   "2. 협조적인",
+   "3. 논란의 여지가 있는",
+   "4. 수다스러운"
+  ]
+ },
+ {
+  "id": "q_0561_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "arguable",
+  "context": "Whether this plan will really save money is arguable.",
+  "options": [
+   "1. 확실한",
+   "2. 상냥한",
+   "3. 논란의 여지가 있는",
+   "4. 논쟁을 좋아하는"
+  ]
+ },
+ {
+  "id": "q_0562_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "asleep",
+  "options": [
+   "1. 졸린",
+   "2. 잠 못 드는",
+   "3. 잠든",
+   "4. 미끄러운"
+  ]
+ },
+ {
+  "id": "q_0562_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "I always feel ____ after lunch, so I drink coffee to stay awake.",
+  "options": [
+   "1. slippery",
+   "2. asleep",
+   "3. sleepy",
+   "4. sleepless"
+  ]
+ },
+ {
+  "id": "q_0563_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The team must ____ a plan to cut costs.",
+  "options": [
+   "1. device",
+   "2. deviate",
+   "3. deceive",
+   "4. devise"
+  ]
+ },
+ {
+  "id": "q_0563_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "This small ____ can translate speech into ten languages.",
+  "options": [
+   "1. advice",
+   "2. device",
+   "3. devise",
+   "4. divide"
+  ]
+ },
+ {
+  "id": "q_0564_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The new engine will ____ fuel use, from ten liters to five.",
+  "options": [
+   "1. half",
+   "2. halt",
+   "3. halve",
+   "4. have"
+  ]
+ },
+ {
+  "id": "q_0564_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "I ate ____ of the pizza and saved the rest for later.",
+  "options": [
+   "1. halve",
+   "2. half",
+   "3. hall",
+   "4. whole"
+  ]
+ },
+ {
+  "id": "q_0565_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "In the evening sun, my ____ stretched across the road.",
+  "options": [
+   "1. shade",
+   "2. shadow",
+   "3. shallow",
+   "4. window"
+  ]
+ },
+ {
+  "id": "q_0565_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "shade",
+  "context": "The sun is too strong, so let's find some shade.",
+  "options": [
+   "1. 그림자",
+   "2. 모양",
+   "3. 그늘",
+   "4. 헛간"
+  ]
+ },
+ {
+  "id": "q_0566_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Can you ____ the phone? My hands are wet.",
+  "options": [
+   "1. repeat",
+   "2. reply",
+   "3. answer",
+   "4. rely"
+  ]
+ },
+ {
+  "id": "q_0566_c2",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "She didn't ____ to my text message for two days.",
+  "options": [
+   "1. reply",
+   "2. answer",
+   "3. repeat",
+   "4. rely"
+  ]
+ },
+ {
+  "id": "q_0567_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "indispensable",
+  "options": [
+   "1. 없어서는 안 될",
+   "2. 반박할 수 없는",
+   "3. 없어도 되는",
+   "4. 일회용의"
+  ]
+ },
+ {
+  "id": "q_0567_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "dispensable",
+  "options": [
+   "1. 반박할 수 있는",
+   "2. 없어서는 안 될",
+   "3. 일회용의",
+   "4. 없어도 되는"
+  ]
+ },
+ {
+  "id": "q_0568_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "training",
+  "options": [
+   "1. 운동복",
+   "2. 훈련",
+   "3. 기차 여행",
+   "4. 흔적"
+  ]
+ },
+ {
+  "id": "q_0568_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He put on a ____ and went out for a jog.",
+  "options": [
+   "1. swimsuit",
+   "2. training",
+   "3. tracksuit",
+   "4. trailer"
+  ]
+ },
+ {
+  "id": "q_0569_m1",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "hot dog",
+  "options": [
+   "1. 막대에 꽂은 튀김 소시지",
+   "2. 뜨거운 국물 요리",
+   "3. 매운 소시지 볶음",
+   "4. 소시지를 끼운 빵"
+  ]
+ },
+ {
+  "id": "q_0569_m2",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "corn dog",
+  "options": [
+   "1. 소시지를 끼운 빵",
+   "2. 옥수수 수프",
+   "3. 막대에 꽂은 튀김 소시지",
+   "4. 구운 옥수수 꼬치"
+  ]
+ },
+ {
+  "id": "q_0570_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "mileage",
+  "context": "This used car has low mileage, so it is in good condition.",
+  "options": [
+   "1. 적립 포인트",
+   "2. 주행 거리",
+   "3. 판매 가격",
+   "4. 이정표"
+  ]
+ },
+ {
+  "id": "q_0570_c1",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "This café gives you one ____ per coffee, and ten of them get you a free drink.",
+  "options": [
+   "1. price",
+   "2. tip",
+   "3. mileage",
+   "4. point"
+  ]
+ },
+ {
+  "id": "q_0571_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "spare",
+  "context": "Could you spare ten minutes to look at my essay?",
+  "options": [
+   "1. 내주다",
+   "2. 낭비하다",
+   "3. 피해를 주지 않다",
+   "4. 미루다"
+  ]
+ },
+ {
+  "id": "q_0571_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "spare",
+  "context": "The fire burned the whole street but spared our house.",
+  "options": [
+   "1. 내주다",
+   "2. 피해를 주지 않다",
+   "3. 고치다",
+   "4. 무너뜨리다"
+  ]
+ },
+ {
+  "id": "q_0572_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "interest",
+  "context": "The bank pays 3% interest on this savings account.",
+  "options": [
+   "1. 수수료",
+   "2. 이자",
+   "3. 관심",
+   "4. 세금"
+  ]
+ },
+ {
+  "id": "q_0572_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "interest",
+  "context": "Selling the old car now is in your best interest.",
+  "options": [
+   "1. 권리",
+   "2. 이자",
+   "3. 관심",
+   "4. 이익"
+  ]
+ },
+ {
+  "id": "q_0573_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "command",
+  "context": "She has an excellent command of Spanish.",
+  "options": [
+   "1. 발음",
+   "2. 추천",
+   "3. 명령",
+   "4. 구사력"
+  ]
+ },
+ {
+  "id": "q_0573_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "command",
+  "context": "The dog sat down at its owner's command.",
+  "options": [
+   "1. 논평",
+   "2. 구사력",
+   "3. 칭찬",
+   "4. 명령"
+  ]
+ },
+ {
+  "id": "q_0574_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "season",
+  "context": "Season the soup with salt and pepper.",
+  "options": [
+   "1. 계절이 되다",
+   "2. 데우다",
+   "3. 젓다",
+   "4. 양념하다"
+  ]
+ },
+ {
+  "id": "q_0574_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "season",
+  "context": "Autumn is my favorite season of the year.",
+  "options": [
+   "1. 소금",
+   "2. 양념",
+   "3. 계절",
+   "4. 이유"
+  ]
+ },
+ {
+  "id": "q_0575_m1",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "vessel",
+  "context": "The cargo vessel sailed into the harbor at dawn.",
+  "options": [
+   "1. 혈관",
+   "2. 창고",
+   "3. 선박",
+   "4. 그릇"
+  ]
+ },
+ {
+  "id": "q_0575_m2",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "vessel",
+  "context": "Smoking can damage the blood vessels around the heart.",
+  "options": [
+   "1. 그릇",
+   "2. 선박",
+   "3. 혈관",
+   "4. 신경"
+  ]
+ }
+]

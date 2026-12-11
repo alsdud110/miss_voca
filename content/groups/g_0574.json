@@ -1,0 +1,201 @@
+{
+  "id": "g_0574",
+  "title": "season (양념하다)",
+  "members": [
+    "w_season#s1",
+    "w_season#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"계절\"로만 알기 쉽다. 동사 season은 소금이나 후추로 음식을 \"양념하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_season#s1",
+      "point": "명사: 계절"
+    },
+    {
+      "member": "w_season#s2",
+      "point": "동사: 소금 등으로 양념하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0574_m1",
+      "type": "meaning_choice",
+      "target": "w_season#s2",
+      "context": "Season the soup with salt and pepper.",
+      "options": [
+        {
+          "id": "a",
+          "text": "양념하다",
+          "isAnswer": true,
+          "from": "w_season#s2",
+          "rationale": "정답. 소금과 후추로 수프에 간을 하라는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "계절이 되다",
+          "isAnswer": false,
+          "from": "w_season#s1",
+          "rationale": "아는 뜻 \"계절\"에서 온 함정이다. 수프와 소금이 나오는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "데우다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "수프 문맥에서 떠올리기 쉽지만 소금과 후추로 데울 수는 없다."
+        },
+        {
+          "id": "d",
+          "text": "젓다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "요리 문맥에서 떠올리기 쉽지만 season의 뜻이 아니다."
+        }
+      ],
+      "explanation": "동사 season은 \"양념하다\"다. 명사 seasoning은 \"양념\"이다. 아는 뜻 \"계절\"과는 다르다.",
+      "example": {
+        "en": "She seasoned the chicken before putting it in the oven.",
+        "ko": "그녀는 닭고기를 오븐에 넣기 전에 양념했다.",
+        "surface": "seasoned"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0574_m2",
+      "type": "meaning_choice",
+      "target": "w_season#s1",
+      "context": "The chef changes the menu every season.",
+      "options": [
+        {
+          "id": "a",
+          "text": "계절",
+          "isAnswer": true,
+          "from": "w_season#s1",
+          "rationale": "정답. 요리사가 철마다, 곧 \"계절\"마다 메뉴를 바꾼다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "양념",
+          "isAnswer": false,
+          "from": "w_season#s2",
+          "rationale": "동사 season(양념하다)에서 온 함정이다. 요리사 문장이지만 every 뒤에서 메뉴를 바꾸는 때를 가리키므로 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "이유",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "reason과 끝 철자 -eason이 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "소금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "요리 문맥과 \"양념하다\"에서 이어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "요리사가 메뉴를 바꾸는 때를 말하니 season은 \"계절\"이다. 요리 문맥이라도 음식에 간을 하는 동사 season \"양념하다\"와는 다르다.",
+      "example": {
+        "en": "Spring is the best season for planting flowers.",
+        "ko": "봄은 꽃을 심기에 가장 좋은 계절이다.",
+        "surface": "season"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0574_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0574_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X9/R01 위험: \"Autumn is my favorite season\"은 아는 뜻 그대로라 함정 \"양념\"이 끌리지 않음. 요리 문맥이 섞인 문장으로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥을 요리사 문장으로 바꿔 \"양념\" 함정이 실제로 작동하게 함"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

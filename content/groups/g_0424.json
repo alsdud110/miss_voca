@@ -1,0 +1,196 @@
+{
+  "id": "g_0424",
+  "title": "intent / intend",
+  "members": [
+    "w_intent#s1",
+    "w_intend#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "끝 글자 t와 d만 다르다. intent는 명사 \"의도\", intend는 동사 \"의도하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_intent#s1",
+      "point": "명사: 의도 (-t)"
+    },
+    {
+      "member": "w_intend#s1",
+      "point": "동사: 의도하다 (-d)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0424_c1",
+      "type": "cloze_choice",
+      "target": "w_intend#s1",
+      "stem": {
+        "en": "I ____ to finish the report by Friday.",
+        "ko": "나는 금요일까지 보고서를 끝낼 생각이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "intend",
+          "isAnswer": true,
+          "from": "w_intend#s1",
+          "rationale": "정답. intend to는 \"~할 작정이다\"라는 동사다."
+        },
+        {
+          "id": "b",
+          "text": "intent",
+          "isAnswer": false,
+          "from": "w_intent#s1",
+          "rationale": "\"의도\"라는 명사라서 주어 I 뒤 동사 자리에서 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "attend",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"참석하다\"라서 to finish와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "extend",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"연장하다\"라서 to finish와 이어지지 않는다."
+        }
+      ],
+      "explanation": "주어 I 뒤에서 \"~할 작정이다\"를 나타내는 동사는 intend다. t로 끝나는 intent는 명사 \"의도\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0424_m1",
+      "type": "meaning_choice",
+      "target": "w_intent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "의도",
+          "isAnswer": true,
+          "from": "w_intent#s1",
+          "rationale": "정답. 무엇을 하려는 마음이다."
+        },
+        {
+          "id": "b",
+          "text": "의도하다",
+          "isAnswer": false,
+          "from": "w_intend#s1",
+          "rationale": "끝 글자만 다른 동사 intend의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "범위",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 extent의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "강렬함",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 intensity(intense)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "intent는 명사 \"의도\"이다. d로 끝나는 intend는 동사 \"의도하다\"이다.",
+      "example": {
+        "en": "He broke the window, but it was not his intent.",
+        "ko": "그가 창문을 깼지만 그것은 그의 의도가 아니었다.",
+        "surface": "intent"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0424_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0424_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

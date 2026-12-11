@@ -1,0 +1,205 @@
+{
+  "id": "g_0295",
+  "title": "article (관사·물품)",
+  "members": [
+    "w_article#s1",
+    "w_article#s2",
+    "w_article#s3",
+    "w_article#s4"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "article을 신문 \"기사\"로만 알기 쉽다. 문법에서는 a, the 같은 \"관사\", an article of clothing에서는 \"물품\", 법에서는 \"조항\"이다.",
+  "comparison": [
+    {
+      "member": "w_article#s1",
+      "point": "신문·잡지의 기사"
+    },
+    {
+      "member": "w_article#s2",
+      "point": "문법의 관사 (a, an, the)"
+    },
+    {
+      "member": "w_article#s3",
+      "point": "물품, 물건 하나 (an article of clothing)"
+    },
+    {
+      "member": "w_article#s4",
+      "point": "법·계약의 조항"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0295_m1",
+      "type": "meaning_choice",
+      "target": "w_article#s2",
+      "context": "In English grammar, 'a' and 'the' are called articles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "관사",
+          "isAnswer": true,
+          "from": "w_article#s2",
+          "rationale": "정답. a, an, the를 문법에서 관사라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "기사",
+          "isAnswer": false,
+          "from": "w_article#s1",
+          "rationale": "아는 뜻 \"기사\"에서 떠올린 함정이다. a와 the는 신문 글이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "물품",
+          "isAnswer": false,
+          "from": "w_article#s3",
+          "rationale": "article의 다른 뜻이지만 문법 용어를 말하는 문장이다."
+        },
+        {
+          "id": "d",
+          "text": "조항",
+          "isAnswer": false,
+          "from": "w_article#s4",
+          "rationale": "article의 다른 뜻이지만 법이나 계약 문맥에서 쓴다."
+        }
+      ],
+      "explanation": "English grammar와 'a', 'the'가 단서다. 문법에서 article은 \"관사\"이다.",
+      "example": {
+        "en": "Most singular nouns need an article in front of them.",
+        "ko": "대부분의 단수 명사는 앞에 관사가 필요하다.",
+        "surface": "article"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0295_m2",
+      "type": "meaning_choice",
+      "target": "w_article#s3",
+      "context": "Two articles of clothing were missing from my suitcase.",
+      "options": [
+        {
+          "id": "a",
+          "text": "물품",
+          "isAnswer": true,
+          "from": "w_article#s3",
+          "rationale": "정답. an article of clothing은 옷 한 점이다."
+        },
+        {
+          "id": "b",
+          "text": "기사",
+          "isAnswer": false,
+          "from": "w_article#s1",
+          "rationale": "아는 뜻 \"기사\"에서 떠올린 함정이다. 여행 가방에서 사라질 수 있는 것은 물건이다."
+        },
+        {
+          "id": "c",
+          "text": "관사",
+          "isAnswer": false,
+          "from": "w_article#s2",
+          "rationale": "article의 다른 뜻이지만 문법을 말하는 문장이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "조항",
+          "isAnswer": false,
+          "from": "w_article#s4",
+          "rationale": "article의 다른 뜻이지만 법이나 계약 문맥에서 쓴다."
+        }
+      ],
+      "explanation": "articles of clothing(옷 ~)과 suitcase가 단서다. 이때 article은 물건 하나하나를 세는 \"물품\"이다.",
+      "example": {
+        "en": "The museum shows everyday articles from 100 years ago.",
+        "ko": "그 박물관은 100년 전의 생활 물품을 보여 준다.",
+        "surface": "articles"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0295_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0295_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

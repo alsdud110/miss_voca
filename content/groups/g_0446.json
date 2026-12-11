@@ -1,0 +1,194 @@
+{
+  "id": "g_0446",
+  "title": "faction / fiction",
+  "members": [
+    "w_faction#s1",
+    "w_fiction#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "a와 i 한 글자만 다르다. faction은 집단 안의 \"파벌\", fiction은 지어낸 이야기인 \"허구\"다.",
+  "comparison": [
+    {
+      "member": "w_faction#s1",
+      "point": "집단 안에서 갈라진 무리, 파벌 (fa-)"
+    },
+    {
+      "member": "w_fiction#s1",
+      "point": "지어낸 이야기, 허구 (fi-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0446_c1",
+      "type": "cloze_choice",
+      "target": "w_faction#s1",
+      "stem": {
+        "en": "The party split into two ____ that refused to work together.",
+        "ko": "그 정당은 서로 협력하지 않으려는 두 파벌로 갈라졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "factions",
+          "isAnswer": true,
+          "from": "w_faction#s1",
+          "rationale": "정답. 집단 안에서 갈라진 무리, 파벌이다."
+        },
+        {
+          "id": "b",
+          "text": "fictions",
+          "isAnswer": false,
+          "from": "w_fiction#s1",
+          "rationale": "\"허구\"라서 정당이 갈라져 생긴 무리를 가리킬 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "frictions",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마찰\"이라서 협력하지 않으려는(refused) 주체가 될 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "functions",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"기능\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "정당이 둘로 갈라졌고 그 무리가 협력을 거부한다. 사람들의 무리이므로 faction(파벌)이다. 한 글자 다른 fiction은 \"허구\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0446_m1",
+      "type": "meaning_choice",
+      "target": "w_fiction#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "허구",
+          "isAnswer": true,
+          "from": "w_fiction#s1",
+          "rationale": "정답. 지어낸 이야기다."
+        },
+        {
+          "id": "b",
+          "text": "파벌",
+          "isAnswer": false,
+          "from": "w_faction#s1",
+          "rationale": "한 글자 다른 faction의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "마찰",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 friction(마찰)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사실",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 fact(사실)에서 떠올리기 쉬운 오답이다. fiction은 오히려 그 반대다."
+        }
+      ],
+      "explanation": "fiction은 지어낸 이야기, \"허구\"다. a 하나만 다른 faction은 \"파벌\"이다.",
+      "example": {
+        "en": "His story about meeting a famous singer was pure fiction.",
+        "ko": "유명 가수를 만났다는 그의 이야기는 순전히 허구였다.",
+        "surface": "fiction"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0446_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0446_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": "g_0294",
+  "title": "grant (허락하다·보조금)",
+  "members": [
+    "w_grant#s1",
+    "w_grant#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "grant를 동사 \"허락하다, 주다\"로만 알기 쉽다. 명사 grant는 정부나 기관이 대가 없이 주는 \"보조금\"이다.",
+  "comparison": [
+    {
+      "member": "w_grant#s1",
+      "point": "동사: 요청을 들어주다, 허락하다"
+    },
+    {
+      "member": "w_grant#s2",
+      "point": "명사: 보조금"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0294_m1",
+      "type": "meaning_choice",
+      "target": "w_grant#s2",
+      "context": "The school received a government grant to build a library.",
+      "options": [
+        {
+          "id": "a",
+          "text": "보조금",
+          "isAnswer": true,
+          "from": "w_grant#s2",
+          "rationale": "정답. 정부가 대가 없이 주는 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "허락",
+          "isAnswer": false,
+          "from": "w_grant#s1",
+          "rationale": "아는 뜻 \"허락하다\"에서 떠올린 함정이다. 도서관을 지을 돈을 받았다는 문맥이다."
+        },
+        {
+          "id": "c",
+          "text": "보증금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 guarantee(보증)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "대출금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈이라는 점에서 떠올리기 쉽지만 갚아야 하는 돈은 loan이다."
+        }
+      ],
+      "explanation": "received a government grant(정부 ~을 받았다)와 to build a library가 단서다. 명사 grant는 \"보조금\"이다.",
+      "example": {
+        "en": "The city gives small grants to new local shops.",
+        "ko": "시는 새로 문을 연 지역 가게에 소액 보조금을 준다.",
+        "surface": "grants"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0294_m2",
+      "type": "meaning_choice",
+      "target": "w_grant#s1",
+      "context": "My parents granted me permission to go camping.",
+      "options": [
+        {
+          "id": "a",
+          "text": "허락하다",
+          "isAnswer": true,
+          "from": "w_grant#s1",
+          "rationale": "정답. 요청을 들어주어 허락해 주었다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "보조금을 주다",
+          "isAnswer": false,
+          "from": "w_grant#s2",
+          "rationale": "명사 grant(보조금)에서 떠올린 함정이다. 이 문장에서 부모님이 준 것은 돈이 아니라 permission(허락)이다."
+        },
+        {
+          "id": "c",
+          "text": "투덜대다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 grunt(투덜대다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "미루다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "부탁에 대한 반응이라는 문맥에서 떠올리기 쉬운 오답이다. 미루는 것은 put off이고 grant의 뜻이 아니다."
+        }
+      ],
+      "explanation": "grant + 사람 + permission은 \"~에게 허락해 주다\"이다. 명사로 쓰이면 \"보조금\"이다.",
+      "example": {
+        "en": "The teacher granted us one more day to finish the essay.",
+        "ko": "선생님은 에세이를 마칠 하루를 더 허락해 주셨다.",
+        "surface": "granted"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0294_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0294_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "M3/W: 동사 선택지 중 \"보조금\"만 명사라 형태로 바로 지워짐 → \"보조금을 주다\"로 교체, 미루다 해설 보완"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 보조금→보조금을 주다(동사 선택지 사이에 명사 하나만 있어 형태로 지워짐), 미루다 해설 보완"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

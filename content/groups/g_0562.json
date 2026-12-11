@@ -1,0 +1,194 @@
+{
+  "id": "g_0562",
+  "title": "asleep / sleepy",
+  "members": [
+    "w_asleep#s1",
+    "w_sleepy#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 sleep에서 나왔다. a-가 붙은 asleep은 이미 \"잠든\" 상태, -y가 붙은 sleepy는 아직 깨어 있지만 \"졸린\" 상태다.",
+  "comparison": [
+    {
+      "member": "w_asleep#s1",
+      "point": "이미 잠든 (a-)"
+    },
+    {
+      "member": "w_sleepy#s1",
+      "point": "깨어 있지만 졸린 (-y)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0562_m1",
+      "type": "meaning_choice",
+      "target": "w_asleep#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "잠든",
+          "isAnswer": true,
+          "from": "w_asleep#s1",
+          "rationale": "정답. 이미 잠이 든 상태다."
+        },
+        {
+          "id": "b",
+          "text": "졸린",
+          "isAnswer": false,
+          "from": "w_sleepy#s1",
+          "rationale": "sleepy의 뜻이다. 아직 깨어 있는 상태라 다르다."
+        },
+        {
+          "id": "c",
+          "text": "잠 못 드는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 sleep 계열인 sleepless에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "미끄러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "slippery와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "asleep은 이미 \"잠든\" 상태다. sleepy는 깨어 있지만 \"졸린\" 상태다.",
+      "example": {
+        "en": "The baby fell asleep in the car.",
+        "ko": "아기는 차 안에서 잠들었다.",
+        "surface": "asleep"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0562_c1",
+      "type": "cloze_choice",
+      "target": "w_sleepy#s1",
+      "stem": {
+        "en": "I always feel ____ after lunch, so I drink coffee to stay awake.",
+        "ko": "나는 점심을 먹으면 늘 졸려서 깨어 있으려고 커피를 마신다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sleepy",
+          "isAnswer": true,
+          "from": "w_sleepy#s1",
+          "rationale": "정답. 깨어 있으려고 커피를 마신다니 아직 깨어 있는 \"졸린\" 상태다."
+        },
+        {
+          "id": "b",
+          "text": "asleep",
+          "isAnswer": false,
+          "from": "w_asleep#s1",
+          "rationale": "\"잠든\"이라 스스로 느끼고 커피를 마신다는 내용과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "sleepless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"잠 못 드는\"이라 깨어 있으려고 커피를 마신다는 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "slippery",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"미끄러운\"이라 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "깨어 있으려고 커피를 마신다는 단서가 있으니 아직 깨어 있는 \"졸린\" 상태, sleepy다. asleep은 이미 \"잠든\" 상태다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0562_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0562_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

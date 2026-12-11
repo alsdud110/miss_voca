@@ -1,0 +1,193 @@
+{
+  "id": "g_0227",
+  "title": "attend / participate",
+  "members": [
+    "w_attend#s1",
+    "w_participate#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 한국어로 \"참석하다, 참가하다\"에 가깝다. attend는 그 자리에 가는 것이고, participate는 활동에 직접 끼어드는 것이며 in과 함께 쓴다.",
+  "comparison": [
+    {
+      "member": "w_attend#s1",
+      "point": "그 자리에 가다 (attend the meeting)"
+    },
+    {
+      "member": "w_participate#s1",
+      "point": "활동에 직접 끼어들다 (participate in)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0227_c1",
+      "type": "cloze_choice",
+      "target": "w_attend#s1",
+      "stem": {
+        "en": "She was too sick to ____ class, so she stayed home all day.",
+        "ko": "그녀는 너무 아파서 수업에 가지 못하고 하루 종일 집에 있었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "attend",
+          "isAnswer": true,
+          "from": "w_attend#s1",
+          "rationale": "정답. 수업이라는 자리에 간다는 뜻이고 class를 바로 목적어로 받는다."
+        },
+        {
+          "id": "b",
+          "text": "participate",
+          "isAnswer": false,
+          "from": "w_participate#s1",
+          "rationale": "활동에 끼어든다는 뜻으로 in이 필요하다. 집에 있었다는 문장은 자리에 가지 못했다는 내용이다."
+        },
+        {
+          "id": "c",
+          "text": "attain",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"달성하다\"라서 수업과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "attach",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"붙이다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "집에 있었다는 말에서 수업에 \"가지\" 못했다는 뜻임을 알 수 있다. 자리에 가는 것은 attend다. participate는 활동에 끼어드는 것이고 in이 필요하다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0227_c2",
+      "type": "cloze_choice",
+      "target": "w_participate#s1",
+      "stem": {
+        "en": "Every student had to ____ in the debate by giving at least one opinion.",
+        "ko": "모든 학생은 의견을 적어도 하나 내서 토론에 참여해야 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "participate",
+          "isAnswer": true,
+          "from": "w_participate#s1",
+          "rationale": "정답. 의견을 내며 토론에 직접 끼어든다는 뜻이고 in과 함께 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "attend",
+          "isAnswer": false,
+          "from": "w_attend#s1",
+          "rationale": "자리에 간다는 뜻으로 in 없이 목적어를 바로 받는다. 의견을 내는 활동과도 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "anticipate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"예상하다\"라서 in the debate와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "appreciate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"고마워하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "의견을 내며 토론에 끼어드는 것은 participate in이다. attend는 그 자리에 가는 것에 그친다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0227_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0227_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

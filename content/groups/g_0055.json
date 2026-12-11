@@ -1,0 +1,200 @@
+{
+  "id": "g_0055",
+  "title": "still (고요한·그럼에도)",
+  "members": [
+    "w_still#s1",
+    "w_still#s2",
+    "w_still#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "still을 '아직, 여전히'로만 알기 쉽다. 형용사로는 '고요한, 움직이지 않는', 문장 앞에서는 '그럼에도'라는 뜻으로 자주 쓴다.",
+  "comparison": [
+    {
+      "member": "w_still#s1",
+      "point": "부사: 여전히, 아직도"
+    },
+    {
+      "member": "w_still#s2",
+      "point": "형용사: 고요한, 움직이지 않는"
+    },
+    {
+      "member": "w_still#s3",
+      "point": "부사(문장 앞): 그럼에도"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0055_m1",
+      "type": "meaning_choice",
+      "target": "w_still#s2",
+      "context": "The lake was so still that it looked like glass.",
+      "options": [
+        {
+          "id": "a",
+          "text": "고요한",
+          "isAnswer": true,
+          "from": "w_still#s2",
+          "rationale": "정답. 물결 하나 없이 잔잔하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "여전한",
+          "isAnswer": false,
+          "from": "w_still#s1",
+          "rationale": "아는 뜻 '여전히'에서 떠올린 함정이다. 여기서는 was 뒤에서 호수의 상태를 나타낸다."
+        },
+        {
+          "id": "c",
+          "text": "맑은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "유리 같았다는 표현에서 떠올리기 쉽지만 still의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "차가운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "호수에서 떠올리기 쉬운 오답이다. still에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "so still that it looked like glass(유리처럼 보일 만큼)에서 still은 형용사 '고요한'이다. 아는 뜻 '여전히'는 부사로 쓸 때의 뜻이다.",
+      "example": {
+        "en": "The air was still and warm that night.",
+        "ko": "그날 밤 공기는 고요하고 따뜻했다.",
+        "surface": "still"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0055_m2",
+      "type": "meaning_choice",
+      "target": "w_still#s3",
+      "context": "The test was very hard. Still, most students passed.",
+      "options": [
+        {
+          "id": "a",
+          "text": "그럼에도",
+          "isAnswer": true,
+          "from": "w_still#s3",
+          "rationale": "정답. 앞 문장과 반대되는 결과를 이을 때 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "여전히",
+          "isAnswer": false,
+          "from": "w_still#s1",
+          "rationale": "아는 뜻 '여전히'에서 떠올린 함정이다. 쉼표와 함께 문장 맨 앞에 오면 '그럼에도'다."
+        },
+        {
+          "id": "c",
+          "text": "게다가",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "문장을 잇는 말이라 떠올리기 쉽지만 still에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "그래서",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "문장을 잇는 말이라 떠올리기 쉽지만, 시험이 어려웠다는 것과 대부분 통과했다는 것은 반대 관계다."
+        }
+      ],
+      "explanation": "시험이 어려웠다는 내용 뒤에 대부분 통과했다는 반대 결과가 온다. 이렇게 문장 앞에서 쉼표와 함께 쓴 Still은 '그럼에도'다.",
+      "example": {
+        "en": "It was raining hard. Still, we went out for a walk.",
+        "ko": "비가 많이 왔다. 그럼에도 우리는 산책을 나갔다.",
+        "surface": "Still"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0055_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0055_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0311",
+  "title": "berry / bury",
+  "members": [
+    "w_berry#s1",
+    "w_bury#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. berry는 딸기·블루베리 같은 \"작은 열매\"이고, bury는 땅에 \"파묻다\"이다.",
+  "comparison": [
+    {
+      "member": "w_berry#s1",
+      "point": "명사: 딸기 같은 작은 열매"
+    },
+    {
+      "member": "w_bury#s1",
+      "point": "동사: 땅에 파묻다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0311_m1",
+      "type": "meaning_choice",
+      "target": "w_bury#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "파묻다",
+          "isAnswer": true,
+          "from": "w_bury#s1",
+          "rationale": "정답. 땅을 파고 그 속에 넣어 덮는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "열매를 따다",
+          "isAnswer": false,
+          "from": "w_berry#s1",
+          "rationale": "발음이 같은 berry(작은 열매)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "서두르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 hurry(서두르다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "걱정하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 worry(걱정하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "bury는 땅에 \"파묻다\"이다. 발음이 같은 berry는 \"작은 열매\"다.",
+      "example": {
+        "en": "The dog buried its bone under the tree.",
+        "ko": "개가 나무 밑에 뼈다귀를 파묻었다.",
+        "surface": "buried"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0311_m2",
+      "type": "meaning_choice",
+      "target": "w_berry#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "작은 열매",
+          "isAnswer": true,
+          "from": "w_berry#s1",
+          "rationale": "정답. 딸기·블루베리처럼 작고 즙이 많은 열매다."
+        },
+        {
+          "id": "b",
+          "text": "무덤",
+          "isAnswer": false,
+          "from": "w_bury#s1",
+          "rationale": "발음이 같은 bury(파묻다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "뱃살",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 belly(배)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "맥주",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 beer(맥주)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "berry는 딸기·블루베리 같은 \"작은 열매\"다. 발음이 같은 bury는 \"파묻다\"라는 동사다.",
+      "example": {
+        "en": "We picked wild berries on our walk in the woods.",
+        "ko": "우리는 숲을 걷다가 야생 열매를 땄다.",
+        "surface": "berries"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0311_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0311_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

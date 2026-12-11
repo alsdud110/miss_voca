@@ -1,0 +1,199 @@
+{
+  "id": "g_0347",
+  "title": "miner / minor",
+  "members": [
+    "w_miner#s1",
+    "w_minor#s1",
+    "w_minor#s2"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. miner는 광산에서 일하는 \"광부\", minor는 \"사소한\" 또는 \"미성년자\"다.",
+  "comparison": [
+    {
+      "member": "w_miner#s1",
+      "point": "-er: 광부"
+    },
+    {
+      "member": "w_minor#s1",
+      "point": "-or 형용사: 사소한"
+    },
+    {
+      "member": "w_minor#s2",
+      "point": "-or 명사: 미성년자"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0347_m1",
+      "type": "meaning_choice",
+      "target": "w_miner#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "광부",
+          "isAnswer": true,
+          "from": "w_miner#s1",
+          "rationale": "정답. mine(광산)에서 일하는 사람이다."
+        },
+        {
+          "id": "b",
+          "text": "미성년자",
+          "isAnswer": false,
+          "from": "w_minor#s2",
+          "rationale": "발음이 같은 minor의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "광산",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "miner의 바탕이 되는 mine(광산)이다. miner는 그곳에서 일하는 사람이다."
+        },
+        {
+          "id": "d",
+          "text": "부전공",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 minor가 미국 대학에서 \"부전공\"으로 쓰이는 데서 온 함정이다."
+        }
+      ],
+      "explanation": "miner는 광산(mine)에서 일하는 \"광부\"다. 발음이 같은 minor는 \"사소한, 미성년자\"다.",
+      "example": {
+        "en": "The miners worked deep under the ground.",
+        "ko": "광부들은 땅속 깊은 곳에서 일했다.",
+        "surface": "miners"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0347_c1",
+      "type": "cloze_choice",
+      "target": "w_minor#s1",
+      "stem": {
+        "en": "Don't worry; it's only a ____ mistake and easy to fix.",
+        "ko": "걱정하지 마. 사소한 실수일 뿐이고 고치기 쉬워."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "minor",
+          "isAnswer": true,
+          "from": "w_minor#s1",
+          "rationale": "정답. 걱정할 필요 없고 고치기 쉬운 실수는 사소한 실수다."
+        },
+        {
+          "id": "b",
+          "text": "miner",
+          "isAnswer": false,
+          "from": "w_miner#s1",
+          "rationale": "발음이 같지만 \"광부\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "major",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"중대한\"이라서 걱정하지 말라, 고치기 쉽다는 말과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mirror",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"거울\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "Don't worry와 easy to fix가 단서다. 대수롭지 않은 실수이므로 minor다. 발음이 같은 miner는 \"광부\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0347_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0347_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

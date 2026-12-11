@@ -1,0 +1,193 @@
+{
+  "id": "g_0143",
+  "title": "alive / living",
+  "members": [
+    "w_alive#s1",
+    "w_living#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"살아 있는\"이지만 쓰는 자리가 다르다. living은 명사 앞에(living things), alive는 주로 동사 뒤에(be alive, found alive) 쓴다.",
+  "comparison": [
+    {
+      "member": "w_alive#s1",
+      "point": "동사 뒤에 쓴다: be alive, pull ~ out alive"
+    },
+    {
+      "member": "w_living#s1",
+      "point": "명사 앞에 쓴다: living things, a living legend"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0143_c1",
+      "type": "cloze_choice",
+      "target": "w_living#s1",
+      "stem": {
+        "en": "All ____ things need water to survive.",
+        "ko": "모든 생물은 살아남으려면 물이 필요하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "living",
+          "isAnswer": true,
+          "from": "w_living#s1",
+          "rationale": "정답. 명사 things 앞에서 \"살아 있는\"을 뜻할 때는 living을 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "alive",
+          "isAnswer": false,
+          "from": "w_alive#s1",
+          "rationale": "뜻은 같지만 alive는 보통 명사 앞에 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lively",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"활기찬\"이라 생물이 물을 필요로 한다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "leaving",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"떠나는\"이라 문맥에 맞지 않는다. living과 철자가 닮은 함정이다."
+        }
+      ],
+      "explanation": "명사 things 바로 앞에서 \"살아 있는\"은 living이다. alive는 뜻은 같지만 be alive처럼 동사 뒤에 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0143_c2",
+      "type": "cloze_choice",
+      "target": "w_alive#s1",
+      "stem": {
+        "en": "Rescuers pulled the boy out of the river ____.",
+        "ko": "구조대원들이 소년을 살아 있는 채로 강에서 끌어냈다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "living",
+          "isAnswer": false,
+          "from": "w_living#s1",
+          "rationale": "뜻은 같지만 이렇게 문장 끝에서 상태를 덧붙일 때는 쓰지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "alive",
+          "isAnswer": true,
+          "from": "w_alive#s1",
+          "rationale": "정답. pull ~ out alive는 \"~을 살아 있는 채로 끌어내다\"이다."
+        },
+        {
+          "id": "c",
+          "text": "lively",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"활기찬\"이라 구조 상황에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "alike",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비슷한\"이라 뜻이 통하지 않는다. alive와 철자가 닮은 함정이다."
+        }
+      ],
+      "explanation": "구조된 소년의 상태를 문장 끝에 덧붙인다. 이 자리의 \"살아 있는\"은 alive이고, living은 주로 명사 앞에 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0143_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0143_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

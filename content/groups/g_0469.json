@@ -1,0 +1,195 @@
+{
+  "id": "g_0469",
+  "title": "pupil (학생·눈동자)",
+  "members": [
+    "w_pupil#s1",
+    "w_pupil#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "pupil은 \"학생\"으로 많이 배운다. 같은 철자로 눈 한가운데의 검은 부분인 \"눈동자\"도 뜻한다.",
+  "comparison": [
+    {
+      "member": "w_pupil#s1",
+      "point": "명사: 학생"
+    },
+    {
+      "member": "w_pupil#s2",
+      "point": "명사: 눈동자(동공)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0469_m1",
+      "type": "meaning_choice",
+      "target": "w_pupil#s2",
+      "context": "Her pupils got bigger when she walked into the dark room.",
+      "options": [
+        {
+          "id": "a",
+          "text": "눈동자",
+          "isAnswer": true,
+          "from": "w_pupil#s2",
+          "rationale": "정답. 어두운 곳에서 커지는 눈 한가운데의 검은 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "학생",
+          "isAnswer": false,
+          "from": "w_pupil#s1",
+          "rationale": "아는 뜻 \"학생\"에서 떠올린 함정이다. Her pupils(그녀의 학생들)가 어두운 방에서 커질 수는 없다."
+        },
+        {
+          "id": "c",
+          "text": "눈꺼풀",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "눈과 관련해 떠올리기 쉽지만 eyelid의 뜻이고, 어두운 곳에서 커지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "번데기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 pupa(번데기)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "어두운 방에 들어가자 커졌다는 것이 단서다. 어두우면 커지는 것은 \"눈동자\"다.",
+      "example": {
+        "en": "The doctor shined a light to check his pupils.",
+        "ko": "의사는 불빛을 비춰 그의 눈동자를 살폈다.",
+        "surface": "pupils"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0469_m2",
+      "type": "meaning_choice",
+      "target": "w_pupil#s1",
+      "context": "The school has about 300 pupils and 20 teachers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "학생",
+          "isAnswer": true,
+          "from": "w_pupil#s1",
+          "rationale": "정답. 학교에 다니는 아이다."
+        },
+        {
+          "id": "b",
+          "text": "눈동자",
+          "isAnswer": false,
+          "from": "w_pupil#s2",
+          "rationale": "pupil의 다른 뜻이지만 학교와 교사 수를 말하는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "강아지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 puppy(강아지)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "꼭두각시",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 puppet(꼭두각시)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "학교에 교사 20명과 함께 있는 300명이다. 이때 pupil은 \"학생\"이다. 눈과 관련된 문맥이면 \"눈동자\"다.",
+      "example": {
+        "en": "The teacher praised her pupils for their hard work.",
+        "ko": "선생님은 학생들이 열심히 한 것을 칭찬했다.",
+        "surface": "pupils"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0469_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0469_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

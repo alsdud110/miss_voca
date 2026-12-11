@@ -1,0 +1,200 @@
+{
+  "id": "g_0019",
+  "title": "suit (어울리다·소송)",
+  "members": [
+    "w_suit#s1",
+    "w_suit#s2",
+    "w_suit#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"정장\"으로만 알기 쉽다. 동사 suit는 \"어울리다\"이고, 명사 suit는 법정의 \"소송\"이라는 뜻도 있다.",
+  "comparison": [
+    {
+      "member": "w_suit#s1",
+      "point": "명사: 정장"
+    },
+    {
+      "member": "w_suit#s2",
+      "point": "동사: 사람에게 어울리다"
+    },
+    {
+      "member": "w_suit#s3",
+      "point": "명사: 소송 (file a suit)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0019_m1",
+      "type": "meaning_choice",
+      "target": "w_suit#s2",
+      "context": "That red scarf really suits you.",
+      "options": [
+        {
+          "id": "a",
+          "text": "어울리다",
+          "isAnswer": true,
+          "from": "w_suit#s2",
+          "rationale": "정답. 스카프가 그 사람에게 잘 어울린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "정장",
+          "isAnswer": false,
+          "from": "w_suit#s1",
+          "rationale": "아는 뜻 \"정장\"에서 온 함정이다. 여기서 suit는 동사다."
+        },
+        {
+          "id": "c",
+          "text": "소송을 걸다",
+          "isAnswer": false,
+          "from": "w_suit#s3",
+          "rationale": "suit의 다른 뜻 \"소송\"에서 떠올린 오답이다. 소송을 거는 동사는 sue다."
+        },
+        {
+          "id": "d",
+          "text": "달래다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 soothe(달래다)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "스카프가 주어이고 you가 목적어라 suit는 \"어울리다\"이다. 아는 뜻 \"정장\"은 명사로 쓸 때다.",
+      "example": {
+        "en": "Short hair suits her better than long hair.",
+        "ko": "그녀는 긴 머리보다 짧은 머리가 더 잘 어울린다.",
+        "surface": "suits"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0019_m2",
+      "type": "meaning_choice",
+      "target": "w_suit#s3",
+      "context": "She filed a suit against her former employer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "소송",
+          "isAnswer": true,
+          "from": "w_suit#s3",
+          "rationale": "정답. file a suit against는 \"~를 상대로 소송을 내다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "정장",
+          "isAnswer": false,
+          "from": "w_suit#s1",
+          "rationale": "아는 뜻 \"정장\"에서 온 함정이다. 정장은 against와 함께 낼 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "어울림",
+          "isAnswer": false,
+          "from": "w_suit#s2",
+          "rationale": "동사 suit(어울리다)에서 떠올린 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사직서",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "예전 회사라는 문맥에서 떠올리기 쉽지만 suit의 뜻이 아니고 against와도 맞지 않는다."
+        }
+      ],
+      "explanation": "file a suit against는 \"~를 상대로 소송을 내다\"이다. 아는 뜻 \"정장\"이나 동사 \"어울리다\"로는 문장이 되지 않는다.",
+      "example": {
+        "en": "The family won their suit against the hospital.",
+        "ko": "그 가족은 병원을 상대로 낸 소송에서 이겼다.",
+        "surface": "suit"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0019_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0019_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

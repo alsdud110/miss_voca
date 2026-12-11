@@ -1,0 +1,194 @@
+{
+  "id": "g_0280",
+  "title": "reliable / reliant",
+  "members": [
+    "w_reliable#s1",
+    "w_reliant#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 rely(의지하다)에서 나왔다. -able은 \"믿을 만한\"(남이 기댈 수 있는), -ant는 \"의존하는\"(스스로 남에게 기대는)이다.",
+  "comparison": [
+    {
+      "member": "w_reliable#s1",
+      "point": "믿을 만한 (기댈 수 있는 쪽)"
+    },
+    {
+      "member": "w_reliant#s1",
+      "point": "의존하는 (기대는 쪽, reliant on)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0280_m1",
+      "type": "meaning_choice",
+      "target": "w_reliant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "의존하는",
+          "isAnswer": true,
+          "from": "w_reliant#s1",
+          "rationale": "정답. 다른 것에 기대고 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "믿을 만한",
+          "isAnswer": false,
+          "from": "w_reliable#s1",
+          "rationale": "같은 rely 계열인 reliable의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "안도하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 relieved(안도하는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "관련된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 relevant(관련된)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "reliant는 \"의존하는\"이다(reliant on ~). \"믿을 만한\"은 -able로 끝나는 reliable이다.",
+      "example": {
+        "en": "The town is heavily reliant on tourism.",
+        "ko": "그 마을은 관광업에 크게 의존한다.",
+        "surface": "reliant"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0280_c1",
+      "type": "cloze_choice",
+      "target": "w_reliable#s1",
+      "stem": {
+        "en": "My old car is very ____; it has never broken down.",
+        "ko": "내 낡은 차는 아주 믿을 만하다. 한 번도 고장 난 적이 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "reliable",
+          "isAnswer": true,
+          "from": "w_reliable#s1",
+          "rationale": "정답. 고장 나지 않아 \"믿을 만한\" 차다."
+        },
+        {
+          "id": "b",
+          "text": "reliant",
+          "isAnswer": false,
+          "from": "w_reliant#s1",
+          "rationale": "\"의존하는\"이라 무엇에 기대는지(on ~)도 없고 고장 없는 차와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "relevant",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"관련된\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "relieved",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"안도하는\"이라 차를 꾸미지 않는다."
+        }
+      ],
+      "explanation": "has never broken down(한 번도 고장 나지 않았다)이 단서다. 기댈 수 있는 쪽은 reliable이고, reliant는 기대는 쪽이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0280_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0280_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

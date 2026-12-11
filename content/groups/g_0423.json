@@ -1,0 +1,201 @@
+{
+  "id": "g_0423",
+  "title": "cloth / clothes / clothe",
+  "members": [
+    "w_cloth#s1",
+    "w_clothes#s1",
+    "w_clothe#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "철자가 거의 같다. cloth는 명사 \"천\", clothes는 복수 명사 \"옷\", e가 붙은 clothe는 동사 \"옷을 입히다\"이다.",
+  "comparison": [
+    {
+      "member": "w_cloth#s1",
+      "point": "명사: 천 (옷감)"
+    },
+    {
+      "member": "w_clothes#s1",
+      "point": "복수 명사: 옷"
+    },
+    {
+      "member": "w_clothe#s1",
+      "point": "동사: 옷을 입히다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0423_c1",
+      "type": "cloze_choice",
+      "target": "w_clothes#s1",
+      "stem": {
+        "en": "I took off my wet ____ and put on dry ones.",
+        "ko": "나는 젖은 옷을 벗고 마른 옷으로 갈아입었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "clothes",
+          "isAnswer": true,
+          "from": "w_clothes#s1",
+          "rationale": "정답. 벗고 입는 것은 옷이고, 뒤의 ones도 복수를 받는다."
+        },
+        {
+          "id": "b",
+          "text": "cloth",
+          "isAnswer": false,
+          "from": "w_cloth#s1",
+          "rationale": "\"천\"이라서 벗고 입는 대상이 아니고, 뒤의 복수 ones와도 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "clothe",
+          "isAnswer": false,
+          "from": "w_clothe#s1",
+          "rationale": "\"옷을 입히다\"라는 동사라서 my wet 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "closes",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"닫다\"의 3인칭 형태라서 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "벗고(take off) 입는(put on) 것은 옷이라 clothes다. cloth는 옷감인 \"천\"이고, clothe는 \"옷을 입히다\"라는 동사다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0423_m1",
+      "type": "meaning_choice",
+      "target": "w_cloth#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "천",
+          "isAnswer": true,
+          "from": "w_cloth#s1",
+          "rationale": "정답. 옷이나 커튼을 만드는 옷감이다."
+        },
+        {
+          "id": "b",
+          "text": "옷",
+          "isAnswer": false,
+          "from": "w_clothes#s1",
+          "rationale": "철자가 닮은 clothes의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "옷을 입히다",
+          "isAnswer": false,
+          "from": "w_clothe#s1",
+          "rationale": "e가 붙은 동사 clothe의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "닫다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자와 소리가 닮은 close의 뜻이다."
+        }
+      ],
+      "explanation": "cloth는 옷감인 \"천\"이다. 옷은 clothes, 옷을 입히는 것은 clothe다.",
+      "example": {
+        "en": "She wiped the table with a damp cloth.",
+        "ko": "그녀는 젖은 천으로 식탁을 닦았다.",
+        "surface": "cloth"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0423_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0423_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

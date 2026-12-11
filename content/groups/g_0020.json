@@ -1,0 +1,195 @@
+{
+  "id": "g_0020",
+  "title": "council / counsel",
+  "members": [
+    "w_council#s1",
+    "w_counsel#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 거의 같다. council은 사람들이 모여 결정하는 \"의회\", counsel은 \"조언\"이다.",
+  "comparison": [
+    {
+      "member": "w_council#s1",
+      "point": "명사: 의회, 협의회 (모임)"
+    },
+    {
+      "member": "w_counsel#s1",
+      "point": "명사: 조언 (counselor 상담사와 같은 계열)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0020_m1",
+      "type": "meaning_choice",
+      "target": "w_council#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "의회",
+          "isAnswer": true,
+          "from": "w_council#s1",
+          "rationale": "정답. city council(시 의회)처럼 사람들이 모여 결정하는 기구다."
+        },
+        {
+          "id": "b",
+          "text": "조언",
+          "isAnswer": false,
+          "from": "w_counsel#s1",
+          "rationale": "소리가 같은 counsel의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "상담사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "counsel에서 나온 counselor(상담사)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "영사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 consul(영사)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "council은 \"의회\"이다. 발음이 거의 같은 counsel은 \"조언\"이다.",
+      "example": {
+        "en": "The city council voted to build a new library.",
+        "ko": "시 의회는 새 도서관을 짓기로 의결했다.",
+        "surface": "council"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0020_m2",
+      "type": "meaning_choice",
+      "target": "w_counsel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "조언",
+          "isAnswer": true,
+          "from": "w_counsel#s1",
+          "rationale": "정답. 격식 있는 말로 \"조언\"이다."
+        },
+        {
+          "id": "b",
+          "text": "의회",
+          "isAnswer": false,
+          "from": "w_council#s1",
+          "rationale": "소리가 같은 council의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "영사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 consul(영사)과 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "취소",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 cancel(취소)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "counsel은 \"조언\"이다. 발음이 거의 같은 council은 \"의회\"라서 뜻이 전혀 다르다.",
+      "example": {
+        "en": "He gave me wise counsel before my first job interview.",
+        "ko": "그는 내 첫 면접을 앞두고 현명한 조언을 해 주었다.",
+        "surface": "counsel"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0020_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0020_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

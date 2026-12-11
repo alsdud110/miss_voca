@@ -1,0 +1,200 @@
+{
+  "id": "g_0539",
+  "title": "race (인종·급히 가다)",
+  "members": [
+    "w_race#s1",
+    "w_race#s2",
+    "w_race#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "race를 \"경주\"로만 알기 쉽다. 사람의 \"인종\", 동사로 \"급히 가다\"라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_race#s1",
+      "point": "명사: 경주"
+    },
+    {
+      "member": "w_race#s2",
+      "point": "명사: 인종"
+    },
+    {
+      "member": "w_race#s3",
+      "point": "동사: 급히 가다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0539_m1",
+      "type": "meaning_choice",
+      "target": "w_race#s2",
+      "context": "The school welcomes students of every race and religion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "인종",
+          "isAnswer": true,
+          "from": "w_race#s2",
+          "rationale": "정답. 종교(religion)와 나란히 사람을 나누는 기준인 \"인종\"이다."
+        },
+        {
+          "id": "b",
+          "text": "경주",
+          "isAnswer": false,
+          "from": "w_race#s1",
+          "rationale": "아는 뜻 \"경주\"에서 온 함정이다. 학생을 나누는 기준이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "국적",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "사람을 나누는 다른 기준이지만 \"국적\"은 nationality다."
+        },
+        {
+          "id": "d",
+          "text": "성별",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "사람을 나누는 다른 기준이지만 \"성별\"은 gender다."
+        }
+      ],
+      "explanation": "religion과 나란히 쓰여 사람을 나누는 기준이므로 race는 \"인종\"이다. 아는 뜻 \"경주\"는 빠르기를 겨루는 것이다.",
+      "example": {
+        "en": "People of every race live together in this city.",
+        "ko": "이 도시에는 모든 인종의 사람들이 함께 산다.",
+        "surface": "race"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0539_m2",
+      "type": "meaning_choice",
+      "target": "w_race#s3",
+      "context": "When she heard the baby cry, she raced up the stairs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "급히 가다",
+          "isAnswer": true,
+          "from": "w_race#s3",
+          "rationale": "정답. 아기 울음소리에 서둘러 계단을 올라갔다."
+        },
+        {
+          "id": "b",
+          "text": "경주하다",
+          "isAnswer": false,
+          "from": "w_race#s1",
+          "rationale": "아는 뜻 \"경주\"에서 온 함정이다. 겨루는 상대가 없는 문맥이다."
+        },
+        {
+          "id": "c",
+          "text": "기어오르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "계단이라는 문맥에서 떠올리기 쉽지만 race의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "몰래 가다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "움직이는 방식이 반대다. \"몰래 가다\"는 sneak다."
+        }
+      ],
+      "explanation": "동사 race는 \"급히 가다\"로도 쓴다. 아기가 울어 서둘러 올라간 것이다. 아는 뜻 \"경주\"처럼 겨루는 상대가 있는 문맥이 아니다.",
+      "example": {
+        "en": "He raced to the station to catch the last train.",
+        "ko": "그는 막차를 타려고 역으로 급히 갔다.",
+        "surface": "raced"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0539_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0539_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

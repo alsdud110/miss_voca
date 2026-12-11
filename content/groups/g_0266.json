@@ -1,0 +1,196 @@
+{
+  "id": "g_0266",
+  "title": "relief / relieve",
+  "members": [
+    "w_relief#s1",
+    "w_relieve#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "끝 철자 f와 ve만 다르다. relief는 명사 \"안도, 완화\"이고 relieve는 동사 \"덜어 주다\"이다. belief / believe와 같은 짝이다.",
+  "comparison": [
+    {
+      "member": "w_relief#s1",
+      "point": "명사: 안도 (끝이 -f)"
+    },
+    {
+      "member": "w_relieve#s1",
+      "point": "동사: (고통·부담을) 덜어 주다 (끝이 -ve)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0266_c1",
+      "type": "cloze_choice",
+      "target": "w_relieve#s1",
+      "stem": {
+        "en": "This medicine will ____ your headache in a few minutes.",
+        "ko": "이 약은 몇 분 안에 두통을 덜어 줄 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "relieve",
+          "isAnswer": true,
+          "from": "w_relieve#s1",
+          "rationale": "정답. will 뒤 동사 자리이고, 고통을 \"덜어 주다\"는 relieve다."
+        },
+        {
+          "id": "b",
+          "text": "relief",
+          "isAnswer": false,
+          "from": "w_relief#s1",
+          "rationale": "명사 \"안도, 완화\"라서 will 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "believe",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"믿다\"라서 두통과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "receive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"받다\"라서 약이 두통을 받는다는 말이 되지 않는다."
+        }
+      ],
+      "explanation": "will 뒤라 동사가 오고, 약이 두통을 줄여 주는 뜻이다. 동사 \"덜어 주다\"는 -ve로 끝나는 relieve이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0266_m1",
+      "type": "meaning_choice",
+      "target": "w_relief#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "안도",
+          "isAnswer": true,
+          "from": "w_relief#s1",
+          "rationale": "정답. 걱정이 사라져 마음이 놓이는 느낌이다."
+        },
+        {
+          "id": "b",
+          "text": "덜어 주다",
+          "isAnswer": false,
+          "from": "w_relieve#s1",
+          "rationale": "동사 relieve의 뜻이다. relief는 명사다."
+        },
+        {
+          "id": "c",
+          "text": "믿음",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 짝인 belief(믿음)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "석방",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 release(풀어 줌)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "relief는 명사 \"안도\"이다. 동사 \"덜어 주다\"는 -ve로 끝나는 relieve이다.",
+      "example": {
+        "en": "It was a relief to hear that everyone was safe.",
+        "ko": "모두 무사하다는 소식을 듣고 안도했다.",
+        "surface": "relief"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0266_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0266_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

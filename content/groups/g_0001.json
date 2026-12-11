@@ -1,0 +1,222 @@
+{
+  "id": "g_0001",
+  "title": "adapt / adopt",
+  "members": [
+    "w_adapt#s1",
+    "w_adopt#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "철자가 한 글자(a/o)만 다르다. adapt는 환경에 맞춰 바뀌는 것이고, adopt는 무언가를 골라 받아들이는 것이다.",
+  "comparison": [
+    {
+      "member": "w_adapt#s1",
+      "point": "내가 새 환경에 맞춰 바뀐다"
+    },
+    {
+      "member": "w_adopt#s1",
+      "point": "방법·안을 골라 내 것으로 받아들인다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0001_m1",
+      "type": "meaning_choice",
+      "target": "w_adopt#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "채택하다",
+          "isAnswer": true,
+          "from": "w_adopt#s1",
+          "rationale": "정답. 계획·방법·제도를 골라 받아들일 때 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "적응하다",
+          "isAnswer": false,
+          "from": "w_adapt#s1",
+          "rationale": "철자가 닮은 adapt의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "각색하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "adapt에 있는 또 다른 뜻(소설을 영화로 바꾸다)이다. adopt에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "숙달하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 adept(능숙한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "adopt는 방법이나 제도를 골라 받아들이는 것이다. 한 글자 다른 adapt는 새 환경에 맞춰 적응하는 것이다.",
+      "example": {
+        "en": "The school decided to adopt a new reading program.",
+        "ko": "학교는 새 독서 프로그램을 채택하기로 했다.",
+        "surface": "adopt"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0001_c1",
+      "type": "cloze_choice",
+      "target": "w_adapt#s1",
+      "stem": {
+        "en": "Children often ____ to life in a new country faster than adults.",
+        "ko": "아이들은 대개 어른보다 새 나라의 생활에 더 빨리 적응한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "adapt",
+          "isAnswer": true,
+          "from": "w_adapt#s1",
+          "rationale": "정답. adapt to ~는 \"~에 적응하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "adopt",
+          "isAnswer": false,
+          "from": "w_adopt#s1",
+          "rationale": "\"채택하다\"라서 to와 함께 생활에 적응한다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "adorn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"장식하다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "admit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"인정하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "빈칸 뒤 to life in a new country가 \"새 생활에 맞춰 간다\"는 단서다. 그래서 adapt다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0001_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0001_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

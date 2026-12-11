@@ -1,0 +1,197 @@
+{
+  "id": "g_0173",
+  "title": "waist / waste",
+  "members": [
+    "w_waist#s1",
+    "w_waste#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "발음이 같다. waist는 몸의 \"허리\", waste는 돈·시간을 \"낭비하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_waist#s1",
+      "point": "명사: 허리"
+    },
+    {
+      "member": "w_waste#s1",
+      "point": "동사: 낭비하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0173_m1",
+      "type": "meaning_choice",
+      "target": "w_waist#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "허리",
+          "isAnswer": true,
+          "from": "w_waist#s1",
+          "rationale": "정답. 갈비뼈와 엉덩이 사이의 몸 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "낭비하다",
+          "isAnswer": false,
+          "from": "w_waste#s1",
+          "rationale": "발음이 같은 waste의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "기다리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 wait(기다리다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "손목",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 wrist(손목)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "waist는 \"허리\"다. 발음이 같은 waste는 \"낭비하다\"이다.",
+      "example": {
+        "en": "He tied a belt around his waist.",
+        "ko": "그는 허리에 벨트를 맸다.",
+        "surface": "waist"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0173_m2",
+      "type": "meaning_choice",
+      "target": "w_waste#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "낭비하다",
+          "isAnswer": true,
+          "from": "w_waste#s1",
+          "rationale": "정답. 돈이나 시간을 쓸모없이 써 버리는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "허리",
+          "isAnswer": false,
+          "from": "w_waist#s1",
+          "rationale": "발음이 같은 waist의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "기다리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 wait(기다리다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "원하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 want(원하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "waste는 돈이나 시간을 \"낭비하다\"이다. 발음이 같은 waist는 \"허리\"다.",
+      "example": {
+        "en": "Don't waste your money on things you don't need.",
+        "ko": "필요 없는 물건에 돈을 낭비하지 마라.",
+        "surface": "waste"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0173_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0173_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

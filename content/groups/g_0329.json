@@ -1,0 +1,195 @@
+{
+  "id": "g_0329",
+  "title": "manage (관리하다·간신히 해내다)",
+  "members": [
+    "w_manage#s1",
+    "w_manage#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"관리하다\"로만 알기 쉽다. manage to do로 쓰면 어려움 속에서 \"간신히 해내다\"이다.",
+  "comparison": [
+    {
+      "member": "w_manage#s1",
+      "point": "조직·사람·일을 관리하다"
+    },
+    {
+      "member": "w_manage#s2",
+      "point": "(manage to do) 간신히 해내다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0329_m1",
+      "type": "meaning_choice",
+      "target": "w_manage#s2",
+      "context": "Despite the heavy rain, we managed to reach the top.",
+      "options": [
+        {
+          "id": "a",
+          "text": "간신히 해내다",
+          "isAnswer": true,
+          "from": "w_manage#s2",
+          "rationale": "정답. 어려움 속에서 결국 해냈다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "관리하다",
+          "isAnswer": false,
+          "from": "w_manage#s1",
+          "rationale": "아는 뜻 \"관리하다\"에서 떠올린 함정이다. to reach와 함께 쓰면 이 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "계획하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "뒤에 to부정사가 와서 plan to처럼 떠올리기 쉽지만 manage의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "시도하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "try to와 헷갈리기 쉽다. try는 성공 여부를 모르지만 manage는 해낸 것이다."
+        }
+      ],
+      "explanation": "manage to do는 \"간신히 해내다\"이다. 폭우에도(Despite the heavy rain) 정상에 닿았다는 것이 단서다.",
+      "example": {
+        "en": "He managed to finish the report just before the deadline.",
+        "ko": "그는 마감 직전에 간신히 보고서를 끝냈다.",
+        "surface": "managed"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0329_m2",
+      "type": "meaning_choice",
+      "target": "w_manage#s1",
+      "context": "She manages a team of twenty engineers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "관리하다",
+          "isAnswer": true,
+          "from": "w_manage#s1",
+          "rationale": "정답. 팀을 맡아 이끌고 관리한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "간신히 해내다",
+          "isAnswer": false,
+          "from": "w_manage#s2",
+          "rationale": "manage to do로 쓸 때의 뜻이다. 사람들(team)이 목적어면 이 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "고용하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "팀이라는 문맥에서 떠올리기 쉽지만 hire의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "교육하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "팀이라는 문맥에서 떠올리기 쉽지만 train의 뜻이다."
+        }
+      ],
+      "explanation": "목적어가 a team(팀)이라 manage는 \"관리하다\"이다. to부정사가 뒤따르면 \"간신히 해내다\"가 된다.",
+      "example": {
+        "en": "My uncle manages a small hotel by the sea.",
+        "ko": "삼촌은 바닷가의 작은 호텔을 관리한다.",
+        "surface": "manages"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0329_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0329_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

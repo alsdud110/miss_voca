@@ -1,0 +1,201 @@
+{
+  "id": "g_0573",
+  "title": "command (구사력)",
+  "members": [
+    "w_command#s1",
+    "w_command#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"명령\"으로만 알기 쉽다. a good command of + 언어는 그 언어를 마음대로 다루는 \"구사력\"이다.",
+  "comparison": [
+    {
+      "member": "w_command#s1",
+      "point": "명령"
+    },
+    {
+      "member": "w_command#s2",
+      "point": "언어를 다루는 구사력 (a command of English)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0573_m1",
+      "type": "meaning_choice",
+      "target": "w_command#s2",
+      "context": "She has an excellent command of Spanish.",
+      "options": [
+        {
+          "id": "a",
+          "text": "구사력",
+          "isAnswer": true,
+          "from": "w_command#s2",
+          "rationale": "정답. 스페인어를 아주 잘 다룬다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "명령",
+          "isAnswer": false,
+          "from": "w_command#s1",
+          "rationale": "아는 뜻 \"명령\"에서 온 함정이다. 스페인어에 대한 명령은 말이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "발음",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "언어 문맥에서 떠올리기 쉽지만 command의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "추천",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "recommend와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "a command of + 언어는 그 언어의 \"구사력\"이다. 아는 뜻 \"명령\"과 달리 언어를 마음대로 다루는 힘을 말한다.",
+      "example": {
+        "en": "A good command of English helps in many jobs.",
+        "ko": "뛰어난 영어 구사력은 많은 직업에서 도움이 된다.",
+        "surface": "command"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0573_m2",
+      "type": "meaning_choice",
+      "target": "w_command#s1",
+      "context": "The captain gave the command in perfect French.",
+      "options": [
+        {
+          "id": "a",
+          "text": "명령",
+          "isAnswer": true,
+          "from": "w_command#s1",
+          "rationale": "정답. 선장이 프랑스어로 \"명령\"을 내렸다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "구사력",
+          "isAnswer": false,
+          "from": "w_command#s2",
+          "rationale": "command의 다른 뜻이지만 a command of + 언어 틀일 때다. 여기서는 선장이 내린 것이라 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "칭찬",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "commend(칭찬하다)와 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "논평",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "comment와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "gave the command는 \"명령을 내리다\"다. 프랑스어가 나와도 of 없이 give the command로 쓰면 \"명령\"이고, a command of + 언어가 \"구사력\"이다.",
+      "example": {
+        "en": "The soldiers waited for the command to move.",
+        "ko": "병사들은 이동하라는 명령을 기다렸다.",
+        "surface": "command"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0573_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0573_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X9/W: 개가 주인 command에 앉는 문맥에서 오답 \"구사력\"이 전혀 끌리지 않아 혼동을 겨냥하지 못함. 언어가 나오는 문맥으로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥을 언어가 함께 나오는 문장으로 바꿔 \"구사력\" 함정이 실제로 작동하게 함"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

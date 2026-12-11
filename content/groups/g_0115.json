@@ -1,0 +1,195 @@
+{
+  "id": "g_0115",
+  "title": "odd (이상한·홀수의)",
+  "members": [
+    "w_odd#s1",
+    "w_odd#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "odd를 \"이상한\"으로만 알기 쉽다. 숫자와 함께 쓰면 \"홀수의\"이다.",
+  "comparison": [
+    {
+      "member": "w_odd#s1",
+      "point": "형용사: 이상한"
+    },
+    {
+      "member": "w_odd#s2",
+      "point": "형용사: (숫자가) 홀수의"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0115_m1",
+      "type": "meaning_choice",
+      "target": "w_odd#s2",
+      "context": "The numbers 1, 3, and 5 are odd numbers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "홀수의",
+          "isAnswer": true,
+          "from": "w_odd#s2",
+          "rationale": "정답. 2로 나누어떨어지지 않는 수를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "이상한",
+          "isAnswer": false,
+          "from": "w_odd#s1",
+          "rationale": "아는 뜻 \"이상한\"에서 떠올린 함정이다. 1, 3, 5라는 예가 있어 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "짝수의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "숫자 문맥에서 떠올리기 쉽지만 even의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "소수의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "숫자 문맥에서 떠올리기 쉽지만 prime의 뜻이다. 1은 소수가 아니다."
+        }
+      ],
+      "explanation": "1, 3, 5처럼 숫자와 함께 쓴 odd는 \"홀수의\"이다. \"이상한\"은 사람·일을 말할 때의 뜻이다.",
+      "example": {
+        "en": "Each player picks an odd number from one to nine.",
+        "ko": "선수마다 1에서 9 사이의 홀수 하나를 고른다.",
+        "surface": "odd"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0115_m2",
+      "type": "meaning_choice",
+      "target": "w_odd#s1",
+      "context": "It's odd that he left without saying goodbye.",
+      "options": [
+        {
+          "id": "a",
+          "text": "이상한",
+          "isAnswer": true,
+          "from": "w_odd#s1",
+          "rationale": "정답. 평소와 달라 이해하기 어렵다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "홀수의",
+          "isAnswer": false,
+          "from": "w_odd#s2",
+          "rationale": "숫자와 쓸 때의 뜻이라 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "무례한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "인사 없이 떠났다는 문맥에서 떠올리기 쉽지만 rude의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "서운한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "인사 없이 떠났다는 문맥에서 떠올리기 쉽지만 odd의 뜻이 아니다."
+        }
+      ],
+      "explanation": "사람의 행동을 두고 It's odd that이라고 하면 \"이상한\"이다. 숫자와 함께 쓰면 \"홀수의\"이다.",
+      "example": {
+        "en": "There was an odd smell in the kitchen.",
+        "ko": "부엌에서 이상한 냄새가 났다.",
+        "surface": "odd"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0115_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0115_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0257",
+  "title": "change (잔돈)",
+  "members": [
+    "w_change#s1",
+    "w_change#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"바꾸다\"로만 알기 쉽다. 명사 change는 \"잔돈, 거스름돈\"으로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_change#s1",
+      "point": "동사: 바꾸다"
+    },
+    {
+      "member": "w_change#s2",
+      "point": "명사: 잔돈"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0257_m1",
+      "type": "meaning_choice",
+      "target": "w_change#s2",
+      "context": "I have no change for the bus, only a 50-dollar bill.",
+      "options": [
+        {
+          "id": "a",
+          "text": "잔돈",
+          "isAnswer": true,
+          "from": "w_change#s2",
+          "rationale": "정답. 큰 지폐가 아닌 작은 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "교환",
+          "isAnswer": false,
+          "from": "w_change#s1",
+          "rationale": "아는 뜻 \"바꾸다\"에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "영수증",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈과 관련된 receipt의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "지폐",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "bill의 뜻이다. 문장은 지폐만 있고 잔돈이 없다는 내용이다."
+        }
+      ],
+      "explanation": "지폐만 있고 없다는 change는 명사 \"잔돈\"이다. 동사로 쓰면 \"바꾸다\"이다.",
+      "example": {
+        "en": "Do you have change for a ten-dollar bill?",
+        "ko": "10달러 지폐를 잔돈으로 바꿔 줄 수 있나요?",
+        "surface": "change"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0257_m2",
+      "type": "meaning_choice",
+      "target": "w_change#s1",
+      "context": "Can I change my seat to one by the window?",
+      "options": [
+        {
+          "id": "a",
+          "text": "바꾸다",
+          "isAnswer": true,
+          "from": "w_change#s1",
+          "rationale": "정답. 자리를 창가 자리로 바꾼다."
+        },
+        {
+          "id": "b",
+          "text": "잔돈을 주다",
+          "isAnswer": false,
+          "from": "w_change#s2",
+          "rationale": "명사 뜻 \"잔돈\"에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "예약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "자리와 관련된 book의 뜻이다. to one by the window와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "청소하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "자리와 관련해 떠올릴 수 있지만 clean의 뜻이다."
+        }
+      ],
+      "explanation": "자리를 다른 자리로 옮기는 change는 동사 \"바꾸다\"이다. 명사로 쓰면 \"잔돈\"이다.",
+      "example": {
+        "en": "She changed her hairstyle for the new school year.",
+        "ko": "그녀는 새 학년을 맞아 머리 모양을 바꿨다.",
+        "surface": "changed"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0257_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0257_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

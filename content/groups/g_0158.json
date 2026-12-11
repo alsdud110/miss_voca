@@ -1,0 +1,200 @@
+{
+  "id": "g_0158",
+  "title": "mansion / apartment",
+  "members": [
+    "w_mansion#s1",
+    "w_apartment#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국에서 \"맨션\"은 아파트 같은 공동주택 이름에 많이 쓰인다. 영어 mansion은 방이 아주 많은 대저택이고, 공동주택의 한 세대는 apartment다.",
+  "comparison": [
+    {
+      "member": "w_mansion#s1",
+      "point": "부자가 사는 크고 호화로운 집 한 채"
+    },
+    {
+      "member": "w_apartment#s1",
+      "point": "건물 안의 한 세대 집"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0158_m1",
+      "type": "meaning_choice",
+      "target": "w_mansion#s1",
+      "context": "The rich family has lived in that mansion on the hill for five generations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "대저택",
+          "isAnswer": true,
+          "from": "w_mansion#s1",
+          "rationale": "정답. 방이 스무 개에 정원까지 있는 크고 호화로운 집이다."
+        },
+        {
+          "id": "b",
+          "text": "아파트",
+          "isAnswer": false,
+          "from": "w_apartment#s1",
+          "rationale": "한국의 \"○○맨션\"에서 떠올린 함정이다. 일반 명사 mansion은 한 채의 대저택이다."
+        },
+        {
+          "id": "c",
+          "text": "별장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "집을 뜻하는 다른 콩글리시 단어 villa(별장)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "오두막",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "집을 뜻하는 cottage·cabin과 섞어 떠올리기 쉬운 오답이다. 부유한 가족이 대대로 사는 집과도 맞지 않는다."
+        }
+      ],
+      "explanation": "부유한 가족이 대대로 사는 mansion은 한 채의 \"대저택\"이다. 영국에서는 공동주택 이름에 Mansions가 붙기도 하지만, 일반 명사로 아파트 한 세대는 apartment다.",
+      "example": {
+        "en": "The old mansion on the hill has more than thirty rooms.",
+        "ko": "언덕 위의 오래된 대저택에는 방이 서른 개가 넘는다.",
+        "surface": "mansion"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0158_c1",
+      "type": "cloze_choice",
+      "target": "w_apartment#s1",
+      "stem": {
+        "en": "Our ____ is on the tenth floor, so we usually take the elevator.",
+        "ko": "우리 아파트는 10층에 있어서 우리는 보통 엘리베이터를 탄다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "apartment",
+          "isAnswer": true,
+          "from": "w_apartment#s1",
+          "rationale": "정답. 높은 건물 안의 한 세대 집이다."
+        },
+        {
+          "id": "b",
+          "text": "mansion",
+          "isAnswer": false,
+          "from": "w_mansion#s1",
+          "rationale": "한 채로 된 대저택이라 10층에 있다는 말과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "villa",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "단독 주택인 별장이라 10층에 있다는 말과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "cottage",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"시골의 작은 집\"이라 10층에 있다는 말과 맞지 않는다."
+        }
+      ],
+      "explanation": "on the tenth floor(10층에)가 단서다. 건물의 한 층에 있는 집은 apartment이고, mansion은 따로 선 대저택이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0158_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "W: 문맥이 정답을 그대로 풀어 써서 오답 셋이 즉시 지워짐"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 문장 교체: \"huge, twenty rooms, large garden\"이 뜻을 거의 그대로 알려 줘 오답 셋이 보자마자 지워짐. 영국식 Mansions(공동주택 이름)와 겹치지 않게 단수 일반 명사 문맥은 유지"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0158_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

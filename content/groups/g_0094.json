@@ -1,0 +1,202 @@
+{
+  "id": "g_0094",
+  "title": "close / closely",
+  "members": [
+    "w_close#s1",
+    "w_closely#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "affix"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly를 붙이면 \"가까이\"가 될 것 같지만, 거리가 가깝다는 뜻은 주로 close로 쓴다. closely는 \"면밀히, 밀접하게\"처럼 주의나 관계의 정도를 나타낸다.",
+  "comparison": [
+    {
+      "member": "w_close#s1",
+      "point": "형용사: 거리가 가까운 (close to)"
+    },
+    {
+      "member": "w_closely#s1",
+      "point": "부사: 면밀히, 밀접하게"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0094_c1",
+      "type": "cloze_choice",
+      "target": "w_close#s1",
+      "stem": {
+        "en": "Our school is ____ to the subway station, so I can walk there in two minutes.",
+        "ko": "우리 학교는 지하철역과 가까워서 2분이면 걸어갈 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "close",
+          "isAnswer": true,
+          "from": "w_close#s1",
+          "rationale": "정답. be close to는 \"~에 가깝다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "closely",
+          "isAnswer": false,
+          "from": "w_closely#s1",
+          "rationale": "\"면밀히, 밀접하게\"라서 be동사 뒤에서 거리가 가깝다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "closed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"닫힌\"이라서 걸어서 2분이라는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "closing",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"닫는, 마지막의\"라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "걸어서 2분이라는 거리가 단서다. \"~에 가깝다\"는 be close to이고, closely는 \"면밀히\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0094_m1",
+      "type": "meaning_choice",
+      "target": "w_closely#s1",
+      "context": "Read the contract closely before you sign it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "면밀히",
+          "isAnswer": true,
+          "from": "w_closely#s1",
+          "rationale": "정답. 빠뜨리는 것 없이 꼼꼼하게 본다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "가깝게",
+          "isAnswer": false,
+          "from": "w_close#s1",
+          "rationale": "close(가까운)에서 떠올린 함정이다. closely도 '바짝, 가까이'로 쓸 때가 있지만 계약서를 읽는 방식으로는 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "닫힌 채로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "closed(닫힌)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "마지막으로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "close의 '끝내다, 마치다'라는 뜻에서 떠올리기 쉬운 오답이다. closely에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "read closely는 \"면밀히 읽다\"이다. 거리가 가깝다는 뜻은 주로 -ly 없는 close로 쓴다.",
+      "example": {
+        "en": "The doctor looked closely at the X-ray.",
+        "ko": "의사는 엑스레이 사진을 면밀히 살펴보았다.",
+        "surface": "closely"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0094_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0094_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "W/X4: '곧'은 shortly와의 연결이 약함, '가깝게'는 closely의 실제 쓰임(follow closely)이 있어 해설 완화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 약한 오답 '곧'(shortly와 모양이 닮지 않음)을 '마지막으로'로 교체, '가깝게' 해설 단정 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

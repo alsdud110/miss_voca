@@ -1,0 +1,199 @@
+{
+  "id": "g_0341",
+  "title": "deprive / derive",
+  "members": [
+    "w_deprive#s1",
+    "w_derive#s1",
+    "w_derive#s2"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "p 한 글자만 다르다. deprive는 무언가를 \"빼앗다\"(deprive A of B), derive는 무언가를 \"끌어내다\" 또는 어디에서 \"유래하다\"(derive from)이다.",
+  "comparison": [
+    {
+      "member": "w_deprive#s1",
+      "point": "deprive A of B: A에게서 B를 빼앗다"
+    },
+    {
+      "member": "w_derive#s1",
+      "point": "derive A from B: B에서 A를 얻다"
+    },
+    {
+      "member": "w_derive#s2",
+      "point": "derive from ~: ~에서 나오다, 유래하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0341_m1",
+      "type": "meaning_choice",
+      "target": "w_deprive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "빼앗다",
+          "isAnswer": true,
+          "from": "w_deprive#s1",
+          "rationale": "정답. 꼭 필요한 것을 갖지 못하게 하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "끌어내다",
+          "isAnswer": false,
+          "from": "w_derive#s1",
+          "rationale": "p 하나가 없는 derive의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "유래하다",
+          "isAnswer": false,
+          "from": "w_derive#s2",
+          "rationale": "p 하나가 없는 derive의 다른 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "운전하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 drive(운전하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "deprive는 무언가를 \"빼앗다\"이고 deprive A of B로 쓴다. p가 없는 derive는 \"끌어내다, 유래하다\"다.",
+      "example": {
+        "en": "The noise from the street deprived me of sleep.",
+        "ko": "거리의 소음이 내 잠을 빼앗았다.",
+        "surface": "deprived"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0341_c1",
+      "type": "cloze_choice",
+      "target": "w_derive#s2",
+      "stem": {
+        "en": "Many English words ____ from Latin.",
+        "ko": "많은 영어 단어가 라틴어에서 유래한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "derive",
+          "isAnswer": true,
+          "from": "w_derive#s2",
+          "rationale": "정답. derive from ~은 \"~에서 유래하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "deprive",
+          "isAnswer": false,
+          "from": "w_deprive#s1",
+          "rationale": "\"빼앗다\"라서 deprive A of B로 쓰고, 단어가 라틴어에서 나왔다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "drive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"운전하다, 몰다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "revive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"되살아나다\"라서 from Latin과 함께 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "from Latin(라틴어에서)이 단서다. 어디에서 나왔다는 뜻은 derive from이다. p가 들어간 deprive는 \"빼앗다\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0341_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0341_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

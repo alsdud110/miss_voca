@@ -1,0 +1,194 @@
+{
+  "id": "g_0303",
+  "title": "successful / successive",
+  "members": [
+    "w_successful#s1",
+    "w_successive#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 succeed에서 나왔다. succeed에 \"성공하다\"와 \"뒤를 잇다\"라는 두 뜻이 있어서, successful은 \"성공적인\", successive는 \"연속적인\"으로 갈렸다.",
+  "comparison": [
+    {
+      "member": "w_successful#s1",
+      "point": "성공한, 잘된"
+    },
+    {
+      "member": "w_successive#s1",
+      "point": "잇따라 이어지는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0303_m1",
+      "type": "meaning_choice",
+      "target": "w_successive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "연속적인",
+          "isAnswer": true,
+          "from": "w_successive#s1",
+          "rationale": "정답. 차례로 잇따라 이어진다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "성공적인",
+          "isAnswer": false,
+          "from": "w_successful#s1",
+          "rationale": "끝만 다른 successful의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "간결한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 succinct(간결한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "충분한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sufficient(충분한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "successive는 \"뒤를 잇다\"라는 succeed에서 나와 \"연속적인\"이다. \"성공적인\"은 successful이다.",
+      "example": {
+        "en": "It rained for five successive days, and the river flooded.",
+        "ko": "닷새 연속 비가 내려 강이 넘쳤다.",
+        "surface": "successive"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0303_c1",
+      "type": "cloze_choice",
+      "target": "w_successful#s1",
+      "stem": {
+        "en": "Her bakery was so ____ that she opened a second shop.",
+        "ko": "그녀의 빵집이 아주 성공해서 두 번째 가게를 열었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "successful",
+          "isAnswer": true,
+          "from": "w_successful#s1",
+          "rationale": "정답. 장사가 잘되어 가게를 하나 더 열었다는 흐름이다."
+        },
+        {
+          "id": "b",
+          "text": "successive",
+          "isAnswer": false,
+          "from": "w_successive#s1",
+          "rationale": "\"연속적인\"이라 가게 하나를 꾸미기에 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "sufficient",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"충분한\"이라 두 번째 가게를 연 이유가 되지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "succinct",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"간결한\"이라 빵집을 꾸미기에 맞지 않는다."
+        }
+      ],
+      "explanation": "두 번째 가게를 열었다(opened a second shop)는 결과가 단서다. 장사가 잘된 것은 successful이고, successive는 \"연속적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0303_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0303_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

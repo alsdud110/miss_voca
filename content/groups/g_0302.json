@@ -1,0 +1,194 @@
+{
+  "id": "g_0302",
+  "title": "guarantee / fee",
+  "members": [
+    "w_guarantee#s1",
+    "w_fee#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국에서 출연료를 \"개런티\"라고 해서 guarantee를 출연료로 알기 쉽다. 영어 guarantee의 기본 뜻은 \"보증\"이고, 출연료는 보통 fee라고 한다.",
+  "comparison": [
+    {
+      "member": "w_guarantee#s1",
+      "point": "품질·약속에 대한 보증"
+    },
+    {
+      "member": "w_fee#s1",
+      "point": "출연·서비스에 대한 요금, 보수"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0302_m1",
+      "type": "meaning_choice",
+      "target": "w_guarantee#s1",
+      "context": "This watch comes with a two-year guarantee.",
+      "options": [
+        {
+          "id": "a",
+          "text": "보증",
+          "isAnswer": true,
+          "from": "w_guarantee#s1",
+          "rationale": "정답. 정해진 기간 동안 품질을 책임진다는 약속이다."
+        },
+        {
+          "id": "b",
+          "text": "출연료",
+          "isAnswer": false,
+          "from": "w_fee#s1",
+          "rationale": "한국식 \"개런티\"에서 떠올린 함정이다. 출연료는 fee라고 한다."
+        },
+        {
+          "id": "c",
+          "text": "보험",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "고장에 대비한다는 점에서 떠올리기 쉽지만 보험은 insurance다."
+        },
+        {
+          "id": "d",
+          "text": "선금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "미리 주는 돈이라는 \"개런티\"의 인상에서 떠올리기 쉽지만 guarantee의 뜻이 아니다."
+        }
+      ],
+      "explanation": "시계에 2년이 딸려 온다는 문맥에서 guarantee는 \"보증\"이다. 한국에서 말하는 출연료 \"개런티\"는 영어로 보통 fee다.",
+      "example": {
+        "en": "The shop offers a money-back guarantee on all its shoes.",
+        "ko": "그 가게는 모든 신발에 환불 보증을 해 준다.",
+        "surface": "guarantee"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0302_c1",
+      "type": "cloze_choice",
+      "target": "w_fee#s1",
+      "stem": {
+        "en": "The lawyer charged a high ____ for her legal advice.",
+        "ko": "그 변호사는 법률 상담에 높은 보수를 청구했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fee",
+          "isAnswer": true,
+          "from": "w_fee#s1",
+          "rationale": "정답. 변호사 같은 전문가의 서비스에 내는 보수다."
+        },
+        {
+          "id": "b",
+          "text": "guarantee",
+          "isAnswer": false,
+          "from": "w_guarantee#s1",
+          "rationale": "\"보증\"이라 상담 대가로 청구하는 돈이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "fare",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"교통 요금\"이라 법률 상담과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "wage",
+          "isAnswer": false,
+          "from": "w_wage#s1",
+          "rationale": "노동자가 시간·주 단위로 받는 임금이라 상담료를 청구한다는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "charged(청구했다)와 legal advice(법률 상담)가 단서다. 전문 서비스의 보수는 fee이고, guarantee는 \"보증\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0302_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0302_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

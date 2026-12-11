@@ -1,0 +1,195 @@
+{
+  "id": "g_0196",
+  "title": "belief / believe",
+  "members": [
+    "w_belief#s1",
+    "w_believe#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "끝의 f와 v만 다르다. belief(-f)는 명사 \"믿음\", believe(-ve)는 동사 \"믿다\"이다.",
+  "comparison": [
+    {
+      "member": "w_belief#s1",
+      "point": "명사: 믿음 (끝이 -f)"
+    },
+    {
+      "member": "w_believe#s1",
+      "point": "동사: 믿다 (끝이 -ve)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0196_c1",
+      "type": "cloze_choice",
+      "target": "w_believe#s1",
+      "stem": {
+        "en": "I can't ____ that he finished the whole pizza by himself.",
+        "ko": "그가 혼자서 피자 한 판을 다 먹었다니 믿을 수 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "believe",
+          "isAnswer": true,
+          "from": "w_believe#s1",
+          "rationale": "정답. can't 뒤 동사 자리이고 \"~라는 것을 믿다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "belief",
+          "isAnswer": false,
+          "from": "w_belief#s1",
+          "rationale": "명사 \"믿음\"이라 can't 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "relieve",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"덜어 주다\"라서 문장 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "receive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"받다\"라서 that절과 뜻이 이어지지 않는다."
+        }
+      ],
+      "explanation": "can't 뒤에는 동사가 온다. 동사 \"믿다\"는 -ve로 끝나는 believe다. belief는 명사 \"믿음\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0196_c2",
+      "type": "cloze_choice",
+      "target": "w_belief#s1",
+      "stem": {
+        "en": "Many people hold the ____ that breakfast is the most important meal.",
+        "ko": "많은 사람이 아침이 가장 중요한 식사라는 믿음을 갖고 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "belief",
+          "isAnswer": true,
+          "from": "w_belief#s1",
+          "rationale": "정답. hold the belief that은 \"~라는 믿음을 갖다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "believe",
+          "isAnswer": false,
+          "from": "w_believe#s1",
+          "rationale": "동사 \"믿다\"라서 the 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "relief",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"안도\"라서 that절과 뜻이 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "grief",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"슬픔\"이라 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "hold the 뒤는 명사 자리이고 that절이 그 내용을 설명한다. 명사 \"믿음\"은 -f로 끝나는 belief다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0196_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0196_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

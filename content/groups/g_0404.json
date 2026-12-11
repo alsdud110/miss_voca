@@ -1,0 +1,194 @@
+{
+  "id": "g_0404",
+  "title": "note / notebook",
+  "members": [
+    "w_note#s1",
+    "w_notebook#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서는 공책을 \"노트\"라고 부른다. 영어 note는 짧게 적은 메모·쪽지이고, 공책은 notebook이다.",
+  "comparison": [
+    {
+      "member": "w_note#s1",
+      "point": "짧게 적은 메모·쪽지"
+    },
+    {
+      "member": "w_notebook#s1",
+      "point": "종이를 묶은 공책(한국어 \"노트\")"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0404_m1",
+      "type": "meaning_choice",
+      "target": "w_note#s1",
+      "context": "I left a note on the fridge for my mom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "메모",
+          "isAnswer": true,
+          "from": "w_note#s1",
+          "rationale": "정답. 냉장고에 붙여 둔 짧은 글이다."
+        },
+        {
+          "id": "b",
+          "text": "공책",
+          "isAnswer": false,
+          "from": "w_notebook#s1",
+          "rationale": "한국어 \"노트\"(공책)에서 떠올린 함정이다. 공책은 notebook이다."
+        },
+        {
+          "id": "c",
+          "text": "공지문",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 notice의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "수첩",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"노트\"를 공책류로 생각하면 떠올리기 쉬운 오답이다. 수첩은 notebook이나 planner에 가깝다."
+        }
+      ],
+      "explanation": "note는 짧게 적어 남기는 메모·쪽지다. 한국어 \"노트\"처럼 공책을 말할 때는 notebook을 쓴다.",
+      "example": {
+        "en": "She wrote a quick note to say she would be late.",
+        "ko": "그녀는 늦을 거라는 짧은 메모를 남겼다.",
+        "surface": "note"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0404_c1",
+      "type": "cloze_choice",
+      "target": "w_notebook#s1",
+      "stem": {
+        "en": "Each student got a new ____ with 100 blank pages for writing practice.",
+        "ko": "학생마다 쓰기 연습용으로 빈 쪽이 100장인 새 공책을 받았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "notebook",
+          "isAnswer": true,
+          "from": "w_notebook#s1",
+          "rationale": "정답. 빈 쪽 100장이 묶인 것은 공책이다."
+        },
+        {
+          "id": "b",
+          "text": "note",
+          "isAnswer": false,
+          "from": "w_note#s1",
+          "rationale": "한국어 \"노트\"에서 떠올린 함정이다. note는 짧은 메모라서 100쪽짜리가 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "notice",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"공지\"라서 빈 쪽이 있는 물건과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "novel",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"소설\"이라서 빈 쪽 100장과 맞지 않는다."
+        }
+      ],
+      "explanation": "빈 쪽 100장이 묶인 쓰기 연습용 물건은 공책, 곧 notebook이다. note는 짧게 적은 메모 한 장이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0404_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0404_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

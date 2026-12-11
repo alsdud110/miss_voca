@@ -1,0 +1,904 @@
+[
+  {
+    "id": "q_0001_m1",
+    "group": "adapt / adopt",
+    "cause": "spelling",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "adopt",
+    "answer": "채택하다",
+    "options": [
+      {
+        "text": "채택하다",
+        "isAnswer": true,
+        "from": "adopt (채택하다)",
+        "rationale": "정답. 계획·방법·제도를 골라 받아들일 때 쓴다."
+      },
+      {
+        "text": "적응하다",
+        "isAnswer": false,
+        "from": "adapt (적응하다)",
+        "rationale": "철자가 닮은 adapt의 뜻이다."
+      },
+      {
+        "text": "각색하다",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "adapt에 있는 또 다른 뜻(소설을 영화로 바꾸다)이다. adopt에는 이 뜻이 없다."
+      },
+      {
+        "text": "숙달하다",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "철자가 닮은 adept(능숙한)에서 떠올리기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "adopt는 방법이나 제도를 골라 받아들이는 것이다. 한 글자 다른 adapt는 새 환경에 맞춰 적응하는 것이다.",
+    "confusionReason": "철자가 한 글자(a/o)만 다르다. adapt는 환경에 맞춰 바뀌는 것이고, adopt는 무언가를 골라 받아들이는 것이다.",
+    "comparison": [
+      "adapt: 내가 새 환경에 맞춰 바뀐다",
+      "adopt: 방법·안을 골라 내 것으로 받아들인다"
+    ],
+    "example": {
+      "en": "The school decided to adopt a new reading program.",
+      "ko": "학교는 새 독서 프로그램을 채택하기로 했다."
+    }
+  },
+  {
+    "id": "q_0001_c1",
+    "group": "adapt / adopt",
+    "cause": "spelling",
+    "difficulty": "intermediate",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "Children often ____ to life in a new country faster than adults.",
+    "answer": "adapt",
+    "options": [
+      {
+        "text": "adapt",
+        "isAnswer": true,
+        "from": "adapt (적응하다)",
+        "rationale": "정답. adapt to ~는 \"~에 적응하다\"이다."
+      },
+      {
+        "text": "adopt",
+        "isAnswer": false,
+        "from": "adopt (채택하다)",
+        "rationale": "\"채택하다\"라서 to와 함께 생활에 적응한다는 뜻이 되지 않는다."
+      },
+      {
+        "text": "adorn",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"장식하다\"라서 문맥에 맞지 않는다."
+      },
+      {
+        "text": "admit",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"인정하다\"라서 문맥에 맞지 않는다."
+      }
+    ],
+    "explanation": "빈칸 뒤 to life in a new country가 \"새 생활에 맞춰 간다\"는 단서다. 그래서 adapt다.",
+    "confusionReason": "철자가 한 글자(a/o)만 다르다. adapt는 환경에 맞춰 바뀌는 것이고, adopt는 무언가를 골라 받아들이는 것이다.",
+    "comparison": [
+      "adapt: 내가 새 환경에 맞춰 바뀐다",
+      "adopt: 방법·안을 골라 내 것으로 받아들인다"
+    ],
+    "sentenceKo": "아이들은 대개 어른보다 새 나라의 생활에 더 빨리 적응한다."
+  },
+  {
+    "id": "q_0002_m1",
+    "group": "momentary / momentous",
+    "cause": "affix",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "momentous",
+    "answer": "중대한",
+    "options": [
+      {
+        "text": "중대한",
+        "isAnswer": true,
+        "from": "momentous (중대한)",
+        "rationale": "정답. 결과가 큰 사건이나 결정에 쓴다."
+      },
+      {
+        "text": "순간적인",
+        "isAnswer": false,
+        "from": "momentary (순간적인)",
+        "rationale": "끝이 다른 momentary의 뜻이다."
+      },
+      {
+        "text": "추진력 있는",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "momentum(추진력)에서 떠올리기 쉬운 오답이다."
+      },
+      {
+        "text": "기념하는",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "memorial(기념의)과 섞어 떠올리기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "momentous는 결과가 크고 중요한 일에 쓴다. 끝이 다른 momentary는 \"순간적인\"이다.",
+    "confusionReason": "둘 다 moment에서 나왔고 끝만 다르다. momentary는 \"순간의\", momentous는 \"중대한\"이다.",
+    "comparison": [
+      "momentary: 아주 짧은 시간 동안의",
+      "momentous: 결과가 큰, 역사에 남을 만한"
+    ],
+    "example": {
+      "en": "Moving abroad was a momentous decision for the family.",
+      "ko": "해외 이주는 가족에게 중대한 결정이었다."
+    }
+  },
+  {
+    "id": "q_0002_c1",
+    "group": "momentary / momentous",
+    "cause": "affix",
+    "difficulty": "intermediate",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "The pain was only ____ and went away after a few seconds.",
+    "answer": "momentary",
+    "options": [
+      {
+        "text": "momentary",
+        "isAnswer": true,
+        "from": "momentary (순간적인)",
+        "rationale": "정답. 몇 초 만에 사라졌으니 \"순간적인\"이다."
+      },
+      {
+        "text": "momentous",
+        "isAnswer": false,
+        "from": "momentous (중대한)",
+        "rationale": "\"중대한\"이라서 몇 초 만에 사라진 통증과 맞지 않는다."
+      },
+      {
+        "text": "monetary",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"돈의, 통화의\"라서 통증을 꾸밀 수 없다."
+      },
+      {
+        "text": "mandatory",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"의무적인\"이라서 문맥에 맞지 않는다."
+      }
+    ],
+    "explanation": "after a few seconds가 단서다. 아주 짧았다는 뜻의 momentary가 들어간다.",
+    "confusionReason": "둘 다 moment에서 나왔고 끝만 다르다. momentary는 \"순간의\", momentous는 \"중대한\"이다.",
+    "comparison": [
+      "momentary: 아주 짧은 시간 동안의",
+      "momentous: 결과가 큰, 역사에 남을 만한"
+    ],
+    "sentenceKo": "통증은 잠깐뿐이었고 몇 초 뒤에 사라졌다."
+  },
+  {
+    "id": "q_0003_m1",
+    "group": "principal / principle",
+    "cause": "sound",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "principle",
+    "answer": "원칙",
+    "options": [
+      {
+        "text": "원칙",
+        "isAnswer": true,
+        "from": "principle (원칙)",
+        "rationale": "정답. 판단과 행동의 기준이 되는 생각이다."
+      },
+      {
+        "text": "교장",
+        "isAnswer": false,
+        "from": "principal (교장)",
+        "rationale": "발음이 같은 principal의 뜻이다."
+      },
+      {
+        "text": "원금",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "principal에 있는 금융 용어 뜻이다. principle에는 이 뜻이 없다."
+      },
+      {
+        "text": "우선순위",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "priority와 섞어 떠올리기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "principle은 \"원칙\"이다. 발음이 같은 principal은 \"주요한\", \"교장\"이다.",
+    "confusionReason": "발음이 같다. principal은 \"주요한\" 또는 \"교장\", principle은 \"원칙\"이다.",
+    "comparison": [
+      "principal: 형용사: 가장 중요한, 주된",
+      "principal: 명사: 학교의 교장",
+      "principle: 명사: 행동의 기준이 되는 원칙"
+    ],
+    "example": {
+      "en": "She refused to lie because it was against her principles.",
+      "ko": "그녀는 자신의 원칙에 어긋나서 거짓말하기를 거부했다."
+    }
+  },
+  {
+    "id": "q_0003_m2",
+    "group": "principal / principle",
+    "cause": "sound",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "principal",
+    "answer": "주요한",
+    "options": [
+      {
+        "text": "주요한",
+        "isAnswer": true,
+        "from": "principal (주요한)",
+        "rationale": "정답. 여럿 가운데 가장 중요한 것을 가리킨다."
+      },
+      {
+        "text": "원칙적인",
+        "isAnswer": false,
+        "from": "principle (원칙)",
+        "rationale": "발음이 같은 principle(원칙)에서 떠올리기 쉬운 오답이다."
+      },
+      {
+        "text": "원시적인",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "primitive와 섞어 떠올리기 쉬운 오답이다."
+      },
+      {
+        "text": "사적인",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "private와 섞어 떠올리기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "형용사 principal은 \"주요한\"이다. \"원칙\"은 발음이 같은 principle이다.",
+    "confusionReason": "발음이 같다. principal은 \"주요한\" 또는 \"교장\", principle은 \"원칙\"이다.",
+    "comparison": [
+      "principal: 형용사: 가장 중요한, 주된",
+      "principal: 명사: 학교의 교장",
+      "principle: 명사: 행동의 기준이 되는 원칙"
+    ],
+    "example": {
+      "en": "Tourism is the principal industry on the island.",
+      "ko": "관광업은 그 섬의 주요한 산업이다."
+    }
+  },
+  {
+    "id": "q_0004_c1",
+    "group": "imply / infer",
+    "cause": "nuance",
+    "difficulty": "advanced",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "From her smile, I ____ that the interview had gone well.",
+    "answer": "inferred",
+    "options": [
+      {
+        "text": "inferred",
+        "isAnswer": true,
+        "from": "infer (추론하다)",
+        "rationale": "정답. 미소라는 단서로 결론을 낸 것은 듣는(보는) 쪽이다."
+      },
+      {
+        "text": "implied",
+        "isAnswer": false,
+        "from": "imply (암시하다)",
+        "rationale": "\"넌지시 뜻했다\"라서 From her smile과 함께 쓰면 뜻이 통하지 않는다."
+      },
+      {
+        "text": "referred",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"언급했다\"는 refer to 형태로 쓰고 that절을 바로 받지 않는다."
+      },
+      {
+        "text": "conferred",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"상의했다, 수여했다\"라서 문맥에 맞지 않는다."
+      }
+    ],
+    "explanation": "From her smile(그녀의 미소를 보고)이 단서다. 단서로 결론을 낸 것이므로 infer다.",
+    "confusionReason": "둘 다 \"직접 말하지 않은 뜻\"과 관련된다. 말하는 쪽이 넌지시 뜻하면 imply, 듣는 쪽이 단서로 알아내면 infer다.",
+    "comparison": [
+      "imply: 말하는 쪽이 넌지시 뜻한다",
+      "infer: 듣는 쪽이 단서로 결론을 낸다"
+    ],
+    "sentenceKo": "그녀의 미소를 보고 나는 면접이 잘 됐다고 추론했다."
+  },
+  {
+    "id": "q_0004_c2",
+    "group": "imply / infer",
+    "cause": "nuance",
+    "difficulty": "advanced",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "His tone seemed to ____ that he was unhappy with the plan.",
+    "answer": "imply",
+    "options": [
+      {
+        "text": "imply",
+        "isAnswer": true,
+        "from": "imply (암시하다)",
+        "rationale": "정답. 말투가 직접 말하지 않고 뜻을 드러낸다."
+      },
+      {
+        "text": "infer",
+        "isAnswer": false,
+        "from": "infer (추론하다)",
+        "rationale": "추론은 사람이 하는 일이라 His tone이 주어가 될 수 없다."
+      },
+      {
+        "text": "refer",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"언급하다\"는 refer to 형태로 쓰고 that절을 바로 받지 않는다."
+      },
+      {
+        "text": "confer",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"상의하다, 수여하다\"라서 문맥에 맞지 않는다."
+      }
+    ],
+    "explanation": "주어가 His tone(말투)이다. 말투는 뜻을 넌지시 드러낼 수는 있어도 추론할 수는 없다. 그래서 imply다.",
+    "confusionReason": "둘 다 \"직접 말하지 않은 뜻\"과 관련된다. 말하는 쪽이 넌지시 뜻하면 imply, 듣는 쪽이 단서로 알아내면 infer다.",
+    "comparison": [
+      "imply: 말하는 쪽이 넌지시 뜻한다",
+      "infer: 듣는 쪽이 단서로 결론을 낸다"
+    ],
+    "sentenceKo": "그의 말투는 그가 그 계획이 마음에 들지 않는다는 것을 암시하는 듯했다."
+  },
+  {
+    "id": "q_0005_m1",
+    "group": "invaluable / valueless",
+    "cause": "polarity",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "invaluable",
+    "answer": "매우 귀중한",
+    "options": [
+      {
+        "text": "매우 귀중한",
+        "isAnswer": true,
+        "from": "invaluable (매우 귀중한)",
+        "rationale": "정답. 값을 매길 수 없을 만큼 귀하다는 뜻이다."
+      },
+      {
+        "text": "가치 없는",
+        "isAnswer": false,
+        "from": "valueless (가치 없는)",
+        "rationale": "in-을 부정으로 읽은 함정이다. 이 뜻은 valueless다."
+      },
+      {
+        "text": "유효하지 않은",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "invalid의 뜻이다."
+      },
+      {
+        "text": "평가되지 않은",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "value(평가하다)에 in-을 붙여 짐작하기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "invaluable은 \"가치가 없다\"가 아니라 \"값을 매길 수 없을 만큼 귀중하다\"이다.",
+    "confusionReason": "in-을 부정 접두사로 보고 \"가치 없는\"으로 짐작하기 쉽다. 실제로는 값을 매길 수 없을 만큼 귀중하다는 뜻이다.",
+    "comparison": [
+      "invaluable: 값을 매길 수 없을 만큼 귀중한",
+      "valueless: 가치가 없는"
+    ],
+    "example": {
+      "en": "Her advice was invaluable to me.",
+      "ko": "그녀의 조언은 나에게 매우 귀중했다."
+    }
+  },
+  {
+    "id": "q_0005_c1",
+    "group": "invaluable / valueless",
+    "cause": "polarity",
+    "difficulty": "intermediate",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "Your help was ____; we could not have finished without you.",
+    "answer": "invaluable",
+    "options": [
+      {
+        "text": "invaluable",
+        "isAnswer": true,
+        "from": "invaluable (매우 귀중한)",
+        "rationale": "정답. 없었으면 끝내지 못했을 만큼 귀했다는 뜻이다."
+      },
+      {
+        "text": "valueless",
+        "isAnswer": false,
+        "from": "valueless (가치 없는)",
+        "rationale": "\"가치 없는\"이라서 뒤 문장과 정반대다."
+      },
+      {
+        "text": "invalid",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"유효하지 않은\"이라서 뒤 문장과 맞지 않는다."
+      },
+      {
+        "text": "unavailable",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"구할 수 없는\"이라서 도움을 받아 끝냈다는 뒤 문장과 맞지 않는다."
+      }
+    ],
+    "explanation": "뒤의 \"너 없이는 끝내지 못했을 것\"이 단서다. 매우 귀중했다는 invaluable이 들어간다.",
+    "confusionReason": "in-을 부정 접두사로 보고 \"가치 없는\"으로 짐작하기 쉽다. 실제로는 값을 매길 수 없을 만큼 귀중하다는 뜻이다.",
+    "comparison": [
+      "invaluable: 값을 매길 수 없을 만큼 귀중한",
+      "valueless: 가치가 없는"
+    ],
+    "sentenceKo": "네 도움은 매우 귀중했어. 너 없이는 끝내지 못했을 거야."
+  },
+  {
+    "id": "q_0006_m1",
+    "group": "claim / complain",
+    "cause": "konglish",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "claim",
+    "answer": "주장하다",
+    "options": [
+      {
+        "text": "주장하다",
+        "isAnswer": true,
+        "from": "claim (주장하다)",
+        "rationale": "정답. 무언가가 사실이라고 말할 때 쓴다."
+      },
+      {
+        "text": "불평하다",
+        "isAnswer": false,
+        "from": "complain (불평하다)",
+        "rationale": "한국어 \"클레임\"의 뜻이다. 영어로는 complain이다."
+      },
+      {
+        "text": "사과하다",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "불만 상황에서 떠올리기 쉬운 오답이다."
+      },
+      {
+        "text": "보고하다",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "report의 뜻이다."
+      }
+    ],
+    "explanation": "영어 claim은 \"주장하다\"이다. 한국어 \"클레임\"처럼 불만을 말할 때는 complain을 쓴다.",
+    "confusionReason": "한국어 \"클레임(을 걸다)\"은 불만을 제기한다는 뜻이다. 영어 claim은 \"주장하다\"이고, 불만을 말하는 것은 complain이다.",
+    "comparison": [
+      "claim: 사실이라고 주장하다",
+      "complain: 불만을 말하다"
+    ],
+    "example": {
+      "en": "He claims that he saw the accident.",
+      "ko": "그는 그 사고를 봤다고 주장한다."
+    }
+  },
+  {
+    "id": "q_0006_c1",
+    "group": "claim / complain",
+    "cause": "konglish",
+    "difficulty": "intermediate",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "The customer called to ____ about the broken phone.",
+    "answer": "complain",
+    "options": [
+      {
+        "text": "complain",
+        "isAnswer": true,
+        "from": "complain (불평하다)",
+        "rationale": "정답. complain about ~은 \"~에 대해 불평하다\"이다."
+      },
+      {
+        "text": "claim",
+        "isAnswer": false,
+        "from": "claim (주장하다)",
+        "rationale": "\"주장하다\"라서 about과 함께 불만을 말한다는 뜻이 되지 않는다. 한국어 \"클레임\"에 끌린 함정이다."
+      },
+      {
+        "text": "comply",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"따르다\"는 comply with로 쓴다."
+      },
+      {
+        "text": "compete",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"경쟁하다\"라서 문맥에 맞지 않는다."
+      }
+    ],
+    "explanation": "broken phone(고장 난 휴대폰)과 about이 단서다. 불만을 말하는 complain이 들어간다.",
+    "confusionReason": "한국어 \"클레임(을 걸다)\"은 불만을 제기한다는 뜻이다. 영어 claim은 \"주장하다\"이고, 불만을 말하는 것은 complain이다.",
+    "comparison": [
+      "claim: 사실이라고 주장하다",
+      "complain: 불만을 말하다"
+    ],
+    "sentenceKo": "그 손님은 고장 난 휴대폰에 대해 불평하려고 전화했다."
+  },
+  {
+    "id": "q_0007_m1",
+    "group": "address (다루다·연설하다)",
+    "cause": "polysemy",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "address",
+    "context": "We need to address this problem before the launch.",
+    "answer": "다루다",
+    "options": [
+      {
+        "text": "다루다",
+        "isAnswer": true,
+        "from": "address (다루다)",
+        "rationale": "정답. 문제나 과제를 처리하려고 나선다는 뜻이다."
+      },
+      {
+        "text": "주소를 적다",
+        "isAnswer": false,
+        "from": "address (주소)",
+        "rationale": "아는 뜻 \"주소\"에서 떠올린 함정이다. problem과는 쓰지 않는다."
+      },
+      {
+        "text": "연설하다",
+        "isAnswer": false,
+        "from": "address (연설하다)",
+        "rationale": "address의 다른 뜻이지만 목적어가 사람·청중일 때 쓴다."
+      },
+      {
+        "text": "보고하다",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "report의 뜻이다."
+      }
+    ],
+    "explanation": "목적어가 problem이면 address는 \"다루다\"이다. 청중이 목적어면 \"연설하다\"이다.",
+    "confusionReason": "\"주소\"로만 알기 쉽다. 동사 address는 문제를 \"다루다\", 청중에게 \"연설하다\"로도 많이 쓴다.",
+    "comparison": [
+      "address: 명사: 주소",
+      "address: 동사: 문제를 다루다",
+      "address: 동사: 청중에게 연설하다"
+    ],
+    "example": {
+      "en": "The new rules address the noise problem in the building.",
+      "ko": "새 규칙은 건물의 소음 문제를 다룬다."
+    }
+  },
+  {
+    "id": "q_0007_m2",
+    "group": "address (다루다·연설하다)",
+    "cause": "polysemy",
+    "difficulty": "intermediate",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "address",
+    "context": "The president will address the nation tonight.",
+    "answer": "연설하다",
+    "options": [
+      {
+        "text": "연설하다",
+        "isAnswer": true,
+        "from": "address (연설하다)",
+        "rationale": "정답. 국민이라는 청중을 대상으로 공식적으로 말한다."
+      },
+      {
+        "text": "다루다",
+        "isAnswer": false,
+        "from": "address (다루다)",
+        "rationale": "address의 다른 뜻이지만 목적어가 문제·과제일 때 쓴다."
+      },
+      {
+        "text": "주소를 적다",
+        "isAnswer": false,
+        "from": "address (주소)",
+        "rationale": "아는 뜻 \"주소\"에서 떠올린 함정이다."
+      },
+      {
+        "text": "방문하다",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "대통령과 국민이라는 문맥에서 떠올리기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "목적어가 the nation(국민)이라는 청중이다. 이때 address는 \"연설하다\"이다.",
+    "confusionReason": "\"주소\"로만 알기 쉽다. 동사 address는 문제를 \"다루다\", 청중에게 \"연설하다\"로도 많이 쓴다.",
+    "comparison": [
+      "address: 명사: 주소",
+      "address: 동사: 문제를 다루다",
+      "address: 동사: 청중에게 연설하다"
+    ],
+    "example": {
+      "en": "The coach addressed the team before the final game.",
+      "ko": "감독은 결승전 전에 선수들에게 연설했다."
+    }
+  },
+  {
+    "id": "q_0008_m1",
+    "group": "hard / hardly",
+    "cause": "pos",
+    "difficulty": "basic",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "hardly",
+    "answer": "거의 ~않다",
+    "options": [
+      {
+        "text": "거의 ~않다",
+        "isAnswer": true,
+        "from": "hardly (거의 ~않다)",
+        "rationale": "정답. 정도가 아주 낮다는 뜻이다."
+      },
+      {
+        "text": "열심히",
+        "isAnswer": false,
+        "from": "hard (열심히)",
+        "rationale": "부사 hard의 뜻이다. -ly를 붙여 짐작한 함정이다."
+      },
+      {
+        "text": "딱딱하게",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "형용사 hard(딱딱한)에서 짐작하기 쉬운 오답이다."
+      },
+      {
+        "text": "어렵게",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "형용사 hard(어려운)에서 짐작하기 쉬운 오답이다."
+      }
+    ],
+    "explanation": "hardly는 \"거의 ~않다\"이다. \"열심히\"는 -ly 없는 hard다.",
+    "confusionReason": "-ly가 붙으면 부사가 된다고 생각해 hardly를 \"열심히\"로 착각한다. hard가 이미 부사 \"열심히\"이고, hardly는 \"거의 ~않다\"이다.",
+    "comparison": [
+      "hard: 부사: 열심히",
+      "hardly: 부사: 거의 ~않다"
+    ],
+    "example": {
+      "en": "I could hardly hear him over the music.",
+      "ko": "음악 소리 때문에 그의 말이 거의 들리지 않았다."
+    }
+  },
+  {
+    "id": "q_0008_c1",
+    "group": "hard / hardly",
+    "cause": "pos",
+    "difficulty": "basic",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "She studied ____ every night and passed the exam.",
+    "answer": "hard",
+    "options": [
+      {
+        "text": "hard",
+        "isAnswer": true,
+        "from": "hard (열심히)",
+        "rationale": "정답. 부사 hard가 \"열심히\"이다."
+      },
+      {
+        "text": "hardly",
+        "isAnswer": false,
+        "from": "hardly (거의 ~않다)",
+        "rationale": "\"거의 공부하지 않았다\"가 되어 시험에 붙었다는 뒤 내용과 맞지 않는다."
+      },
+      {
+        "text": "hardy",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"튼튼한\"이라는 형용사라서 동사를 꾸밀 수 없다."
+      },
+      {
+        "text": "harden",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"굳히다\"라는 동사라서 이 자리에 올 수 없다."
+      }
+    ],
+    "explanation": "시험에 붙었다는 결과가 단서다. \"열심히\"는 hard이고, hardly는 반대로 \"거의 ~않다\"이다.",
+    "confusionReason": "-ly가 붙으면 부사가 된다고 생각해 hardly를 \"열심히\"로 착각한다. hard가 이미 부사 \"열심히\"이고, hardly는 \"거의 ~않다\"이다.",
+    "comparison": [
+      "hard: 부사: 열심히",
+      "hardly: 부사: 거의 ~않다"
+    ],
+    "sentenceKo": "그녀는 매일 밤 열심히 공부해서 시험에 붙었다."
+  },
+  {
+    "id": "q_0009_m1",
+    "group": "quite / quiet",
+    "cause": "spelling",
+    "difficulty": "basic",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "quite",
+    "answer": "꽤",
+    "options": [
+      {
+        "text": "꽤",
+        "isAnswer": true,
+        "from": "quite (꽤)",
+        "rationale": "정답. 정도가 어느 수준 이상이라는 뜻이다."
+      },
+      {
+        "text": "조용히",
+        "isAnswer": false,
+        "from": "quiet (조용한)",
+        "rationale": "철자가 닮은 quiet(조용한)에서 온 오답이다."
+      },
+      {
+        "text": "겨우",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "정도를 나타내는 말이라 헷갈리기 쉽지만 quite의 뜻이 아니다."
+      },
+      {
+        "text": "자주",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "빈도를 나타내는 말로, quite의 뜻이 아니다."
+      }
+    ],
+    "explanation": "quite는 \"꽤\"이다. 철자가 닮은 quiet는 \"조용한\"이다.",
+    "confusionReason": "e와 t의 순서만 다르다. quite는 \"꽤\", quiet는 \"조용한\"이다.",
+    "comparison": [
+      "quite: 부사: 꽤 (끝이 -te)",
+      "quiet: 형용사: 조용한 (끝이 -et)"
+    ],
+    "example": {
+      "en": "The test was quite difficult.",
+      "ko": "시험이 꽤 어려웠다."
+    }
+  },
+  {
+    "id": "q_0009_m2",
+    "group": "quite / quiet",
+    "cause": "spelling",
+    "difficulty": "basic",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "quiet",
+    "answer": "조용한",
+    "options": [
+      {
+        "text": "조용한",
+        "isAnswer": true,
+        "from": "quiet (조용한)",
+        "rationale": "정답. 소리가 거의 없다는 뜻이다."
+      },
+      {
+        "text": "상당한",
+        "isAnswer": false,
+        "from": "quite (꽤)",
+        "rationale": "철자가 닮은 quite(꽤)에서 온 오답이다."
+      },
+      {
+        "text": "재빠른",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "quick과 섞어 떠올리기 쉬운 오답이다."
+      },
+      {
+        "text": "엄격한",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "quiet의 뜻이 아니다."
+      }
+    ],
+    "explanation": "quiet는 \"조용한\"이다. 철자가 닮은 quite는 \"꽤\"이다.",
+    "confusionReason": "e와 t의 순서만 다르다. quite는 \"꽤\", quiet는 \"조용한\"이다.",
+    "comparison": [
+      "quite: 부사: 꽤 (끝이 -te)",
+      "quiet: 형용사: 조용한 (끝이 -et)"
+    ],
+    "example": {
+      "en": "The streets were quiet after midnight.",
+      "ko": "자정이 지나자 거리가 조용했다."
+    }
+  },
+  {
+    "id": "q_0010_m1",
+    "group": "cunning / cheating",
+    "cause": "konglish",
+    "difficulty": "basic",
+    "type": "meaning_choice",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "cunning",
+    "answer": "교활한",
+    "options": [
+      {
+        "text": "교활한",
+        "isAnswer": true,
+        "from": "cunning (교활한)",
+        "rationale": "정답. 꾀를 써서 남을 속이는 데 능하다는 뜻이다."
+      },
+      {
+        "text": "부정행위",
+        "isAnswer": false,
+        "from": "cheating (부정행위)",
+        "rationale": "한국어 \"컨닝\"의 뜻이다. 영어로는 cheating이다."
+      },
+      {
+        "text": "수줍은",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "cunning의 뜻이 아니다."
+      },
+      {
+        "text": "성실한",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "cunning의 뜻이 아니다."
+      }
+    ],
+    "explanation": "영어 cunning은 \"교활한\"이다. 한국어 \"컨닝\"(시험 부정행위)은 영어로 cheating이다.",
+    "confusionReason": "한국에서 \"컨닝\"은 시험 부정행위를 뜻하지만, 영어 cunning은 \"교활한\"이라는 형용사다. 부정행위는 cheating이다.",
+    "comparison": [
+      "cunning: 형용사: 꾀가 많고 교활한",
+      "cheating: 명사: 시험 등에서의 부정행위"
+    ],
+    "example": {
+      "en": "The fox in the story is cunning.",
+      "ko": "이야기 속 여우는 교활하다."
+    }
+  },
+  {
+    "id": "q_0010_c1",
+    "group": "cunning / cheating",
+    "cause": "konglish",
+    "difficulty": "basic",
+    "type": "cloze_choice",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "He was caught ____ on the math test.",
+    "answer": "cheating",
+    "options": [
+      {
+        "text": "cheating",
+        "isAnswer": true,
+        "from": "cheating (부정행위)",
+        "rationale": "정답. 시험 부정행위는 cheating이다."
+      },
+      {
+        "text": "cunning",
+        "isAnswer": false,
+        "from": "cunning (교활한)",
+        "rationale": "\"교활한\"이라는 형용사라서 caught 뒤에 올 수 없다. 한국어 \"컨닝\"에 끌린 함정이다."
+      },
+      {
+        "text": "cheering",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"응원하는\"이라서 시험과 맞지 않는다."
+      },
+      {
+        "text": "charging",
+        "isAnswer": false,
+        "from": null,
+        "rationale": "\"충전하는, 청구하는\"이라서 문맥에 맞지 않는다."
+      }
+    ],
+    "explanation": "caught ~ing on the test(시험에서 ~하다 걸리다)가 단서다. 시험 부정행위는 cheating이다.",
+    "confusionReason": "한국에서 \"컨닝\"은 시험 부정행위를 뜻하지만, 영어 cunning은 \"교활한\"이라는 형용사다. 부정행위는 cheating이다.",
+    "comparison": [
+      "cunning: 형용사: 꾀가 많고 교활한",
+      "cheating: 명사: 시험 등에서의 부정행위"
+    ],
+    "sentenceKo": "그는 수학 시험에서 부정행위를 하다가 걸렸다."
+  }
+]

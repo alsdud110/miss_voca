@@ -1,0 +1,200 @@
+{
+  "id": "g_0502",
+  "title": "company (동행·손님)",
+  "members": [
+    "w_company#s1",
+    "w_company#s2",
+    "w_company#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"회사\"로만 알기 쉽다. company는 \"함께 있어 줌(동행)\", 집에 오는 \"손님\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_company#s1",
+      "point": "회사"
+    },
+    {
+      "member": "w_company#s2",
+      "point": "함께 있어 줌, 동행"
+    },
+    {
+      "member": "w_company#s3",
+      "point": "집에 오는 손님 (셀 수 없음)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0502_m1",
+      "type": "meaning_choice",
+      "target": "w_company#s2",
+      "context": "Thank you for your company on the long train ride; I didn't feel lonely at all.",
+      "options": [
+        {
+          "id": "a",
+          "text": "동행",
+          "isAnswer": true,
+          "from": "w_company#s2",
+          "rationale": "정답. 곁에 함께 있어 준 것을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "회사",
+          "isAnswer": false,
+          "from": "w_company#s1",
+          "rationale": "아는 뜻 \"회사\"에서 떠올린 함정이다. 외롭지 않았다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "객실",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "기차 문맥과 철자가 닮은 compartment(객실)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "초대",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "Thank you for your ~라는 인사 틀에서 떠올리기 쉽지만 company의 뜻이 아니다."
+        }
+      ],
+      "explanation": "외롭지 않았다(didn't feel lonely)는 뒤 내용이 단서다. 여기서 company는 곁에 있어 준 \"동행\"이다.",
+      "example": {
+        "en": "I enjoyed her company during the long walk home.",
+        "ko": "집까지 오래 걸어가는 동안 그녀와 함께여서 즐거웠다.",
+        "surface": "company"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0502_m2",
+      "type": "meaning_choice",
+      "target": "w_company#s3",
+      "context": "We are expecting company for dinner, so please set two more plates.",
+      "options": [
+        {
+          "id": "a",
+          "text": "손님",
+          "isAnswer": true,
+          "from": "w_company#s3",
+          "rationale": "정답. 집에 찾아오는 사람을 말하며 셀 수 없는 명사로 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "회사",
+          "isAnswer": false,
+          "from": "w_company#s1",
+          "rationale": "아는 뜻 \"회사\"에서 떠올린 함정이다. 앞에 a가 없고 접시를 더 놓는다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "택배",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "expecting(기다리다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "소식",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "expecting(기다리다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "저녁에 접시를 두 개 더 놓는다는 내용이 단서다. 여기서 company는 집에 오는 \"손님\"이다.",
+      "example": {
+        "en": "Please clean your room because we have company tonight.",
+        "ko": "오늘 밤 손님이 오니까 방 좀 치워라.",
+        "surface": "company"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0502_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0502_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

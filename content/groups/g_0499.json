@@ -1,0 +1,206 @@
+{
+  "id": "g_0499",
+  "title": "homepage / website",
+  "members": [
+    "w_homepage#s1",
+    "w_website#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서 \"홈페이지\"는 사이트 전체를 말한다. 영어 homepage는 사이트의 첫 화면이고, 사이트 전체는 website다.",
+  "comparison": [
+    {
+      "member": "w_homepage#s1",
+      "point": "사이트에 들어가면 처음 나오는 화면"
+    },
+    {
+      "member": "w_website#s1",
+      "point": "여러 페이지로 된 사이트 전체"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0499_m1",
+      "type": "meaning_choice",
+      "target": "w_homepage#s1",
+      "context": "Click the logo at the top to return to the homepage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "웹사이트의 첫 화면",
+          "isAnswer": true,
+          "from": "w_homepage#s1",
+          "rationale": "정답. 사이트에 들어가면 처음 나오는 대표 화면이다."
+        },
+        {
+          "id": "b",
+          "text": "웹사이트 전체",
+          "isAnswer": false,
+          "from": "w_website#s1",
+          "rationale": "한국식 \"홈페이지\"의 뜻이다. 이미 들어와 있는 사이트 안에서 로고를 눌러 \"돌아가는\" 곳은 사이트 전체가 아니라 첫 화면이다."
+        },
+        {
+          "id": "c",
+          "text": "즐겨찾기 목록",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "인터넷 용어라 섞어 떠올리기 쉽지만 bookmarks에 해당한다."
+        },
+        {
+          "id": "d",
+          "text": "검색 결과 화면",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "인터넷 화면이라 떠올리기 쉽지만 homepage의 뜻이 아니다."
+        }
+      ],
+      "explanation": "로고를 눌러 돌아가는 곳이므로 homepage는 사이트의 \"첫 화면\"이다. 여러 페이지로 된 사이트 전체는 보통 website라고 한다.",
+      "example": {
+        "en": "The homepage shows the latest news and links to other pages.",
+        "ko": "첫 화면에는 최신 소식과 다른 페이지로 가는 링크가 있다.",
+        "surface": "homepage"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0499_c1",
+      "type": "cloze_choice",
+      "target": "w_website#s1",
+      "stem": {
+        "en": "Our ____ has a homepage and more than fifty other pages.",
+        "ko": "우리 웹사이트에는 첫 화면 말고도 쉰 개가 넘는 페이지가 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "website",
+          "isAnswer": true,
+          "from": "w_website#s1",
+          "rationale": "정답. 첫 화면과 여러 페이지를 모두 담은 사이트 전체다."
+        },
+        {
+          "id": "b",
+          "text": "homepage",
+          "isAnswer": false,
+          "from": "w_homepage#s1",
+          "rationale": "첫 화면 자체라서 \"첫 화면을 가지고 있다\"는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "webpage",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "페이지 한 장이라서 첫 화면과 쉰 개 넘는 페이지를 담을 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "browser",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "사이트를 보는 프로그램이라서 페이지를 가진 곳이 아니다."
+        }
+      ],
+      "explanation": "a homepage and more than fifty other pages가 단서다. 첫 화면과 여러 페이지를 모두 가진 것은 website이고, homepage는 그중 첫 화면이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0499_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "homepage에 \"개인 웹사이트\" 뜻도 사전에 있어(Dictionary.com) 문맥 문장을 넣어 \"웹사이트 전체\"를 배제, 예문 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: homepage에 \"개인 웹사이트\" 뜻도 사전에 있어(Dictionary.com) 문맥 문장을 넣어 \"웹사이트 전체\"를 배제, 예문 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0499_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "homepage가 웹사이트를 뜻하는 쓰임도 있어 문장을 \"homepage와 50여 쪽을 가진 것\"으로 바꿔 homepage를 배제"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: homepage가 웹사이트를 뜻하는 쓰임도 있어 문장을 \"homepage와 50여 쪽을 가진 것\"으로 바꿔 homepage를 배제"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

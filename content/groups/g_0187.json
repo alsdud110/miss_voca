@@ -1,0 +1,200 @@
+{
+  "id": "g_0187",
+  "title": "mean (심술궂은·평균)",
+  "members": [
+    "w_mean#s1",
+    "w_mean#s2",
+    "w_mean#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"의미하다\"로만 알기 쉽다. 형용사 mean은 남에게 \"심술궂은\", 수학에서 명사 mean은 \"평균\"이다.",
+  "comparison": [
+    {
+      "member": "w_mean#s1",
+      "point": "동사: 의미하다"
+    },
+    {
+      "member": "w_mean#s2",
+      "point": "형용사: 심술궂은(be mean to ~)"
+    },
+    {
+      "member": "w_mean#s3",
+      "point": "명사: 평균(수학)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0187_m1",
+      "type": "meaning_choice",
+      "target": "w_mean#s2",
+      "context": "It was mean of him to laugh at her when she fell.",
+      "options": [
+        {
+          "id": "a",
+          "text": "심술궂은",
+          "isAnswer": true,
+          "from": "w_mean#s2",
+          "rationale": "정답. 넘어진 사람을 비웃는 못된 행동을 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "의미하는",
+          "isAnswer": false,
+          "from": "w_mean#s1",
+          "rationale": "아는 뜻 \"의미하다\"에서 온 함정이다. It was ~ of him 형태에서는 사람의 행동을 평가한다."
+        },
+        {
+          "id": "c",
+          "text": "평균의",
+          "isAnswer": false,
+          "from": "w_mean#s3",
+          "rationale": "mean의 다른 뜻(평균)이지만 비웃는 행동을 꾸밀 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "의미 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "mean에서 나온 meaningful(의미 있는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "It was mean of him은 그의 행동이 \"심술궂었다\"는 뜻이다. \"의미하다\"는 동사 mean이고, 여기서는 행동을 평가하는 형용사다.",
+      "example": {
+        "en": "Don't be mean to your little sister.",
+        "ko": "여동생에게 심술궂게 굴지 마라.",
+        "surface": "mean"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0187_m2",
+      "type": "meaning_choice",
+      "target": "w_mean#s3",
+      "context": "The mean of 2, 4 and 6 is 4.",
+      "options": [
+        {
+          "id": "a",
+          "text": "평균",
+          "isAnswer": true,
+          "from": "w_mean#s3",
+          "rationale": "정답. 세 수를 더해 3으로 나눈 값이 4다."
+        },
+        {
+          "id": "b",
+          "text": "의미",
+          "isAnswer": false,
+          "from": "w_mean#s1",
+          "rationale": "아는 뜻 \"의미하다\"에서 온 함정이다. 숫자들의 의미가 4라는 말은 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "심술",
+          "isAnswer": false,
+          "from": "w_mean#s2",
+          "rationale": "mean의 다른 뜻(심술궂은)이지만 숫자와 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "수단",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "복수형 means(수단)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "2, 4, 6을 더해 3으로 나누면 4다. 그래서 이 mean은 \"평균\"이다. \"의미하다\"로 읽으면 뜻이 통하지 않는다.",
+      "example": {
+        "en": "The mean score on the math test was 72.",
+        "ko": "수학 시험의 평균 점수는 72점이었다.",
+        "surface": "mean"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0187_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0187_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

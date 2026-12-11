@@ -1,0 +1,200 @@
+{
+  "id": "g_0496",
+  "title": "expensive / valuable",
+  "members": [
+    "w_expensive#s1",
+    "w_valuable#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 \"값진\"처럼 느껴져 섞인다. expensive는 값이 많이 드는 \"비싼\", valuable은 쓸모나 가치가 큰 \"귀중한\"이다.",
+  "comparison": [
+    {
+      "member": "w_expensive#s1",
+      "point": "값이 많이 드는, 비싼"
+    },
+    {
+      "member": "w_valuable#s1",
+      "point": "가치가 큰, 귀중한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0496_m1",
+      "type": "meaning_choice",
+      "target": "w_expensive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "비싼",
+          "isAnswer": true,
+          "from": "w_expensive#s1",
+          "rationale": "정답. 값이 많이 든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "귀중한",
+          "isAnswer": false,
+          "from": "w_valuable#s1",
+          "rationale": "뜻이 닮은 valuable의 뜻이다. 비싸다고 해서 귀중한 것은 아니다."
+        },
+        {
+          "id": "c",
+          "text": "광범위한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 extensive(광범위한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "집중적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 intensive(집중적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "expensive는 값이 많이 드는 \"비싼\"이다. 가치가 큰 \"귀중한\"은 valuable이다.",
+      "example": {
+        "en": "Eating out every day is too expensive for me.",
+        "ko": "날마다 외식하는 것은 나에게 너무 비싸다.",
+        "surface": "expensive"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0496_c1",
+      "type": "cloze_choice",
+      "target": "w_valuable#s1",
+      "stem": {
+        "en": "Thank you for your advice; it was really ____ to me.",
+        "ko": "조언 고마워요. 저에게 정말 귀중했어요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "valuable",
+          "isAnswer": true,
+          "from": "w_valuable#s1",
+          "rationale": "정답. 조언이 큰 도움이 되었다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "expensive",
+          "isAnswer": false,
+          "from": "w_expensive#s1",
+          "rationale": "\"비싼\"이라서 조언이 도움이 되어 고맙다는 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "available",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이용할 수 있는\"이라서 고맙다는 말과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "variable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"변하기 쉬운\"이라서 고맙다는 말과 이어지지 않는다."
+        }
+      ],
+      "explanation": "Thank you와 advice(조언)가 단서다. 도움이 된 조언은 valuable이고, expensive는 값이 \"비싼\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0496_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0496_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "expensive 해설의 \"값을 치르지 않은 조언\" 단정(유료 조언도 있음)을 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: expensive 해설의 \"값을 치르지 않은 조언\" 단정(유료 조언도 있음)을 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

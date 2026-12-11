@@ -1,0 +1,195 @@
+{
+  "id": "g_0484",
+  "title": "bride / bribe",
+  "members": [
+    "w_bride#s1",
+    "w_bribe#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "d와 b 한 글자만 다르다. bride는 결혼하는 \"신부\", bribe는 \"뇌물\"이다.",
+  "comparison": [
+    {
+      "member": "w_bride#s1",
+      "point": "d: 결혼하는 신부"
+    },
+    {
+      "member": "w_bribe#s1",
+      "point": "b: 뇌물"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0484_m1",
+      "type": "meaning_choice",
+      "target": "w_bribe#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "뇌물",
+          "isAnswer": true,
+          "from": "w_bribe#s1",
+          "rationale": "정답. 부정한 부탁을 하며 건네는 돈이나 물건이다."
+        },
+        {
+          "id": "b",
+          "text": "신부",
+          "isAnswer": false,
+          "from": "w_bride#s1",
+          "rationale": "한 글자 다른 bride의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "다리",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 bridge(다리)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "부족",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 tribe(부족)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "bribe는 \"뇌물\"이다. d가 들어간 bride는 결혼하는 \"신부\"다.",
+      "example": {
+        "en": "The official was arrested for taking a bribe.",
+        "ko": "그 공무원은 뇌물을 받아 체포되었다.",
+        "surface": "bribe"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0484_m2",
+      "type": "meaning_choice",
+      "target": "w_bride#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "신부",
+          "isAnswer": true,
+          "from": "w_bride#s1",
+          "rationale": "정답. 결혼식에서 결혼하는 여자다."
+        },
+        {
+          "id": "b",
+          "text": "뇌물",
+          "isAnswer": false,
+          "from": "w_bribe#s1",
+          "rationale": "한 글자 다른 bribe의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "빵",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 bread(빵)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "자부심",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 pride(자부심)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "bride는 결혼하는 \"신부\"다. b가 들어간 bribe는 \"뇌물\"이다.",
+      "example": {
+        "en": "The bride looked beautiful in her white wedding dress.",
+        "ko": "신부는 흰 웨딩드레스를 입고 아름다워 보였다.",
+        "surface": "bride"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0484_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0484_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "g_0111",
+  "title": "impoverish / enrich",
+  "members": [
+    "w_impoverish#s1",
+    "w_enrich#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "im-을 부정의 접두사로 보고 \"가난에서 벗어나게 하다\"로 짐작하기 쉽다. 여기서 im-은 부정이 아니라 \"~하게 만들다\"로, impoverish는 \"가난하게 만들다\"이다.",
+  "comparison": [
+    {
+      "member": "w_impoverish#s1",
+      "point": "가난하게 만들다 (poverty 계열)"
+    },
+    {
+      "member": "w_enrich#s1",
+      "point": "부유하게, 풍요롭게 하다 (rich 계열)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0111_m1",
+      "type": "meaning_choice",
+      "target": "w_impoverish#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "가난하게 만들다",
+          "isAnswer": true,
+          "from": "w_impoverish#s1",
+          "rationale": "정답. 사람이나 나라를 가난하게 만든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "풍요롭게 하다",
+          "isAnswer": false,
+          "from": "w_enrich#s1",
+          "rationale": "im-을 부정으로 보고 \"가난하지 않게 하다\"로 짐작하면 고르기 쉬운 함정이다. 반대 뜻인 enrich의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "즉흥으로 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 improvise(즉흥으로 하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "개선하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 improve(개선하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "impoverish는 \"가난하게 만들다\"이다. im-이 부정이 아니어서 뜻을 반대로 짐작하기 쉽다. 반대 뜻은 enrich다.",
+      "example": {
+        "en": "High rents can impoverish young families.",
+        "ko": "비싼 집세는 젊은 가정을 가난하게 만들 수 있다.",
+        "surface": "impoverish"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0111_c1",
+      "type": "cloze_choice",
+      "target": "w_impoverish#s1",
+      "stem": {
+        "en": "The long war ____ the country, leaving millions without enough food.",
+        "ko": "긴 전쟁으로 나라가 가난해져 수백만 명이 먹을 것이 부족해졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "impoverished",
+          "isAnswer": true,
+          "from": "w_impoverish#s1",
+          "rationale": "정답. 사람들을 굶주리게 한 결과와 맞는 \"가난하게 만들었다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "enriched",
+          "isAnswer": false,
+          "from": "w_enrich#s1",
+          "rationale": "\"풍요롭게 했다\"라서 먹을 것이 부족해졌다는 뒤 내용과 반대다."
+        },
+        {
+          "id": "c",
+          "text": "improved",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"개선했다\"라서 먹을 것이 부족해졌다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "impressed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"감명을 주었다\"라서 나라를 목적어로 한 이 문장의 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "수백만 명이 먹을 것이 부족해졌다는 결과가 단서다. \"가난하게 만들다\"는 impoverish이고, 반대 뜻은 enrich다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0111_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "W: \"가난에서 구하다\"와 \"풍요롭게 하다\"가 사실상 같은 오답이라 둘 다 쉽게 지워짐"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 \"가난에서 구하다\"가 \"풍요롭게 하다\"와 같은 방향의 뜻이라 함께 지워지므로 improvise에서 온 \"즉흥으로 하다\"로 교체, im- 부정 함정 설명은 enrich 오답 해설로 옮김"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0111_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 번역 주어·서술어 호응이 어색함"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 번역 주어 호응 수정: \"긴 전쟁은 나라를 가난하게 만들어 수백만 명이…\" → \"긴 전쟁으로 나라가 가난해져…\""
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

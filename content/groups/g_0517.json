@@ -1,0 +1,194 @@
+{
+  "id": "g_0517",
+  "title": "marital / martial",
+  "members": [
+    "w_marital#s1",
+    "w_martial#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "i와 a의 자리만 바뀐다. marital은 \"결혼의\", martial은 \"전쟁의\"(martial arts 무술)이다.",
+  "comparison": [
+    {
+      "member": "w_marital#s1",
+      "point": "결혼의, 부부의 (mar-i-tal)"
+    },
+    {
+      "member": "w_martial#s1",
+      "point": "전쟁의, 무술의 (mar-t-ial)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0517_m1",
+      "type": "meaning_choice",
+      "target": "w_marital#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "결혼의",
+          "isAnswer": true,
+          "from": "w_marital#s1",
+          "rationale": "정답. 결혼 생활이나 부부와 관련된 것이다."
+        },
+        {
+          "id": "b",
+          "text": "전쟁의",
+          "isAnswer": false,
+          "from": "w_martial#s1",
+          "rationale": "글자 자리가 바뀐 martial의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "해양의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 maritime(바다의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "화성의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 Martian(화성의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "marital은 marriage와 같은 계열로 \"결혼의\"다. i와 a의 자리가 바뀐 martial은 \"전쟁의\"(martial arts 무술)다.",
+      "example": {
+        "en": "The couple went to a counselor about their marital problems.",
+        "ko": "그 부부는 결혼 생활 문제로 상담사를 찾아갔다.",
+        "surface": "marital"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0517_c1",
+      "type": "cloze_choice",
+      "target": "w_martial#s1",
+      "stem": {
+        "en": "He has practiced ____ arts such as taekwondo since he was a child.",
+        "ko": "그는 어릴 때부터 태권도 같은 무술을 연마해 왔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "martial",
+          "isAnswer": true,
+          "from": "w_martial#s1",
+          "rationale": "정답. martial arts는 \"무술\"이다."
+        },
+        {
+          "id": "b",
+          "text": "marital",
+          "isAnswer": false,
+          "from": "w_marital#s1",
+          "rationale": "\"결혼의\"라서 태권도와 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "partial",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부분적인\"이라 arts와 이어져 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mortal",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"죽을 운명의\"라 arts와 이어져 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "taekwondo가 단서다. 무술은 martial arts다. i가 앞에 오는 marital은 \"결혼의\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0517_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0517_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

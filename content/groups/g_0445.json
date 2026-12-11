@@ -1,0 +1,200 @@
+{
+  "id": "g_0445",
+  "title": "run (운영하다·출마하다)",
+  "members": [
+    "w_run#s1",
+    "w_run#s2",
+    "w_run#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "run을 \"달리다\"로만 알기 쉽다. 가게나 회사를 run하면 \"운영하다\"이고, run for 뒤에 직책이 오면 \"출마하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_run#s1",
+      "point": "동사: 달리다"
+    },
+    {
+      "member": "w_run#s2",
+      "point": "동사: 가게·회사를 운영하다"
+    },
+    {
+      "member": "w_run#s3",
+      "point": "동사: run for ~ 선거에 출마하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0445_m1",
+      "type": "meaning_choice",
+      "target": "w_run#s2",
+      "context": "My aunt runs a small bakery near the station.",
+      "options": [
+        {
+          "id": "a",
+          "text": "운영하다",
+          "isAnswer": true,
+          "from": "w_run#s2",
+          "rationale": "정답. 가게를 꾸려 나간다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "달리다",
+          "isAnswer": false,
+          "from": "w_run#s1",
+          "rationale": "아는 뜻 \"달리다\"에서 떠올린 함정이다. 빵집을 목적어로 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "출마하다",
+          "isAnswer": false,
+          "from": "w_run#s3",
+          "rationale": "run의 다른 뜻이지만 run for 뒤에 직책이 올 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "흐르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "run의 다른 뜻이지만 주어가 물·액체일 때 쓴다."
+        }
+      ],
+      "explanation": "목적어가 a small bakery(작은 빵집)다. 가게를 목적어로 받으면 run은 \"운영하다\"이다.",
+      "example": {
+        "en": "They run a small hotel by the sea.",
+        "ko": "그들은 바닷가에서 작은 호텔을 운영한다.",
+        "surface": "run"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0445_m2",
+      "type": "meaning_choice",
+      "target": "w_run#s3",
+      "context": "She decided to run for mayor next year.",
+      "options": [
+        {
+          "id": "a",
+          "text": "출마하다",
+          "isAnswer": true,
+          "from": "w_run#s3",
+          "rationale": "정답. run for + 직책은 \"~에 출마하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "달리다",
+          "isAnswer": false,
+          "from": "w_run#s1",
+          "rationale": "아는 뜻 \"달리다\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "운영하다",
+          "isAnswer": false,
+          "from": "w_run#s2",
+          "rationale": "run의 다른 뜻이지만 가게·회사를 목적어로 받을 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "흐르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "run의 다른 뜻이지만 주어가 물·액체일 때 쓴다."
+        }
+      ],
+      "explanation": "run for 뒤에 mayor(시장)라는 직책이 온다. 이때 run은 \"출마하다\"이다.",
+      "example": {
+        "en": "He ran for class president last year.",
+        "ko": "그는 작년에 반장 선거에 출마했다.",
+        "surface": "ran"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0445_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0445_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

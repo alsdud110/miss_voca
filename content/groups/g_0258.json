@@ -1,0 +1,200 @@
+{
+  "id": "g_0258",
+  "title": "sentence (형벌·선고하다)",
+  "members": [
+    "w_sentence#s1",
+    "w_sentence#s2",
+    "w_sentence#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"문장\"으로만 알기 쉽다. 법정에서는 명사로 \"형벌\", 동사로 \"선고하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_sentence#s1",
+      "point": "명사: 문장"
+    },
+    {
+      "member": "w_sentence#s2",
+      "point": "명사: 형벌, 형량"
+    },
+    {
+      "member": "w_sentence#s3",
+      "point": "동사: 형을 선고하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0258_m1",
+      "type": "meaning_choice",
+      "target": "w_sentence#s2",
+      "context": "The thief received a three-year sentence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "형벌",
+          "isAnswer": true,
+          "from": "w_sentence#s2",
+          "rationale": "정답. 도둑이 받은 3년의 형이다."
+        },
+        {
+          "id": "b",
+          "text": "문장",
+          "isAnswer": false,
+          "from": "w_sentence#s1",
+          "rationale": "아는 뜻에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "감정",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sentiment의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "증언",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "재판에서 떠올리기 쉽지만 testimony의 뜻이다."
+        }
+      ],
+      "explanation": "도둑이 받은 three-year sentence는 3년의 \"형벌\"이다. 아는 뜻 \"문장\"과 구별한다.",
+      "example": {
+        "en": "The judge gave him a light sentence because it was his first crime.",
+        "ko": "초범이라 판사는 그에게 가벼운 형벌을 내렸다.",
+        "surface": "sentence"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0258_m2",
+      "type": "meaning_choice",
+      "target": "w_sentence#s3",
+      "context": "The court sentenced him to ten years in prison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "선고하다",
+          "isAnswer": true,
+          "from": "w_sentence#s3",
+          "rationale": "정답. 법원이 징역 10년을 선고했다."
+        },
+        {
+          "id": "b",
+          "text": "문장을 쓰다",
+          "isAnswer": false,
+          "from": "w_sentence#s1",
+          "rationale": "아는 뜻 \"문장\"에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "체포하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "범죄와 관련된 arrest의 뜻이다. 체포는 법원이 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "감지하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sense의 뜻이다."
+        }
+      ],
+      "explanation": "동사 sentence A to B는 A에게 B의 형을 \"선고하다\"이다. 명사로는 \"문장\"과 \"형벌\"이 있다.",
+      "example": {
+        "en": "She was sentenced to two years for stealing cars.",
+        "ko": "그녀는 차를 훔친 죄로 징역 2년을 선고받았다.",
+        "surface": "sentenced"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0258_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0258_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

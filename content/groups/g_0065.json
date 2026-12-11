@@ -1,0 +1,195 @@
+{
+  "id": "g_0065",
+  "title": "sew / sow",
+  "members": [
+    "w_sew#s1",
+    "w_sow#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "sew와 sow는 발음이 같고 철자도 e와 o 한 글자만 다르다. sew는 '바느질하다', sow는 '(씨를) 뿌리다'다.",
+  "comparison": [
+    {
+      "member": "w_sew#s1",
+      "point": "동사: 바느질하다"
+    },
+    {
+      "member": "w_sow#s1",
+      "point": "동사: 씨를 뿌리다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0065_m1",
+      "type": "meaning_choice",
+      "target": "w_sow#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "씨를 뿌리다",
+          "isAnswer": true,
+          "from": "w_sow#s1",
+          "rationale": "정답. 밭에 씨앗을 뿌린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "바느질하다",
+          "isAnswer": false,
+          "from": "w_sew#s1",
+          "rationale": "발음이 같은 sew의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "보여 주다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 show(보여 주다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "거두다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "농사와 관련된 reap(거두다)과 섞어 떠올리기 쉬운 오답이다. sow는 그 반대인 심는 단계다."
+        }
+      ],
+      "explanation": "sow는 밭에 '씨를 뿌리다'다. 발음이 같은 sew는 '바느질하다'다.",
+      "example": {
+        "en": "Farmers sow wheat in the fall.",
+        "ko": "농부들은 가을에 밀 씨를 뿌린다.",
+        "surface": "sow"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0065_m2",
+      "type": "meaning_choice",
+      "target": "w_sew#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "바느질하다",
+          "isAnswer": true,
+          "from": "w_sew#s1",
+          "rationale": "정답. 바늘과 실로 꿰맨다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "씨를 뿌리다",
+          "isAnswer": false,
+          "from": "w_sow#s1",
+          "rationale": "발음이 같은 sow의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "톱질하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 saw(톱질하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "보여 주다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 show(보여 주다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sew는 바늘과 실로 '바느질하다'다. 발음이 같은 sow는 '씨를 뿌리다'다.",
+      "example": {
+        "en": "She sewed a dress for her daughter.",
+        "ko": "그녀는 딸에게 입힐 원피스를 바느질해 만들었다.",
+        "surface": "sewed"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0065_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0065_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

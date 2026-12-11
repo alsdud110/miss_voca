@@ -1,0 +1,200 @@
+{
+  "id": "g_0501",
+  "title": "object (반대하다·목적)",
+  "members": [
+    "w_object#s1",
+    "w_object#s2",
+    "w_object#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"물체\"로만 알기 쉽다. 동사 object to는 \"반대하다\", the object of ~는 \"목적\"으로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_object#s1",
+      "point": "명사: 물체"
+    },
+    {
+      "member": "w_object#s2",
+      "point": "동사: 반대하다 (object to ~)"
+    },
+    {
+      "member": "w_object#s3",
+      "point": "명사: 목적 (the object of ~)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0501_m1",
+      "type": "meaning_choice",
+      "target": "w_object#s2",
+      "context": "Many residents object to the plan to build a factory near the school.",
+      "options": [
+        {
+          "id": "a",
+          "text": "반대하다",
+          "isAnswer": true,
+          "from": "w_object#s2",
+          "rationale": "정답. object to ~는 \"~에 반대하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "물체",
+          "isAnswer": false,
+          "from": "w_object#s1",
+          "rationale": "아는 뜻 \"물체\"에서 떠올린 함정이다. 여기서는 주어 뒤 동사로 쓰였다."
+        },
+        {
+          "id": "c",
+          "text": "목적",
+          "isAnswer": false,
+          "from": "w_object#s3",
+          "rationale": "object의 다른 뜻이지만 명사라서 이 문장의 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "주입하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 inject(주입하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "주어 residents 뒤에서 동사로 쓰였고 to the plan이 이어진다. object to ~는 \"~에 반대하다\"이다.",
+      "example": {
+        "en": "Several parents objected to the new school rules.",
+        "ko": "몇몇 학부모가 새 학교 규칙에 반대했다.",
+        "surface": "objected"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0501_m2",
+      "type": "meaning_choice",
+      "target": "w_object#s3",
+      "context": "The object of the game is to collect as many coins as possible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "목적",
+          "isAnswer": true,
+          "from": "w_object#s3",
+          "rationale": "정답. the object of ~ is to ...는 \"~의 목적은 …하는 것이다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "물체",
+          "isAnswer": false,
+          "from": "w_object#s1",
+          "rationale": "아는 뜻 \"물체\"에서 떠올린 함정이다. 게임의 물체는 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "반대",
+          "isAnswer": false,
+          "from": "w_object#s2",
+          "rationale": "동사 object(반대하다)에서 짐작한 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "주제",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 subject(주제)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "뒤에 is to collect(모으는 것이다)가 이어진다. 게임에서 이루려는 것이므로 object는 \"목적\"이다.",
+      "example": {
+        "en": "The object of this class is to help you speak with confidence.",
+        "ko": "이 수업의 목적은 여러분이 자신 있게 말하도록 돕는 것이다.",
+        "surface": "object"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0501_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0501_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

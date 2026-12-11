@@ -1,0 +1,206 @@
+{
+  "id": "g_0270",
+  "title": "book (예약하다·입건하다)",
+  "members": [
+    "w_book#s1",
+    "w_book#s2",
+    "w_book#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "book을 명사 \"책\"으로만 알기 쉽다. 동사로는 자리나 표를 \"예약하다\", 경찰이 사람을 \"입건하다\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_book#s1",
+      "point": "명사: 책"
+    },
+    {
+      "member": "w_book#s2",
+      "point": "동사: 자리·방·표를 예약하다"
+    },
+    {
+      "member": "w_book#s3",
+      "point": "동사: 경찰이 혐의를 기록해 입건하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0270_m1",
+      "type": "meaning_choice",
+      "target": "w_book#s2",
+      "context": "I booked a table for four at the restaurant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "예약하다",
+          "isAnswer": true,
+          "from": "w_book#s2",
+          "rationale": "정답. 식당 자리를 미리 잡았다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "책을 읽다",
+          "isAnswer": false,
+          "from": "w_book#s1",
+          "rationale": "아는 뜻 \"책\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "주문하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "식당이라는 문맥에서 떠올리기 쉽지만 음식을 시키는 것은 order이다."
+        },
+        {
+          "id": "d",
+          "text": "차리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "table(식탁)에서 떠올리기 쉽지만 상을 차리는 것은 set the table이다."
+        }
+      ],
+      "explanation": "동사 book은 자리·방·표를 \"예약하다\"이다. 식당에 네 사람 자리를 잡아 두었다는 뜻이다.",
+      "example": {
+        "en": "We booked a hotel room for the weekend.",
+        "ko": "우리는 주말에 묵을 호텔 방을 예약했다.",
+        "surface": "booked"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0270_m2",
+      "type": "meaning_choice",
+      "target": "w_book#s3",
+      "context": "The police booked the driver for speeding.",
+      "options": [
+        {
+          "id": "a",
+          "text": "입건하다",
+          "isAnswer": true,
+          "from": "w_book#s3",
+          "rationale": "정답. 경찰이 과속 혐의를 정식으로 기록했다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "예약하다",
+          "isAnswer": false,
+          "from": "w_book#s2",
+          "rationale": "book의 다른 뜻이지만 for speeding(과속으로)과 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "고용하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "book a band처럼 공연자를 \"섭외하다\"라는 쓰임은 있지만, 경찰이 과속(for speeding)을 이유로 운전자를 고용한다는 뜻은 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "풀어 주다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "경찰이라는 문맥에서 떠올리기 쉽지만 release의 뜻이다."
+        }
+      ],
+      "explanation": "주어가 police이고 for speeding(과속으로)이 붙었다. 이때 book은 혐의를 기록해 \"입건하다\"이다.",
+      "example": {
+        "en": "He was booked for drunk driving last night.",
+        "ko": "그는 어젯밤 음주 운전으로 입건됐다.",
+        "surface": "booked"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0270_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0270_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: book a band(섭외하다) 쓰임이 있는데 \"book의 뜻이 아니다\"라고 단정 → 문맥으로 배제하는 해설로 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 고용하다 오답 해설 수정: book에 공연자 섭외(고용) 쓰임이 있어 \"book의 뜻이 아니다\"는 사실과 다름"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

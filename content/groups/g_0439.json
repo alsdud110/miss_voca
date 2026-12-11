@@ -1,0 +1,193 @@
+{
+  "id": "g_0439",
+  "title": "tall / high",
+  "members": [
+    "w_tall#s1",
+    "w_high#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로 둘 다 \"높은, 큰\"으로 옮길 수 있다. 사람의 키는 tall만 쓰고, 가격·수치·위치는 high를 쓴다.",
+  "comparison": [
+    {
+      "member": "w_tall#s1",
+      "point": "사람·나무처럼 세로로 길다 (사람 키는 tall)"
+    },
+    {
+      "member": "w_high#s1",
+      "point": "산·위치·가격·수치가 높다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0439_c1",
+      "type": "cloze_choice",
+      "target": "w_tall#s1",
+      "stem": {
+        "en": "My brother is only twelve, but he is already 175 centimeters ____.",
+        "ko": "내 남동생은 겨우 열두 살인데 벌써 키가 175센티미터다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "tall",
+          "isAnswer": true,
+          "from": "w_tall#s1",
+          "rationale": "정답. 사람의 키는 tall로 나타낸다."
+        },
+        {
+          "id": "b",
+          "text": "high",
+          "isAnswer": false,
+          "from": "w_high#s1",
+          "rationale": "사람의 키에는 high를 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "long",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"긴\"이라서 서 있는 사람의 키에는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "big",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"큰\"이지만 175 centimeters처럼 키를 재는 말과 함께 쓰지 않는다."
+        }
+      ],
+      "explanation": "사람의 키를 센티미터로 말하고 있다. 사람 키는 tall이다. high는 가격·수치·위치가 높을 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0439_c2",
+      "type": "cloze_choice",
+      "target": "w_high#s1",
+      "stem": {
+        "en": "The prices at this shop are too ____ for most students.",
+        "ko": "이 가게의 가격은 대부분의 학생에게 너무 높다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "high",
+          "isAnswer": true,
+          "from": "w_high#s1",
+          "rationale": "정답. 가격이나 수치가 높을 때 high를 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "tall",
+          "isAnswer": false,
+          "from": "w_tall#s1",
+          "rationale": "세로로 긴 것에 쓰는 말이라 가격에는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "heavy",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"무거운\"이라서 가격과 함께 쓰지 않는다. 한국어 \"부담이 무겁다\"에서 떠올리기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "deep",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"깊은\"이라서 가격과 함께 쓰지 않는다."
+        }
+      ],
+      "explanation": "주어가 prices(가격)다. 가격·수치가 높을 때는 high를 쓴다. tall은 사람·나무처럼 세로로 긴 것에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0439_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0439_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

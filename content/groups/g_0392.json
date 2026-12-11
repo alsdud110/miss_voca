@@ -1,0 +1,199 @@
+{
+  "id": "g_0392",
+  "title": "doubt / suspect",
+  "members": [
+    "w_doubt#s1",
+    "w_suspect#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 한국어로 \"의심하다\"다. doubt that ~은 \"~이 아닐 것\"이라고 생각하는 것이고, suspect that ~은 \"~일 것\"이라고 생각하는 것이다.",
+  "comparison": [
+    {
+      "member": "w_doubt#s1",
+      "point": "\"아닐 것 같다\"고 의심하다"
+    },
+    {
+      "member": "w_suspect#s1",
+      "point": "\"그럴 것 같다\"고 의심하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0392_c1",
+      "type": "cloze_choice",
+      "target": "w_doubt#s1",
+      "stem": {
+        "en": "He says he'll finish the report by Friday, but I ____ he will. He hasn't even started.",
+        "ko": "그는 금요일까지 보고서를 끝낸다고 하지만 나는 그러지 못할 것 같다. 아직 시작도 안 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "doubt",
+          "isAnswer": true,
+          "from": "w_doubt#s1",
+          "rationale": "정답. 시작도 안 했으니 끝내지 못할 것이라고 생각한다."
+        },
+        {
+          "id": "b",
+          "text": "suspect",
+          "isAnswer": false,
+          "from": "w_suspect#s1",
+          "rationale": "suspect (that) he will은 \"끝낼 것 같다\"는 쪽이라 but과 아직 시작도 안 했다는 내용과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "respect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"존중하다\"라 뒤에 오는 he will과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "inspect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"점검하다\"라 뒤에 오는 he will과 이어지지 않는다."
+        }
+      ],
+      "explanation": "but과 He hasn't even started가 단서다. 끝내지 못할 거라고 보는 것은 doubt다. suspect는 반대로 \"그럴 것 같다\"고 짐작한다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0392_c2",
+      "type": "cloze_choice",
+      "target": "w_suspect#s1",
+      "stem": {
+        "en": "The milk smells strange. I ____ it has gone bad.",
+        "ko": "우유에서 이상한 냄새가 난다. 상한 것 같다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "suspect",
+          "isAnswer": true,
+          "from": "w_suspect#s1",
+          "rationale": "정답. 냄새를 근거로 상했을 것이라고 생각한다."
+        },
+        {
+          "id": "b",
+          "text": "doubt",
+          "isAnswer": false,
+          "from": "w_doubt#s1",
+          "rationale": "\"상하지 않았을 것 같다\"가 되어 이상한 냄새가 난다는 앞 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "respect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"존중하다\"라 that절의 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "inspect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"점검하다\"라 that절을 받아 판단을 나타내지 못한다."
+        }
+      ],
+      "explanation": "이상한 냄새(smells strange)가 단서다. 상했을 거라고 보는 것은 suspect다. doubt를 쓰면 \"상하지 않았을 것 같다\"가 된다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0392_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: suspect에 \"~의 진실성을 의심하다(distrust)\" 뜻이 있어 I suspect it도 \"못 믿겠다\"로 읽힐 수 있음. that절로 바꿔 doubt만 성립하게 함"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 빈칸 뒤를 it에서 he will로 바꿈"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0392_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

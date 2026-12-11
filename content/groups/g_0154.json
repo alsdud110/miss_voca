@@ -1,0 +1,200 @@
+{
+  "id": "g_0154",
+  "title": "bank (강둑·기대하다)",
+  "members": [
+    "w_bank#s1",
+    "w_bank#s2",
+    "w_bank#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"은행\"으로만 알기 쉽다. 강 이야기에서는 \"강둑\"이고, bank on은 \"~을 기대하다, 믿다\"이다.",
+  "comparison": [
+    {
+      "member": "w_bank#s1",
+      "point": "은행"
+    },
+    {
+      "member": "w_bank#s2",
+      "point": "강둑 (the bank of a river)"
+    },
+    {
+      "member": "w_bank#s3",
+      "point": "bank on: 기대하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0154_m1",
+      "type": "meaning_choice",
+      "target": "w_bank#s2",
+      "context": "We had a picnic on the bank of the river.",
+      "options": [
+        {
+          "id": "a",
+          "text": "은행",
+          "isAnswer": false,
+          "from": "w_bank#s1",
+          "rationale": "아는 뜻 \"은행\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "b",
+          "text": "다리",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "river에서 떠올리기 쉽지만 bank의 뜻이 아니다. 다리는 bridge이다."
+        },
+        {
+          "id": "c",
+          "text": "강둑",
+          "isAnswer": true,
+          "from": "w_bank#s2",
+          "rationale": "정답. the bank of the river는 \"강둑, 강기슭\"이다."
+        },
+        {
+          "id": "d",
+          "text": "벤치",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 bench의 뜻이다."
+        }
+      ],
+      "explanation": "of the river가 붙으면 bank는 \"강둑\"이다. 아는 뜻 \"은행\"으로 읽으면 소풍 장소가 되지 않는다.",
+      "example": {
+        "en": "Children were fishing from the bank.",
+        "ko": "아이들이 강둑에서 낚시를 하고 있었다.",
+        "surface": "bank"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0154_m2",
+      "type": "meaning_choice",
+      "target": "w_bank#s3",
+      "context": "Don't bank on getting a ticket; they sell out fast.",
+      "options": [
+        {
+          "id": "a",
+          "text": "은행에 맡기다",
+          "isAnswer": false,
+          "from": "w_bank#s1",
+          "rationale": "bank에 이런 뜻도 있지만 on과 함께 쓰는 이 문장에서는 아니다."
+        },
+        {
+          "id": "b",
+          "text": "둑을 쌓다",
+          "isAnswer": false,
+          "from": "w_bank#s2",
+          "rationale": "\"강둑\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "예약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ticket에서 떠올리기 쉽지만 bank의 뜻이 아니다. 예약하다는 book이다."
+        },
+        {
+          "id": "d",
+          "text": "기대하다",
+          "isAnswer": true,
+          "from": "w_bank#s3",
+          "rationale": "정답. bank on은 \"~을 기대하다, 믿다\"이다."
+        }
+      ],
+      "explanation": "bank on은 \"~을 기대하다\"이다. 표가 빨리 매진된다는 뒷말이 \"표를 구할 거라 기대하지 마라\"를 받쳐 준다.",
+      "example": {
+        "en": "We're banking on good weather for the outdoor wedding.",
+        "ko": "우리는 야외 결혼식 날 날씨가 좋기를 기대하고 있다.",
+        "surface": "banking"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0154_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0154_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

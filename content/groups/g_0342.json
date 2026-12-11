@@ -1,0 +1,194 @@
+{
+  "id": "g_0342",
+  "title": "soap / soup",
+  "members": [
+    "w_soap#s1",
+    "w_soup#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "a와 u 한 글자만 다르다. soap는 \"비누\", soup는 먹는 \"수프\"다.",
+  "comparison": [
+    {
+      "member": "w_soap#s1",
+      "point": "씻을 때 쓰는 비누 (o-a)"
+    },
+    {
+      "member": "w_soup#s1",
+      "point": "먹는 수프 (o-u)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0342_m1",
+      "type": "meaning_choice",
+      "target": "w_soap#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "비누",
+          "isAnswer": true,
+          "from": "w_soap#s1",
+          "rationale": "정답. 손이나 몸을 씻을 때 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "수프",
+          "isAnswer": false,
+          "from": "w_soup#s1",
+          "rationale": "한 글자 다른 soup의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "샴푸",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "씻을 때 쓰는 물건이라 떠올리기 쉽지만 shampoo다."
+        },
+        {
+          "id": "d",
+          "text": "치약",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "욕실 물건이라 떠올리기 쉽지만 toothpaste다."
+        }
+      ],
+      "explanation": "soap는 \"비누\"다. 한 글자 다른 soup는 먹는 \"수프\"다.",
+      "example": {
+        "en": "Wash your hands with soap and warm water.",
+        "ko": "비누와 따뜻한 물로 손을 씻어라.",
+        "surface": "soap"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0342_c1",
+      "type": "cloze_choice",
+      "target": "w_soup#s1",
+      "stem": {
+        "en": "I had a bowl of hot tomato ____ for lunch.",
+        "ko": "나는 점심으로 뜨거운 토마토 수프 한 그릇을 먹었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "soup",
+          "isAnswer": true,
+          "from": "w_soup#s1",
+          "rationale": "정답. 그릇에 담아 먹는 뜨거운 수프다."
+        },
+        {
+          "id": "b",
+          "text": "soap",
+          "isAnswer": false,
+          "from": "w_soap#s1",
+          "rationale": "한 글자 다른 \"비누\"라서 점심으로 먹을 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "soul",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"영혼\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "shop",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"가게\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "a bowl of(한 그릇)와 for lunch(점심으로)가 단서다. 먹는 것은 soup이고, soap는 \"비누\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0342_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0342_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

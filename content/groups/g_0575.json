@@ -1,0 +1,200 @@
+{
+  "id": "g_0575",
+  "title": "vessel (선박·혈관)",
+  "members": [
+    "w_vessel#s1",
+    "w_vessel#s2",
+    "w_vessel#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"그릇\"으로만 알기 쉽다. vessel은 큰 배, 곧 \"선박\"으로 자주 쓰고, blood vessel은 \"혈관\"이다.",
+  "comparison": [
+    {
+      "member": "w_vessel#s1",
+      "point": "액체를 담는 그릇"
+    },
+    {
+      "member": "w_vessel#s2",
+      "point": "큰 배, 선박"
+    },
+    {
+      "member": "w_vessel#s3",
+      "point": "혈관 (blood vessel)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0575_m1",
+      "type": "meaning_choice",
+      "target": "w_vessel#s2",
+      "context": "The cargo vessel sailed into the harbor at dawn.",
+      "options": [
+        {
+          "id": "a",
+          "text": "선박",
+          "isAnswer": true,
+          "from": "w_vessel#s2",
+          "rationale": "정답. 화물을 싣고 항구로 들어온 배다."
+        },
+        {
+          "id": "b",
+          "text": "그릇",
+          "isAnswer": false,
+          "from": "w_vessel#s1",
+          "rationale": "아는 뜻 \"그릇\"에서 온 함정이다. 그릇은 항구로 들어오지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "혈관",
+          "isAnswer": false,
+          "from": "w_vessel#s3",
+          "rationale": "vessel의 다른 뜻이지만 blood와 함께 쓸 때의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "창고",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cargo(화물)에서 떠올리기 쉽지만 vessel의 뜻이 아니다."
+        }
+      ],
+      "explanation": "항구로 들어오는(sailed into the harbor) vessel은 \"선박\"이다. 아는 뜻 \"그릇\"과 같은 단어다.",
+      "example": {
+        "en": "Fishing vessels were tied up along the dock.",
+        "ko": "부두를 따라 어선들이 묶여 있었다.",
+        "surface": "vessels"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0575_m2",
+      "type": "meaning_choice",
+      "target": "w_vessel#s3",
+      "context": "Smoking can damage the blood vessels around the heart.",
+      "options": [
+        {
+          "id": "a",
+          "text": "혈관",
+          "isAnswer": true,
+          "from": "w_vessel#s3",
+          "rationale": "정답. blood vessel은 피가 흐르는 관이다."
+        },
+        {
+          "id": "b",
+          "text": "선박",
+          "isAnswer": false,
+          "from": "w_vessel#s2",
+          "rationale": "vessel의 다른 뜻이지만 심장 주변 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "그릇",
+          "isAnswer": false,
+          "from": "w_vessel#s1",
+          "rationale": "아는 뜻 \"그릇\"에서 온 함정이다. blood와 함께 쓰면 \"혈관\"이다."
+        },
+        {
+          "id": "d",
+          "text": "신경",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "몸 문맥에서 떠올리기 쉽지만 신경은 nerve다."
+        }
+      ],
+      "explanation": "blood vessel은 \"혈관\"이다. 피를 담아 나르는 관이라 \"그릇\"이라는 뜻과 이어서 기억할 수 있다.",
+      "example": {
+        "en": "Tiny blood vessels carry blood to the skin.",
+        "ko": "아주 작은 혈관들이 피부로 피를 나른다.",
+        "surface": "vessels"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0575_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0575_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

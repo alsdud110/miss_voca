@@ -1,0 +1,195 @@
+{
+  "id": "g_0235",
+  "title": "novel (참신한)",
+  "members": [
+    "w_novel#s1",
+    "w_novel#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"소설\"로만 알기 쉽다. 형용사 novel은 \"새롭고 참신한\"이다.",
+  "comparison": [
+    {
+      "member": "w_novel#s1",
+      "point": "명사: 소설"
+    },
+    {
+      "member": "w_novel#s2",
+      "point": "형용사: 참신한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0235_m1",
+      "type": "meaning_choice",
+      "target": "w_novel#s2",
+      "context": "The team came up with a novel way to reuse plastic bottles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "참신한",
+          "isAnswer": true,
+          "from": "w_novel#s2",
+          "rationale": "정답. way를 꾸미는 형용사로 \"새롭고 독창적인\"이다."
+        },
+        {
+          "id": "b",
+          "text": "소설 같은",
+          "isAnswer": false,
+          "from": "w_novel#s1",
+          "rationale": "아는 뜻 \"소설\"에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "고귀한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 noble의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "초보적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 novice(초보자)에서 떠올린 함정이다."
+        }
+      ],
+      "explanation": "way 앞에서 형용사로 쓰인 novel은 \"참신한\"이다. 명사 novel은 \"소설\"이다.",
+      "example": {
+        "en": "Her idea was novel, so the judges remembered it.",
+        "ko": "그녀의 아이디어는 참신해서 심사위원들의 기억에 남았다.",
+        "surface": "novel"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0235_m2",
+      "type": "meaning_choice",
+      "target": "w_novel#s1",
+      "context": "He spent two years writing his first novel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "소설",
+          "isAnswer": true,
+          "from": "w_novel#s1",
+          "rationale": "정답. 쓰는 대상이 되는 명사로 \"소설\"이다."
+        },
+        {
+          "id": "b",
+          "text": "새로운 것",
+          "isAnswer": false,
+          "from": "w_novel#s2",
+          "rationale": "형용사 뜻 \"참신한\"에서 온 함정이다. 여기서는 명사다."
+        },
+        {
+          "id": "c",
+          "text": "초보자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 novice의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "귀족",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 noble의 명사 뜻이다."
+        }
+      ],
+      "explanation": "his first 뒤에서 쓰는 대상이 된 novel은 명사 \"소설\"이다. 형용사로 쓰이면 \"참신한\"이다.",
+      "example": {
+        "en": "I read a mystery novel on the train.",
+        "ko": "나는 기차에서 추리 소설을 읽었다.",
+        "surface": "novel"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0235_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0235_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0478",
+  "title": "comprehensive / comprehensible",
+  "members": [
+    "w_comprehensive#s1",
+    "w_comprehensible#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "같은 comprehend에서 끝만 다르다. comprehensive는 빠짐없이 다루는 \"포괄적인\", comprehensible은 \"이해할 수 있는\"이다.",
+  "comparison": [
+    {
+      "member": "w_comprehensive#s1",
+      "point": "-ive: 빠짐없이 두루 다루는"
+    },
+    {
+      "member": "w_comprehensible#s1",
+      "point": "-ible: 이해할 수 있는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0478_m1",
+      "type": "meaning_choice",
+      "target": "w_comprehensive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "포괄적인",
+          "isAnswer": true,
+          "from": "w_comprehensive#s1",
+          "rationale": "정답. 빠짐없이 두루 다룬다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "이해할 수 있는",
+          "isAnswer": false,
+          "from": "w_comprehensible#s1",
+          "rationale": "끝이 -ible인 comprehensible의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "이해심 많은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "comprehend(이해하다)에서 짐작하기 쉬운 오답이다. comprehensive에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "압축된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 compressed(압축된)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "comprehensive는 빠짐없이 다루는 \"포괄적인\"이다. 끝이 -ible인 comprehensible은 \"이해할 수 있는\"이다.",
+      "example": {
+        "en": "The book gives a comprehensive guide to Korean history.",
+        "ko": "그 책은 한국 역사를 포괄적으로 안내한다.",
+        "surface": "comprehensive"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0478_c1",
+      "type": "cloze_choice",
+      "target": "w_comprehensible#s1",
+      "stem": {
+        "en": "The manual was rewritten in simple words so that it would be ____ to children.",
+        "ko": "설명서는 아이들도 이해할 수 있도록 쉬운 말로 다시 쓰였다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "comprehensible",
+          "isAnswer": true,
+          "from": "w_comprehensible#s1",
+          "rationale": "정답. 쉬운 말로 써서 아이들이 이해할 수 있게 했다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "comprehensive",
+          "isAnswer": false,
+          "from": "w_comprehensive#s1",
+          "rationale": "\"포괄적인\"은 쉬운 말로 고쳐 썼다는 목적과 맞지 않고, to children과도 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "compatible",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"호환되는\"이라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "comparable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비교할 만한\"이라서 아이들과 설명서를 비교하는 이상한 뜻이 된다."
+        }
+      ],
+      "explanation": "simple words(쉬운 말)와 to children이 단서다. 이해할 수 있게 만든 것이므로 comprehensible이고, comprehensive는 \"포괄적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0478_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0478_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

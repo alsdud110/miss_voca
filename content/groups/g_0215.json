@@ -1,0 +1,193 @@
+{
+  "id": "g_0215",
+  "title": "deceive / deceit",
+  "members": [
+    "w_deceive#s1",
+    "w_deceit#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "deceive는 동사 \"속이다\", deceit는 명사 \"속임수\"이다. 앞부분이 같아 품사를 놓치기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_deceive#s1",
+      "point": "동사: 속이다"
+    },
+    {
+      "member": "w_deceit#s1",
+      "point": "명사: 속임수, 기만"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0215_c1",
+      "type": "cloze_choice",
+      "target": "w_deceive#s1",
+      "stem": {
+        "en": "He tried to ____ his parents by hiding his bad grades.",
+        "ko": "그는 나쁜 성적을 숨겨서 부모님을 속이려 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "deceive",
+          "isAnswer": true,
+          "from": "w_deceive#s1",
+          "rationale": "정답. tried to 뒤 동사 자리이고 \"속이다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "deceit",
+          "isAnswer": false,
+          "from": "w_deceit#s1",
+          "rationale": "명사 \"속임수\"라서 to 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "receive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 \"받다\"라서 성적을 숨긴다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "decide",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"결정하다\"라서 부모님을 목적어로 받지 않는다."
+        }
+      ],
+      "explanation": "tried to 뒤는 동사 자리이고, 성적을 숨기는 것은 남을 속이는 행동이다. 동사 \"속이다\"는 deceive다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0215_c2",
+      "type": "cloze_choice",
+      "target": "w_deceit#s1",
+      "stem": {
+        "en": "Their friendship ended because of his lies and ____.",
+        "ko": "그의 거짓말과 속임수 때문에 둘의 우정은 끝났다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "deceit",
+          "isAnswer": true,
+          "from": "w_deceit#s1",
+          "rationale": "정답. lies와 나란히 놓인 명사 \"속임수\"이다."
+        },
+        {
+          "id": "b",
+          "text": "deceive",
+          "isAnswer": false,
+          "from": "w_deceive#s1",
+          "rationale": "동사 \"속이다\"라서 lies와 나란히 놓일 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "receipt",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"영수증\"이라 문장 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "descent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"하강, 혈통\"이라 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "and 앞의 lies와 같은 명사가 와야 하고, 우정을 끝낸 원인이어야 한다. 명사 \"속임수\"는 deceit다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0215_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0215_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

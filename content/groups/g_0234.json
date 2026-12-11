@@ -1,0 +1,197 @@
+{
+  "id": "g_0234",
+  "title": "rise / raise",
+  "members": [
+    "w_rise#s1",
+    "w_raise#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"위로\"와 관련되고 철자도 닮았다. rise는 스스로 \"오르다\", raise는 무엇을 \"올리다\"이다.",
+  "comparison": [
+    {
+      "member": "w_rise#s1",
+      "point": "스스로 오르다 (rise-rose-risen)"
+    },
+    {
+      "member": "w_raise#s1",
+      "point": "무엇을 올리다 (raise-raised-raised)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0234_m1",
+      "type": "meaning_choice",
+      "target": "w_raise#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "올리다",
+          "isAnswer": true,
+          "from": "w_raise#s1",
+          "rationale": "정답. 가격·손처럼 무엇을 위로 올린다."
+        },
+        {
+          "id": "b",
+          "text": "오르다",
+          "isAnswer": false,
+          "from": "w_rise#s1",
+          "rationale": "철자가 닮은 rise의 뜻이다. 스스로 오르는 것이다."
+        },
+        {
+          "id": "c",
+          "text": "지우다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 erase의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "칭찬하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 praise의 뜻이다."
+        }
+      ],
+      "explanation": "raise는 무엇을 \"올리다\"이다. rise는 스스로 \"오르다\"이다.",
+      "example": {
+        "en": "The shop raised its prices again this month.",
+        "ko": "그 가게는 이번 달에 또 가격을 올렸다.",
+        "surface": "raised"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0234_m2",
+      "type": "meaning_choice",
+      "target": "w_rise#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "오르다",
+          "isAnswer": true,
+          "from": "w_rise#s1",
+          "rationale": "정답. 기온·물가가 스스로 위로 오른다."
+        },
+        {
+          "id": "b",
+          "text": "올리다",
+          "isAnswer": false,
+          "from": "w_raise#s1",
+          "rationale": "철자가 닮은 raise의 뜻이다. 무엇을 올리는 것이다."
+        },
+        {
+          "id": "c",
+          "text": "타다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 ride의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "일으키다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "무엇을 위로 세우는 뜻이라 스스로 오르는 rise와 다르다."
+        }
+      ],
+      "explanation": "rise는 스스로 \"오르다\"이다. 무엇을 \"올리다\"는 raise이다.",
+      "example": {
+        "en": "The temperature rose to 35 degrees yesterday.",
+        "ko": "어제 기온이 35도까지 올랐다.",
+        "surface": "rose"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0234_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0234_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

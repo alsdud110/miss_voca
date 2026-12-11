@@ -1,0 +1,194 @@
+{
+  "id": "g_0247",
+  "title": "spiritual / spirited",
+  "members": [
+    "w_spiritual#s1",
+    "w_spirited#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "spirit에 붙은 끝만 다르다. spiritual은 마음과 영혼에 관한 \"정신적인\", spirited는 기운이 넘치는 \"활기찬\"이다.",
+  "comparison": [
+    {
+      "member": "w_spiritual#s1",
+      "point": "마음·영혼에 관한"
+    },
+    {
+      "member": "w_spirited#s1",
+      "point": "기운이 넘치는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0247_m1",
+      "type": "meaning_choice",
+      "target": "w_spirited#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "활기찬",
+          "isAnswer": true,
+          "from": "w_spirited#s1",
+          "rationale": "정답. 기운이 넘치는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "정신적인",
+          "isAnswer": false,
+          "from": "w_spiritual#s1",
+          "rationale": "-ual로 끝나는 spiritual의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "기운 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞에 dis-가 붙은 dispirited의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "술에 취한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "spirits(독한 술)에서 떠올린 함정이다."
+        }
+      ],
+      "explanation": "spirited는 기운이 넘치는 \"활기찬\"이다. spiritual은 \"정신적인\"이다.",
+      "example": {
+        "en": "The children had a spirited discussion about their favorite movies.",
+        "ko": "아이들은 좋아하는 영화를 두고 활기찬 토론을 벌였다.",
+        "surface": "spirited"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0247_c1",
+      "type": "cloze_choice",
+      "target": "w_spiritual#s1",
+      "stem": {
+        "en": "For many people, meditation is a ____ experience as well as a physical one.",
+        "ko": "많은 사람에게 명상은 신체적인 경험이자 정신적인 경험이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "spiritual",
+          "isAnswer": true,
+          "from": "w_spiritual#s1",
+          "rationale": "정답. physical(신체적인)과 짝을 이루는 \"정신적인\"이다."
+        },
+        {
+          "id": "b",
+          "text": "spirited",
+          "isAnswer": false,
+          "from": "w_spirited#s1",
+          "rationale": "\"활기찬\"이라 physical과 짝을 이루지 않고 조용한 명상과도 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "spiteful",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"악의적인\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "spiral",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"나선형의\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "physical과 짝을 이루는 말은 \"정신적인\" spiritual이다. spirited는 \"활기찬\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0247_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0247_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

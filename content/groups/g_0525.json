@@ -1,0 +1,194 @@
+{
+  "id": "g_0525",
+  "title": "understandable / understanding",
+  "members": [
+    "w_understandable#s1",
+    "w_understanding#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 understand에서 나왔다. understandable은 일이나 감정이 \"이해할 만한\", understanding은 사람이 \"이해심 있는\"이다.",
+  "comparison": [
+    {
+      "member": "w_understandable#s1",
+      "point": "이해할 만한 (일·감정에)"
+    },
+    {
+      "member": "w_understanding#s1",
+      "point": "이해심 있는 (사람에)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0525_m1",
+      "type": "meaning_choice",
+      "target": "w_understanding#s1",
+      "context": "Our coach was very understanding when I came late because of the snow.",
+      "options": [
+        {
+          "id": "a",
+          "text": "이해심 있는",
+          "isAnswer": true,
+          "from": "w_understanding#s1",
+          "rationale": "정답. 남의 사정을 잘 헤아려 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "이해할 만한",
+          "isAnswer": false,
+          "from": "w_understandable#s1",
+          "rationale": "understandable의 뜻이다. 사람이 아니라 일·감정에 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "알아듣기 쉬운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "understandable의 다른 쓰임(알아들을 수 있는)에서 온 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "오해한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "misunderstand(오해하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "사람을 두고 understanding이라 하면 \"이해심 있는\"이다. 접미사가 다른 understandable은 일이나 감정이 \"이해할 만한\"이다.",
+      "example": {
+        "en": "My parents were understanding when I changed my major.",
+        "ko": "내가 전공을 바꿨을 때 부모님은 이해심 있게 받아 주셨다.",
+        "surface": "understanding"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0525_c1",
+      "type": "cloze_choice",
+      "target": "w_understandable#s1",
+      "stem": {
+        "en": "Her anger is ____; anyone would be upset after losing a wallet.",
+        "ko": "그녀가 화내는 것도 이해할 만하다. 지갑을 잃어버리면 누구라도 속상할 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "understandable",
+          "isAnswer": true,
+          "from": "w_understandable#s1",
+          "rationale": "정답. 누구라도 그럴 테니 그 감정이 \"이해할 만한\" 것이다."
+        },
+        {
+          "id": "b",
+          "text": "understanding",
+          "isAnswer": false,
+          "from": "w_understanding#s1",
+          "rationale": "\"이해심 있는\"은 사람의 성품을 말하므로 화가 그럴 만하다는 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "underground",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지하의\"라서 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "underwater",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"물속의\"라서 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "anyone would be upset이 단서다. 그럴 만한 감정이라는 뜻의 understandable이 온다. understanding은 사람이 \"이해심 있는\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0525_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0525_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0088",
+  "title": "suite / sweet",
+  "members": [
+    "w_suite#s1",
+    "w_sweet#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "suite와 sweet는 발음이 같다. 그래서 \"스위트룸\"을 \"달콤한 방\"으로 짐작하기 쉽지만, 스위트룸은 suite(침실·거실이 딸린 객실)다.",
+  "comparison": [
+    {
+      "member": "w_suite#s1",
+      "point": "명사: 스위트룸 (호텔 객실)"
+    },
+    {
+      "member": "w_sweet#s1",
+      "point": "형용사: 달콤한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0088_m1",
+      "type": "meaning_choice",
+      "target": "w_suite#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "스위트룸",
+          "isAnswer": true,
+          "from": "w_suite#s1",
+          "rationale": "정답. 침실과 거실이 이어진 호텔 객실이다."
+        },
+        {
+          "id": "b",
+          "text": "사탕",
+          "isAnswer": false,
+          "from": "w_sweet#s1",
+          "rationale": "발음이 같은 sweet에서 떠올린 함정이다. 사탕은 영국 영어 sweets다."
+        },
+        {
+          "id": "c",
+          "text": "정장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 suit(정장)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "소송",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "suit의 다른 뜻(소송)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "suite는 호텔의 \"스위트룸\"이다. 발음이 같은 sweet는 \"달콤한\"이라 \"달콤한 방\"으로 오해하기 쉽다.",
+      "example": {
+        "en": "We stayed in a suite with a view of the ocean.",
+        "ko": "우리는 바다가 보이는 스위트룸에 묵었다.",
+        "surface": "suite"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0088_c1",
+      "type": "cloze_choice",
+      "target": "w_suite#s1",
+      "stem": {
+        "en": "The singer stayed in a large ____ with two bedrooms at the hotel.",
+        "ko": "그 가수는 호텔에서 침실이 두 개인 넓은 스위트룸에 묵었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "suite",
+          "isAnswer": true,
+          "from": "w_suite#s1",
+          "rationale": "정답. 침실이 딸린 호텔 객실은 suite다."
+        },
+        {
+          "id": "b",
+          "text": "sweet",
+          "isAnswer": false,
+          "from": "w_sweet#s1",
+          "rationale": "\"달콤한\"이라서 a large 뒤 명사 자리에 맞지 않는다. 발음이 같은 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "suit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"정장\"이라서 침실이 두 개라는 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "seat",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"좌석\"이라서 침실이 두 개라는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "with two bedrooms와 at the hotel이 단서다. 호텔 객실은 suite이고, 발음이 같은 sweet는 \"달콤한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0088_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0088_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

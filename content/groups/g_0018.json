@@ -1,0 +1,199 @@
+{
+  "id": "g_0018",
+  "title": "fit / suit / match",
+  "members": [
+    "w_fit#s1",
+    "w_suit#s2",
+    "w_match#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "셋 다 \"맞다·어울리다\"로 외우기 쉽다. fit은 크기가 맞는 것, suit는 사람에게 어울리는 것, match는 물건끼리 서로 어울리는 것이다.",
+  "comparison": [
+    {
+      "member": "w_fit#s1",
+      "point": "크기·치수가 맞다"
+    },
+    {
+      "member": "w_suit#s2",
+      "point": "색·스타일이 사람에게 어울리다"
+    },
+    {
+      "member": "w_match#s1",
+      "point": "물건끼리 색·무늬가 어울리다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0018_m1",
+      "type": "meaning_choice",
+      "target": "w_fit#s1",
+      "context": "These shoes don't fit me. I need a bigger size.",
+      "options": [
+        {
+          "id": "a",
+          "text": "크기가 맞다",
+          "isAnswer": true,
+          "from": "w_fit#s1",
+          "rationale": "정답. 더 큰 치수가 필요하다는 문맥이라 크기 이야기다."
+        },
+        {
+          "id": "b",
+          "text": "어울리다",
+          "isAnswer": false,
+          "from": "w_suit#s2",
+          "rationale": "함께 헷갈리는 suit의 뜻이다. 색·스타일이 사람에게 어울릴 때 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "꽉 끼다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "신발이 작다는 문맥에서 떠올리기 쉽지만 fit의 뜻이 아니다. \"꽉 끼지 않는다\"로 읽으면 뒤 문장과도 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "고치다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fix(고치다)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "더 큰 치수가 필요하다는 뒤 문장이 단서라 fit은 \"크기가 맞다\"이다. 사람에게 어울리는 것은 suit, 물건끼리 어울리는 것은 match다.",
+      "example": {
+        "en": "This jacket fits me perfectly.",
+        "ko": "이 재킷은 나에게 크기가 딱 맞다.",
+        "surface": "fits"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0018_c1",
+      "type": "cloze_choice",
+      "target": "w_match#s1",
+      "stem": {
+        "en": "Your socks don't ____. One is red and the other is blue.",
+        "ko": "네 양말은 서로 어울리지 않아. 한 짝은 빨간색이고 다른 한 짝은 파란색이야."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "match",
+          "isAnswer": true,
+          "from": "w_match#s1",
+          "rationale": "정답. 두 물건(양말 두 짝)이 서로 어울리는지를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "suit",
+          "isAnswer": false,
+          "from": "w_suit#s2",
+          "rationale": "사람에게 어울리는 것이라 목적어 없이 양말끼리 어울린다는 뜻으로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "fit",
+          "isAnswer": false,
+          "from": "w_fit#s1",
+          "rationale": "크기가 맞는 것이라 색이 다르다는 뒤 문장과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "fix",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"고치다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "양말 두 짝의 색이 서로 다르다는 것이 단서다. 물건끼리 어울리는 것은 match이고, suit는 사람에게, fit은 크기가 맞는 것이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0018_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0018_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

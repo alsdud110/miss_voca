@@ -1,0 +1,194 @@
+{
+  "id": "g_0556",
+  "title": "flour / flower",
+  "members": [
+    "w_flour#s1",
+    "w_flower#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. flour는 \"밀가루\", flower는 \"꽃\"이다.",
+  "comparison": [
+    {
+      "member": "w_flour#s1",
+      "point": "밀가루 (-our)"
+    },
+    {
+      "member": "w_flower#s1",
+      "point": "꽃 (-ower)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0556_m1",
+      "type": "meaning_choice",
+      "target": "w_flour#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "밀가루",
+          "isAnswer": true,
+          "from": "w_flour#s1",
+          "rationale": "정답. 빵이나 국수를 만드는 가루다."
+        },
+        {
+          "id": "b",
+          "text": "꽃",
+          "isAnswer": false,
+          "from": "w_flower#s1",
+          "rationale": "flower의 뜻이다. 발음이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "바닥",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "floor와 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "맛",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "flavor와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "flour는 \"밀가루\"다. 발음이 같은 flower는 \"꽃\"이다.",
+      "example": {
+        "en": "Mix the flour with two eggs and some milk.",
+        "ko": "밀가루를 달걀 두 개와 우유 약간에 섞어라.",
+        "surface": "flour"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0556_c1",
+      "type": "cloze_choice",
+      "target": "w_flour#s1",
+      "stem": {
+        "en": "To bake bread, you need ____, water, salt, and yeast.",
+        "ko": "빵을 구우려면 밀가루, 물, 소금, 효모가 필요하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "flour",
+          "isAnswer": true,
+          "from": "w_flour#s1",
+          "rationale": "정답. 빵 재료로 물, 소금, 효모와 함께 쓰는 밀가루다."
+        },
+        {
+          "id": "b",
+          "text": "flower",
+          "isAnswer": false,
+          "from": "w_flower#s1",
+          "rationale": "발음이 같은 \"꽃\"이라 빵 재료가 아니다."
+        },
+        {
+          "id": "c",
+          "text": "floor",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"바닥\"이라 재료 목록에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "flood",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "첫 철자가 닮은 \"홍수\"라 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "빵 재료를 늘어놓는 문장이라 \"밀가루\" flour가 맞다. 발음이 같은 flower는 \"꽃\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0556_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0556_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

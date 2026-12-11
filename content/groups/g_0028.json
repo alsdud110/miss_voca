@@ -1,0 +1,194 @@
+{
+  "id": "g_0028",
+  "title": "forth / fourth",
+  "members": [
+    "w_forth#s1",
+    "w_fourth#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. forth는 \"앞으로\"라는 부사이고, u가 들어간 fourth는 four에서 온 \"네 번째의\"다.",
+  "comparison": [
+    {
+      "member": "w_forth#s1",
+      "point": "부사: 앞으로, 밖으로"
+    },
+    {
+      "member": "w_fourth#s1",
+      "point": "네 번째의 (four + th)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0028_m1",
+      "type": "meaning_choice",
+      "target": "w_forth#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "앞으로",
+          "isAnswer": true,
+          "from": "w_forth#s1",
+          "rationale": "정답. step forth(앞으로 나서다), back and forth(앞뒤로)처럼 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "네 번째로",
+          "isAnswer": false,
+          "from": "w_fourth#s1",
+          "rationale": "소리가 같은 fourth(네 번째의)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "영원히",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 forever(영원히)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "억지로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 force(강요하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "forth는 \"앞으로\"라는 부사다. u가 들어간 fourth는 four에서 온 \"네 번째의\"다.",
+      "example": {
+        "en": "She stepped forth to receive her prize.",
+        "ko": "그녀는 상을 받으려고 앞으로 나섰다.",
+        "surface": "forth"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0028_c1",
+      "type": "cloze_choice",
+      "target": "w_fourth#s1",
+      "stem": {
+        "en": "My office is on the ____ floor, just above the third.",
+        "ko": "내 사무실은 3층 바로 위인 4층에 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fourth",
+          "isAnswer": true,
+          "from": "w_fourth#s1",
+          "rationale": "정답. 3층 바로 위는 네 번째 층이다."
+        },
+        {
+          "id": "b",
+          "text": "forth",
+          "isAnswer": false,
+          "from": "w_forth#s1",
+          "rationale": "\"앞으로\"라는 부사라 floor를 꾸미지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "fifth",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"다섯 번째의\"라서 3층 바로 위라는 단서와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "forty",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마흔\"이라 the ____ floor의 순서 자리에 맞지 않는다."
+        }
+      ],
+      "explanation": "3층(the third) 바로 위라는 것이 단서다. \"네 번째의\"는 u가 있는 fourth이고, forth는 \"앞으로\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0028_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0028_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

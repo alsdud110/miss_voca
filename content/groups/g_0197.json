@@ -1,0 +1,193 @@
+{
+  "id": "g_0197",
+  "title": "believe / trust",
+  "members": [
+    "w_believe#s1",
+    "w_trust#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 \"믿다\"로 외운다. believe는 말이나 사실이 참이라고 믿는 것이고, trust는 사람을 믿고 맡기는 것이다.",
+  "comparison": [
+    {
+      "member": "w_believe#s1",
+      "point": "말·사실이 참이라고 믿다 (believe in: 존재를 믿다)"
+    },
+    {
+      "member": "w_trust#s1",
+      "point": "사람을 신뢰하다, 믿고 맡기다 (trust A with B)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0197_c1",
+      "type": "cloze_choice",
+      "target": "w_trust#s1",
+      "stem": {
+        "en": "You can ____ him with your keys; he has never let anyone down.",
+        "ko": "그에게 열쇠를 믿고 맡겨도 된다. 그는 누구도 실망시킨 적이 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "trust",
+          "isAnswer": true,
+          "from": "w_trust#s1",
+          "rationale": "정답. trust A with B는 \"A에게 B를 믿고 맡기다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "believe",
+          "isAnswer": false,
+          "from": "w_believe#s1",
+          "rationale": "말이나 사실이 참이라고 믿는 것이라 \"열쇠를 맡기다\"의 뜻으로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "rely",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"의지하다\"는 rely on으로 쓰고, 이 문장 구조와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "count",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"의지하다\"는 count on으로 쓰고, 이 문장 구조와 맞지 않는다."
+        }
+      ],
+      "explanation": "with your keys와 \"실망시킨 적이 없다\"가 단서다. 사람을 믿고 무엇을 맡기는 것은 trust다. believe는 말이나 사실을 믿는 것이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0197_c2",
+      "type": "cloze_choice",
+      "target": "w_believe#s1",
+      "stem": {
+        "en": "Do you ____ in ghosts?",
+        "ko": "너는 유령이 있다고 믿니?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "believe",
+          "isAnswer": true,
+          "from": "w_believe#s1",
+          "rationale": "정답. believe in은 \"~의 존재를 믿다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "trust",
+          "isAnswer": false,
+          "from": "w_trust#s1",
+          "rationale": "trust in은 \"~을 신뢰하다, 의지하다\"라서 유령이 있느냐는 질문과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "belief",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "명사 \"믿음\"이라 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "relieve",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"덜어 주다\"라서 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "유령이 존재하느냐를 묻는 문장이다. 존재를 믿는 것은 believe in이다. trust는 사람을 믿고 맡길 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0197_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0197_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

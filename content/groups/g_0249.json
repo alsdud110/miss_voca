@@ -1,0 +1,196 @@
+{
+  "id": "g_0249",
+  "title": "beside / besides",
+  "members": [
+    "w_beside#s1",
+    "w_besides#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "끝에 s가 붙었는지만 다르다. beside는 위치를 나타내는 \"~옆에\", besides는 더하는 뜻의 \"~외에도\"이고 부사로 \"게다가\"도 된다.",
+  "comparison": [
+    {
+      "member": "w_beside#s1",
+      "point": "전치사: ~옆에 (위치)"
+    },
+    {
+      "member": "w_besides#s1",
+      "point": "전치사: ~외에도 / 부사: 게다가"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0249_m1",
+      "type": "meaning_choice",
+      "target": "w_besides#s1",
+      "context": "Besides English, she speaks French and Chinese.",
+      "options": [
+        {
+          "id": "a",
+          "text": "~외에도",
+          "isAnswer": true,
+          "from": "w_besides#s1",
+          "rationale": "정답. 영어에 더해 다른 언어도 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "~옆에",
+          "isAnswer": false,
+          "from": "w_beside#s1",
+          "rationale": "s가 없는 beside의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "~대신에",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "instead of의 뜻이다. 영어도 하고 다른 언어도 하므로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "~사이에",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "be-로 시작하는 between의 뜻이다."
+        }
+      ],
+      "explanation": "besides는 \"~외에도\"이다. s가 없는 beside는 \"~옆에\"이다.",
+      "example": {
+        "en": "Besides soccer, he also plays tennis on weekends.",
+        "ko": "그는 주말에 축구 외에도 테니스를 친다.",
+        "surface": "Besides"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0249_c1",
+      "type": "cloze_choice",
+      "target": "w_beside#s1",
+      "stem": {
+        "en": "Come and sit ____ me so we can share the book.",
+        "ko": "책을 같이 볼 수 있게 내 옆에 와서 앉아."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "beside",
+          "isAnswer": true,
+          "from": "w_beside#s1",
+          "rationale": "정답. 책을 같이 보려면 \"옆에\" 앉아야 한다."
+        },
+        {
+          "id": "b",
+          "text": "besides",
+          "isAnswer": false,
+          "from": "w_besides#s1",
+          "rationale": "\"~외에도\"라서 앉는 위치를 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "between",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~사이에\"는 둘 이상이 있어야 해서 me 하나와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "beneath",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~아래에\"라서 사람 아래에 앉는 셈이 되어 맞지 않는다."
+        }
+      ],
+      "explanation": "책을 같이 보려고 앉는 위치는 \"옆\"이므로 beside다. besides는 \"~외에도\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0249_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0249_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

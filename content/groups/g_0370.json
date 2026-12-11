@@ -1,0 +1,200 @@
+{
+  "id": "g_0370",
+  "title": "board (이사회·탑승하다)",
+  "members": [
+    "w_board#s1",
+    "w_board#s2",
+    "w_board#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "board를 \"판자, 게시판\"으로만 알기 쉽다. 회사의 \"이사회\", 동사로 비행기·기차에 \"탑승하다\"로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_board#s1",
+      "point": "명사: 판자"
+    },
+    {
+      "member": "w_board#s2",
+      "point": "명사: 이사회 (the board of a company)"
+    },
+    {
+      "member": "w_board#s3",
+      "point": "동사: 탑승하다 (board a plane)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0370_m1",
+      "type": "meaning_choice",
+      "target": "w_board#s2",
+      "context": "The board voted to close two of the company's factories.",
+      "options": [
+        {
+          "id": "a",
+          "text": "이사회",
+          "isAnswer": true,
+          "from": "w_board#s2",
+          "rationale": "정답. 회사의 중요한 결정을 투표로 내리는 모임이다."
+        },
+        {
+          "id": "b",
+          "text": "판자",
+          "isAnswer": false,
+          "from": "w_board#s1",
+          "rationale": "아는 뜻 \"판자\"에서 떠올린 함정이다. 판자는 투표할 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "게시판",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "board의 다른 뜻이지만 투표를 하는 주어가 될 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "회의실",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "boardroom(회의실)에서 떠올리기 쉽지만 board만으로는 이 뜻이 아니다."
+        }
+      ],
+      "explanation": "공장을 닫기로 투표한(voted) 주체이므로 board는 회사의 \"이사회\"다. 아는 뜻 \"판자\"나 \"게시판\"은 투표를 할 수 없다.",
+      "example": {
+        "en": "She was elected to the board of a large bank.",
+        "ko": "그녀는 큰 은행의 이사회 일원으로 뽑혔다.",
+        "surface": "board"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0370_m2",
+      "type": "meaning_choice",
+      "target": "w_board#s3",
+      "context": "Passengers can board the plane at Gate 12 from 9 a.m.",
+      "options": [
+        {
+          "id": "a",
+          "text": "탑승하다",
+          "isAnswer": true,
+          "from": "w_board#s3",
+          "rationale": "정답. 비행기·배·기차 등에 올라탄다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "판자로 막다",
+          "isAnswer": false,
+          "from": "w_board#s1",
+          "rationale": "명사 \"판자\"에서 나온 동사 뜻(board up)이다. the plane과는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "출발하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "공항이라는 문맥에서 떠올리기 쉽지만 board의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "예약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "비행기라는 문맥에서 떠올리기 쉽지만 board의 뜻이 아니다."
+        }
+      ],
+      "explanation": "주어가 Passengers(승객)이고 목적어가 the plane이다. 이때 board는 \"탑승하다\"이다. 아는 뜻 \"판자\"와는 다른 동사 쓰임이다.",
+      "example": {
+        "en": "We boarded the train just before it left.",
+        "ko": "우리는 기차가 떠나기 직전에 탑승했다.",
+        "surface": "boarded"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0370_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0370_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0388",
+  "title": "breath / breathe",
+  "members": [
+    "w_breath#s1",
+    "w_breathe#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "끝에 e 하나가 붙고 안 붙고의 차이다. breath는 명사 \"숨\"이고, e가 붙은 breathe는 동사 \"숨 쉬다\"이다.",
+  "comparison": [
+    {
+      "member": "w_breath#s1",
+      "point": "명사: 숨 (take a deep breath)"
+    },
+    {
+      "member": "w_breathe#s1",
+      "point": "동사: 숨 쉬다 (끝에 e)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0388_c1",
+      "type": "cloze_choice",
+      "target": "w_breathe#s1",
+      "stem": {
+        "en": "The room was so full of smoke that it was hard to ____.",
+        "ko": "방에 연기가 가득해서 숨 쉬기가 힘들었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "breathe",
+          "isAnswer": true,
+          "from": "w_breathe#s1",
+          "rationale": "정답. to 뒤 동사 자리이고 \"숨 쉬다\"는 e가 붙은 breathe다."
+        },
+        {
+          "id": "b",
+          "text": "breath",
+          "isAnswer": false,
+          "from": "w_breath#s1",
+          "rationale": "명사 \"숨\"이라 hard to 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "breed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"번식하다\"라 연기 가득한 방과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "breadth",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 명사 \"폭\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "연기 때문에 힘든 일은 숨 쉬는 것이다. to 뒤에서 \"숨 쉬다\"는 동사 breathe다. e가 없는 breath는 명사 \"숨\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0388_m1",
+      "type": "meaning_choice",
+      "target": "w_breath#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "숨",
+          "isAnswer": true,
+          "from": "w_breath#s1",
+          "rationale": "정답. 들이쉬고 내쉬는 공기, 명사다."
+        },
+        {
+          "id": "b",
+          "text": "숨 쉬다",
+          "isAnswer": false,
+          "from": "w_breathe#s1",
+          "rationale": "e가 붙은 동사 breathe의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "폭",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 breadth(폭)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "빵",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 bread(빵)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "breath는 명사 \"숨\"이다. 끝에 e가 붙은 breathe가 동사 \"숨 쉬다\"이다.",
+      "example": {
+        "en": "Take a deep breath and try to relax.",
+        "ko": "숨을 깊게 들이쉬고 긴장을 풀어 봐라.",
+        "surface": "breath"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0388_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0388_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

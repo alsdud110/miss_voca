@@ -1,0 +1,195 @@
+{
+  "id": "g_0194",
+  "title": "vague / vogue",
+  "members": [
+    "w_vague#s1",
+    "w_vogue#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "vague와 vogue는 a와 o 한 글자만 다르다. vague는 \"모호한\", vogue는 \"유행\"이다.",
+  "comparison": [
+    {
+      "member": "w_vague#s1",
+      "point": "형용사: 모호한, 막연한"
+    },
+    {
+      "member": "w_vogue#s1",
+      "point": "명사: 유행 (in vogue: 유행하는)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0194_m1",
+      "type": "meaning_choice",
+      "target": "w_vague#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "모호한",
+          "isAnswer": true,
+          "from": "w_vague#s1",
+          "rationale": "정답. 내용이 흐릿하고 분명하지 않다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "유행하는",
+          "isAnswer": false,
+          "from": "w_vogue#s1",
+          "rationale": "한 글자 다른 vogue(유행)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "생생한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "v로 시작하는 vivid의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "헛된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 vain의 뜻이다."
+        }
+      ],
+      "explanation": "vague는 내용이 흐릿한 \"모호한\"이다. 한 글자 다른 vogue는 \"유행\"이다.",
+      "example": {
+        "en": "His answer was so vague that nobody understood his plan.",
+        "ko": "그의 대답이 너무 모호해서 아무도 그의 계획을 이해하지 못했다.",
+        "surface": "vague"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0194_m2",
+      "type": "meaning_choice",
+      "target": "w_vogue#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "유행",
+          "isAnswer": true,
+          "from": "w_vogue#s1",
+          "rationale": "정답. in vogue는 \"유행하는\"이다."
+        },
+        {
+          "id": "b",
+          "text": "모호함",
+          "isAnswer": false,
+          "from": "w_vague#s1",
+          "rationale": "한 글자 다른 vague(모호한)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "목소리",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "vo-로 시작하는 voice, vocal에서 떠올린 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "항해",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 voyage의 뜻이다."
+        }
+      ],
+      "explanation": "vogue는 \"유행\"이고 in vogue로 자주 쓴다. 한 글자 다른 vague는 \"모호한\"이다.",
+      "example": {
+        "en": "Short hair was in vogue that summer.",
+        "ko": "그해 여름에는 짧은 머리가 유행이었다.",
+        "surface": "vogue"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0194_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0194_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

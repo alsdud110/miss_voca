@@ -1,0 +1,2317 @@
+[
+ {
+  "id": "q_0492_m1",
+  "rev": 1,
+  "group": "visible / visual",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "visible",
+  "answer": "눈에 보이는",
+  "options": [
+   {
+    "text": "눈에 보이는",
+    "isAnswer": true,
+    "from": "visible (눈에 보이는)",
+    "rationale": "정답. 눈으로 볼 수 있다는 뜻이다."
+   },
+   {
+    "text": "시각의",
+    "isAnswer": false,
+    "from": "visual (시각의)",
+    "rationale": "끝이 -ual인 visual의 뜻이다."
+   },
+   {
+    "text": "가상의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 virtual(가상의)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "생생한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 vivid(생생한)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "visible은 \"눈에 보이는\"이다. 끝이 -ual인 visual은 보는 일과 관련된 \"시각의\"이다.",
+  "confusionReason": "같은 vis-(보다)에서 끝만 다르다. visible은 \"눈에 보이는\", visual은 보는 일과 관련된 \"시각의\"이다.",
+  "comparison": [
+   "visible: -ible: 눈에 보이는",
+   "visual: -ual: 시각의, 보는 것과 관련된"
+  ],
+  "example": {
+   "en": "The island is visible from the top of the hill.",
+   "ko": "언덕 꼭대기에서 그 섬이 눈에 보인다."
+  }
+ },
+ {
+  "id": "q_0492_c1",
+  "rev": 1,
+  "group": "visible / visual",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Artists often have a strong ____ memory, so they can draw a face they saw only once.",
+  "answer": "visual",
+  "options": [
+   {
+    "text": "visual",
+    "isAnswer": true,
+    "from": "visual (시각의)",
+    "rationale": "정답. 본 것을 기억하는 \"시각의\" 기억이다."
+   },
+   {
+    "text": "visible",
+    "isAnswer": false,
+    "from": "visible (눈에 보이는)",
+    "rationale": "\"눈에 보이는\"이라서 기억을 꾸미면 뜻이 통하지 않는다."
+   },
+   {
+    "text": "vital",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"필수적인\"이라서 한 번 본 얼굴을 그린다는 뒤 내용과 이어지지 않는다."
+   },
+   {
+    "text": "valid",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"유효한\"이라서 기억의 종류를 나타내지 못한다."
+   }
+  ],
+  "explanation": "한 번 본 얼굴을 그린다는 뒤 내용이 단서다. 보는 일과 관련된 기억은 visual memory이고, visible은 \"눈에 보이는\"이다.",
+  "confusionReason": "같은 vis-(보다)에서 끝만 다르다. visible은 \"눈에 보이는\", visual은 보는 일과 관련된 \"시각의\"이다.",
+  "comparison": [
+   "visible: -ible: 눈에 보이는",
+   "visual: -ual: 시각의, 보는 것과 관련된"
+  ],
+  "sentenceKo": "화가들은 시각적 기억력이 뛰어난 경우가 많아서 한 번 본 얼굴도 그릴 수 있다."
+ },
+ {
+  "id": "q_0493_m1",
+  "rev": 1,
+  "group": "choice / choose",
+  "cause": "pos",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "choice",
+  "answer": "선택",
+  "options": [
+   {
+    "text": "선택",
+    "isAnswer": true,
+    "from": "choice (선택)",
+    "rationale": "정답. 고르는 일이나 고른 것을 가리키는 명사다."
+   },
+   {
+    "text": "고르다",
+    "isAnswer": false,
+    "from": "choose (고르다)",
+    "rationale": "동사 choose의 뜻이다. 품사를 헷갈린 함정이다."
+   },
+   {
+    "text": "목소리",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 voice(목소리)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "합창단",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 choir(합창단)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "choice는 명사 \"선택\"이다. 동사 \"고르다\"는 choose다.",
+  "confusionReason": "철자와 소리가 닮았다. choice는 명사 \"선택\", choose는 동사 \"고르다\"이다.",
+  "comparison": [
+   "choice: 명사: 선택 (끝이 -ice)",
+   "choose: 동사: 고르다 (끝이 -oose)"
+  ],
+  "example": {
+   "en": "You made a good choice for dinner.",
+   "ko": "너는 저녁 메뉴를 잘 선택했다."
+  }
+ },
+ {
+  "id": "q_0493_c1",
+  "rev": 1,
+  "group": "choice / choose",
+  "cause": "pos",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "It is hard to ____ between these two dresses because I like both.",
+  "answer": "choose",
+  "options": [
+   {
+    "text": "choose",
+    "isAnswer": true,
+    "from": "choose (고르다)",
+    "rationale": "정답. to 뒤에 동사원형이 오고, choose between은 \"~ 중에서 고르다\"이다."
+   },
+   {
+    "text": "choice",
+    "isAnswer": false,
+    "from": "choice (선택)",
+    "rationale": "명사 \"선택\"이라서 to 뒤 동사 자리에 맞지 않는다."
+   },
+   {
+    "text": "chose",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "choose의 과거형이라서 to 뒤에 올 수 없다."
+   },
+   {
+    "text": "chosen",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "choose의 과거분사라서 to 뒤에 올 수 없다."
+   }
+  ],
+  "explanation": "It is hard to 뒤는 동사원형 자리다. 동사 \"고르다\"는 choose이고, choice는 명사 \"선택\"이다.",
+  "confusionReason": "철자와 소리가 닮았다. choice는 명사 \"선택\", choose는 동사 \"고르다\"이다.",
+  "comparison": [
+   "choice: 명사: 선택 (끝이 -ice)",
+   "choose: 동사: 고르다 (끝이 -oose)"
+  ],
+  "sentenceKo": "두 드레스가 다 마음에 들어서 하나를 고르기 어렵다."
+ },
+ {
+  "id": "q_0494_m1",
+  "rev": 1,
+  "group": "prophecy / prophesy",
+  "cause": "pos",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "prophecy",
+  "answer": "예언",
+  "options": [
+   {
+    "text": "예언",
+    "isAnswer": true,
+    "from": "prophecy (예언)",
+    "rationale": "정답. 앞으로 일어날 일을 미리 말한 것, 곧 명사다."
+   },
+   {
+    "text": "예언하다",
+    "isAnswer": false,
+    "from": "prophesy (예언하다)",
+    "rationale": "-sy로 끝나는 동사 prophesy의 뜻이다."
+   },
+   {
+    "text": "예언자",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 prophet(예언자)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "이익",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "발음이 닮은 profit(이익)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "prophecy(-cy)는 명사 \"예언\"이다. -sy로 끝나는 prophesy는 동사 \"예언하다\"이다.",
+  "confusionReason": "c와 s 한 글자만 다르다. prophecy(-cy)는 명사 \"예언\", prophesy(-sy)는 동사 \"예언하다\"이다.",
+  "comparison": [
+   "prophecy: 명사: 예언 (끝이 -cy)",
+   "prophesy: 동사: 예언하다 (끝이 -sy)"
+  ],
+  "example": {
+   "en": "The old prophecy finally came true.",
+   "ko": "그 오래된 예언은 마침내 실현되었다."
+  }
+ },
+ {
+  "id": "q_0494_c1",
+  "rev": 1,
+  "group": "prophecy / prophesy",
+  "cause": "pos",
+  "difficulty": "advanced",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Nobody can ____ exactly what will happen in the next hundred years.",
+  "answer": "prophesy",
+  "options": [
+   {
+    "text": "prophesy",
+    "isAnswer": true,
+    "from": "prophesy (예언하다)",
+    "rationale": "정답. can 뒤 동사 자리이고, -sy로 끝나는 동사 \"예언하다\"이다."
+   },
+   {
+    "text": "prophecy",
+    "isAnswer": false,
+    "from": "prophecy (예언)",
+    "rationale": "-cy로 끝나는 명사 \"예언\"이라서 can 뒤 동사 자리에 맞지 않는다."
+   },
+   {
+    "text": "prophet",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "명사 \"예언자\"라서 can 뒤 동사 자리에 맞지 않는다."
+   },
+   {
+    "text": "profit",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"이익을 얻다\"라서 무슨 일이 일어날지와 이어지지 않는다."
+   }
+  ],
+  "explanation": "can 뒤는 동사 자리이고, 앞날을 미리 말한다는 내용이 단서다. 동사는 -sy로 끝나는 prophesy, 명사는 prophecy다.",
+  "confusionReason": "c와 s 한 글자만 다르다. prophecy(-cy)는 명사 \"예언\", prophesy(-sy)는 동사 \"예언하다\"이다.",
+  "comparison": [
+   "prophecy: 명사: 예언 (끝이 -cy)",
+   "prophesy: 동사: 예언하다 (끝이 -sy)"
+  ],
+  "sentenceKo": "앞으로 백 년 동안 무슨 일이 일어날지 정확히 예언할 수 있는 사람은 없다."
+ },
+ {
+  "id": "q_0496_m1",
+  "rev": 1,
+  "group": "expensive / valuable",
+  "cause": "nuance",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "expensive",
+  "answer": "비싼",
+  "options": [
+   {
+    "text": "비싼",
+    "isAnswer": true,
+    "from": "expensive (비싼)",
+    "rationale": "정답. 값이 많이 든다는 뜻이다."
+   },
+   {
+    "text": "귀중한",
+    "isAnswer": false,
+    "from": "valuable (귀중한)",
+    "rationale": "뜻이 닮은 valuable의 뜻이다. 비싸다고 해서 귀중한 것은 아니다."
+   },
+   {
+    "text": "광범위한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 extensive(광범위한)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "집중적인",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 intensive(집중적인)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "expensive는 값이 많이 드는 \"비싼\"이다. 가치가 큰 \"귀중한\"은 valuable이다.",
+  "confusionReason": "둘 다 \"값진\"처럼 느껴져 섞인다. expensive는 값이 많이 드는 \"비싼\", valuable은 쓸모나 가치가 큰 \"귀중한\"이다.",
+  "comparison": [
+   "expensive: 값이 많이 드는, 비싼",
+   "valuable: 가치가 큰, 귀중한"
+  ],
+  "example": {
+   "en": "Eating out every day is too expensive for me.",
+   "ko": "날마다 외식하는 것은 나에게 너무 비싸다."
+  }
+ },
+ {
+  "id": "q_0496_c1",
+  "rev": 1,
+  "group": "expensive / valuable",
+  "cause": "nuance",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Thank you for your advice; it was really ____ to me.",
+  "answer": "valuable",
+  "options": [
+   {
+    "text": "valuable",
+    "isAnswer": true,
+    "from": "valuable (귀중한)",
+    "rationale": "정답. 조언이 큰 도움이 되었다는 뜻이다."
+   },
+   {
+    "text": "expensive",
+    "isAnswer": false,
+    "from": "expensive (비싼)",
+    "rationale": "\"비싼\"이라서 값을 치르지 않은 조언과 맞지 않는다."
+   },
+   {
+    "text": "available",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"이용할 수 있는\"이라서 고맙다는 말과 이어지지 않는다."
+   },
+   {
+    "text": "variable",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"변하기 쉬운\"이라서 고맙다는 말과 이어지지 않는다."
+   }
+  ],
+  "explanation": "Thank you와 advice(조언)가 단서다. 도움이 된 조언은 valuable이고, expensive는 값이 \"비싼\"이다.",
+  "confusionReason": "둘 다 \"값진\"처럼 느껴져 섞인다. expensive는 값이 많이 드는 \"비싼\", valuable은 쓸모나 가치가 큰 \"귀중한\"이다.",
+  "comparison": [
+   "expensive: 값이 많이 드는, 비싼",
+   "valuable: 가치가 큰, 귀중한"
+  ],
+  "sentenceKo": "조언 고마워요. 저에게 정말 귀중했어요."
+ },
+ {
+  "id": "q_0497_m1",
+  "rev": 1,
+  "group": "enervate / energize",
+  "cause": "polarity",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "enervate",
+  "answer": "기력을 빼앗다",
+  "options": [
+   {
+    "text": "기력을 빼앗다",
+    "isAnswer": true,
+    "from": "enervate (기력을 빼앗다)",
+    "rationale": "정답. 힘이 빠지고 약해지게 만든다는 뜻이다."
+   },
+   {
+    "text": "활력을 주다",
+    "isAnswer": false,
+    "from": "energize (활력을 주다)",
+    "rationale": "energy와 닮은 철자 때문에 반대로 짐작한 함정이다. energize의 뜻이다."
+   },
+   {
+    "text": "흥분시키다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "energy에서 \"힘이 넘치게 하다\"로 짐작하기 쉬운 오답이다."
+   },
+   {
+    "text": "열거하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 enumerate(열거하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "enervate는 \"기력을 빼앗다\"이다. energy와 닮았다고 \"활력을 주다\"로 읽으면 뜻이 반대가 된다. 그 뜻은 energize다.",
+  "confusionReason": "energy와 철자가 닮아 \"활력을 주다\"로 짐작하기 쉽다. 실제 enervate는 반대로 \"기력을 빼앗다\"이다.",
+  "comparison": [
+   "enervate: 기력을 빼앗다, 약하게 만들다",
+   "energize: 활력을 주다"
+  ],
+  "example": {
+   "en": "The long illness enervated him for months.",
+   "ko": "오랜 병으로 그는 몇 달 동안 기력을 잃었다."
+  }
+ },
+ {
+  "id": "q_0497_c1",
+  "rev": 1,
+  "group": "enervate / energize",
+  "cause": "polarity",
+  "difficulty": "advanced",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The long, humid summer ____ everyone, and nobody had the strength to work.",
+  "answer": "enervated",
+  "options": [
+   {
+    "text": "enervated",
+    "isAnswer": true,
+    "from": "enervate (기력을 빼앗다)",
+    "rationale": "정답. 더위가 사람들의 기력을 빼앗았다는 뜻이다."
+   },
+   {
+    "text": "energized",
+    "isAnswer": false,
+    "from": "energize (활력을 주다)",
+    "rationale": "\"활력을 주었다\"라서 일할 힘이 없었다는 뒤 내용과 맞지 않는다."
+   },
+   {
+    "text": "encouraged",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"격려했다\"라서 일할 힘이 없었다는 뒤 내용과 맞지 않는다."
+   },
+   {
+    "text": "entertained",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"즐겁게 했다\"라서 일할 힘이 없었다는 뒤 내용과 이어지지 않는다."
+   }
+  ],
+  "explanation": "nobody had the strength(아무도 힘이 없었다)가 단서다. 기력을 빼앗는 것은 enervate이고, energize는 반대로 \"활력을 주다\"이다.",
+  "confusionReason": "energy와 철자가 닮아 \"활력을 주다\"로 짐작하기 쉽다. 실제 enervate는 반대로 \"기력을 빼앗다\"이다.",
+  "comparison": [
+   "enervate: 기력을 빼앗다, 약하게 만들다",
+   "energize: 활력을 주다"
+  ],
+  "sentenceKo": "길고 습한 여름에 모두가 기력을 빼앗겨서 아무도 일할 힘이 없었다."
+ },
+ {
+  "id": "q_0498_m1",
+  "rev": 1,
+  "group": "glamour / curvy",
+  "cause": "konglish",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "glamour",
+  "answer": "화려한 매력",
+  "options": [
+   {
+    "text": "화려한 매력",
+    "isAnswer": true,
+    "from": "glamour (화려한 매력)",
+    "rationale": "정답. 화려하고 멋져 보이는 매력이다."
+   },
+   {
+    "text": "풍만한 몸매",
+    "isAnswer": false,
+    "from": "curvy (곡선미 있는)",
+    "rationale": "한국식 \"글래머\"의 뜻이다. 영어로는 curvy로 나타낸다."
+   },
+   {
+    "text": "문법",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 grammar(문법)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "우울함",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 gloom(우울함)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "glamour는 화려하고 멋진 \"화려한 매력\"이다. 한국식 \"글래머\"처럼 몸매를 말할 때는 curvy를 쓴다.",
+  "confusionReason": "한국에서 \"글래머\"는 몸매가 풍만한 사람을 말한다. 영어 glamour는 \"화려한 매력\"이고, 그 몸매는 curvy로 나타낸다.",
+  "comparison": [
+   "glamour: 화려하고 멋진 매력 (몸매와 무관)",
+   "curvy: 몸매가 곡선미 있는"
+  ],
+  "example": {
+   "en": "Many young people are drawn to the glamour of the fashion world.",
+   "ko": "많은 젊은이가 패션계의 화려한 매력에 끌린다."
+  }
+ },
+ {
+  "id": "q_0498_m2",
+  "rev": 1,
+  "group": "glamour / curvy",
+  "cause": "konglish",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "curvy",
+  "answer": "곡선미 있는",
+  "options": [
+   {
+    "text": "곡선미 있는",
+    "isAnswer": true,
+    "from": "curvy (곡선미 있는)",
+    "rationale": "정답. 몸매에 굴곡이 있다는 뜻이다."
+   },
+   {
+    "text": "화려한",
+    "isAnswer": false,
+    "from": "glamour (화려한 매력)",
+    "rationale": "glamour(화려한 매력)의 뜻이다. 몸매와는 관계가 없다."
+   },
+   {
+    "text": "곱슬곱슬한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 curly(곱슬곱슬한)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "호기심 많은",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "앞부분이 닮은 curious(호기심 많은)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "curvy는 몸매가 \"곡선미 있는\"이다. 한국식 \"글래머\"에 가까운 말이고, glamour는 \"화려한 매력\"이다.",
+  "confusionReason": "한국에서 \"글래머\"는 몸매가 풍만한 사람을 말한다. 영어 glamour는 \"화려한 매력\"이고, 그 몸매는 curvy로 나타낸다.",
+  "comparison": [
+   "glamour: 화려하고 멋진 매력 (몸매와 무관)",
+   "curvy: 몸매가 곡선미 있는"
+  ],
+  "example": {
+   "en": "The dress was designed for women with a curvy figure.",
+   "ko": "그 드레스는 곡선미 있는 몸매의 여성을 위해 만들어졌다."
+  }
+ },
+ {
+  "id": "q_0499_m1",
+  "rev": 1,
+  "group": "homepage / website",
+  "cause": "konglish",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "homepage",
+  "answer": "웹사이트의 첫 화면",
+  "options": [
+   {
+    "text": "웹사이트의 첫 화면",
+    "isAnswer": true,
+    "from": "homepage (웹사이트의 첫 화면)",
+    "rationale": "정답. 사이트에 들어가면 처음 나오는 대표 화면이다."
+   },
+   {
+    "text": "웹사이트 전체",
+    "isAnswer": false,
+    "from": "website (웹사이트)",
+    "rationale": "한국식 \"홈페이지\"의 뜻이다. 영어로는 website다."
+   },
+   {
+    "text": "즐겨찾기 목록",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "인터넷 용어라 섞어 떠올리기 쉽지만 bookmarks에 해당한다."
+   },
+   {
+    "text": "검색 결과 화면",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "인터넷 화면이라 떠올리기 쉽지만 homepage의 뜻이 아니다."
+   }
+  ],
+  "explanation": "homepage는 사이트에 들어가면 처음 나오는 \"첫 화면\"이다. 여러 페이지로 된 사이트 전체는 website다.",
+  "confusionReason": "한국에서 \"홈페이지\"는 사이트 전체를 말한다. 영어 homepage는 사이트의 첫 화면이고, 사이트 전체는 website다.",
+  "comparison": [
+   "homepage: 사이트에 들어가면 처음 나오는 화면",
+   "website: 여러 페이지로 된 사이트 전체"
+  ],
+  "example": {
+   "en": "Click the logo to go back to the homepage.",
+   "ko": "로고를 누르면 첫 화면으로 돌아간다."
+  }
+ },
+ {
+  "id": "q_0499_c1",
+  "rev": 1,
+  "group": "homepage / website",
+  "cause": "konglish",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The company has a ____ with more than fifty pages about its products.",
+  "answer": "website",
+  "options": [
+   {
+    "text": "website",
+    "isAnswer": true,
+    "from": "website (웹사이트)",
+    "rationale": "정답. 여러 페이지로 이루어진 사이트 전체다."
+   },
+   {
+    "text": "homepage",
+    "isAnswer": false,
+    "from": "homepage (웹사이트의 첫 화면)",
+    "rationale": "사이트의 첫 화면 한 장이라서 페이지가 쉰 개 넘게 있을 수 없다."
+   },
+   {
+    "text": "webpage",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "페이지 한 장이라서 페이지가 쉰 개 넘게 있다는 뜻과 맞지 않는다."
+   },
+   {
+    "text": "browser",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "사이트를 보는 프로그램이라서 회사가 페이지를 담아 둔 곳이 아니다."
+   }
+  ],
+  "explanation": "more than fifty pages(페이지 쉰 개 이상)가 단서다. 여러 페이지를 가진 사이트 전체는 website이고, homepage는 그중 첫 화면이다.",
+  "confusionReason": "한국에서 \"홈페이지\"는 사이트 전체를 말한다. 영어 homepage는 사이트의 첫 화면이고, 사이트 전체는 website다.",
+  "comparison": [
+   "homepage: 사이트에 들어가면 처음 나오는 화면",
+   "website: 여러 페이지로 된 사이트 전체"
+  ],
+  "sentenceKo": "그 회사에는 제품을 소개하는 페이지가 쉰 개가 넘는 웹사이트가 있다."
+ },
+ {
+  "id": "q_0501_m1",
+  "rev": 1,
+  "group": "object (반대하다·목적)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "object",
+  "context": "Many residents object to the plan to build a factory near the school.",
+  "answer": "반대하다",
+  "options": [
+   {
+    "text": "반대하다",
+    "isAnswer": true,
+    "from": "object (반대하다)",
+    "rationale": "정답. object to ~는 \"~에 반대하다\"이다."
+   },
+   {
+    "text": "물체",
+    "isAnswer": false,
+    "from": "object (물체)",
+    "rationale": "아는 뜻 \"물체\"에서 떠올린 함정이다. 여기서는 주어 뒤 동사로 쓰였다."
+   },
+   {
+    "text": "목적",
+    "isAnswer": false,
+    "from": "object (목적)",
+    "rationale": "object의 다른 뜻이지만 명사라서 이 문장의 동사 자리에 맞지 않는다."
+   },
+   {
+    "text": "주입하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 inject(주입하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "주어 residents 뒤에서 동사로 쓰였고 to the plan이 이어진다. object to ~는 \"~에 반대하다\"이다.",
+  "confusionReason": "\"물체\"로만 알기 쉽다. 동사 object to는 \"반대하다\", the object of ~는 \"목적\"으로도 많이 쓴다.",
+  "comparison": [
+   "object: 명사: 물체",
+   "object: 동사: 반대하다 (object to ~)",
+   "object: 명사: 목적 (the object of ~)"
+  ],
+  "example": {
+   "en": "Several parents objected to the new school rules.",
+   "ko": "몇몇 학부모가 새 학교 규칙에 반대했다."
+  }
+ },
+ {
+  "id": "q_0501_m2",
+  "rev": 1,
+  "group": "object (반대하다·목적)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "object",
+  "context": "The object of the game is to collect as many coins as possible.",
+  "answer": "목적",
+  "options": [
+   {
+    "text": "목적",
+    "isAnswer": true,
+    "from": "object (목적)",
+    "rationale": "정답. the object of ~ is to ...는 \"~의 목적은 …하는 것이다\"이다."
+   },
+   {
+    "text": "물체",
+    "isAnswer": false,
+    "from": "object (물체)",
+    "rationale": "아는 뜻 \"물체\"에서 떠올린 함정이다. 게임의 물체는 뜻이 통하지 않는다."
+   },
+   {
+    "text": "반대",
+    "isAnswer": false,
+    "from": "object (반대하다)",
+    "rationale": "동사 object(반대하다)에서 짐작한 함정이다."
+   },
+   {
+    "text": "주제",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 subject(주제)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "뒤에 is to collect(모으는 것이다)가 이어진다. 게임에서 이루려는 것이므로 object는 \"목적\"이다.",
+  "confusionReason": "\"물체\"로만 알기 쉽다. 동사 object to는 \"반대하다\", the object of ~는 \"목적\"으로도 많이 쓴다.",
+  "comparison": [
+   "object: 명사: 물체",
+   "object: 동사: 반대하다 (object to ~)",
+   "object: 명사: 목적 (the object of ~)"
+  ],
+  "example": {
+   "en": "The object of this class is to help you speak with confidence.",
+   "ko": "이 수업의 목적은 여러분이 자신 있게 말하도록 돕는 것이다."
+  }
+ },
+ {
+  "id": "q_0502_m1",
+  "rev": 1,
+  "group": "company (동행·손님)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "company",
+  "context": "Thank you for your company on the long train ride; I didn't feel lonely at all.",
+  "answer": "동행",
+  "options": [
+   {
+    "text": "동행",
+    "isAnswer": true,
+    "from": "company (동행)",
+    "rationale": "정답. 곁에 함께 있어 준 것을 말한다."
+   },
+   {
+    "text": "회사",
+    "isAnswer": false,
+    "from": "company (회사)",
+    "rationale": "아는 뜻 \"회사\"에서 떠올린 함정이다. 외롭지 않았다는 뒤 내용과 맞지 않는다."
+   },
+   {
+    "text": "객실",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "기차 문맥과 철자가 닮은 compartment(객실)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "초대",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "Thank you for your ~라는 인사 틀에서 떠올리기 쉽지만 company의 뜻이 아니다."
+   }
+  ],
+  "explanation": "외롭지 않았다(didn't feel lonely)는 뒤 내용이 단서다. 여기서 company는 곁에 있어 준 \"동행\"이다.",
+  "confusionReason": "\"회사\"로만 알기 쉽다. company는 \"함께 있어 줌(동행)\", 집에 오는 \"손님\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+   "company: 회사",
+   "company: 함께 있어 줌, 동행",
+   "company: 집에 오는 손님 (셀 수 없음)"
+  ],
+  "example": {
+   "en": "I enjoyed her company during the long walk home.",
+   "ko": "집까지 오래 걸어가는 동안 그녀와 함께여서 즐거웠다."
+  }
+ },
+ {
+  "id": "q_0502_m2",
+  "rev": 1,
+  "group": "company (동행·손님)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "company",
+  "context": "We are expecting company for dinner, so please set two more plates.",
+  "answer": "손님",
+  "options": [
+   {
+    "text": "손님",
+    "isAnswer": true,
+    "from": "company (손님)",
+    "rationale": "정답. 집에 찾아오는 사람을 말하며 셀 수 없는 명사로 쓴다."
+   },
+   {
+    "text": "회사",
+    "isAnswer": false,
+    "from": "company (회사)",
+    "rationale": "아는 뜻 \"회사\"에서 떠올린 함정이다. 앞에 a가 없고 접시를 더 놓는다는 문맥과 맞지 않는다."
+   },
+   {
+    "text": "택배",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "expecting(기다리다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "소식",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "expecting(기다리다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "저녁에 접시를 두 개 더 놓는다는 내용이 단서다. 여기서 company는 집에 오는 \"손님\"이다.",
+  "confusionReason": "\"회사\"로만 알기 쉽다. company는 \"함께 있어 줌(동행)\", 집에 오는 \"손님\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+   "company: 회사",
+   "company: 함께 있어 줌, 동행",
+   "company: 집에 오는 손님 (셀 수 없음)"
+  ],
+  "example": {
+   "en": "Please clean your room because we have company tonight.",
+   "ko": "오늘 밤 손님이 오니까 방 좀 치워라."
+  }
+ },
+ {
+  "id": "q_0503_m1",
+  "rev": 1,
+  "group": "observe (준수하다·말하다)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "observe",
+  "context": "All drivers must observe the speed limit in school zones.",
+  "answer": "준수하다",
+  "options": [
+   {
+    "text": "준수하다",
+    "isAnswer": true,
+    "from": "observe (준수하다)",
+    "rationale": "정답. 법이나 규칙을 지킨다는 뜻이다."
+   },
+   {
+    "text": "관찰하다",
+    "isAnswer": false,
+    "from": "observe (관찰하다)",
+    "rationale": "아는 뜻 \"관찰하다\"에서 떠올린 함정이다. must와 speed limit(제한 속도)에는 지킨다는 뜻이 맞다."
+   },
+   {
+    "text": "보존하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 preserve(보존하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "예약하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 reserve(예약하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "목적어가 speed limit(제한 속도)이고 must가 있다. 규칙이 목적어면 observe는 \"준수하다\"이다.",
+  "confusionReason": "\"관찰하다\"로만 알기 쉽다. observe는 법·규칙을 \"준수하다\", 의견을 \"말하다\"라는 뜻으로도 쓴다.",
+  "comparison": [
+   "observe: 관찰하다",
+   "observe: 법·규칙을 준수하다",
+   "observe: 의견을 말하다 (remark)"
+  ],
+  "example": {
+   "en": "Visitors are asked to observe the rules of the library.",
+   "ko": "방문객은 도서관 규칙을 준수해 달라는 요청을 받는다."
+  }
+ },
+ {
+  "id": "q_0503_m2",
+  "rev": 1,
+  "group": "observe (준수하다·말하다)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "observe",
+  "context": "\"You look tired today,\" my teacher observed kindly.",
+  "answer": "말하다",
+  "options": [
+   {
+    "text": "말하다",
+    "isAnswer": true,
+    "from": "observe (말하다)",
+    "rationale": "정답. 따옴표 속 말을 전하는 동사로, 의견을 말한다는 뜻이다."
+   },
+   {
+    "text": "관찰하다",
+    "isAnswer": false,
+    "from": "observe (관찰하다)",
+    "rationale": "아는 뜻 \"관찰하다\"에서 떠올린 함정이다. 따옴표 속 말을 한 사람을 나타내는 자리다."
+   },
+   {
+    "text": "준수하다",
+    "isAnswer": false,
+    "from": "observe (준수하다)",
+    "rationale": "observe의 다른 뜻이지만 목적어가 규칙·법일 때 쓴다."
+   },
+   {
+    "text": "봉사하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 serve(봉사하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "따옴표 속 말 뒤에 쓰여 그 말을 한 사람을 나타낸다. 이때 observe는 said처럼 \"말하다\"이다.",
+  "confusionReason": "\"관찰하다\"로만 알기 쉽다. observe는 법·규칙을 \"준수하다\", 의견을 \"말하다\"라는 뜻으로도 쓴다.",
+  "comparison": [
+   "observe: 관찰하다",
+   "observe: 법·규칙을 준수하다",
+   "observe: 의견을 말하다 (remark)"
+  ],
+  "example": {
+   "en": "\"It looks like rain,\" he observed, closing the window.",
+   "ko": "\"비가 올 것 같네.\" 그가 창문을 닫으며 말했다."
+  }
+ },
+ {
+  "id": "q_0504_m1",
+  "rev": 1,
+  "group": "temple (관자놀이)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "temple",
+  "context": "She pressed her fingers to her temples because of a bad headache.",
+  "answer": "관자놀이",
+  "options": [
+   {
+    "text": "관자놀이",
+    "isAnswer": true,
+    "from": "temple (관자놀이)",
+    "rationale": "정답. 머리 양옆, 눈과 귀 사이의 부분이다."
+   },
+   {
+    "text": "사원",
+    "isAnswer": false,
+    "from": "temple (사원)",
+    "rationale": "아는 뜻 \"절, 신전\"에서 떠올린 함정이다. her temples와 손가락을 댄다는 문맥에 맞지 않는다."
+   },
+   {
+    "text": "이마",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "두통 문맥에서 떠올리기 쉽지만 이마는 forehead다."
+   },
+   {
+    "text": "체온",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 temperature(체온)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "두통(headache) 때문에 자기 몸(her temples)에 손가락을 댔다. 이때 temple은 \"관자놀이\"다.",
+  "confusionReason": "\"절, 신전\"으로만 알기 쉽다. temple은 눈과 귀 사이의 \"관자놀이\"라는 뜻도 있다.",
+  "comparison": [
+   "temple: 절·신전 같은 사원",
+   "temple: 머리 양옆의 관자놀이"
+  ],
+  "example": {
+   "en": "He rubbed his temples after hours of studying.",
+   "ko": "그는 몇 시간 공부한 뒤 관자놀이를 문질렀다."
+  }
+ },
+ {
+  "id": "q_0504_m2",
+  "rev": 1,
+  "group": "temple (관자놀이)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "temple",
+  "context": "We visited an old temple in the mountains where monks still live.",
+  "answer": "사원",
+  "options": [
+   {
+    "text": "사원",
+    "isAnswer": true,
+    "from": "temple (사원)",
+    "rationale": "정답. 승려가 사는 산속의 절이다."
+   },
+   {
+    "text": "관자놀이",
+    "isAnswer": false,
+    "from": "temple (관자놀이)",
+    "rationale": "temple의 다른 뜻이지만 신체 부위라서 방문하는 장소가 될 수 없다."
+   },
+   {
+    "text": "궁전",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "오래된 건물을 찾아간다는 문맥에서 떠올리기 쉽지만 궁전은 palace다."
+   },
+   {
+    "text": "견본",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 template(견본)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "산속에 있고 승려(monks)가 사는 곳이다. 이때 temple은 \"사원(절)\"이다.",
+  "confusionReason": "\"절, 신전\"으로만 알기 쉽다. temple은 눈과 귀 사이의 \"관자놀이\"라는 뜻도 있다.",
+  "comparison": [
+   "temple: 절·신전 같은 사원",
+   "temple: 머리 양옆의 관자놀이"
+  ],
+  "example": {
+   "en": "Many tourists visit the ancient temple every year.",
+   "ko": "해마다 많은 관광객이 그 오래된 사원을 찾는다."
+  }
+ },
+ {
+  "id": "q_0505_m1",
+  "rev": 1,
+  "group": "long (갈망하다)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "long",
+  "context": "After six months abroad, I long for my mother's cooking.",
+  "answer": "갈망하다",
+  "options": [
+   {
+    "text": "갈망하다",
+    "isAnswer": true,
+    "from": "long (갈망하다)",
+    "rationale": "정답. long for ~는 \"~을 몹시 바라다, 그리워하다\"이다."
+   },
+   {
+    "text": "길게 늘이다",
+    "isAnswer": false,
+    "from": "long (긴)",
+    "rationale": "아는 뜻 \"긴\"에서 짐작한 함정이다. long은 이 뜻의 동사로 쓰지 않는다."
+   },
+   {
+    "text": "속하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 belong(속하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "오래 머물다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"긴 시간\"에서 짐작하기 쉬운 오답이다. long은 이 뜻의 동사로 쓰지 않는다."
+   }
+  ],
+  "explanation": "주어 I 뒤 동사로 쓰였고 for가 이어진다. long for ~는 \"~을 갈망하다\"이다.",
+  "confusionReason": "\"긴\"으로만 알기 쉽다. 동사 long for ~는 \"~을 갈망하다, 몹시 그리워하다\"이다.",
+  "comparison": [
+   "long: 형용사: 긴",
+   "long: 동사: 갈망하다 (long for ~)"
+  ],
+  "example": {
+   "en": "Many city workers long for a quiet life in the country.",
+   "ko": "많은 도시 직장인이 시골의 조용한 삶을 갈망한다."
+  }
+ },
+ {
+  "id": "q_0505_m2",
+  "rev": 1,
+  "group": "long (갈망하다)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "long",
+  "context": "We waited a long time for the bus in the rain.",
+  "answer": "긴",
+  "options": [
+   {
+    "text": "긴",
+    "isAnswer": true,
+    "from": "long (긴)",
+    "rationale": "정답. a long time은 \"긴 시간\"이다."
+   },
+   {
+    "text": "갈망하는",
+    "isAnswer": false,
+    "from": "long (갈망하다)",
+    "rationale": "뒤에 for가 있어 long for(갈망하다)로 착각하기 쉬운 함정이다. 여기서는 time을 꾸민다."
+   },
+   {
+    "text": "속한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 belong(속하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "외로운",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 lonely(외로운)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "long이 a와 time 사이에서 time을 꾸민다. for는 wait for(기다리다)에 붙은 말이라 long for가 아니다.",
+  "confusionReason": "\"긴\"으로만 알기 쉽다. 동사 long for ~는 \"~을 갈망하다, 몹시 그리워하다\"이다.",
+  "comparison": [
+   "long: 형용사: 긴",
+   "long: 동사: 갈망하다 (long for ~)"
+  ],
+  "example": {
+   "en": "It was a long day, so I went to bed early.",
+   "ko": "긴 하루여서 나는 일찍 잠자리에 들었다."
+  }
+ },
+ {
+  "id": "q_0508_m1",
+  "rev": 1,
+  "group": "trail / trial",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "trail",
+  "answer": "오솔길",
+  "options": [
+   {
+    "text": "오솔길",
+    "isAnswer": true,
+    "from": "trail (오솔길)",
+    "rationale": "정답. 숲이나 산속에 난 좁은 길이다."
+   },
+   {
+    "text": "재판",
+    "isAnswer": false,
+    "from": "trial (재판)",
+    "rationale": "a와 i의 자리가 바뀐 trial의 뜻이다."
+   },
+   {
+    "text": "기차",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "한 글자 다른 train에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "시도",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "trial and error(시행착오)의 trial에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "trail은 숲이나 산에 난 \"오솔길\"이다. a와 i가 자리를 바꾼 trial은 \"재판·시험\"이다.",
+  "confusionReason": "a와 i의 자리만 바뀌어 철자가 거의 같다. trail은 \"오솔길·자취\", trial은 \"재판·시험\"이다.",
+  "comparison": [
+   "trail: 오솔길, 지나간 자취 (tr-a-il)",
+   "trial: 재판, 시험 (tr-i-al)"
+  ],
+  "example": {
+   "en": "We walked along a narrow trail through the forest.",
+   "ko": "우리는 숲속으로 난 좁은 오솔길을 따라 걸었다."
+  }
+ },
+ {
+  "id": "q_0508_c1",
+  "rev": 1,
+  "group": "trail / trial",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The ____ lasted three weeks before the jury made its decision.",
+  "answer": "trial",
+  "options": [
+   {
+    "text": "trial",
+    "isAnswer": true,
+    "from": "trial (재판)",
+    "rationale": "정답. 배심원단(jury)이 결정을 내리는 것은 재판이다."
+   },
+   {
+    "text": "trail",
+    "isAnswer": false,
+    "from": "trail (오솔길)",
+    "rationale": "\"오솔길\"이라 배심원단이 결정을 내리는 문맥과 맞지 않는다."
+   },
+   {
+    "text": "trait",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"특성\"이라 3주 동안 이어진다는 문맥과 맞지 않는다."
+   },
+   {
+    "text": "treaty",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"조약\"이라 배심원단과 관계가 없다."
+   }
+  ],
+  "explanation": "jury(배심원단)가 단서다. 법정에서 죄를 가리는 \"재판\"은 trial이다. 철자가 닮은 trail은 \"오솔길\"이다.",
+  "confusionReason": "a와 i의 자리만 바뀌어 철자가 거의 같다. trail은 \"오솔길·자취\", trial은 \"재판·시험\"이다.",
+  "comparison": [
+   "trail: 오솔길, 지나간 자취 (tr-a-il)",
+   "trial: 재판, 시험 (tr-i-al)"
+  ],
+  "sentenceKo": "재판은 배심원단이 결정을 내리기까지 3주 동안 이어졌다."
+ },
+ {
+  "id": "q_0509_m1",
+  "rev": 1,
+  "group": "trial (재판·시험)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "trial",
+  "context": "The trial lasted two weeks, and the judge listened to ten witnesses.",
+  "answer": "재판",
+  "options": [
+   {
+    "text": "재판",
+    "isAnswer": true,
+    "from": "trial (재판)",
+    "rationale": "정답. 판사가 증인들의 말을 듣는 법정 절차다."
+   },
+   {
+    "text": "시험",
+    "isAnswer": false,
+    "from": "trial (시험)",
+    "rationale": "trial의 다른 뜻이지만 판사와 증인이 나오는 문맥과 맞지 않는다."
+   },
+   {
+    "text": "오솔길",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 trail에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "증언",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "증인(witnesses)이라는 말에서 떠올리기 쉽지만 증언은 testimony다."
+   }
+  ],
+  "explanation": "judge와 witnesses가 나오므로 trial은 \"재판\"이다. 아는 뜻 \"시험\"은 효과나 성능을 알아볼 때 쓴다.",
+  "confusionReason": "trial을 \"시도·시험\"으로만 알기 쉽다. 법정에서는 죄를 가리는 \"재판\"이라는 뜻으로 많이 쓴다.",
+  "comparison": [
+   "trial: 재판 (법정, 판사, 배심원)",
+   "trial: 시험 (효과·성능을 알아봄)"
+  ],
+  "example": {
+   "en": "The trial ended when the jury found him not guilty.",
+   "ko": "배심원단이 그에게 무죄 평결을 내리면서 재판이 끝났다."
+  }
+ },
+ {
+  "id": "q_0509_m2",
+  "rev": 1,
+  "group": "trial (재판·시험)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "trial",
+  "context": "Scientists ran a trial to see whether the new medicine really works.",
+  "answer": "시험",
+  "options": [
+   {
+    "text": "시험",
+    "isAnswer": true,
+    "from": "trial (시험)",
+    "rationale": "정답. 약이 정말 듣는지 알아보는 시험이다."
+   },
+   {
+    "text": "재판",
+    "isAnswer": false,
+    "from": "trial (재판)",
+    "rationale": "trial의 다른 뜻이지만 과학자가 약의 효과를 알아보는 문맥과 맞지 않는다."
+   },
+   {
+    "text": "흔적",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 trail(자취)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "처방",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "약이라는 문맥에서 떠올리기 쉽지만 trial의 뜻이 아니다."
+   }
+  ],
+  "explanation": "약이 듣는지 알아보려고 한 것이므로 trial은 \"시험\"이다. 판사나 배심원이 나오면 \"재판\"이다.",
+  "confusionReason": "trial을 \"시도·시험\"으로만 알기 쉽다. 법정에서는 죄를 가리는 \"재판\"이라는 뜻으로 많이 쓴다.",
+  "comparison": [
+   "trial: 재판 (법정, 판사, 배심원)",
+   "trial: 시험 (효과·성능을 알아봄)"
+  ],
+  "example": {
+   "en": "The two-week trial showed that the new medicine was safe.",
+   "ko": "2주간의 시험에서 새 약이 안전하다는 것이 드러났다."
+  }
+ },
+ {
+  "id": "q_0510_m1",
+  "rev": 1,
+  "group": "ordinary / orderly",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "orderly",
+  "answer": "질서 정연한",
+  "options": [
+   {
+    "text": "질서 정연한",
+    "isAnswer": true,
+    "from": "orderly (질서 정연한)",
+    "rationale": "정답. 차례와 질서가 잘 잡힌 모습이다."
+   },
+   {
+    "text": "평범한",
+    "isAnswer": false,
+    "from": "ordinary (평범한)",
+    "rationale": "모양이 닮은 ordinary의 뜻이다."
+   },
+   {
+    "text": "명령조의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "order(명령하다)에서 짐작하기 쉬운 오답이다."
+   },
+   {
+    "text": "주문 제작한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "order(주문하다)에서 짐작하기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "orderly는 order(질서)에 -ly가 붙어 \"질서 정연한\"이다. 모양이 닮은 ordinary는 \"평범한\"이다.",
+  "confusionReason": "둘 다 order와 닮은 꼴이라 뜻을 섞기 쉽다. ordinary는 \"평범한\", orderly는 \"질서 정연한\"이다.",
+  "comparison": [
+   "ordinary: 평범한, 보통의",
+   "orderly: 질서 정연한, 가지런한"
+  ],
+  "example": {
+   "en": "The students left the building in an orderly line.",
+   "ko": "학생들은 질서 정연하게 줄을 지어 건물을 나갔다."
+  }
+ },
+ {
+  "id": "q_0510_c1",
+  "rev": 1,
+  "group": "ordinary / orderly",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He is not a superhero, just an ____ man with a normal job.",
+  "answer": "ordinary",
+  "options": [
+   {
+    "text": "ordinary",
+    "isAnswer": true,
+    "from": "ordinary (평범한)",
+    "rationale": "정답. 슈퍼히어로와 대비되는 \"평범한\" 사람이다."
+   },
+   {
+    "text": "orderly",
+    "isAnswer": false,
+    "from": "orderly (질서 정연한)",
+    "rationale": "\"질서 정연한\"이라 슈퍼히어로와 대비되는 문맥에 맞지 않는다."
+   },
+   {
+    "text": "extraordinary",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"비범한\"이라 just ... with a normal job과 어긋난다."
+   },
+   {
+    "text": "original",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"독창적인\"이라 normal job과 어울리지 않는다."
+   }
+  ],
+  "explanation": "not a superhero, just ... normal job이 단서다. 특별할 것 없는 \"평범한\"은 ordinary다. orderly는 \"질서 정연한\"이다.",
+  "confusionReason": "둘 다 order와 닮은 꼴이라 뜻을 섞기 쉽다. ordinary는 \"평범한\", orderly는 \"질서 정연한\"이다.",
+  "comparison": [
+   "ordinary: 평범한, 보통의",
+   "orderly: 질서 정연한, 가지런한"
+  ],
+  "sentenceKo": "그는 슈퍼히어로가 아니라 평범한 직업을 가진 평범한 남자일 뿐이다."
+ },
+ {
+  "id": "q_0511_m1",
+  "rev": 1,
+  "group": "peerless / ordinary",
+  "cause": "polarity",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "peerless",
+  "answer": "비할 데 없는",
+  "options": [
+   {
+    "text": "비할 데 없는",
+    "isAnswer": true,
+    "from": "peerless (비할 데 없는)",
+    "rationale": "정답. 견줄 만한 상대가 없을 만큼 뛰어나다는 뜻이다."
+   },
+   {
+    "text": "평범한",
+    "isAnswer": false,
+    "from": "ordinary (평범한)",
+    "rationale": "정반대에 가까운 ordinary의 뜻이다. -less를 부정으로 읽으면 이쪽으로 짐작하기 쉽다."
+   },
+   {
+    "text": "보잘것없는",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "-less를 \"가치가 없는\"으로 읽어 짐작한 오답이다."
+   },
+   {
+    "text": "동료가 없는",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "peer(또래·동료)에 -less를 그대로 붙여 짐작한 오답이다."
+   }
+  ],
+  "explanation": "peer는 \"대등한 상대\"이고 peerless는 그런 상대가 없다는 뜻, 곧 \"비할 데 없는\"이다. 깎아내리는 말이 아니라 최고라는 칭찬이며, 평범한(ordinary)과는 반대다.",
+  "confusionReason": "-less를 \"없는·못한\"으로 읽어 \"보잘것없는\"으로 짐작하기 쉽다. peer는 \"대등한 사람\"이라 peerless는 \"견줄 상대가 없는\", 즉 최고라는 뜻이다.",
+  "comparison": [
+   "peerless: 비할 데 없는, 최고의",
+   "ordinary: 평범한, 보통의"
+  ],
+  "example": {
+   "en": "The pianist gave a peerless performance that night.",
+   "ko": "그 피아니스트는 그날 밤 비할 데 없는 연주를 했다."
+  }
+ },
+ {
+  "id": "q_0511_c1",
+  "rev": 1,
+  "group": "peerless / ordinary",
+  "cause": "polarity",
+  "difficulty": "advanced",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Her ____ skill on the violin won her first prize in every contest she entered.",
+  "answer": "peerless",
+  "options": [
+   {
+    "text": "peerless",
+    "isAnswer": true,
+    "from": "peerless (비할 데 없는)",
+    "rationale": "정답. 모든 대회에서 1등을 할 만큼 \"비할 데 없는\" 실력이다."
+   },
+   {
+    "text": "ordinary",
+    "isAnswer": false,
+    "from": "ordinary (평범한)",
+    "rationale": "\"평범한\" 실력으로는 모든 대회 1등이라는 결과와 맞지 않는다."
+   },
+   {
+    "text": "careless",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"부주의한\"이라 1등을 했다는 문맥과 어긋난다."
+   },
+   {
+    "text": "pointless",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"무의미한\"이라 실력을 칭찬하는 문맥과 어긋난다."
+   }
+  ],
+  "explanation": "won her first prize in every contest가 단서다. 이런 실력은 \"비할 데 없는\" peerless다. -less가 붙었지만 ordinary(평범한)와 반대 쪽 뜻이다.",
+  "confusionReason": "-less를 \"없는·못한\"으로 읽어 \"보잘것없는\"으로 짐작하기 쉽다. peer는 \"대등한 사람\"이라 peerless는 \"견줄 상대가 없는\", 즉 최고라는 뜻이다.",
+  "comparison": [
+   "peerless: 비할 데 없는, 최고의",
+   "ordinary: 평범한, 보통의"
+  ],
+  "sentenceKo": "그녀는 비할 데 없는 바이올린 실력으로 나가는 대회마다 1등을 했다."
+ },
+ {
+  "id": "q_0512_m1",
+  "rev": 1,
+  "group": "later / latter",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "latter",
+  "context": "I like both tea and coffee, but I usually choose the latter.",
+  "answer": "후자",
+  "options": [
+   {
+    "text": "후자",
+    "isAnswer": true,
+    "from": "latter (후자)",
+    "rationale": "정답. 앞에 나온 둘 중 뒤의 것(coffee)을 가리킨다."
+   },
+   {
+    "text": "나중",
+    "isAnswer": false,
+    "from": "later (나중에)",
+    "rationale": "t 하나인 later(나중에)에서 떠올린 함정이다."
+   },
+   {
+    "text": "전자",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "짝을 이루는 the former의 뜻이다."
+   },
+   {
+    "text": "사다리",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 ladder에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "the latter는 앞에 나온 둘 중 뒤의 것, 곧 \"후자\"다. 이 문장에서는 coffee를 가리킨다. t가 하나인 later는 \"나중에\"다.",
+  "confusionReason": "t 하나가 더 있을 뿐 철자가 같다. later는 \"나중에\", the latter는 둘 중 뒤에 말한 \"후자\"다.",
+  "comparison": [
+   "later: 부사: 나중에 (t 하나)",
+   "latter: the latter: 후자 (t 둘)"
+  ],
+  "example": {
+   "en": "Of the two plans, the latter seems cheaper.",
+   "ko": "두 계획 중 후자가 더 싸 보인다."
+  }
+ },
+ {
+  "id": "q_0512_c1",
+  "rev": 1,
+  "group": "later / latter",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "I'm busy right now, so I'll call you back ____.",
+  "answer": "later",
+  "options": [
+   {
+    "text": "later",
+    "isAnswer": true,
+    "from": "later (나중에)",
+    "rationale": "정답. 지금이 아닌 \"나중에\" 전화하겠다는 뜻이다."
+   },
+   {
+    "text": "latter",
+    "isAnswer": false,
+    "from": "latter (후자)",
+    "rationale": "\"후자\"라서 전화할 때를 말하는 이 문장의 뜻과 맞지 않는다."
+   },
+   {
+    "text": "lately",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"최근에\"라서 앞으로 할 일과 어울리지 않는다."
+   },
+   {
+    "text": "latest",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"최신의\"라서 이 자리에 맞지 않는다."
+   }
+  ],
+  "explanation": "right now와 대비되는 앞으로의 때를 말하므로 \"나중에\"인 later가 온다. t가 둘인 latter는 \"후자\"다.",
+  "confusionReason": "t 하나가 더 있을 뿐 철자가 같다. later는 \"나중에\", the latter는 둘 중 뒤에 말한 \"후자\"다.",
+  "comparison": [
+   "later: 부사: 나중에 (t 하나)",
+   "latter: the latter: 후자 (t 둘)"
+  ],
+  "sentenceKo": "지금은 바쁘니까 나중에 다시 전화할게."
+ },
+ {
+  "id": "q_0513_m1",
+  "rev": 1,
+  "group": "stationary / stationery",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "stationery",
+  "answer": "문구류",
+  "options": [
+   {
+    "text": "문구류",
+    "isAnswer": true,
+    "from": "stationery (문구류)",
+    "rationale": "정답. 펜·종이·봉투 같은 필기 용품이다."
+   },
+   {
+    "text": "정지 상태",
+    "isAnswer": false,
+    "from": "stationary (정지한)",
+    "rationale": "발음이 같은 stationary(정지한)에서 온 함정이다."
+   },
+   {
+    "text": "기차역",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "station(역)에서 짐작하기 쉬운 오답이다."
+   },
+   {
+    "text": "방송국",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "station(방송국)에서 짐작하기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "stationery(-ery)는 펜·종이 같은 \"문구류\"다. 발음이 같은 stationary(-ary)는 \"정지한\"이다.",
+  "confusionReason": "발음이 같고 a와 e 한 글자만 다르다. stationary는 \"정지한\", stationery는 \"문구류\"다.",
+  "comparison": [
+   "stationary: 형용사: 정지한 (-ary)",
+   "stationery: 명사: 문구류 (-ery)"
+  ],
+  "example": {
+   "en": "I bought some stationery, like pens and envelopes, for the new term.",
+   "ko": "새 학기를 맞아 펜과 봉투 같은 문구류를 좀 샀다."
+  }
+ },
+ {
+  "id": "q_0513_c1",
+  "rev": 1,
+  "group": "stationary / stationery",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The truck was ____ at the red light when a bike ran into it.",
+  "answer": "stationary",
+  "options": [
+   {
+    "text": "stationary",
+    "isAnswer": true,
+    "from": "stationary (정지한)",
+    "rationale": "정답. 빨간불에 \"멈춰 있는\" 상태다."
+   },
+   {
+    "text": "stationery",
+    "isAnswer": false,
+    "from": "stationery (문구류)",
+    "rationale": "\"문구류\"라서 트럭의 상태를 말할 수 없다."
+   },
+   {
+    "text": "sanitary",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"위생의\"라서 문맥과 맞지 않는다."
+   },
+   {
+    "text": "statutory",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"법에 정해진\"이라서 문맥과 맞지 않는다."
+   }
+  ],
+  "explanation": "at the red light가 단서다. 멈춰 있는 상태는 \"정지한\" stationary다. 발음이 같은 stationery는 \"문구류\"다.",
+  "confusionReason": "발음이 같고 a와 e 한 글자만 다르다. stationary는 \"정지한\", stationery는 \"문구류\"다.",
+  "comparison": [
+   "stationary: 형용사: 정지한 (-ary)",
+   "stationery: 명사: 문구류 (-ery)"
+  ],
+  "sentenceKo": "트럭이 빨간불에 멈춰 서 있을 때 자전거가 와서 부딪혔다."
+ },
+ {
+  "id": "q_0514_m1",
+  "rev": 1,
+  "group": "inhabitable / uninhabitable",
+  "cause": "polarity",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "inhabitable",
+  "answer": "살 수 있는",
+  "options": [
+   {
+    "text": "살 수 있는",
+    "isAnswer": true,
+    "from": "inhabitable (살 수 있는)",
+    "rationale": "정답. inhabit(살다)에 -able이 붙었다."
+   },
+   {
+    "text": "살 수 없는",
+    "isAnswer": false,
+    "from": "uninhabitable (살 수 없는)",
+    "rationale": "in-을 부정으로 읽었을 때 나오는 함정이다. 이 뜻은 uninhabitable이다."
+   },
+   {
+    "text": "습관적인",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "가운데 habit(습관)에서 짐작하기 쉬운 오답이다."
+   },
+   {
+    "text": "사람이 없는",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "in-을 부정으로 읽어 짐작하기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "inhabitable의 in-은 부정이 아니라 inhabit(살다)의 일부다. 그래서 \"살 수 있는\"이고, \"살 수 없는\"은 un-이 붙은 uninhabitable이다.",
+  "confusionReason": "in-을 부정 접두사로 보고 inhabitable을 \"살 수 없는\"으로 짐작하기 쉽다. 여기서 in-은 부정이 아니고 inhabit(살다)의 일부라서 \"살 수 있는\"이다.",
+  "comparison": [
+   "inhabitable: 살 수 있는 (inhabit + -able)",
+   "uninhabitable: 살 수 없는 (un- + inhabitable)"
+  ],
+  "example": {
+   "en": "Scientists are searching for inhabitable planets outside our solar system.",
+   "ko": "과학자들은 태양계 밖에서 사람이 살 수 있는 행성을 찾고 있다."
+  }
+ },
+ {
+  "id": "q_0514_c1",
+  "rev": 1,
+  "group": "inhabitable / uninhabitable",
+  "cause": "polarity",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "After the flood, the house was ____, so the family had to move out.",
+  "answer": "uninhabitable",
+  "options": [
+   {
+    "text": "uninhabitable",
+    "isAnswer": true,
+    "from": "uninhabitable (살 수 없는)",
+    "rationale": "정답. 집을 떠나야 했으니 \"살 수 없는\" 상태다."
+   },
+   {
+    "text": "inhabitable",
+    "isAnswer": false,
+    "from": "inhabitable (살 수 있는)",
+    "rationale": "\"살 수 있는\"이라서 이사를 나가야 했다는 문맥과 어긋난다."
+   },
+   {
+    "text": "inedible",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"먹을 수 없는\"이라 집에 쓰지 않는다."
+   },
+   {
+    "text": "invisible",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"보이지 않는\"이라 문맥과 맞지 않는다."
+   }
+  ],
+  "explanation": "had to move out이 단서다. 살 수 없게 된 집이므로 uninhabitable이다. inhabitable은 반대로 \"살 수 있는\"이다.",
+  "confusionReason": "in-을 부정 접두사로 보고 inhabitable을 \"살 수 없는\"으로 짐작하기 쉽다. 여기서 in-은 부정이 아니고 inhabit(살다)의 일부라서 \"살 수 있는\"이다.",
+  "comparison": [
+   "inhabitable: 살 수 있는 (inhabit + -able)",
+   "uninhabitable: 살 수 없는 (un- + inhabitable)"
+  ],
+  "sentenceKo": "홍수가 난 뒤 그 집은 살 수 없게 되어 가족은 이사를 나가야 했다."
+ },
+ {
+  "id": "q_0515_m1",
+  "rev": 1,
+  "group": "near / nearly",
+  "cause": "pos",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "nearly",
+  "answer": "거의",
+  "options": [
+   {
+    "text": "거의",
+    "isAnswer": true,
+    "from": "nearly (거의)",
+    "rationale": "정답. 어떤 정도에 아주 가깝다는 뜻이다."
+   },
+   {
+    "text": "가까이",
+    "isAnswer": false,
+    "from": "near (가까이)",
+    "rationale": "-ly 없는 near의 뜻이다. -ly를 붙여 짐작한 함정이다."
+   },
+   {
+    "text": "가까스로",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"겨우\"라는 뜻의 barely와 섞기 쉬운 오답이다."
+   },
+   {
+    "text": "새로",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 newly의 뜻이다."
+   }
+  ],
+  "explanation": "nearly는 \"거의\"다. 거리가 \"가까이\"라는 뜻은 -ly 없는 near가 맡는다.",
+  "confusionReason": "-ly를 붙이면 \"가까이\"의 부사가 될 것 같지만 nearly는 \"거의\"다. 거리가 가깝다는 말은 near로 한다.",
+  "comparison": [
+   "near: ~ 가까이에 (거리)",
+   "nearly: 거의 (정도)"
+  ],
+  "example": {
+   "en": "It took nearly two hours to get home in the snow.",
+   "ko": "눈 때문에 집에 가는 데 거의 두 시간이 걸렸다."
+  }
+ },
+ {
+  "id": "q_0515_c1",
+  "rev": 1,
+  "group": "near / nearly",
+  "cause": "pos",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "My school is ____ my house, so I can walk there in five minutes.",
+  "answer": "near",
+  "options": [
+   {
+    "text": "near",
+    "isAnswer": true,
+    "from": "near (가까이)",
+    "rationale": "정답. my house 앞에서 \"~ 가까이에\"라는 거리를 나타낸다."
+   },
+   {
+    "text": "nearly",
+    "isAnswer": false,
+    "from": "nearly (거의)",
+    "rationale": "\"거의\"라서 장소를 나타내는 이 문장의 뜻과 맞지 않는다."
+   },
+   {
+    "text": "neatly",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"깔끔하게\"라서 문맥과 맞지 않는다."
+   },
+   {
+    "text": "newly",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"새로\"라서 문맥과 맞지 않는다."
+   }
+  ],
+  "explanation": "5분이면 걸어간다는 것은 거리가 가깝다는 뜻이다. \"~ 가까이에\"는 near로 쓴다. nearly는 \"거의\"다.",
+  "confusionReason": "-ly를 붙이면 \"가까이\"의 부사가 될 것 같지만 nearly는 \"거의\"다. 거리가 가깝다는 말은 near로 한다.",
+  "comparison": [
+   "near: ~ 가까이에 (거리)",
+   "nearly: 거의 (정도)"
+  ],
+  "sentenceKo": "학교가 집 가까이에 있어서 5분이면 걸어서 간다."
+ },
+ {
+  "id": "q_0516_m1",
+  "rev": 1,
+  "group": "hostel / hostile",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "hostel",
+  "answer": "값싼 숙소",
+  "options": [
+   {
+    "text": "값싼 숙소",
+    "isAnswer": true,
+    "from": "hostel (값싼 숙소)",
+    "rationale": "정답. 여행자들이 묵는 저렴한 숙소다."
+   },
+   {
+    "text": "적대감",
+    "isAnswer": false,
+    "from": "hostile (적대적인)",
+    "rationale": "철자가 닮은 hostile(적대적인)에서 온 함정이다."
+   },
+   {
+    "text": "병원",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 hospital에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "인질",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 hostage에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "hostel은 여행자가 묵는 \"값싼 숙소\"다. i가 들어간 hostile은 \"적대적인\"이다.",
+  "confusionReason": "철자와 소리가 비슷하다. hostel은 여행자용 \"값싼 숙소\", hostile은 \"적대적인\"이다.",
+  "comparison": [
+   "hostel: 명사: 값싼 숙소, 호스텔",
+   "hostile: 형용사: 적대적인"
+  ],
+  "example": {
+   "en": "We stayed in a hostel and shared a room with six travelers.",
+   "ko": "우리는 값싼 숙소에 묵으며 여행자 여섯 명과 한 방을 썼다."
+  }
+ },
+ {
+  "id": "q_0516_c1",
+  "rev": 1,
+  "group": "hostel / hostile",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The villagers were ____ to strangers and refused to talk to them.",
+  "answer": "hostile",
+  "options": [
+   {
+    "text": "hostile",
+    "isAnswer": true,
+    "from": "hostile (적대적인)",
+    "rationale": "정답. 말도 하지 않으려 한 태도는 \"적대적인\" 것이다."
+   },
+   {
+    "text": "hostel",
+    "isAnswer": false,
+    "from": "hostel (값싼 숙소)",
+    "rationale": "\"값싼 숙소\"라서 사람의 태도를 말할 수 없다."
+   },
+   {
+    "text": "fragile",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"깨지기 쉬운\"이라 문맥과 맞지 않는다."
+   },
+   {
+    "text": "futile",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"헛된\"이라 사람의 태도를 말하는 문맥과 맞지 않는다."
+   }
+  ],
+  "explanation": "refused to talk to them이 단서다. 낯선 사람을 꺼리고 맞서는 태도는 hostile(적대적인)이다. 철자가 닮은 hostel은 \"값싼 숙소\"다.",
+  "confusionReason": "철자와 소리가 비슷하다. hostel은 여행자용 \"값싼 숙소\", hostile은 \"적대적인\"이다.",
+  "comparison": [
+   "hostel: 명사: 값싼 숙소, 호스텔",
+   "hostile: 형용사: 적대적인"
+  ],
+  "sentenceKo": "마을 사람들은 낯선 사람에게 적대적이어서 말도 섞으려 하지 않았다."
+ },
+ {
+  "id": "q_0517_m1",
+  "rev": 1,
+  "group": "marital / martial",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "marital",
+  "answer": "결혼의",
+  "options": [
+   {
+    "text": "결혼의",
+    "isAnswer": true,
+    "from": "marital (결혼의)",
+    "rationale": "정답. 결혼 생활이나 부부와 관련된 것이다."
+   },
+   {
+    "text": "전쟁의",
+    "isAnswer": false,
+    "from": "martial (전쟁의)",
+    "rationale": "글자 자리가 바뀐 martial의 뜻이다."
+   },
+   {
+    "text": "해양의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 maritime(바다의)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "화성의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 Martian(화성의)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "marital은 marriage와 같은 계열로 \"결혼의\"다. i와 a의 자리가 바뀐 martial은 \"전쟁의\"(martial arts 무술)다.",
+  "confusionReason": "i와 a의 자리만 바뀐다. marital은 \"결혼의\", martial은 \"전쟁의\"(martial arts 무술)이다.",
+  "comparison": [
+   "marital: 결혼의, 부부의 (mar-i-tal)",
+   "martial: 전쟁의, 무술의 (mar-t-ial)"
+  ],
+  "example": {
+   "en": "The couple went to a counselor about their marital problems.",
+   "ko": "그 부부는 결혼 생활 문제로 상담사를 찾아갔다."
+  }
+ },
+ {
+  "id": "q_0517_c1",
+  "rev": 1,
+  "group": "marital / martial",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He has practiced ____ arts such as taekwondo since he was a child.",
+  "answer": "martial",
+  "options": [
+   {
+    "text": "martial",
+    "isAnswer": true,
+    "from": "martial (전쟁의)",
+    "rationale": "정답. martial arts는 \"무술\"이다."
+   },
+   {
+    "text": "marital",
+    "isAnswer": false,
+    "from": "marital (결혼의)",
+    "rationale": "\"결혼의\"라서 태권도와 어울리지 않는다."
+   },
+   {
+    "text": "partial",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"부분적인\"이라 arts와 이어져 뜻이 통하지 않는다."
+   },
+   {
+    "text": "mortal",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"죽을 운명의\"라 arts와 이어져 뜻이 통하지 않는다."
+   }
+  ],
+  "explanation": "taekwondo가 단서다. 무술은 martial arts다. i가 앞에 오는 marital은 \"결혼의\"다.",
+  "confusionReason": "i와 a의 자리만 바뀐다. marital은 \"결혼의\", martial은 \"전쟁의\"(martial arts 무술)이다.",
+  "comparison": [
+   "marital: 결혼의, 부부의 (mar-i-tal)",
+   "martial: 전쟁의, 무술의 (mar-t-ial)"
+  ],
+  "sentenceKo": "그는 어릴 때부터 태권도 같은 무술을 연마해 왔다."
+ },
+ {
+  "id": "q_0518_m1",
+  "rev": 1,
+  "group": "plaque / plague",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "plague",
+  "answer": "전염병",
+  "options": [
+   {
+    "text": "전염병",
+    "isAnswer": true,
+    "from": "plague (전염병)",
+    "rationale": "정답. 널리 퍼지는 무서운 병이다."
+   },
+   {
+    "text": "명판",
+    "isAnswer": false,
+    "from": "plaque (명판)",
+    "rationale": "q가 들어간 plaque의 뜻이다."
+   },
+   {
+    "text": "치석",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "plaque의 다른 뜻(치석)이다. plague와는 관계가 없다."
+   },
+   {
+    "text": "현수막",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 placard(플래카드)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "plague(g)는 \"전염병\"이다. q로 끝나는 plaque는 \"명판\"이나 \"치석\"이다.",
+  "confusionReason": "q와 g 한 글자만 다르다. plaque는 \"명판·치석\", plague는 \"전염병\"이다.",
+  "comparison": [
+   "plaque: 명판, 치석 (q)",
+   "plague: 전염병 (g)"
+  ],
+  "example": {
+   "en": "The plague killed millions of people in Europe long ago.",
+   "ko": "오래전 그 전염병으로 유럽에서 수백만 명이 죽었다."
+  }
+ },
+ {
+  "id": "q_0518_c1",
+  "rev": 1,
+  "group": "plaque / plague",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "A small ____ on the wall shows the name of the man who built the school.",
+  "answer": "plaque",
+  "options": [
+   {
+    "text": "plaque",
+    "isAnswer": true,
+    "from": "plaque (명판)",
+    "rationale": "정답. 벽에 붙어 이름을 보여 주는 판은 명판이다."
+   },
+   {
+    "text": "plague",
+    "isAnswer": false,
+    "from": "plague (전염병)",
+    "rationale": "\"전염병\"이라 벽에 붙어 이름을 보여 줄 수 없다."
+   },
+   {
+    "text": "plaza",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"광장\"이라 벽에 붙어 있을 수 없다."
+   },
+   {
+    "text": "planet",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"행성\"이라 문맥과 맞지 않는다."
+   }
+  ],
+  "explanation": "on the wall과 shows the name이 단서다. 글씨를 새겨 벽에 붙이는 판은 plaque다. g로 쓰는 plague는 \"전염병\"이다.",
+  "confusionReason": "q와 g 한 글자만 다르다. plaque는 \"명판·치석\", plague는 \"전염병\"이다.",
+  "comparison": [
+   "plaque: 명판, 치석 (q)",
+   "plague: 전염병 (g)"
+  ],
+  "sentenceKo": "벽에 붙은 작은 명판에 학교를 세운 사람의 이름이 적혀 있다."
+ },
+ {
+  "id": "q_0519_m1",
+  "rev": 1,
+  "group": "cattle / castle",
+  "cause": "spelling",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "cattle",
+  "answer": "소 떼",
+  "options": [
+   {
+    "text": "소 떼",
+    "isAnswer": true,
+    "from": "cattle (소 떼)",
+    "rationale": "정답. 농장에서 기르는 소를 함께 이르는 말이다."
+   },
+   {
+    "text": "성",
+    "isAnswer": false,
+    "from": "castle (성)",
+    "rationale": "s가 들어간 castle의 뜻이다."
+   },
+   {
+    "text": "주전자",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "소리가 닮은 kettle에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "전투",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 battle에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "cattle은 기르는 \"소 떼\"다. t 대신 s가 들어간 castle은 \"성\"이다.",
+  "confusionReason": "t와 s 한 글자만 다르다. cattle은 \"소 떼\", castle은 \"성\"이다.",
+  "comparison": [
+   "cattle: 소 떼 (t)",
+   "castle: 성 (s)"
+  ],
+  "example": {
+   "en": "The farmer feeds his cattle twice a day.",
+   "ko": "농부는 하루에 두 번 소 떼에게 먹이를 준다."
+  }
+ },
+ {
+  "id": "q_0519_c1",
+  "rev": 1,
+  "group": "cattle / castle",
+  "cause": "spelling",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The king and queen lived in a huge stone ____ on the hill.",
+  "answer": "castle",
+  "options": [
+   {
+    "text": "castle",
+    "isAnswer": true,
+    "from": "castle (성)",
+    "rationale": "정답. 왕과 왕비가 사는 돌로 지은 \"성\"이다."
+   },
+   {
+    "text": "cattle",
+    "isAnswer": false,
+    "from": "cattle (소 떼)",
+    "rationale": "\"소 떼\"라서 사람이 사는 곳이 될 수 없다."
+   },
+   {
+    "text": "kettle",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"주전자\"라서 사람이 살 수 없다."
+   },
+   {
+    "text": "battle",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"전투\"라서 사는 곳이 될 수 없다."
+   }
+  ],
+  "explanation": "king and queen과 lived in이 단서다. 왕이 사는 곳은 castle(성)이다. 한 글자 다른 cattle은 \"소 떼\"다.",
+  "confusionReason": "t와 s 한 글자만 다르다. cattle은 \"소 떼\", castle은 \"성\"이다.",
+  "comparison": [
+   "cattle: 소 떼 (t)",
+   "castle: 성 (s)"
+  ],
+  "sentenceKo": "왕과 왕비는 언덕 위 돌로 지은 거대한 성에 살았다."
+ },
+ {
+  "id": "q_0520_m1",
+  "rev": 1,
+  "group": "pray / prey",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "prey",
+  "answer": "먹잇감",
+  "options": [
+   {
+    "text": "먹잇감",
+    "isAnswer": true,
+    "from": "prey (먹잇감)",
+    "rationale": "정답. 다른 동물에게 잡아먹히는 동물이다."
+   },
+   {
+    "text": "기도",
+    "isAnswer": false,
+    "from": "pray (기도하다)",
+    "rationale": "발음이 같은 pray(기도하다)에서 온 함정이다."
+   },
+   {
+    "text": "포식자",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "먹잇감을 잡는 쪽(predator)이다. prey는 잡히는 쪽이다."
+   },
+   {
+    "text": "사냥",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "bird of prey(맹금)에서 \"사냥\"으로 짐작하기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "prey는 잡아먹히는 \"먹잇감\"이다. 발음이 같은 pray는 \"기도하다\"다.",
+  "confusionReason": "발음이 같고 a와 e 한 글자만 다르다. pray는 \"기도하다\", prey는 \"먹잇감\"이다.",
+  "comparison": [
+   "pray: 동사: 기도하다 (a)",
+   "prey: 명사: 먹잇감 (e)"
+  ],
+  "example": {
+   "en": "The lion hid in the tall grass, waiting for its prey.",
+   "ko": "사자는 키 큰 풀숲에 숨어 먹잇감을 기다렸다."
+  }
+ },
+ {
+  "id": "q_0520_c1",
+  "rev": 1,
+  "group": "pray / prey",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Let's ____ that the rain stops before the wedding.",
+  "answer": "pray",
+  "options": [
+   {
+    "text": "pray",
+    "isAnswer": true,
+    "from": "pray (기도하다)",
+    "rationale": "정답. 바라는 일이 이뤄지기를 \"기도하다\"이다."
+   },
+   {
+    "text": "prey",
+    "isAnswer": false,
+    "from": "prey (먹잇감)",
+    "rationale": "\"먹잇감\"(동사로는 잡아먹다)이라 문맥과 맞지 않는다."
+   },
+   {
+    "text": "pry",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"캐묻다\"라서 문맥과 맞지 않는다."
+   },
+   {
+    "text": "spray",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "\"뿌리다\"라서 that절과 이어져 뜻이 통하지 않는다."
+   }
+  ],
+  "explanation": "비가 그치기를 바라는 내용이 단서다. \"기도하다\"는 a를 쓰는 pray다. e를 쓰는 prey는 \"먹잇감\"이다.",
+  "confusionReason": "발음이 같고 a와 e 한 글자만 다르다. pray는 \"기도하다\", prey는 \"먹잇감\"이다.",
+  "comparison": [
+   "pray: 동사: 기도하다 (a)",
+   "prey: 명사: 먹잇감 (e)"
+  ],
+  "sentenceKo": "결혼식 전에 비가 그치기를 기도하자."
+ }
+]

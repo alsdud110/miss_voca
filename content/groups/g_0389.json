@@ -1,0 +1,194 @@
+{
+  "id": "g_0389",
+  "title": "extent / extend",
+  "members": [
+    "w_extent#s1",
+    "w_extend#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "끝이 t와 d 한 글자만 다르다. extent는 명사 \"정도\"이고, extend는 동사 \"연장하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_extent#s1",
+      "point": "명사: 정도·범위 (끝이 t)"
+    },
+    {
+      "member": "w_extend#s1",
+      "point": "동사: 연장하다 (끝이 d)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0389_c1",
+      "type": "cloze_choice",
+      "target": "w_extend#s1",
+      "stem": {
+        "en": "During exam season, the library will ____ its opening hours until midnight.",
+        "ko": "시험 기간에 도서관은 운영 시간을 자정까지 연장한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "extend",
+          "isAnswer": true,
+          "from": "w_extend#s1",
+          "rationale": "정답. 시간을 늘리는 것은 동사 extend다."
+        },
+        {
+          "id": "b",
+          "text": "extent",
+          "isAnswer": false,
+          "from": "w_extent#s1",
+          "rationale": "명사 \"정도\"라 will 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "extract",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"추출하다\"라 운영 시간과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "intend",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"의도하다\"라 운영 시간을 목적어로 받지 못한다."
+        }
+      ],
+      "explanation": "until midnight(자정까지)이 시간을 늘린다는 단서다. \"연장하다\"는 동사 extend이고, t로 끝나는 extent는 명사 \"정도\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0389_m1",
+      "type": "meaning_choice",
+      "target": "w_extent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "정도",
+          "isAnswer": true,
+          "from": "w_extent#s1",
+          "rationale": "정답. 어떤 일이 어디까지 미치는지를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "연장하다",
+          "isAnswer": false,
+          "from": "w_extend#s1",
+          "rationale": "한 글자 다른 동사 extend의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "의도",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 intent(의도)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사건",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 event(사건)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "extent는 명사 \"정도\"다. 끝이 d인 extend는 동사 \"연장하다\"이다.",
+      "example": {
+        "en": "We still don't know the full extent of the damage.",
+        "ko": "우리는 아직 피해가 어느 정도인지 정확히 모른다.",
+        "surface": "extent"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0389_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0389_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

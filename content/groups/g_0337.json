@@ -1,0 +1,200 @@
+{
+  "id": "g_0337",
+  "title": "sound (타당한·깊은)",
+  "members": [
+    "w_sound#s1",
+    "w_sound#s2",
+    "w_sound#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "sound를 명사 \"소리\"로만 알기 쉽다. 형용사로는 주장·이유가 \"타당한\", 잠이 \"깊은\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_sound#s1",
+      "point": "명사: 소리"
+    },
+    {
+      "member": "w_sound#s2",
+      "point": "형용사: 주장·이유가 타당한"
+    },
+    {
+      "member": "w_sound#s3",
+      "point": "형용사: 잠이 깊은 (a sound sleep)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0337_m1",
+      "type": "meaning_choice",
+      "target": "w_sound#s2",
+      "context": "Her argument was sound, so everyone agreed with her.",
+      "options": [
+        {
+          "id": "a",
+          "text": "타당한",
+          "isAnswer": true,
+          "from": "w_sound#s2",
+          "rationale": "정답. 주장이 논리에 맞아 믿을 만하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "소리가 큰",
+          "isAnswer": false,
+          "from": "w_sound#s1",
+          "rationale": "아는 뜻 \"소리\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "건강한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "a sound body처럼 몸에 쓰는 뜻이다. 주장을 말하는 이 문맥에는 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "복잡한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "주장(argument)이라는 말에서 짐작하기 쉽지만 sound의 뜻이 아니다."
+        }
+      ],
+      "explanation": "주장(argument)에 쓴 sound는 \"타당한\"이다. 그래서 모두 동의했다는 뒤 내용과 이어진다. 아는 뜻 \"소리\"는 명사로 쓸 때다.",
+      "example": {
+        "en": "That is a sound reason to change the plan.",
+        "ko": "그것은 계획을 바꿀 타당한 이유다.",
+        "surface": "sound"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0337_m2",
+      "type": "meaning_choice",
+      "target": "w_sound#s3",
+      "context": "After the long hike, she fell into a sound sleep.",
+      "options": [
+        {
+          "id": "a",
+          "text": "깊은",
+          "isAnswer": true,
+          "from": "w_sound#s3",
+          "rationale": "정답. a sound sleep은 쉽게 깨지 않는 \"깊은 잠\"이다."
+        },
+        {
+          "id": "b",
+          "text": "소리가 큰",
+          "isAnswer": false,
+          "from": "w_sound#s1",
+          "rationale": "아는 뜻 \"소리\"에서 떠올린 함정이다. 코를 곤다는 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "타당한",
+          "isAnswer": false,
+          "from": "w_sound#s2",
+          "rationale": "sound의 다른 뜻이지만 주장·이유에 쓴다. 잠에는 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "짧은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "긴 산행 뒤라는 문맥에서 짐작하기 쉽지만 sound의 뜻이 아니다."
+        }
+      ],
+      "explanation": "잠(sleep)에 쓴 sound는 \"깊은\"이다. 주장·이유에 쓰면 \"타당한\"이고, 명사로는 \"소리\"다.",
+      "example": {
+        "en": "The baby is in a sound sleep, so please be quiet.",
+        "ko": "아기가 깊은 잠에 빠져 있으니 조용히 해 주세요.",
+        "surface": "sound"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0337_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0337_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

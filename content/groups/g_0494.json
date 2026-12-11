@@ -1,0 +1,196 @@
+{
+  "id": "g_0494",
+  "title": "prophecy / prophesy",
+  "members": [
+    "w_prophecy#s1",
+    "w_prophesy#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "c와 s 한 글자만 다르다. prophecy(-cy)는 명사 \"예언\", prophesy(-sy)는 동사 \"예언하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_prophecy#s1",
+      "point": "명사: 예언 (끝이 -cy)"
+    },
+    {
+      "member": "w_prophesy#s1",
+      "point": "동사: 예언하다 (끝이 -sy)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0494_m1",
+      "type": "meaning_choice",
+      "target": "w_prophecy#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "예언",
+          "isAnswer": true,
+          "from": "w_prophecy#s1",
+          "rationale": "정답. 앞으로 일어날 일을 미리 말한 것, 곧 명사다."
+        },
+        {
+          "id": "b",
+          "text": "예언하다",
+          "isAnswer": false,
+          "from": "w_prophesy#s1",
+          "rationale": "-sy로 끝나는 동사 prophesy의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "예언자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 prophet(예언자)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "이익",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 profit(이익)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "prophecy(-cy)는 명사 \"예언\"이다. -sy로 끝나는 prophesy는 동사 \"예언하다\"이다.",
+      "example": {
+        "en": "The old prophecy finally came true.",
+        "ko": "그 오래된 예언은 마침내 실현되었다.",
+        "surface": "prophecy"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0494_c1",
+      "type": "cloze_choice",
+      "target": "w_prophesy#s1",
+      "stem": {
+        "en": "Nobody can ____ exactly what will happen in the next hundred years.",
+        "ko": "앞으로 백 년 동안 무슨 일이 일어날지 정확히 예언할 수 있는 사람은 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "prophesy",
+          "isAnswer": true,
+          "from": "w_prophesy#s1",
+          "rationale": "정답. can 뒤 동사 자리이고, -sy로 끝나는 동사 \"예언하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "prophecy",
+          "isAnswer": false,
+          "from": "w_prophecy#s1",
+          "rationale": "-cy로 끝나는 명사 \"예언\"이라서 can 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "prophet",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "명사 \"예언자\"라서 can 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "profit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이익을 얻다\"라서 무슨 일이 일어날지와 이어지지 않는다."
+        }
+      ],
+      "explanation": "can 뒤는 동사 자리이고, 앞날을 미리 말한다는 내용이 단서다. 동사는 -sy로 끝나는 prophesy, 명사는 prophecy다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0494_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0494_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

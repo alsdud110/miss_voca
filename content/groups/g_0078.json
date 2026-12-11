@@ -1,0 +1,194 @@
+{
+  "id": "g_0078",
+  "title": "back number / jersey number",
+  "members": [
+    "w_back_number#s1",
+    "w_jersey_number#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국에서 선수의 '백넘버'는 등번호를 뜻한다. 영어 back number는 잡지의 '지난 호(과월호)'이고, 등번호는 jersey number나 uniform number라고 한다.",
+  "comparison": [
+    {
+      "member": "w_back_number#s1",
+      "point": "잡지·신문의 과월호"
+    },
+    {
+      "member": "w_jersey_number#s1",
+      "point": "선수의 등번호"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0078_m1",
+      "type": "meaning_choice",
+      "target": "w_back_number#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "과월호",
+          "isAnswer": true,
+          "from": "w_back_number#s1",
+          "rationale": "정답. 이미 지나간 달에 나온 잡지나 신문이다."
+        },
+        {
+          "id": "b",
+          "text": "등번호",
+          "isAnswer": false,
+          "from": "w_jersey_number#s1",
+          "rationale": "한국식 '백넘버'에서 떠올린 함정이다. 등번호는 jersey number다."
+        },
+        {
+          "id": "c",
+          "text": "끝자리 숫자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "back(뒤)과 number(숫자)를 그대로 합쳐 짐작한 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "후보 선수",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "back에서 backup(예비)을 떠올려 짐작한 오답이다."
+        }
+      ],
+      "explanation": "back number는 잡지나 신문의 '과월호'다. 선수의 등번호는 jersey number나 uniform number라고 한다.",
+      "example": {
+        "en": "I found a back number of the magazine at a used bookstore.",
+        "ko": "헌책방에서 그 잡지의 과월호를 찾았다.",
+        "surface": "back number"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0078_c1",
+      "type": "cloze_choice",
+      "target": "w_jersey_number#s1",
+      "stem": {
+        "en": "The player's ____ is 7, and fans wear shirts with that number.",
+        "ko": "그 선수의 등번호는 7번이고, 팬들은 그 번호가 적힌 셔츠를 입는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "jersey number",
+          "isAnswer": true,
+          "from": "w_jersey_number#s1",
+          "rationale": "정답. 선수 유니폼에 적힌 등번호다."
+        },
+        {
+          "id": "b",
+          "text": "back number",
+          "isAnswer": false,
+          "from": "w_back_number#s1",
+          "rationale": "'과월호'라서 선수의 번호를 가리키지 않는다. 한국식 '백넘버'에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "phone number",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'전화번호'라서 팬들이 셔츠에 새기는 선수의 번호와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "room number",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'방 번호'라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "팬들이 셔츠에 새기는 선수의 번호, 즉 등번호는 jersey number다. 한국에서 쓰는 '백넘버'는 영어에서 잡지의 '과월호'다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0078_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0078_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

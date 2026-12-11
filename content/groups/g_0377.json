@@ -1,0 +1,194 @@
+{
+  "id": "g_0377",
+  "title": "tough / touch",
+  "members": [
+    "w_tough#s1",
+    "w_touch#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "끝이 -gh와 -ch로 한 글자만 다르다. tough는 \"힘든\"이고, touch는 \"만지다\"이다.",
+  "comparison": [
+    {
+      "member": "w_tough#s1",
+      "point": "형용사: 힘든 (끝이 -gh)"
+    },
+    {
+      "member": "w_touch#s1",
+      "point": "동사: 만지다 (끝이 -ch)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0377_m1",
+      "type": "meaning_choice",
+      "target": "w_touch#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "만지다",
+          "isAnswer": true,
+          "from": "w_touch#s1",
+          "rationale": "정답. 손 등을 대어 닿게 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "힘들어하다",
+          "isAnswer": false,
+          "from": "w_tough#s1",
+          "rationale": "철자가 닮은 tough(힘든)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "가르치다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-ch로 끝나는 teach(가르치다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "잡다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-tch로 끝나는 catch(잡다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "touch는 \"만지다\"이다. 끝이 -gh로 다른 tough는 \"힘든\"이다.",
+      "example": {
+        "en": "You must not touch the paintings in the museum.",
+        "ko": "미술관에서는 그림을 만지면 안 된다.",
+        "surface": "touch"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0377_c1",
+      "type": "cloze_choice",
+      "target": "w_tough#s1",
+      "stem": {
+        "en": "Climbing that mountain in the snow was really ____.",
+        "ko": "눈 속에서 그 산을 오르는 것은 정말 힘들었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "tough",
+          "isAnswer": true,
+          "from": "w_tough#s1",
+          "rationale": "정답. \"힘든\"이라 눈 속 등산과 맞는다."
+        },
+        {
+          "id": "b",
+          "text": "touch",
+          "isAnswer": false,
+          "from": "w_touch#s1",
+          "rationale": "철자가 닮았지만 \"만지다, 접촉\"이라 was really 뒤에서 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "though",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮았지만 \"그렇지만\"이라 문장 끝에서 산행이 어땠는지 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "through",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮았지만 \"~을 통해\"라 산행이 어땠는지 나타내지 못한다."
+        }
+      ],
+      "explanation": "눈 속에서 산을 오른 일이 어땠는지 묻는다. \"힘든\"은 tough다. 철자가 닮은 touch는 \"만지다\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0377_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0377_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "g_0555",
+  "title": "brake / break",
+  "members": [
+    "w_brake#s1",
+    "w_break#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. 차를 멈추는 \"브레이크\"는 brake이고, break는 \"깨다\" 또는 명사 \"휴식\"이다.",
+  "comparison": [
+    {
+      "member": "w_brake#s1",
+      "point": "차를 멈추는 제동 장치 (-ake)"
+    },
+    {
+      "member": "w_break#s1",
+      "point": "잠깐 쉬는 휴식 (-eak)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0555_m1",
+      "type": "meaning_choice",
+      "target": "w_brake#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "제동 장치",
+          "isAnswer": true,
+          "from": "w_brake#s1",
+          "rationale": "정답. 차나 자전거를 멈추게 하는 장치, 곧 브레이크다."
+        },
+        {
+          "id": "b",
+          "text": "휴식",
+          "isAnswer": false,
+          "from": "w_break#s1",
+          "rationale": "break의 뜻이다. 발음이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "숨",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "breath와 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "빵",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "bread와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "brake는 \"제동 장치(브레이크)\"다. 발음이 같은 break는 \"깨다, 휴식\"이다. 철자 -ake와 -eak로 구분한다.",
+      "example": {
+        "en": "My bike's brakes stopped working on the hill.",
+        "ko": "언덕에서 내 자전거의 제동 장치가 작동하지 않았다.",
+        "surface": "brakes"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0555_c1",
+      "type": "cloze_choice",
+      "target": "w_break#s1",
+      "stem": {
+        "en": "After two hours of studying, we took a short ____.",
+        "ko": "두 시간 공부한 뒤 우리는 잠깐 휴식을 취했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "break",
+          "isAnswer": true,
+          "from": "w_break#s1",
+          "rationale": "정답. take a break는 \"휴식을 취하다\"다."
+        },
+        {
+          "id": "b",
+          "text": "brake",
+          "isAnswer": false,
+          "from": "w_brake#s1",
+          "rationale": "발음이 같은 \"제동 장치\"라 공부 뒤 쉬는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "bread",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"빵\"이라 take a short와 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "brick",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "첫 철자가 닮은 \"벽돌\"이라 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "두 시간 공부한 뒤 쉬는 것이니 \"휴식\"이다. take a break로 쓴다. 발음이 같은 brake는 \"제동 장치\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0555_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0555_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

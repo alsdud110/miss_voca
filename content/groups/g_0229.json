@@ -1,0 +1,194 @@
+{
+  "id": "g_0229",
+  "title": "vision / version",
+  "members": [
+    "w_vision#s1",
+    "w_version#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "vi-로 시작해 -sion으로 끝나고 r 한 글자만 다르다. vision은 \"시력\", version은 같은 것의 다른 \"버전\"이다.",
+  "comparison": [
+    {
+      "member": "w_vision#s1",
+      "point": "눈으로 보는 힘"
+    },
+    {
+      "member": "w_version#s1",
+      "point": "같은 것의 조금 다른 판"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0229_m1",
+      "type": "meaning_choice",
+      "target": "w_vision#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "시력",
+          "isAnswer": true,
+          "from": "w_vision#s1",
+          "rationale": "정답. 눈으로 보는 능력이다."
+        },
+        {
+          "id": "b",
+          "text": "버전",
+          "isAnswer": false,
+          "from": "w_version#s1",
+          "rationale": "철자가 닮은 version의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "방문",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 visit의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "수정",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 revision의 뜻이다."
+        }
+      ],
+      "explanation": "vision은 \"시력\"이다. r이 들어간 version은 \"버전\"이다.",
+      "example": {
+        "en": "My vision got worse after years of reading in dim light.",
+        "ko": "어두운 곳에서 오래 책을 읽었더니 시력이 나빠졌다.",
+        "surface": "vision"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0229_c1",
+      "type": "cloze_choice",
+      "target": "w_version#s1",
+      "stem": {
+        "en": "The new ____ of the app fixes several bugs.",
+        "ko": "그 앱의 새 버전은 여러 오류를 고쳤다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "version",
+          "isAnswer": true,
+          "from": "w_version#s1",
+          "rationale": "정답. 앱의 새 버전이 오류를 고친다."
+        },
+        {
+          "id": "b",
+          "text": "vision",
+          "isAnswer": false,
+          "from": "w_vision#s1",
+          "rationale": "철자가 닮은 \"시력, 미래상\"이라 오류를 고치는 주체가 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "verse",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"시의 구절\"이라 앱과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "visa",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"비자\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "오류를 고친 것은 앱의 새 \"버전\"이므로 version이다. r이 없는 vision은 \"시력\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0229_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0229_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

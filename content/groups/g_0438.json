@@ -1,0 +1,194 @@
+{
+  "id": "g_0438",
+  "title": "high / highly",
+  "members": [
+    "w_high#s2",
+    "w_highly#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "high에 -ly를 붙이면 \"높이\"가 될 것 같지만, 부사 \"높이\"는 high 그대로 쓴다. highly는 주로 \"매우\"라는 정도의 뜻이다.",
+  "comparison": [
+    {
+      "member": "w_high#s2",
+      "point": "부사: (위치가) 높이 — fly high"
+    },
+    {
+      "member": "w_highly#s1",
+      "point": "부사: 매우 — highly skilled"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0438_m1",
+      "type": "meaning_choice",
+      "target": "w_highly#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "매우",
+          "isAnswer": true,
+          "from": "w_highly#s1",
+          "rationale": "정답. highly skilled(매우 숙련된)처럼 정도를 나타낸다."
+        },
+        {
+          "id": "b",
+          "text": "높은 곳으로",
+          "isAnswer": false,
+          "from": "w_high#s2",
+          "rationale": "부사 high(높이 날다)의 뜻이다. -ly를 붙여 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "거의 ~않게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hard와 hardly처럼 -ly가 붙어 뜻이 바뀌는 다른 짝에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "고급스럽게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "high-end, high-class의 \"고급\"에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "highly는 주로 \"매우\"라는 정도를 나타낸다. 실제로 높은 곳을 가리키는 \"높이\"는 -ly 없는 high다.",
+      "example": {
+        "en": "She is a highly skilled nurse.",
+        "ko": "그녀는 매우 숙련된 간호사다.",
+        "surface": "highly"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0438_c1",
+      "type": "cloze_choice",
+      "target": "w_high#s2",
+      "stem": {
+        "en": "The kite flew ____ above the trees.",
+        "ko": "연이 나무 위로 높이 날았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "high",
+          "isAnswer": true,
+          "from": "w_high#s2",
+          "rationale": "정답. 부사 high가 \"높이\"이다."
+        },
+        {
+          "id": "b",
+          "text": "highly",
+          "isAnswer": false,
+          "from": "w_highly#s1",
+          "rationale": "\"매우\"라는 정도의 뜻이라 나무 위로 난다는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "hardly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"거의 ~않게\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "deeply",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"깊이, 몹시\"라서 나무 위로 난다는 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "above the trees(나무 위로)가 단서다. 실제 높이를 말하므로 high다. highly는 \"매우\"라는 정도의 뜻이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0438_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0438_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

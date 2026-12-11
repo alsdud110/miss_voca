@@ -1,0 +1,194 @@
+{
+  "id": "g_0516",
+  "title": "hostel / hostile",
+  "members": [
+    "w_hostel#s1",
+    "w_hostile#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "철자와 소리가 비슷하다. hostel은 여행자용 \"값싼 숙소\", hostile은 \"적대적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_hostel#s1",
+      "point": "명사: 값싼 숙소, 호스텔"
+    },
+    {
+      "member": "w_hostile#s1",
+      "point": "형용사: 적대적인"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0516_m1",
+      "type": "meaning_choice",
+      "target": "w_hostel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "값싼 숙소",
+          "isAnswer": true,
+          "from": "w_hostel#s1",
+          "rationale": "정답. 여행자들이 묵는 저렴한 숙소다."
+        },
+        {
+          "id": "b",
+          "text": "적대감",
+          "isAnswer": false,
+          "from": "w_hostile#s1",
+          "rationale": "철자가 닮은 hostile(적대적인)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "병원",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 hospital에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "인질",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 hostage에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "hostel은 여행자가 묵는 \"값싼 숙소\"다. i가 들어간 hostile은 \"적대적인\"이다.",
+      "example": {
+        "en": "We stayed in a hostel and shared a room with six travelers.",
+        "ko": "우리는 값싼 숙소에 묵으며 여행자 여섯 명과 한 방을 썼다.",
+        "surface": "hostel"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0516_c1",
+      "type": "cloze_choice",
+      "target": "w_hostile#s1",
+      "stem": {
+        "en": "The villagers were ____ to strangers and refused to talk to them.",
+        "ko": "마을 사람들은 낯선 사람에게 적대적이어서 말도 섞으려 하지 않았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "hostile",
+          "isAnswer": true,
+          "from": "w_hostile#s1",
+          "rationale": "정답. 말도 하지 않으려 한 태도는 \"적대적인\" 것이다."
+        },
+        {
+          "id": "b",
+          "text": "hostel",
+          "isAnswer": false,
+          "from": "w_hostel#s1",
+          "rationale": "\"값싼 숙소\"라서 사람의 태도를 말할 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "fragile",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"깨지기 쉬운\"이라 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "futile",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"헛된\"이라 사람의 태도를 말하는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "refused to talk to them이 단서다. 낯선 사람을 꺼리고 맞서는 태도는 hostile(적대적인)이다. 철자가 닮은 hostel은 \"값싼 숙소\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0516_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0516_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

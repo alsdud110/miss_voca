@@ -1,0 +1,195 @@
+{
+  "id": "g_0098",
+  "title": "compel / compile",
+  "members": [
+    "w_compel#s1",
+    "w_compile#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "com-으로 시작하고 끝이 -pel/-pile로 비슷하다. compel은 억지로 하게 하는 \"강요하다\", compile은 자료를 \"모아 엮다\"이다.",
+  "comparison": [
+    {
+      "member": "w_compel#s1",
+      "point": "억지로 하게 하다: 강요하다"
+    },
+    {
+      "member": "w_compile#s1",
+      "point": "자료를 모아 목록·책으로 만들다: 모아 엮다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0098_m1",
+      "type": "meaning_choice",
+      "target": "w_compel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "강요하다",
+          "isAnswer": true,
+          "from": "w_compel#s1",
+          "rationale": "정답. 원하지 않아도 어쩔 수 없이 하게 만든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "모아 엮다",
+          "isAnswer": false,
+          "from": "w_compile#s1",
+          "rationale": "철자가 닮은 compile의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "완성하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 complete(완성하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "불평하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 complain(불평하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "compel은 억지로 하게 만드는 \"강요하다\"이다. 철자가 닮은 compile은 자료를 \"모아 엮다\"이다.",
+      "example": {
+        "en": "Bad weather compelled us to cancel the trip.",
+        "ko": "날씨가 나빠서 우리는 어쩔 수 없이 여행을 취소했다.",
+        "surface": "compelled"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0098_m2",
+      "type": "meaning_choice",
+      "target": "w_compile#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "모아 엮다",
+          "isAnswer": true,
+          "from": "w_compile#s1",
+          "rationale": "정답. 여러 자료를 모아 목록이나 책, 보고서로 만든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "강요하다",
+          "isAnswer": false,
+          "from": "w_compel#s1",
+          "rationale": "철자가 닮은 compel의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "완성하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 complete(완성하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "준수하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 comply(준수하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "compile은 자료를 \"모아 엮다\"이다. 철자가 닮은 compel은 억지로 하게 만드는 \"강요하다\"이다.",
+      "example": {
+        "en": "She compiled a list of the best local restaurants.",
+        "ko": "그녀는 동네 최고의 식당들을 모아 목록을 만들었다.",
+        "surface": "compiled"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0098_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0098_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

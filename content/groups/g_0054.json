@@ -1,0 +1,199 @@
+{
+  "id": "g_0054",
+  "title": "already / yet / still",
+  "members": [
+    "w_already#s1",
+    "w_yet#s1",
+    "w_still#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "셋 다 '이미, 아직'과 관련된 말로 함께 외우기 쉽다. already는 '이미, 벌써', yet은 부정문·의문문에서 '아직', still은 '여전히(계속)'다.",
+  "comparison": [
+    {
+      "member": "w_already#s1",
+      "point": "이미, 벌써 (일이 끝남)"
+    },
+    {
+      "member": "w_yet#s1",
+      "point": "부정문·의문문에서 아직"
+    },
+    {
+      "member": "w_still#s1",
+      "point": "여전히, 아직도 (계속됨)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0054_m1",
+      "type": "meaning_choice",
+      "target": "w_already#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "이미",
+          "isAnswer": true,
+          "from": "w_already#s1",
+          "rationale": "정답. 일이 벌써 끝났다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "아직",
+          "isAnswer": false,
+          "from": "w_yet#s1",
+          "rationale": "yet의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "여전히",
+          "isAnswer": false,
+          "from": "w_still#s1",
+          "rationale": "still의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "항상",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "al-로 시작하는 always(항상)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "already는 '이미, 벌써'다. 부정문의 '아직'은 yet, 계속됨을 뜻하는 '여전히'는 still이다.",
+      "example": {
+        "en": "When we arrived, the movie had already started.",
+        "ko": "우리가 도착했을 때 영화는 이미 시작한 뒤였다.",
+        "surface": "already"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0054_c1",
+      "type": "cloze_choice",
+      "target": "w_already#s1",
+      "stem": {
+        "en": "Don't call him now. He has ____ gone to bed.",
+        "ko": "지금 그에게 전화하지 마라. 그는 이미 자러 갔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "already",
+          "isAnswer": true,
+          "from": "w_already#s1",
+          "rationale": "정답. 자러 간 일이 이미 끝났다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "still",
+          "isAnswer": false,
+          "from": "w_still#s1",
+          "rationale": "'여전히'는 계속되는 상태에 쓰므로 has gone to bed(자러 갔다)와 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "yet",
+          "isAnswer": false,
+          "from": "w_yet#s1",
+          "rationale": "'아직'은 주로 부정문·의문문에 쓴다. 이 긍정문에서는 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "ever",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'한 번이라도'는 주로 의문문·부정문에 쓴다. 이 긍정문에서는 어색하다."
+        }
+      ],
+      "explanation": "전화하지 말라는 이유가 '이미 자러 갔다'는 것이다. 긍정문의 '이미'는 already이고, yet은 부정·의문문의 '아직', still은 '여전히'다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0054_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0054_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

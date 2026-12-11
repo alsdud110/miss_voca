@@ -1,0 +1,194 @@
+{
+  "id": "g_0178",
+  "title": "scarce / scarcely",
+  "members": [
+    "w_scarce#s1",
+    "w_scarcely#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly를 붙이면 \"부족하게\"가 될 것 같지만, scarcely는 \"거의 ~않다\"라는 부사다. \"부족한\"은 형용사 scarce다.",
+  "comparison": [
+    {
+      "member": "w_scarce#s1",
+      "point": "형용사: 부족한, 드문"
+    },
+    {
+      "member": "w_scarcely#s1",
+      "point": "부사: 거의 ~않다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0178_m1",
+      "type": "meaning_choice",
+      "target": "w_scarcely#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "거의 ~않다",
+          "isAnswer": true,
+          "from": "w_scarcely#s1",
+          "rationale": "정답. 정도가 아주 낮다는 뜻이다(hardly와 비슷하다)."
+        },
+        {
+          "id": "b",
+          "text": "부족한",
+          "isAnswer": false,
+          "from": "w_scarce#s1",
+          "rationale": "-ly가 없는 scarce의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "부족하게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "scarce에 -ly를 붙여 짐작한 함정이다. scarcely는 이 뜻으로 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "무섭게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 scary(무서운)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "scarcely는 \"거의 ~않다\"이다. \"부족한\"은 -ly 없는 scarce이고, -ly가 붙었다고 \"부족하게\"가 되지는 않는다.",
+      "example": {
+        "en": "I was so tired that I could scarcely keep my eyes open.",
+        "ko": "너무 피곤해서 눈을 거의 뜨고 있을 수가 없었다.",
+        "surface": "scarcely"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0178_c1",
+      "type": "cloze_choice",
+      "target": "w_scarce#s1",
+      "stem": {
+        "en": "Water is ____ in the desert, so many plants there store it in their leaves.",
+        "ko": "사막에서는 물이 부족해서 그곳의 많은 식물은 잎에 물을 저장한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "scarce",
+          "isAnswer": true,
+          "from": "w_scarce#s1",
+          "rationale": "정답. \"부족한\"이라는 형용사로 Water is 뒤에 온다."
+        },
+        {
+          "id": "b",
+          "text": "scarcely",
+          "isAnswer": false,
+          "from": "w_scarcely#s1",
+          "rationale": "\"거의 ~않다\"라는 부사라 Water is 뒤에서 물의 상태를 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "scary",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"무서운\"이라 잎에 물을 저장한다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "sacred",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"신성한\"이라 잎에 물을 저장한다는 뒤 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "store it in their leaves(잎에 물을 저장한다)가 단서다. 물이 모자라서이므로 \"부족한\" scarce다. scarcely는 \"거의 ~않다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0178_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0178_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

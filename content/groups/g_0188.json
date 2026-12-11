@@ -1,0 +1,201 @@
+{
+  "id": "g_0188",
+  "title": "culture (배양)",
+  "members": [
+    "w_culture#s1",
+    "w_culture#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"문화\"로만 알기 쉽다. 과학·의학에서 culture는 세균이나 세포를 길러 늘리는 \"배양\", 또는 그렇게 기른 것을 뜻한다.",
+  "comparison": [
+    {
+      "member": "w_culture#s1",
+      "point": "문화: 한 사회의 생활 방식"
+    },
+    {
+      "member": "w_culture#s2",
+      "point": "배양: 실험실에서 세균·세포를 기르는 것"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0188_m1",
+      "type": "meaning_choice",
+      "target": "w_culture#s2",
+      "context": "The scientist grew a culture of bacteria in a dish in the lab.",
+      "options": [
+        {
+          "id": "a",
+          "text": "배양",
+          "isAnswer": true,
+          "from": "w_culture#s2",
+          "rationale": "정답. 실험실 접시에서 세균을 길러 늘리는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "문화",
+          "isAnswer": false,
+          "from": "w_culture#s1",
+          "rationale": "아는 뜻 \"문화\"에서 온 함정이다. 세균을 기른다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "조각품",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 sculpture(조각품)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구조",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 structure(구조)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "grew a culture of bacteria(세균을 길렀다)에서 culture는 \"배양\"이다. 아는 뜻 \"문화\"로 읽으면 문장이 통하지 않는다.",
+      "example": {
+        "en": "The doctor sent a throat culture to the lab.",
+        "ko": "의사는 목에서 채취해 배양한 검체를 검사실로 보냈다.",
+        "surface": "culture"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0188_m2",
+      "type": "meaning_choice",
+      "target": "w_culture#s1",
+      "context": "Learning a language helps you understand the culture of the people who speak it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "문화",
+          "isAnswer": true,
+          "from": "w_culture#s1",
+          "rationale": "정답. 그 언어를 쓰는 사람들의 생활 방식과 관습이다."
+        },
+        {
+          "id": "b",
+          "text": "배양",
+          "isAnswer": false,
+          "from": "w_culture#s2",
+          "rationale": "culture의 다른 뜻(세균 배양)이지만 사람들의 언어 이야기와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "조각품",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 sculpture(조각품)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "미래",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 future(미래)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "언어를 쓰는 사람들의 culture는 \"문화\"다. 실험실에서 세균을 기를 때의 culture는 \"배양\"이다.",
+      "example": {
+        "en": "Food is an important part of Korean culture.",
+        "ko": "음식은 한국 문화의 중요한 부분이다.",
+        "surface": "culture"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0188_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0188_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "rejected",
+          "notes": "X8 X9: 누구나 아는 뜻을 묻고 함정 '배양'이 작동하지 않음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "탈락(R01): 대표 뜻 '문화'를 묻는 문제라 혼동 요소가 없다('배양'을 아는 사람은 '문화'도 안다). 난이도 advanced도 맞지 않는다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

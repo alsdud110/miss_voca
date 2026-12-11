@@ -1,0 +1,206 @@
+{
+  "id": "g_0572",
+  "title": "interest (이자·이익)",
+  "members": [
+    "w_interest#s1",
+    "w_interest#s2",
+    "w_interest#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"관심\"으로만 알기 쉽다. 돈과 관련된 문맥에서는 \"이자\", in one's interest처럼 쓰면 \"이익\"이다.",
+  "comparison": [
+    {
+      "member": "w_interest#s1",
+      "point": "관심, 흥미"
+    },
+    {
+      "member": "w_interest#s2",
+      "point": "빌리거나 맡긴 돈에 붙는 이자"
+    },
+    {
+      "member": "w_interest#s3",
+      "point": "이익 (in one's best interest)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0572_m1",
+      "type": "meaning_choice",
+      "target": "w_interest#s2",
+      "context": "The bank pays 3% interest on this savings account.",
+      "options": [
+        {
+          "id": "a",
+          "text": "이자",
+          "isAnswer": true,
+          "from": "w_interest#s2",
+          "rationale": "정답. 은행이 예금에 붙여 주는 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "관심",
+          "isAnswer": false,
+          "from": "w_interest#s1",
+          "rationale": "아는 뜻 \"관심\"에서 온 함정이다. 은행이 3%를 주는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "수수료",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "은행 문맥에서 떠올리기 쉽지만 수수료는 fee이고, 은행이 주는 돈도 아니다."
+        },
+        {
+          "id": "d",
+          "text": "세금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈 문맥에서 떠올리기 쉽지만 세금은 tax다."
+        }
+      ],
+      "explanation": "은행이 예금에 3%를 준다는 문맥이니 interest는 \"이자\"다. 아는 뜻 \"관심\"으로는 문장이 풀리지 않는다.",
+      "example": {
+        "en": "I borrowed the money at a low rate of interest.",
+        "ko": "나는 낮은 이자율로 그 돈을 빌렸다.",
+        "surface": "interest"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0572_m2",
+      "type": "meaning_choice",
+      "target": "w_interest#s3",
+      "context": "Selling the old car now is in your best interest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "이익",
+          "isAnswer": true,
+          "from": "w_interest#s3",
+          "rationale": "정답. in your best interest는 \"너에게 가장 이익이 되는\"이다."
+        },
+        {
+          "id": "b",
+          "text": "이자",
+          "isAnswer": false,
+          "from": "w_interest#s2",
+          "rationale": "interest의 다른 뜻이지만 차를 파는 일에 이자가 붙는 문맥이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "관심",
+          "isAnswer": false,
+          "from": "w_interest#s1",
+          "rationale": "아는 뜻 \"관심\"에서 온 함정이다. in one's best interest는 이익을 말한다."
+        },
+        {
+          "id": "d",
+          "text": "의도",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "intent와 앞 철자 int-가 같아 떠올리기 쉽지만 interest의 뜻이 아니다."
+        }
+      ],
+      "explanation": "in one's best interest는 \"~에게 가장 이익이 되는\"이다. 이때 interest는 \"이익\"이고, 돈에 붙는 \"이자\"와는 다르다.",
+      "example": {
+        "en": "Parents usually act in the best interests of their children.",
+        "ko": "부모는 대개 자녀에게 가장 이익이 되는 쪽으로 행동한다.",
+        "surface": "interests"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0572_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0572_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3/X4: 오답 \"권리\"는 interest의 실제 뜻(법적 권리·지분)인데 해설이 \"뜻이 아니다\"라 단정. 오답을 \"의도\"(intent)로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 \"권리\"가 interest의 실제 뜻(권리·지분)이라 intent에서 온 \"의도\"로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

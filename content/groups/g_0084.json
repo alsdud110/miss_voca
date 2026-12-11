@@ -1,0 +1,194 @@
+{
+  "id": "g_0084",
+  "title": "access / excess",
+  "members": [
+    "w_access#s1",
+    "w_excess#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 -cess로 끝나고 강세 모음 앞의 ac-/ex- 소리가 비슷하게 들린다. access는 들어가거나 이용할 수 있는 \"접근\", excess는 필요보다 많은 \"과잉\"이다.",
+  "comparison": [
+    {
+      "member": "w_access#s1",
+      "point": "들어가거나 이용할 수 있음: 접근"
+    },
+    {
+      "member": "w_excess#s1",
+      "point": "필요보다 많음: 과잉"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0084_m1",
+      "type": "meaning_choice",
+      "target": "w_access#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "접근",
+          "isAnswer": true,
+          "from": "w_access#s1",
+          "rationale": "정답. 장소나 자료에 들어가거나 이용할 수 있는 것을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "과잉",
+          "isAnswer": false,
+          "from": "w_excess#s1",
+          "rationale": "소리가 닮은 excess의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "성공",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 success(성공)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "과정",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 process(과정)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "access는 장소·자료에 들어가거나 이용할 수 있는 \"접근\"이다. 소리가 닮은 excess는 \"과잉\"이다.",
+      "example": {
+        "en": "Only teachers have access to this room.",
+        "ko": "이 방에는 교사만 들어갈 수 있다.",
+        "surface": "access"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0084_c1",
+      "type": "cloze_choice",
+      "target": "w_excess#s1",
+      "stem": {
+        "en": "Drinking water in ____ can actually be dangerous.",
+        "ko": "물도 지나치게 많이 마시면 오히려 위험할 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "excess",
+          "isAnswer": true,
+          "from": "w_excess#s1",
+          "rationale": "정답. in excess는 \"지나치게 많이\"이다."
+        },
+        {
+          "id": "b",
+          "text": "access",
+          "isAnswer": false,
+          "from": "w_access#s1",
+          "rationale": "\"접근\"이라서 in 뒤에 와도 물을 많이 마신다는 뜻이 되지 않는다. 소리가 닮은 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "success",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"성공\"이라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "process",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"과정\"이라서 물을 마시는 양에 대한 문장과 맞지 않는다."
+        }
+      ],
+      "explanation": "물도 위험할 수 있다는 내용이 단서다. \"지나치게 많이\"는 in excess로 쓴다. 소리가 닮은 access는 \"접근\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0084_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0084_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

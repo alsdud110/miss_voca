@@ -1,0 +1,194 @@
+{
+  "id": "g_0353",
+  "title": "lie / lay",
+  "members": [
+    "w_lie_1#s1",
+    "w_lay#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "lie(눕다)의 과거형이 lay라서 lay(놓다)와 모양이 겹친다. lie는 목적어 없이 \"눕다\", lay는 무엇을 \"놓다\"이다.",
+  "comparison": [
+    {
+      "member": "w_lie_1#s1",
+      "point": "자동사: 눕다 (lie - lay - lain)"
+    },
+    {
+      "member": "w_lay#s1",
+      "point": "타동사: ~을 놓다 (lay - laid - laid)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0353_c1",
+      "type": "cloze_choice",
+      "target": "w_lay#s1",
+      "stem": {
+        "en": "____ the baby gently on the bed so she does not wake up.",
+        "ko": "아기가 깨지 않도록 침대에 살며시 눕혀 놓아라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Lay",
+          "isAnswer": true,
+          "from": "w_lay#s1",
+          "rationale": "정답. 목적어 the baby를 침대에 \"놓다\"이므로 타동사 lay다."
+        },
+        {
+          "id": "b",
+          "text": "Lie",
+          "isAnswer": false,
+          "from": "w_lie_1#s1",
+          "rationale": "\"눕다\"는 목적어 없이 쓰므로 the baby를 받을 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "Play",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"놀다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "Delay",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"미루다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "빈칸 뒤에 목적어 the baby가 있고, 아기를 침대에 놓는 것이다. 그래서 \"놓다\" lay다. lie는 스스로 \"눕다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0353_m1",
+      "type": "meaning_choice",
+      "target": "w_lie_1#s1",
+      "context": "The cat lay in the sun all afternoon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "눕다",
+          "isAnswer": true,
+          "from": "w_lie_1#s1",
+          "rationale": "정답. 여기서 lay는 lie(눕다)의 과거형이다. 고양이가 오후 내내 누워 있었다."
+        },
+        {
+          "id": "b",
+          "text": "놓다",
+          "isAnswer": false,
+          "from": "w_lay#s1",
+          "rationale": "모양이 같은 lay(놓다)에서 떠올린 함정이다. 놓을 대상(목적어)이 없다."
+        },
+        {
+          "id": "c",
+          "text": "낳다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "lay의 다른 뜻(알을 낳다)이다. 이 문장에서는 lie의 과거형으로 쓰였다."
+        },
+        {
+          "id": "d",
+          "text": "거짓말하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 같은 다른 단어 lie(거짓말하다)의 뜻이다. 그 과거형은 lied다."
+        }
+      ],
+      "explanation": "The cat lay ...에서 lay는 목적어가 없고 lie(눕다)의 과거형이다. \"놓다\"라는 lay는 뒤에 놓을 대상이 온다.",
+      "example": {
+        "en": "I like to lie on the grass and look at the clouds.",
+        "ko": "나는 풀밭에 누워 구름을 보는 것을 좋아한다.",
+        "surface": "lie"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0353_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0353_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

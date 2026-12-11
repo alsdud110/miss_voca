@@ -1,0 +1,194 @@
+{
+  "id": "g_0350",
+  "title": "honorable / honorary",
+  "members": [
+    "w_honorable#s1",
+    "w_honorary#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 honor(명예)에서 나왔고 끝만 다르다. honorable은 정직하고 도덕적이어서 \"존경할 만한\", honorary는 보수나 실권 없이 이름만 주는 \"명예직의\"다.",
+  "comparison": [
+    {
+      "member": "w_honorable#s1",
+      "point": "-able: 행동이 바르고 존경할 만한"
+    },
+    {
+      "member": "w_honorary#s1",
+      "point": "-ary: 명예로 이름만 주는 (명예 회원, 명예 학위)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0350_c1",
+      "type": "cloze_choice",
+      "target": "w_honorary#s1",
+      "stem": {
+        "en": "He is an ____ member of the club, so he does not pay fees or vote.",
+        "ko": "그는 그 클럽의 명예 회원이라서 회비를 내지도 투표를 하지도 않는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "honorary",
+          "isAnswer": true,
+          "from": "w_honorary#s1",
+          "rationale": "정답. 회비·투표 같은 의무와 권리 없이 이름만 주는 명예 회원이다."
+        },
+        {
+          "id": "b",
+          "text": "honorable",
+          "isAnswer": false,
+          "from": "w_honorable#s1",
+          "rationale": "\"존경할 만한\"이라서 회비를 내지 않고 투표하지 않는 이유가 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "ordinary",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 \"보통의\"라서 회비를 내지 않는 이유가 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "honest",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"정직한\"이라서 회비를 내지 않는 이유가 되지 않는다."
+        }
+      ],
+      "explanation": "회비도 안 내고 투표도 안 한다는 so 뒤 내용이 단서다. 이름만 주는 자리이므로 honorary다. honorable은 \"존경할 만한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0350_m1",
+      "type": "meaning_choice",
+      "target": "w_honorable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "존경할 만한",
+          "isAnswer": true,
+          "from": "w_honorable#s1",
+          "rationale": "정답. 정직하고 바르게 행동해서 존경받을 만하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "명예직의",
+          "isAnswer": false,
+          "from": "w_honorary#s1",
+          "rationale": "끝이 다른 honorary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "끔찍한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 horrible(끔찍한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "평범한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 ordinary(평범한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "honorable은 \"존경할 만한\"이다. 이름만 주는 \"명예직의\"는 honorary다.",
+      "example": {
+        "en": "Returning the lost wallet was an honorable thing to do.",
+        "ko": "잃어버린 지갑을 돌려준 것은 존경할 만한 일이었다.",
+        "surface": "honorable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0350_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0350_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g_0520",
+  "title": "pray / prey",
+  "members": [
+    "w_pray#s1",
+    "w_prey#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같고 a와 e 한 글자만 다르다. pray는 \"기도하다\", prey는 \"먹잇감\"이다.",
+  "comparison": [
+    {
+      "member": "w_pray#s1",
+      "point": "동사: 기도하다 (a)"
+    },
+    {
+      "member": "w_prey#s1",
+      "point": "명사: 먹잇감 (e)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0520_m1",
+      "type": "meaning_choice",
+      "target": "w_prey#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "먹잇감",
+          "isAnswer": true,
+          "from": "w_prey#s1",
+          "rationale": "정답. 다른 동물에게 잡아먹히는 동물이다."
+        },
+        {
+          "id": "b",
+          "text": "기도",
+          "isAnswer": false,
+          "from": "w_pray#s1",
+          "rationale": "발음이 같은 pray(기도하다)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "포식자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "먹잇감을 잡는 쪽(predator)이다. prey는 잡히는 쪽이다."
+        },
+        {
+          "id": "d",
+          "text": "회색",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자와 소리가 닮은 grey(회색)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "prey는 잡아먹히는 \"먹잇감\"이다. 발음이 같은 pray는 \"기도하다\"다.",
+      "example": {
+        "en": "The lion hid in the tall grass, waiting for its prey.",
+        "ko": "사자는 키 큰 풀숲에 숨어 먹잇감을 기다렸다.",
+        "surface": "prey"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0520_c1",
+      "type": "cloze_choice",
+      "target": "w_pray#s1",
+      "stem": {
+        "en": "Let's ____ that the rain stops before the wedding.",
+        "ko": "결혼식 전에 비가 그치기를 기도하자."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pray",
+          "isAnswer": true,
+          "from": "w_pray#s1",
+          "rationale": "정답. 바라는 일이 이뤄지기를 \"기도하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "prey",
+          "isAnswer": false,
+          "from": "w_prey#s1",
+          "rationale": "\"먹잇감\"(동사로는 잡아먹다)이라 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "pry",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"캐묻다\"라서 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "spray",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"뿌리다\"라서 that절과 이어져 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "비가 그치기를 바라는 내용이 단서다. \"기도하다\"는 a를 쓰는 pray다. e를 쓰는 prey는 \"먹잇감\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0520_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "오답 \"사냥\"은 prey의 현행 뜻(the action or habit of preying, Dictionary.com)이라 복수 정답 위험, grey(회색)로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 \"사냥\"은 prey의 현행 뜻(the action or habit of preying, Dictionary.com)이라 복수 정답 위험, grey(회색)로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0520_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g_0375",
+  "title": "story (층·기사)",
+  "members": [
+    "w_story#s1",
+    "w_story#s2",
+    "w_story#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "story를 \"이야기\"로만 알기 쉽다. 건물의 \"층\"(영국식 철자는 storey), 신문·방송의 \"기사\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_story#s1",
+      "point": "명사: 이야기"
+    },
+    {
+      "member": "w_story#s2",
+      "point": "명사: 건물의 층 (a two-story house)"
+    },
+    {
+      "member": "w_story#s3",
+      "point": "명사: 신문·방송의 기사"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0375_m1",
+      "type": "meaning_choice",
+      "target": "w_story#s2",
+      "context": "The old library is only two stories tall.",
+      "options": [
+        {
+          "id": "a",
+          "text": "층",
+          "isAnswer": true,
+          "from": "w_story#s2",
+          "rationale": "정답. 건물의 높이를 셀 때 쓰는 \"층\"이다."
+        },
+        {
+          "id": "b",
+          "text": "이야기",
+          "isAnswer": false,
+          "from": "w_story#s1",
+          "rationale": "아는 뜻 \"이야기\"에서 떠올린 함정이다. tall과 함께 높이를 나타낼 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "기사",
+          "isAnswer": false,
+          "from": "w_story#s3",
+          "rationale": "story의 다른 뜻이지만 건물의 높이를 나타낼 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "창고",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 storage(창고)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "two stories tall은 \"2층 높이\"라는 뜻이다. 건물에 쓰는 story는 \"층\"이고, 아는 뜻 \"이야기\"와는 다르다.",
+      "example": {
+        "en": "Our house has three stories and a small garden.",
+        "ko": "우리 집은 3층이고 작은 정원이 있다.",
+        "surface": "stories"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0375_m2",
+      "type": "meaning_choice",
+      "target": "w_story#s3",
+      "context": "The newspaper ran a front-page story about the flood.",
+      "options": [
+        {
+          "id": "a",
+          "text": "기사",
+          "isAnswer": true,
+          "from": "w_story#s3",
+          "rationale": "정답. 신문이 1면에 실은 글이므로 \"기사\"다."
+        },
+        {
+          "id": "b",
+          "text": "층",
+          "isAnswer": false,
+          "from": "w_story#s2",
+          "rationale": "story의 다른 뜻이지만 신문에 싣는 것이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "광고",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "신문 1면이라는 문맥에서 떠올리기 쉽지만 story의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "사설",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "신문이라는 문맥에서 떠올리기 쉽지만 사설은 editorial이다."
+        }
+      ],
+      "explanation": "신문(newspaper)이 홍수에 대해 1면에 실은 story는 \"기사\"다. 건물에 쓰면 \"층\"이 된다.",
+      "example": {
+        "en": "I read a story in today's paper about a lost dog that walked home.",
+        "ko": "오늘 신문에서 길 잃은 개가 집까지 걸어 돌아온 기사를 읽었다.",
+        "surface": "story"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0375_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0375_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

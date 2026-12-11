@@ -1,0 +1,194 @@
+{
+  "id": "g_0069",
+  "title": "tasteful / tasty",
+  "members": [
+    "w_tasteful#s1",
+    "w_tasty#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 taste에서 나왔다. tasty는 음식이 '맛있는', tasteful은 옷차림이나 장식이 '품위 있는'이다.",
+  "comparison": [
+    {
+      "member": "w_tasteful#s1",
+      "point": "(장식·옷차림이) 품위 있는"
+    },
+    {
+      "member": "w_tasty#s1",
+      "point": "(음식이) 맛있는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0069_m1",
+      "type": "meaning_choice",
+      "target": "w_tasteful#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "품위 있는",
+          "isAnswer": true,
+          "from": "w_tasteful#s1",
+          "rationale": "정답. 취향이 좋고 고상하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "맛있는",
+          "isAnswer": false,
+          "from": "w_tasty#s1",
+          "rationale": "tasty의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "맛없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "tasteless(맛없는)에서 떠올리기 쉬운 오답이다. tasteful은 음식 맛과 관계없다."
+        },
+        {
+          "id": "d",
+          "text": "입맛이 까다로운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "taste(입맛)에서 짐작하기 쉬운 오답이다. tasteful에 이 뜻은 없다."
+        }
+      ],
+      "explanation": "tasteful은 장식이나 옷차림이 '품위 있는'이다. 음식이 '맛있는'은 tasty다.",
+      "example": {
+        "en": "The hotel room was decorated in a simple, tasteful style.",
+        "ko": "호텔 방은 단순하고 품위 있게 꾸며져 있었다.",
+        "surface": "tasteful"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0069_c1",
+      "type": "cloze_choice",
+      "target": "w_tasty#s1",
+      "stem": {
+        "en": "This soup is really ____. Can I have some more?",
+        "ko": "이 수프 정말 맛있다. 좀 더 먹어도 될까?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "tasty",
+          "isAnswer": true,
+          "from": "w_tasty#s1",
+          "rationale": "정답. 음식이 맛있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "tasteful",
+          "isAnswer": false,
+          "from": "w_tasteful#s1",
+          "rationale": "'품위 있는'은 장식이나 옷차림에 쓰고 음식 맛에는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "tasteless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'맛없는'이라서 더 먹고 싶다는 말과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "testy",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'짜증을 잘 내는'이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "더 먹고 싶다는 말이 단서다. 음식이 '맛있는'은 tasty이고, tasteful은 '품위 있는'이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0069_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0069_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

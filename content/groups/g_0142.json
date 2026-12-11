@@ -1,0 +1,200 @@
+{
+  "id": "g_0142",
+  "title": "large / largely",
+  "members": [
+    "w_large#s1",
+    "w_largely#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly가 붙으면 \"크게\"일 것 같지만 largely는 \"주로, 대체로\"라는 뜻이다. large는 \"큰\"이다.",
+  "comparison": [
+    {
+      "member": "w_large#s1",
+      "point": "형용사: 크기나 양이 큰"
+    },
+    {
+      "member": "w_largely#s1",
+      "point": "부사: 주로, 대체로"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0142_m1",
+      "type": "meaning_choice",
+      "target": "w_largely#s1",
+      "context": "The team is made up largely of young players.",
+      "options": [
+        {
+          "id": "a",
+          "text": "거대하게",
+          "isAnswer": false,
+          "from": "w_large#s1",
+          "rationale": "large(큰)에 -ly를 붙여 크기를 말한다고 짐작한 함정이다. 이 문장의 largely는 크기가 아니라 \"대부분\"이라는 비율을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "최근에",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "la-로 시작하고 -ly로 끝나는 lately의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "주로",
+          "isAnswer": true,
+          "from": "w_largely#s1",
+          "rationale": "정답. 대부분의 경우, 대체로라는 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "가볍게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-ly로 끝나고 철자가 닮은 lightly의 뜻이다."
+        }
+      ],
+      "explanation": "이 문장의 largely는 \"주로, 대체로\"이다. large(큰)에서 \"거대하게\"로 짐작하기 쉽지만, 여기서는 크기가 아니라 팀의 대부분이 젊은 선수라는 뜻이다.",
+      "example": {
+        "en": "The plan failed largely because of poor preparation.",
+        "ko": "그 계획은 주로 준비가 부족해서 실패했다.",
+        "surface": "largely"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0142_c1",
+      "type": "cloze_choice",
+      "target": "w_largely#s1",
+      "stem": {
+        "en": "Her success was ____ due to hard work, not luck.",
+        "ko": "그녀의 성공은 운이 아니라 주로 노력 덕분이었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "large",
+          "isAnswer": false,
+          "from": "w_large#s1",
+          "rationale": "\"큰\"이라 due to 앞에서 정도를 나타내는 이 자리에 뜻이 맞지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "lately",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"최근에\"라서 성공의 원인을 말하는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lightly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"가볍게\"라서 due to와 이어지면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "largely",
+          "isAnswer": true,
+          "from": "w_largely#s1",
+          "rationale": "정답. \"주로 노력 덕분\"이라는 뜻이 된다."
+        }
+      ],
+      "explanation": "due to hard work, not luck(운이 아니라 노력 덕분)이 단서다. \"주로\"는 largely이고 large는 \"큰\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0142_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3·X4: largely의 사전 뜻 \"대규모로\"와 오답 \"거대하게\"가 겹침, 해설 단정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 문장 추가: Collins 등에 largely \"on a large scale\"(크게, 대규모로) 뜻이 있어 \"거대하게\"가 문맥 없이는 정답 후보. 해설의 \"크기와는 관계없다\" 단정도 완화. 예문을 문맥과 다른 문장으로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0142_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g_0083",
+  "title": "will (의지·유언장)",
+  "members": [
+    "w_will#s1",
+    "w_will#s2",
+    "w_will#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "will을 미래를 나타내는 '~할 것이다'로만 알기 쉽다. 명사로는 '의지'와 '유언장'이라는 뜻이 있다.",
+  "comparison": [
+    {
+      "member": "w_will#s1",
+      "point": "조동사: ~할 것이다"
+    },
+    {
+      "member": "w_will#s2",
+      "point": "명사: 의지"
+    },
+    {
+      "member": "w_will#s3",
+      "point": "명사: 유언장"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0083_m1",
+      "type": "meaning_choice",
+      "target": "w_will#s2",
+      "context": "She has a strong will to win.",
+      "options": [
+        {
+          "id": "a",
+          "text": "의지",
+          "isAnswer": true,
+          "from": "w_will#s2",
+          "rationale": "정답. 무언가를 해내려는 마음이다."
+        },
+        {
+          "id": "b",
+          "text": "유언장",
+          "isAnswer": false,
+          "from": "w_will#s3",
+          "rationale": "will의 다른 뜻이지만 strong과 to win이 붙은 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "~할 것이다",
+          "isAnswer": false,
+          "from": "w_will#s1",
+          "rationale": "아는 뜻 '~할 것이다'에서 떠올린 함정이다. 여기서는 a strong 뒤의 명사다."
+        },
+        {
+          "id": "d",
+          "text": "호의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "goodwill(호의)에서 떠올리기 쉬운 오답이다. will 혼자서는 이 뜻으로 쓰지 않는다."
+        }
+      ],
+      "explanation": "a strong 뒤 명사 자리에 쓰였고 to win(이기려는)이 이어진다. 이때 will은 '의지'다.",
+      "example": {
+        "en": "He showed the will to keep going after the injury.",
+        "ko": "그는 부상 뒤에도 계속하려는 의지를 보였다.",
+        "surface": "will"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0083_m2",
+      "type": "meaning_choice",
+      "target": "w_will#s3",
+      "context": "My grandfather left the house to me in his will.",
+      "options": [
+        {
+          "id": "a",
+          "text": "유언장",
+          "isAnswer": true,
+          "from": "w_will#s3",
+          "rationale": "정답. 죽은 뒤 재산을 어떻게 나눌지 적은 문서다."
+        },
+        {
+          "id": "b",
+          "text": "의지",
+          "isAnswer": false,
+          "from": "w_will#s2",
+          "rationale": "will의 다른 뜻이지만 재산을 남긴다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "~할 것이다",
+          "isAnswer": false,
+          "from": "w_will#s1",
+          "rationale": "아는 뜻 '~할 것이다'에서 떠올린 함정이다. 여기서는 his 뒤의 명사다."
+        },
+        {
+          "id": "d",
+          "text": "계약서",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "재산을 넘긴다는 문맥에서 떠올리기 쉽지만 will의 뜻이 아니다."
+        }
+      ],
+      "explanation": "left the house to me(집을 나에게 남겼다)와 in his will이 단서다. 죽은 뒤 재산을 어떻게 나눌지 적은 문서, 즉 '유언장'이다.",
+      "example": {
+        "en": "She wrote a will so her children would not argue later.",
+        "ko": "그녀는 나중에 자녀들이 다투지 않도록 유언장을 써 두었다.",
+        "surface": "will"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0083_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0083_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

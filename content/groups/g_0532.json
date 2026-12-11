@@ -1,0 +1,194 @@
+{
+  "id": "g_0532",
+  "title": "matchless / mediocre",
+  "members": [
+    "w_matchless#s1",
+    "w_mediocre#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-less를 \"없는·못한\"으로 읽어 \"상대가 안 되는·형편없는\"으로 짐작하기 쉽다. match는 \"맞수\"라서 matchless는 \"견줄 데 없는\", 곧 최고라는 뜻이다.",
+  "comparison": [
+    {
+      "member": "w_matchless#s1",
+      "point": "견줄 데 없는, 최고의"
+    },
+    {
+      "member": "w_mediocre#s1",
+      "point": "그저 그런, 보통밖에 안 되는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0532_m1",
+      "type": "meaning_choice",
+      "target": "w_matchless#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "견줄 데 없는",
+          "isAnswer": true,
+          "from": "w_matchless#s1",
+          "rationale": "정답. 맞설 상대가 없을 만큼 뛰어나다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "그저 그런",
+          "isAnswer": false,
+          "from": "w_mediocre#s1",
+          "rationale": "정반대에 가까운 mediocre의 뜻이다. -less를 부정으로 읽으면 이쪽으로 짐작하기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "형편없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-less를 \"못한\"으로 읽어 짐작한 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "어울리지 않는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "match(어울리다)에 -less를 붙여 짐작한 오답이다."
+        }
+      ],
+      "explanation": "match는 \"맞수\"이고 matchless는 맞수가 없다는 뜻, 곧 \"견줄 데 없는\"이다. -less가 붙었지만 칭찬하는 말로, mediocre(그저 그런)와 반대다.",
+      "example": {
+        "en": "The singer's matchless voice filled the whole hall.",
+        "ko": "그 가수의 견줄 데 없는 목소리가 홀 전체를 채웠다.",
+        "surface": "matchless"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0532_c1",
+      "type": "cloze_choice",
+      "target": "w_matchless#s1",
+      "stem": {
+        "en": "The chef's ____ cooking has earned his restaurant three stars.",
+        "ko": "그 요리사의 견줄 데 없는 요리 솜씨로 식당은 별 세 개를 받았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "matchless",
+          "isAnswer": true,
+          "from": "w_matchless#s1",
+          "rationale": "정답. 별 세 개를 받을 만큼 \"견줄 데 없는\" 솜씨다."
+        },
+        {
+          "id": "b",
+          "text": "mediocre",
+          "isAnswer": false,
+          "from": "w_mediocre#s1",
+          "rationale": "\"그저 그런\" 요리로는 별 세 개를 받았다는 결과와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "tasteless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"맛없는\"이라 별 세 개라는 결과와 어긋난다."
+        },
+        {
+          "id": "d",
+          "text": "careless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부주의한\"이라 칭찬하는 문맥과 어긋난다."
+        }
+      ],
+      "explanation": "earned ... three stars가 단서다. 이런 솜씨는 \"견줄 데 없는\" matchless다. -less가 붙어도 mediocre(그저 그런)와는 반대 뜻이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0532_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0532_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

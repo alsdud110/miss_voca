@@ -1,0 +1,200 @@
+{
+  "id": "g_0537",
+  "title": "party (정당·당사자)",
+  "members": [
+    "w_party#s1",
+    "w_party#s2",
+    "w_party#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "party를 \"파티\"로만 알기 쉽다. 정치에서는 \"정당\", 계약·소송에서는 \"당사자\"라는 뜻으로 쓴다.",
+  "comparison": [
+    {
+      "member": "w_party#s1",
+      "point": "파티, 모임"
+    },
+    {
+      "member": "w_party#s2",
+      "point": "정당 (정치)"
+    },
+    {
+      "member": "w_party#s3",
+      "point": "당사자 (계약·소송)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0537_m1",
+      "type": "meaning_choice",
+      "target": "w_party#s2",
+      "context": "She joined a political party when she was twenty.",
+      "options": [
+        {
+          "id": "a",
+          "text": "정당",
+          "isAnswer": true,
+          "from": "w_party#s2",
+          "rationale": "정답. political party는 정치 활동을 하는 \"정당\"이다."
+        },
+        {
+          "id": "b",
+          "text": "파티",
+          "isAnswer": false,
+          "from": "w_party#s1",
+          "rationale": "아는 뜻 \"파티\"에서 온 함정이다. political과 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "당사자",
+          "isAnswer": false,
+          "from": "w_party#s3",
+          "rationale": "party의 다른 뜻이지만 계약·소송에서 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "선거",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "정치라는 문맥에서 떠올리기 쉽지만 \"선거\"는 election이다."
+        }
+      ],
+      "explanation": "political party는 \"정당\"이다. 아는 뜻 \"파티\"는 모여서 즐기는 자리를 말한다.",
+      "example": {
+        "en": "The two main parties disagree about taxes.",
+        "ko": "두 주요 정당은 세금 문제에서 의견이 다르다.",
+        "surface": "parties"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0537_m2",
+      "type": "meaning_choice",
+      "target": "w_party#s3",
+      "context": "The buyer and the seller are the two parties in this contract.",
+      "options": [
+        {
+          "id": "a",
+          "text": "당사자",
+          "isAnswer": true,
+          "from": "w_party#s3",
+          "rationale": "정답. 계약을 맺는 각각의 쪽이다."
+        },
+        {
+          "id": "b",
+          "text": "정당",
+          "isAnswer": false,
+          "from": "w_party#s2",
+          "rationale": "party의 다른 뜻이지만 구매자와 판매자를 가리킬 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "파티",
+          "isAnswer": false,
+          "from": "w_party#s1",
+          "rationale": "아는 뜻 \"파티\"에서 온 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "조항",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "계약이라는 문맥에서 떠올리기 쉽지만 \"조항\"은 clause다."
+        }
+      ],
+      "explanation": "구매자와 판매자를 가리키므로 party는 계약의 \"당사자\"다. 아는 뜻 \"파티\"와는 거리가 멀다.",
+      "example": {
+        "en": "Neither party in the lawsuit wanted to go to trial.",
+        "ko": "소송의 어느 당사자도 재판까지 가길 원하지 않았다.",
+        "surface": "party"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0537_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0537_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

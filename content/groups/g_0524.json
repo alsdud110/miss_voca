@@ -1,0 +1,194 @@
+{
+  "id": "g_0524",
+  "title": "childish / childlike",
+  "members": [
+    "w_childish#s1",
+    "w_childlike#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 child에서 나와 \"아이 같은\"으로 묶기 쉽다. childish는 어른답지 못해 \"유치한\"(부정적), childlike는 아이처럼 \"천진한\"(긍정적)이다.",
+  "comparison": [
+    {
+      "member": "w_childish#s1",
+      "point": "유치한 (나무라는 말)"
+    },
+    {
+      "member": "w_childlike#s1",
+      "point": "천진한 (좋게 보는 말)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0524_m1",
+      "type": "meaning_choice",
+      "target": "w_childlike#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "천진한",
+          "isAnswer": true,
+          "from": "w_childlike#s1",
+          "rationale": "정답. 아이처럼 순수하다는 좋은 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "유치한",
+          "isAnswer": false,
+          "from": "w_childish#s1",
+          "rationale": "childish의 뜻이다. childlike는 나무라는 말이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "자녀가 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "접미사가 다른 childless의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "어린 시절의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "childhood(어린 시절)에서 짐작하기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "childlike는 아이처럼 순수하다는 좋은 뜻의 \"천진한\"이다. 같은 child에서 나온 childish는 \"유치한\"이라 나무랄 때 쓴다.",
+      "example": {
+        "en": "Even at eighty, he looked at the snow with childlike joy.",
+        "ko": "여든이 되어서도 그는 천진한 기쁨으로 눈을 바라보았다.",
+        "surface": "childlike"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0524_c1",
+      "type": "cloze_choice",
+      "target": "w_childish#s1",
+      "stem": {
+        "en": "Throwing your phone because you lost a game is so ____.",
+        "ko": "게임에 졌다고 휴대폰을 던지다니 정말 유치하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "childish",
+          "isAnswer": true,
+          "from": "w_childish#s1",
+          "rationale": "정답. 어른답지 못한 행동을 나무라는 \"유치한\"이다."
+        },
+        {
+          "id": "b",
+          "text": "childlike",
+          "isAnswer": false,
+          "from": "w_childlike#s1",
+          "rationale": "\"천진한\"은 좋게 보는 말이라 화풀이를 나무라는 문맥과 어긋난다."
+        },
+        {
+          "id": "c",
+          "text": "childless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"자녀가 없는\"이라 행동을 말하는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "stylish",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"멋진\"이라 휴대폰을 던지는 행동과 맞지 않는다."
+        }
+      ],
+      "explanation": "게임에 졌다고 휴대폰을 던지는 행동을 나무라는 문장이다. 이때는 childish(유치한)를 쓴다. childlike는 \"천진한\"이라는 좋은 뜻이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0524_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0524_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

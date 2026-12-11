@@ -1,0 +1,194 @@
+{
+  "id": "g_0354",
+  "title": "envelop / envelope",
+  "members": [
+    "w_envelop#s1",
+    "w_envelope#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "끝의 -e 하나 차이다. envelop은 동사 \"감싸다\", envelope는 명사 \"봉투\"다. 강세 위치도 다르다.",
+  "comparison": [
+    {
+      "member": "w_envelop#s1",
+      "point": "동사: 감싸다 (끝에 e 없음)"
+    },
+    {
+      "member": "w_envelope#s1",
+      "point": "명사: 봉투 (끝에 e 있음)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0354_c1",
+      "type": "cloze_choice",
+      "target": "w_envelop#s1",
+      "stem": {
+        "en": "Thick fog began to ____ the whole city.",
+        "ko": "짙은 안개가 도시 전체를 감싸기 시작했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "envelop",
+          "isAnswer": true,
+          "from": "w_envelop#s1",
+          "rationale": "정답. began to 뒤 동사 자리이고, 안개가 도시를 \"감싸다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "envelope",
+          "isAnswer": false,
+          "from": "w_envelope#s1",
+          "rationale": "명사 \"봉투\"라서 이 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "develop",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"발달시키다\"라서 안개와 도시 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "enroll",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"등록하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "안개가 도시 전체를 덮는 장면이다. \"감싸다\"는 e가 없는 동사 envelop이고, envelope는 \"봉투\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0354_m1",
+      "type": "meaning_choice",
+      "target": "w_envelope#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "봉투",
+          "isAnswer": true,
+          "from": "w_envelope#s1",
+          "rationale": "정답. 편지나 서류를 넣는 종이 주머니다."
+        },
+        {
+          "id": "b",
+          "text": "감싸다",
+          "isAnswer": false,
+          "from": "w_envelop#s1",
+          "rationale": "e가 없는 동사 envelop의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "우표",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "봉투와 함께 쓰는 물건이라 떠올리기 쉽지만 stamp다."
+        },
+        {
+          "id": "d",
+          "text": "편지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "봉투 안에 넣는 것이라 떠올리기 쉽지만 letter다."
+        }
+      ],
+      "explanation": "envelope는 명사 \"봉투\"다. 끝에 e가 없는 envelop은 동사 \"감싸다\"다.",
+      "example": {
+        "en": "Write the address on the front of the envelope.",
+        "ko": "봉투 앞면에 주소를 써라.",
+        "surface": "envelope"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0354_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0354_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

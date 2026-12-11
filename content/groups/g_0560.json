@@ -1,0 +1,195 @@
+{
+  "id": "g_0560",
+  "title": "envious / enviable",
+  "members": [
+    "w_envious#s1",
+    "w_enviable#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 envy(부러움)에서 나와 한국어로 \"부러운\"이 겹친다. envious는 사람이 \"부러워하는\", enviable은 대상이 \"부러움을 사는\"이다.",
+  "comparison": [
+    {
+      "member": "w_envious#s1",
+      "point": "사람이 부러워하는 (-ous)"
+    },
+    {
+      "member": "w_enviable#s1",
+      "point": "대상이 부러움을 사는 (-able)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0560_m1",
+      "type": "meaning_choice",
+      "target": "w_enviable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "부러움을 사는",
+          "isAnswer": true,
+          "from": "w_enviable#s1",
+          "rationale": "정답. 남들이 부러워할 만하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "부러워하는",
+          "isAnswer": false,
+          "from": "w_envious#s1",
+          "rationale": "envious의 뜻이다. 어근이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "실행 가능한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "단어 안에 viable이 들어 있어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "불가피한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "inevitable과 -vi-, -able이 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "enviable은 대상이 \"부러움을 사는\"이다. -able이 \"~할 만한\"을 나타낸다. 사람이 \"부러워하는\" 쪽은 envious다.",
+      "example": {
+        "en": "She has an enviable job with long holidays.",
+        "ko": "그녀는 휴가가 길어서 부러움을 사는 직업을 가졌다.",
+        "surface": "enviable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0560_m2",
+      "type": "meaning_choice",
+      "target": "w_envious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "부러워하는",
+          "isAnswer": true,
+          "from": "w_envious#s1",
+          "rationale": "정답. 남이 가진 것을 부러워하는 마음이다."
+        },
+        {
+          "id": "b",
+          "text": "부러움을 사는",
+          "isAnswer": false,
+          "from": "w_enviable#s1",
+          "rationale": "enviable의 뜻이다. 어근이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "호기심 많은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "curious와 끝 -ious가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "불안해하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "anxious와 끝 -ious가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "envious는 사람이 \"부러워하는\"이다. 부러움의 대상에는 enviable \"부러움을 사는\"을 쓴다.",
+      "example": {
+        "en": "He was envious of his brother's success.",
+        "ko": "그는 형의 성공을 부러워했다.",
+        "surface": "envious"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0560_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0560_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

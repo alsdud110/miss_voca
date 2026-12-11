@@ -1,0 +1,200 @@
+{
+  "id": "g_0417",
+  "title": "peace / piece",
+  "members": [
+    "w_peace#s1",
+    "w_piece#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. peace는 \"평화\", piece는 \"조각\"이다.",
+  "comparison": [
+    {
+      "member": "w_peace#s1",
+      "point": "평화 (-ea-)"
+    },
+    {
+      "member": "w_piece#s1",
+      "point": "조각, 한 개 (-ie-, pie를 떠올린다)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0417_m1",
+      "type": "meaning_choice",
+      "target": "w_piece#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "조각",
+          "isAnswer": true,
+          "from": "w_piece#s1",
+          "rationale": "정답. 전체에서 떼어 낸 한 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "평화",
+          "isAnswer": false,
+          "from": "w_peace#s1",
+          "rationale": "발음이 같은 peace의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "속도",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 pace의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "조카딸",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 같은 niece의 뜻이다."
+        }
+      ],
+      "explanation": "piece는 \"조각\"이다. 발음이 같은 peace는 \"평화\"이다.",
+      "example": {
+        "en": "Can I have another piece of cake?",
+        "ko": "케이크 한 조각 더 먹어도 될까요?",
+        "surface": "piece"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0417_c1",
+      "type": "cloze_choice",
+      "target": "w_peace#s1",
+      "stem": {
+        "en": "After years of war, the two countries finally made ____.",
+        "ko": "수년간의 전쟁 끝에 두 나라는 마침내 평화를 이루었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "peace",
+          "isAnswer": true,
+          "from": "w_peace#s1",
+          "rationale": "정답. make peace는 \"화해하다, 평화를 이루다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "piece",
+          "isAnswer": false,
+          "from": "w_piece#s1",
+          "rationale": "발음은 같지만 \"조각\"이라 전쟁 끝에 이루는 것이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "pace",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"속도\"라서 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "place",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"장소\"라서 made 뒤에서 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "전쟁 끝에 이루는 것은 평화라서 peace다. 발음이 같은 piece는 \"조각\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0417_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0417_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: \"평화를 맺다\"는 어색한 연어. \"평화를 이루었다\"로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 번역 \"평화를 맺었다\"를 자연스럽게 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0331",
+  "title": "fair / fare",
+  "members": [
+    "w_fair#s1",
+    "w_fare#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. fair는 \"공정한\", fare는 버스·택시·비행기를 탈 때 내는 \"운임\"이다.",
+  "comparison": [
+    {
+      "member": "w_fair#s1",
+      "point": "형용사: 규칙대로 고르게 대하는"
+    },
+    {
+      "member": "w_fare#s1",
+      "point": "명사: 탈것을 탈 때 내는 돈"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0331_m1",
+      "type": "meaning_choice",
+      "target": "w_fare#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "운임",
+          "isAnswer": true,
+          "from": "w_fare#s1",
+          "rationale": "정답. 버스·택시·비행기 등을 탈 때 내는 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "공정한",
+          "isAnswer": false,
+          "from": "w_fair#s1",
+          "rationale": "발음이 같은 fair의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "박람회",
+          "isAnswer": false,
+          "from": "w_fair#s2",
+          "rationale": "발음이 같은 fair의 다른 뜻(job fair 등)이다. fare에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "운명",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fate(운명)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "fare는 탈것을 이용할 때 내는 \"운임\"이다. 발음이 같은 fair는 \"공정한\", \"박람회\"다.",
+      "example": {
+        "en": "Air fares usually go up during the holidays.",
+        "ko": "연휴에는 대개 항공 운임이 오른다.",
+        "surface": "fares"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0331_c1",
+      "type": "cloze_choice",
+      "target": "w_fair#s1",
+      "stem": {
+        "en": "You took the bigger half again. That's not ____!",
+        "ko": "너 또 큰 쪽을 가져갔잖아. 그건 공정하지 않아!"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fair",
+          "isAnswer": true,
+          "from": "w_fair#s1",
+          "rationale": "정답. 한쪽만 더 가져가는 것은 \"공정하지 않다\"는 말이다."
+        },
+        {
+          "id": "b",
+          "text": "fare",
+          "isAnswer": false,
+          "from": "w_fare#s1",
+          "rationale": "발음이 같지만 명사 \"운임\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "far",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"먼\"이라는 뜻이라 큰 쪽을 가져간 상황과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "fear",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"두려움\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "큰 쪽을 또 가져갔다는 앞 문장이 단서다. 고르게 나누지 않았다는 불만이므로 \"공정한\" fair다. 발음이 같은 fare는 \"운임\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0331_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0331_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

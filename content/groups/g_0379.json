@@ -1,0 +1,200 @@
+{
+  "id": "g_0379",
+  "title": "bloom / broom",
+  "members": [
+    "w_bloom#s1",
+    "w_broom#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "l과 r 한 글자만 다르다. bloom은 \"꽃이 피다\", broom은 \"빗자루\"다.",
+  "comparison": [
+    {
+      "member": "w_bloom#s1",
+      "point": "동사: 꽃이 피다 (l)"
+    },
+    {
+      "member": "w_broom#s1",
+      "point": "명사: 빗자루 (r)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0379_m1",
+      "type": "meaning_choice",
+      "target": "w_broom#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "빗자루",
+          "isAnswer": true,
+          "from": "w_broom#s1",
+          "rationale": "정답. 바닥을 쓰는 도구다."
+        },
+        {
+          "id": "b",
+          "text": "꽃",
+          "isAnswer": false,
+          "from": "w_bloom#s1",
+          "rationale": "l과 r만 다른 bloom(꽃이 피다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "신랑",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 groom(신랑)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "방",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 room(방)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "broom은 바닥을 쓰는 \"빗자루\"다. 한 글자 다른 bloom은 \"꽃이 피다\"이다.",
+      "example": {
+        "en": "She swept the kitchen floor with a broom.",
+        "ko": "그녀는 빗자루로 부엌 바닥을 쓸었다.",
+        "surface": "broom"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0379_c1",
+      "type": "cloze_choice",
+      "target": "w_bloom#s1",
+      "stem": {
+        "en": "The cherry trees ____ in early April, and the park turns pink.",
+        "ko": "벚나무는 4월 초에 꽃을 피우고 공원은 분홍빛이 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "bloom",
+          "isAnswer": true,
+          "from": "w_bloom#s1",
+          "rationale": "정답. 나무가 \"꽃을 피운다\"는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "broom",
+          "isAnswer": false,
+          "from": "w_broom#s1",
+          "rationale": "한 글자 다른 \"빗자루\"라 나무가 하는 일이 되지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "boom",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮았지만 \"쾅 울리다, 호황을 맞다\"라 벚나무와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "gloom",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮았지만 \"어둠, 우울(해하다)\"이라 벚꽃이 피어 공원이 분홍빛이 된다는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "공원이 분홍빛이 된다는 뒤 내용이 단서다. 나무가 꽃을 피우는 것은 bloom이고, 한 글자 다른 broom은 \"빗자루\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0379_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0379_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: gloom 해설 \"명사라\"는 부정확(gloom은 동사로도 쓴다)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: gloom 오답 해설의 품사 단정을 뜻 기준 설명으로 바꿈"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

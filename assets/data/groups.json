@@ -1,0 +1,52 @@
+[
+  {
+    "id": "g_0001", "title": "momentary / momentous",
+    "members": ["w_momentary#s1", "w_momentous#s1"],
+    "primaryCause": "affix", "secondaryCauses": [], "difficulty": "intermediate",
+    "confusionReason": "둘 다 moment에서 나왔지만 끝이 달라 뜻이 갈렸다. -ary는 '순간의', -ous는 '중대한' 쪽이다.",
+    "comparison": [
+      { "member": "w_momentary#s1", "point": "아주 짧은 순간 동안의" },
+      { "member": "w_momentous#s1", "point": "결과가 큰, 중대한" }
+    ]
+  },
+  {
+    "id": "g_0002", "title": "considerable / considerate",
+    "members": ["w_considerable#s1", "w_considerate#s1"],
+    "primaryCause": "affix", "secondaryCauses": [], "difficulty": "intermediate",
+    "confusionReason": "consider에서 나온 형용사 둘이다. -able은 양이나 정도가 '상당한', -ate는 남을 '배려하는'이다.",
+    "comparison": [
+      { "member": "w_considerable#s1", "point": "양·정도가 꽤 큰" },
+      { "member": "w_considerate#s1", "point": "남의 사정을 헤아리는" }
+    ]
+  },
+  {
+    "id": "g_0003", "title": "invaluable / valueless",
+    "members": ["w_invaluable#s1", "w_valueless#s1"],
+    "primaryCause": "polarity", "secondaryCauses": [], "difficulty": "intermediate",
+    "confusionReason": "in-을 부정 접두사로 보고 '가치 없는'으로 짐작하기 쉽다. 실제로는 값을 매길 수 없을 만큼 귀하다는 뜻이다.",
+    "comparison": [
+      { "member": "w_invaluable#s1", "point": "값을 매길 수 없을 만큼 귀중한" },
+      { "member": "w_valueless#s1", "point": "가치가 없는" }
+    ]
+  },
+  {
+    "id": "g_0004", "title": "cunning / cheating",
+    "members": ["w_cunning#s1", "w_cheating#s1"],
+    "primaryCause": "konglish", "secondaryCauses": [], "difficulty": "basic",
+    "confusionReason": "한국에서 '컨닝'은 시험 부정행위를 뜻하지만, 영어 cunning은 '교활한'이라는 형용사다. 부정행위는 cheating이다.",
+    "comparison": [
+      { "member": "w_cunning#s1", "point": "꾀가 많고 교활한" },
+      { "member": "w_cheating#s1", "point": "시험 등에서의 부정행위" }
+    ]
+  },
+  {
+    "id": "g_0005", "title": "affect / effect",
+    "members": ["w_affect#s1", "w_effect#s1"],
+    "primaryCause": "pos", "secondaryCauses": ["sound"], "difficulty": "basic",
+    "confusionReason": "발음과 철자가 비슷하다. 보통 affect는 동사(영향을 주다), effect는 명사(영향, 효과)로 쓴다.",
+    "comparison": [
+      { "member": "w_affect#s1", "point": "동사: ~에 영향을 주다" },
+      { "member": "w_effect#s1", "point": "명사: 영향, 효과" }
+    ]
+  }
+]

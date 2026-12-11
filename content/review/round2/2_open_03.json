@@ -1,0 +1,2312 @@
+[
+ {
+  "id": "q_0056_m1",
+  "rev": 1,
+  "group": "cite / site / sight",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sight",
+  "answer": "시력",
+  "options": [
+   {
+    "text": "시력",
+    "isAnswer": true,
+    "from": "sight (시력)",
+    "rationale": "정답. 눈으로 보는 능력이다."
+   },
+   {
+    "text": "현장",
+    "isAnswer": false,
+    "from": "site (현장)",
+    "rationale": "발음이 같은 site의 뜻이다."
+   },
+   {
+    "text": "인용",
+    "isAnswer": false,
+    "from": "cite (인용하다)",
+    "rationale": "발음이 같은 cite(인용하다)에서 떠올린 함정이다."
+   },
+   {
+    "text": "신호",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 sign(신호, 표지)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "sight는 '시력, 광경'처럼 보는 일과 관련된 명사다. 같은 소리의 site는 '현장', cite는 '인용하다'다.",
+  "confusionReason": "셋은 발음이 같다. cite는 '인용하다', site는 '장소, 현장', sight는 '시력, 광경'이다.",
+  "comparison": [
+   "cite: 동사: 인용하다",
+   "site: 명사: 장소, 현장",
+   "sight: 명사: 시력, 광경"
+  ],
+  "example": {
+   "en": "My grandmother's sight is getting worse, so she needs new glasses.",
+   "ko": "할머니는 시력이 나빠지고 있어서 새 안경이 필요하다."
+  }
+ },
+ {
+  "id": "q_0056_c1",
+  "rev": 1,
+  "group": "cite / site / sight",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "In your report, you must ____ the books you used.",
+  "answer": "cite",
+  "options": [
+   {
+    "text": "cite",
+    "isAnswer": true,
+    "from": "cite (인용하다)",
+    "rationale": "정답. 참고한 자료를 출처로 밝히거나 인용하는 것이다."
+   },
+   {
+    "text": "site",
+    "isAnswer": false,
+    "from": "site (현장)",
+    "rationale": "주로 명사 '장소, 현장'이고, 동사로 써도 '(건물을) 짓는 곳을 정하다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "sight",
+    "isAnswer": false,
+    "from": "sight (시력)",
+    "rationale": "동사로 쓰면 '(멀리서) 발견하다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "excite",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'흥분시키다'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "보고서에서 참고한 책을 밝힌다는 문맥이 단서다. '인용하다'는 cite이고, 같은 소리의 site는 '현장', sight는 '시력'이다.",
+  "confusionReason": "셋은 발음이 같다. cite는 '인용하다', site는 '장소, 현장', sight는 '시력, 광경'이다.",
+  "comparison": [
+   "cite: 동사: 인용하다",
+   "site: 명사: 장소, 현장",
+   "sight: 명사: 시력, 광경"
+  ],
+  "sentenceKo": "보고서에는 참고한 책을 반드시 출처로 밝혀야 한다."
+ },
+ {
+  "id": "q_0057_m1",
+  "rev": 1,
+  "group": "talent / actor",
+  "cause": "konglish",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "talent",
+  "answer": "재능",
+  "options": [
+   {
+    "text": "재능",
+    "isAnswer": true,
+    "from": "talent (재능)",
+    "rationale": "정답. 무언가를 잘하는 타고난 능력이다."
+   },
+   {
+    "text": "배우",
+    "isAnswer": false,
+    "from": "actor (배우)",
+    "rationale": "한국식 '탤런트'에서 떠올린 함정이다. 배우는 actor다."
+   },
+   {
+    "text": "가수",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "연예인을 떠올리게 하는 한국식 '탤런트'에서 나온 오답이다. talent에 이 뜻은 없다."
+   },
+   {
+    "text": "인기",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "연예인 이미지에서 떠올리기 쉽지만 talent의 뜻이 아니다."
+   }
+  ],
+  "explanation": "talent는 '재능'이다. 한국어 '탤런트'처럼 드라마 배우를 말할 때는 actor를 쓴다.",
+  "confusionReason": "한국에서 '탤런트'는 TV 드라마 배우를 뜻한다. 영어 talent는 '재능' 또는 재능 있는 사람이고, 배우는 actor다.",
+  "comparison": [
+   "talent: 재능 (배우라는 뜻은 없다)",
+   "actor: 배우"
+  ],
+  "example": {
+   "en": "She has a real talent for languages.",
+   "ko": "그녀는 외국어에 정말 재능이 있다."
+  }
+ },
+ {
+  "id": "q_0057_c1",
+  "rev": 1,
+  "group": "talent / actor",
+  "cause": "konglish",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He showed a great ____ for drawing when he was only five.",
+  "answer": "talent",
+  "options": [
+   {
+    "text": "talent",
+    "isAnswer": true,
+    "from": "talent (재능)",
+    "rationale": "정답. a talent for ~는 '~에 대한 재능'이다."
+   },
+   {
+    "text": "actor",
+    "isAnswer": false,
+    "from": "actor (배우)",
+    "rationale": "'배우'라서 for drawing과 어울리지 않는다. talent를 '배우'로 아는 경우 헷갈리기 쉽다."
+   },
+   {
+    "text": "tenant",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'세입자'라서 문맥에 맞지 않는다. 철자가 talent와 닮았다."
+   },
+   {
+    "text": "patent",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'특허'라서 다섯 살 아이가 그림에 보인 것으로 맞지 않는다."
+   }
+  ],
+  "explanation": "for drawing(그림에 대한)과 다섯 살이라는 나이가 단서다. 타고난 '재능'은 talent이고, 배우는 actor다.",
+  "confusionReason": "한국에서 '탤런트'는 TV 드라마 배우를 뜻한다. 영어 talent는 '재능' 또는 재능 있는 사람이고, 배우는 actor다.",
+  "comparison": [
+   "talent: 재능 (배우라는 뜻은 없다)",
+   "actor: 배우"
+  ],
+  "sentenceKo": "그는 겨우 다섯 살 때 그림에 뛰어난 재능을 보였다."
+ },
+ {
+  "id": "q_0058_m1",
+  "rev": 1,
+  "group": "short / shortly",
+  "cause": "pos",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "shortly",
+  "context": "The train will arrive shortly.",
+  "answer": "곧",
+  "options": [
+   {
+    "text": "곧",
+    "isAnswer": true,
+    "from": "shortly (곧)",
+    "rationale": "정답. 머지않아 도착한다는 뜻이다."
+   },
+   {
+    "text": "짧게",
+    "isAnswer": false,
+    "from": "short (짧은)",
+    "rationale": "short(짧은)에 -ly를 붙여 짐작한 함정이다. shortly가 '간략하게'로 쓰일 때도 있지만 도착한다는 말과는 어울리지 않는다."
+   },
+   {
+    "text": "늦게",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "형태가 닮은 late(늦게)·lately에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "천천히",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "기차가 들어온다는 문맥에서 떠올리기 쉽지만 shortly의 뜻이 아니다."
+   }
+  ],
+  "explanation": "shortly는 주로 '곧, 머지않아'라는 뜻으로 쓴다. '짧은'은 short이고, -ly를 붙였다고 '짧게'가 되는 것이 아니다.",
+  "confusionReason": "-ly를 붙이면 '짧게'가 될 것 같지만 shortly는 주로 '곧'이라는 뜻으로 쓴다. '짧게 하다'는 keep it short처럼 short로 나타낸다.",
+  "comparison": [
+   "short: 형용사: 짧은 (keep it short: 짧게 하다)",
+   "shortly: 부사: 곧, 머지않아"
+  ],
+  "example": {
+   "en": "The plane will land shortly.",
+   "ko": "비행기가 곧 착륙한다."
+  }
+ },
+ {
+  "id": "q_0058_c1",
+  "rev": 1,
+  "group": "short / shortly",
+  "cause": "pos",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Keep your answer ____; you only have one minute.",
+  "answer": "short",
+  "options": [
+   {
+    "text": "short",
+    "isAnswer": true,
+    "from": "short (짧은)",
+    "rationale": "정답. keep A short는 'A를 짧게 하다'다."
+   },
+   {
+    "text": "shortly",
+    "isAnswer": false,
+    "from": "shortly (곧)",
+    "rationale": "'곧'이라서 대답을 짧게 하라는 뜻이 되지 않는다. 우리말 '짧게'를 따라 고르기 쉬운 함정이다."
+   },
+   {
+    "text": "shorten",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "동사 '줄이다'라서 이 문장에서는 어색하다."
+   },
+   {
+    "text": "shortage",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "명사 '부족'이라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "1분밖에 없다는 것이 단서이고, keep 뒤에 형용사를 써서 '짧게 하다'를 나타낸다. shortly는 '곧'이다.",
+  "confusionReason": "-ly를 붙이면 '짧게'가 될 것 같지만 shortly는 주로 '곧'이라는 뜻으로 쓴다. '짧게 하다'는 keep it short처럼 short로 나타낸다.",
+  "comparison": [
+   "short: 형용사: 짧은 (keep it short: 짧게 하다)",
+   "shortly: 부사: 곧, 머지않아"
+  ],
+  "sentenceKo": "1분밖에 없으니 대답을 짧게 해라."
+ },
+ {
+  "id": "q_0059_m1",
+  "rev": 1,
+  "group": "collect / correct",
+  "cause": "spelling",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "collect",
+  "answer": "모으다",
+  "options": [
+   {
+    "text": "모으다",
+    "isAnswer": true,
+    "from": "collect (모으다)",
+    "rationale": "정답. 여러 개를 한데 모은다는 뜻이다."
+   },
+   {
+    "text": "고치다",
+    "isAnswer": false,
+    "from": "correct (고치다)",
+    "rationale": "철자가 닮은 correct의 뜻이다."
+   },
+   {
+    "text": "연결하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "co-로 시작하는 connect(연결하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "선택하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "-lect가 같은 select(선택하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "collect는 '모으다'다. ll 대신 rr이 들어간 correct는 '고치다, 옳은'이다.",
+  "confusionReason": "ll과 rr 한 글자 차이라 철자를 헷갈리기 쉽다. l과 r 발음도 한국어 화자가 구분하기 어렵다.",
+  "comparison": [
+   "collect: 동사: 모으다",
+   "correct: 동사: 고치다 / 형용사: 옳은"
+  ],
+  "example": {
+   "en": "My brother likes to collect old coins.",
+   "ko": "내 동생은 옛날 동전 모으기를 좋아한다."
+  }
+ },
+ {
+  "id": "q_0059_c1",
+  "rev": 1,
+  "group": "collect / correct",
+  "cause": "spelling",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Please ____ your mistakes before you hand in the test.",
+  "answer": "correct",
+  "options": [
+   {
+    "text": "correct",
+    "isAnswer": true,
+    "from": "correct (고치다)",
+    "rationale": "정답. 틀린 것을 바르게 고친다는 뜻이다."
+   },
+   {
+    "text": "collect",
+    "isAnswer": false,
+    "from": "collect (모으다)",
+    "rationale": "'모으다'라서 틀린 곳을 고친다는 뜻이 되지 않는다."
+   },
+   {
+    "text": "connect",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'연결하다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "select",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'선택하다'라서 시험지를 내기 전에 할 일로 맞지 않는다."
+   }
+  ],
+  "explanation": "시험지를 내기 전에 틀린 곳을 어떻게 하는지가 단서다. '고치다'는 correct이고, 철자가 닮은 collect는 '모으다'다.",
+  "confusionReason": "ll과 rr 한 글자 차이라 철자를 헷갈리기 쉽다. l과 r 발음도 한국어 화자가 구분하기 어렵다.",
+  "comparison": [
+   "collect: 동사: 모으다",
+   "correct: 동사: 고치다 / 형용사: 옳은"
+  ],
+  "sentenceKo": "시험지를 내기 전에 틀린 곳을 고쳐라."
+ },
+ {
+  "id": "q_0060_m1",
+  "rev": 1,
+  "group": "contact / contract",
+  "cause": "spelling",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "contract",
+  "answer": "계약",
+  "options": [
+   {
+    "text": "계약",
+    "isAnswer": true,
+    "from": "contract (계약)",
+    "rationale": "정답. 서로 지키기로 약속하고 맺는 합의다."
+   },
+   {
+    "text": "연락",
+    "isAnswer": false,
+    "from": "contact (연락하다)",
+    "rationale": "r이 빠진 contact의 뜻이다."
+   },
+   {
+    "text": "대조",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "contr-로 시작하는 contrast(대조)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "통제",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "contr-로 시작하는 control(통제)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "contract는 '계약'이다. r이 없는 contact는 '연락, 접촉'이다.",
+  "confusionReason": "r 한 글자 차이다. contact는 '연락(하다), 접촉', contract는 '계약(하다)'이고 '수축하다'라는 뜻도 있다.",
+  "comparison": [
+   "contact: 연락(하다), 접촉",
+   "contract: 계약(하다), 수축하다"
+  ],
+  "example": {
+   "en": "The singer signed a five-year contract with the company.",
+   "ko": "그 가수는 회사와 5년 계약을 맺었다."
+  }
+ },
+ {
+  "id": "q_0060_c1",
+  "rev": 1,
+  "group": "contact / contract",
+  "cause": "spelling",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "If you have any questions, you can ____ me by email.",
+  "answer": "contact",
+  "options": [
+   {
+    "text": "contact",
+    "isAnswer": true,
+    "from": "contact (연락하다)",
+    "rationale": "정답. 사람에게 연락한다는 뜻이다."
+   },
+   {
+    "text": "contract",
+    "isAnswer": false,
+    "from": "contract (계약)",
+    "rationale": "'계약하다, 수축하다'라서 궁금한 점을 묻는다는 문맥에 맞지 않는다."
+   },
+   {
+    "text": "contrast",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'대조하다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "conduct",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'수행하다, 지휘하다'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "궁금한 점을 이메일로 묻는다는 문맥이 단서다. '연락하다'는 contact이고, r이 들어간 contract는 '계약하다'다.",
+  "confusionReason": "r 한 글자 차이다. contact는 '연락(하다), 접촉', contract는 '계약(하다)'이고 '수축하다'라는 뜻도 있다.",
+  "comparison": [
+   "contact: 연락(하다), 접촉",
+   "contract: 계약(하다), 수축하다"
+  ],
+  "sentenceKo": "궁금한 점이 있으면 이메일로 나에게 연락하면 된다."
+ },
+ {
+  "id": "q_0061_m1",
+  "rev": 1,
+  "group": "relay / rely",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "rely",
+  "answer": "의지하다",
+  "options": [
+   {
+    "text": "의지하다",
+    "isAnswer": true,
+    "from": "rely (의지하다)",
+    "rationale": "정답. 남이나 무언가에 기대어 도움을 받는다는 뜻이다."
+   },
+   {
+    "text": "전달하다",
+    "isAnswer": false,
+    "from": "relay (전달하다)",
+    "rationale": "a가 들어간 relay의 뜻이다."
+   },
+   {
+    "text": "대답하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 reply(대답하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "지연시키다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "relay와 끝이 같은 delay(지연시키다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "rely는 '의지하다'로 보통 rely on 형태로 쓴다. a가 들어간 relay는 '전달하다'다.",
+  "confusionReason": "a 한 글자 차이다. relay는 '전달하다, 계주'이고, rely는 '의지하다'로 보통 rely on 형태로 쓴다.",
+  "comparison": [
+   "relay: 동사: 전달하다 / 명사: 계주",
+   "rely: 동사: 의지하다 (rely on)"
+  ],
+  "example": {
+   "en": "Many old people rely on their children for help.",
+   "ko": "많은 노인이 자녀의 도움에 의지한다."
+  }
+ },
+ {
+  "id": "q_0061_c1",
+  "rev": 1,
+  "group": "relay / rely",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "I asked her to ____ the message to the rest of the team.",
+  "answer": "relay",
+  "options": [
+   {
+    "text": "relay",
+    "isAnswer": true,
+    "from": "relay (전달하다)",
+    "rationale": "정답. 받은 메시지를 다른 사람에게 넘겨준다는 뜻이다."
+   },
+   {
+    "text": "rely",
+    "isAnswer": false,
+    "from": "rely (의지하다)",
+    "rationale": "'의지하다'는 rely on 형태로 쓰고 메시지를 전한다는 뜻이 아니다."
+   },
+   {
+    "text": "reply",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'답하다'라서 메시지를 다른 사람들에게 넘긴다는 뜻이 되지 않는다."
+   },
+   {
+    "text": "relax",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'긴장을 풀다'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "메시지를 다른 사람들에게 넘겨준다는 것이 단서다. '전달하다'는 relay이고, 한 글자 적은 rely는 '의지하다'다.",
+  "confusionReason": "a 한 글자 차이다. relay는 '전달하다, 계주'이고, rely는 '의지하다'로 보통 rely on 형태로 쓴다.",
+  "comparison": [
+   "relay: 동사: 전달하다 / 명사: 계주",
+   "rely: 동사: 의지하다 (rely on)"
+  ],
+  "sentenceKo": "나는 그녀에게 그 메시지를 팀의 나머지 사람들에게 전해 달라고 부탁했다."
+ },
+ {
+  "id": "q_0062_m1",
+  "rev": 1,
+  "group": "gaze / graze",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "graze",
+  "answer": "풀을 뜯다",
+  "options": [
+   {
+    "text": "풀을 뜯다",
+    "isAnswer": true,
+    "from": "graze (풀을 뜯다)",
+    "rationale": "정답. 소나 양이 풀을 먹는다는 뜻이다."
+   },
+   {
+    "text": "응시하다",
+    "isAnswer": false,
+    "from": "gaze (응시하다)",
+    "rationale": "r이 빠진 gaze의 뜻이다."
+   },
+   {
+    "text": "풀을 베다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "풀과 관련돼 헷갈리기 쉽지만 graze는 가축이 풀을 먹는 것이다. 풀을 베는 것은 mow다."
+   },
+   {
+    "text": "타오르다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 blaze(활활 타오르다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "graze는 소나 양이 '풀을 뜯다'다. r이 없는 gaze는 '응시하다'다.",
+  "confusionReason": "r 한 글자 차이다. gaze는 '가만히 바라보다'이고, graze는 가축이 '풀을 뜯다'이며 '살짝 스치다'라는 뜻도 있다.",
+  "comparison": [
+   "gaze: 동사: 응시하다 (gaze at)",
+   "graze: 동사: 풀을 뜯다, 스치다"
+  ],
+  "example": {
+   "en": "Cows were grazing quietly in the field.",
+   "ko": "소들이 들판에서 조용히 풀을 뜯고 있었다."
+  }
+ },
+ {
+  "id": "q_0062_c1",
+  "rev": 1,
+  "group": "gaze / graze",
+  "cause": "spelling",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "She sat by the window and ____ at the stars for hours.",
+  "answer": "gazed",
+  "options": [
+   {
+    "text": "gazed",
+    "isAnswer": true,
+    "from": "gaze (응시하다)",
+    "rationale": "정답. gaze at은 '~을 가만히 바라보다'다."
+   },
+   {
+    "text": "grazed",
+    "isAnswer": false,
+    "from": "graze (풀을 뜯다)",
+    "rationale": "'풀을 뜯었다, 스쳤다'라서 별을 본다는 문맥에 맞지 않는다."
+   },
+   {
+    "text": "glazed",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'유약을 발랐다, (눈이) 흐려졌다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "gasped",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'헉 하고 숨을 쉬었다'라서 몇 시간 동안 이어지는 행동으로 맞지 않는다."
+   }
+  ],
+  "explanation": "별을 몇 시간 동안 바라보았다는 문맥이 단서다. gaze at은 '~을 가만히 바라보다'이고, r이 들어간 graze는 '풀을 뜯다'다.",
+  "confusionReason": "r 한 글자 차이다. gaze는 '가만히 바라보다'이고, graze는 가축이 '풀을 뜯다'이며 '살짝 스치다'라는 뜻도 있다.",
+  "comparison": [
+   "gaze: 동사: 응시하다 (gaze at)",
+   "graze: 동사: 풀을 뜯다, 스치다"
+  ],
+  "sentenceKo": "그녀는 창가에 앉아 몇 시간 동안 별을 가만히 바라보았다."
+ },
+ {
+  "id": "q_0063_m1",
+  "rev": 1,
+  "group": "ascent / assent",
+  "cause": "sound",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "assent",
+  "answer": "동의",
+  "options": [
+   {
+    "text": "동의",
+    "isAnswer": true,
+    "from": "assent (동의)",
+    "rationale": "정답. 제안이나 계획을 받아들인다는 공식적인 동의다."
+   },
+   {
+    "text": "상승",
+    "isAnswer": false,
+    "from": "ascent (상승)",
+    "rationale": "발음이 같은 ascent의 뜻이다."
+   },
+   {
+    "text": "억양",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "발음이 닮은 accent(억양)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "향기",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "발음이 같은 ascent 안에 scent(향기)가 들어 있어 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "assent는 공식적인 '동의'다. 발음이 같은 ascent는 '상승, 오르기'다.",
+  "confusionReason": "ascent와 assent는 발음이 같다. ascent는 ascend(오르다)의 명사로 '상승, 오르기', assent는 '동의'다.",
+  "comparison": [
+   "ascent: 명사: 상승, 오르기",
+   "assent: 명사·동사: 동의(하다)"
+  ],
+  "example": {
+   "en": "The plan cannot begin without the manager's assent.",
+   "ko": "관리자의 동의 없이는 그 계획을 시작할 수 없다."
+  }
+ },
+ {
+  "id": "q_0063_m2",
+  "rev": 1,
+  "group": "ascent / assent",
+  "cause": "sound",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "ascent",
+  "answer": "상승",
+  "options": [
+   {
+    "text": "상승",
+    "isAnswer": true,
+    "from": "ascent (상승)",
+    "rationale": "정답. 위로 오르는 것이다."
+   },
+   {
+    "text": "동의",
+    "isAnswer": false,
+    "from": "assent (동의)",
+    "rationale": "발음이 같은 assent의 뜻이다."
+   },
+   {
+    "text": "하강",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "반대말 descent(하강)와 섞어 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "억양",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "발음이 닮은 accent(억양)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "ascent는 ascend(오르다)의 명사로 '상승, 오르기'다. 발음이 같은 assent는 '동의'다.",
+  "confusionReason": "ascent와 assent는 발음이 같다. ascent는 ascend(오르다)의 명사로 '상승, 오르기', assent는 '동의'다.",
+  "comparison": [
+   "ascent: 명사: 상승, 오르기",
+   "assent: 명사·동사: 동의(하다)"
+  ],
+  "example": {
+   "en": "The balloon began its slow ascent into the sky.",
+   "ko": "풍선이 하늘로 천천히 상승하기 시작했다."
+  }
+ },
+ {
+  "id": "q_0064_m1",
+  "rev": 1,
+  "group": "foreword / forward",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "foreword",
+  "answer": "서문",
+  "options": [
+   {
+    "text": "서문",
+    "isAnswer": true,
+    "from": "foreword (서문)",
+    "rationale": "정답. 책 본문 앞에 싣는 글이다."
+   },
+   {
+    "text": "앞으로",
+    "isAnswer": false,
+    "from": "forward (앞으로)",
+    "rationale": "발음이 거의 같은 forward의 뜻이다."
+   },
+   {
+    "text": "예보",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "fore-로 시작하는 forecast(예보)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "각주",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "책과 관련된 말이라 떠올리기 쉽지만 각주는 footnote다."
+   }
+  ],
+  "explanation": "foreword는 책 본문 앞에 싣는 '서문'이다. word(말)가 들어 있다는 점을 기억하면 된다. 발음이 닮은 forward는 '앞으로'다.",
+  "confusionReason": "발음이 거의 같다. foreword는 fore(앞)와 word(말)가 합쳐진 책의 '서문'이고, forward는 '앞으로'다.",
+  "comparison": [
+   "foreword: 명사: (책의) 서문",
+   "forward: 부사: 앞으로"
+  ],
+  "example": {
+   "en": "A famous writer wrote the foreword to her first book.",
+   "ko": "한 유명 작가가 그녀의 첫 책에 서문을 써 주었다."
+  }
+ },
+ {
+  "id": "q_0064_c1",
+  "rev": 1,
+  "group": "foreword / forward",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Each student stepped ____ when their name was called.",
+  "answer": "forward",
+  "options": [
+   {
+    "text": "forward",
+    "isAnswer": true,
+    "from": "forward (앞으로)",
+    "rationale": "정답. step forward는 '앞으로 나오다'다."
+   },
+   {
+    "text": "foreword",
+    "isAnswer": false,
+    "from": "foreword (서문)",
+    "rationale": "'서문'이라는 명사라서 step 뒤에서 움직이는 방향을 나타내지 못한다."
+   },
+   {
+    "text": "forever",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'영원히'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "foremost",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'가장 중요한, 맨 먼저'라서 step 뒤에 쓰면 어색하다."
+   }
+  ],
+  "explanation": "step 뒤에서 움직이는 방향을 나타내는 말이 필요하다. '앞으로'는 forward이고, 발음이 닮은 foreword는 책의 '서문'이다.",
+  "confusionReason": "발음이 거의 같다. foreword는 fore(앞)와 word(말)가 합쳐진 책의 '서문'이고, forward는 '앞으로'다.",
+  "comparison": [
+   "foreword: 명사: (책의) 서문",
+   "forward: 부사: 앞으로"
+  ],
+  "sentenceKo": "학생들은 이름이 불리면 한 명씩 앞으로 나왔다."
+ },
+ {
+  "id": "q_0065_m1",
+  "rev": 1,
+  "group": "sew / sow",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sow",
+  "answer": "씨를 뿌리다",
+  "options": [
+   {
+    "text": "씨를 뿌리다",
+    "isAnswer": true,
+    "from": "sow (씨를 뿌리다)",
+    "rationale": "정답. 밭에 씨앗을 뿌린다는 뜻이다."
+   },
+   {
+    "text": "바느질하다",
+    "isAnswer": false,
+    "from": "sew (바느질하다)",
+    "rationale": "발음이 같은 sew의 뜻이다."
+   },
+   {
+    "text": "보여 주다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 show(보여 주다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "거두다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "농사와 관련된 reap(거두다)과 섞어 떠올리기 쉬운 오답이다. sow는 그 반대인 심는 단계다."
+   }
+  ],
+  "explanation": "sow는 밭에 '씨를 뿌리다'다. 발음이 같은 sew는 '바느질하다'다.",
+  "confusionReason": "sew와 sow는 발음이 같고 철자도 e와 o 한 글자만 다르다. sew는 '바느질하다', sow는 '(씨를) 뿌리다'다.",
+  "comparison": [
+   "sew: 동사: 바느질하다",
+   "sow: 동사: 씨를 뿌리다"
+  ],
+  "example": {
+   "en": "Farmers sow wheat in the fall.",
+   "ko": "농부들은 가을에 밀 씨를 뿌린다."
+  }
+ },
+ {
+  "id": "q_0065_m2",
+  "rev": 1,
+  "group": "sew / sow",
+  "cause": "sound",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "sew",
+  "answer": "바느질하다",
+  "options": [
+   {
+    "text": "바느질하다",
+    "isAnswer": true,
+    "from": "sew (바느질하다)",
+    "rationale": "정답. 바늘과 실로 꿰맨다는 뜻이다."
+   },
+   {
+    "text": "씨를 뿌리다",
+    "isAnswer": false,
+    "from": "sow (씨를 뿌리다)",
+    "rationale": "발음이 같은 sow의 뜻이다."
+   },
+   {
+    "text": "톱질하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 saw(톱질하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "보여 주다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "발음이 닮은 show(보여 주다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "sew는 바늘과 실로 '바느질하다'다. 발음이 같은 sow는 '씨를 뿌리다'다.",
+  "confusionReason": "sew와 sow는 발음이 같고 철자도 e와 o 한 글자만 다르다. sew는 '바느질하다', sow는 '(씨를) 뿌리다'다.",
+  "comparison": [
+   "sew: 동사: 바느질하다",
+   "sow: 동사: 씨를 뿌리다"
+  ],
+  "example": {
+   "en": "She sewed a dress for her daughter.",
+   "ko": "그녀는 딸에게 입힐 원피스를 바느질해 만들었다."
+  }
+ },
+ {
+  "id": "q_0066_m1",
+  "rev": 1,
+  "group": "wave / waive",
+  "cause": "sound",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "waive",
+  "answer": "포기하다",
+  "options": [
+   {
+    "text": "포기하다",
+    "isAnswer": true,
+    "from": "waive (포기하다)",
+    "rationale": "정답. 권리나 요구를 스스로 내려놓는다는 뜻이다. 요금을 받지 않는 '면제하다'로도 쓴다."
+   },
+   {
+    "text": "흔들다",
+    "isAnswer": false,
+    "from": "wave (흔들다)",
+    "rationale": "발음이 같은 wave의 뜻이다."
+   },
+   {
+    "text": "기다리다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 wait(기다리다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "낭비하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "wa-로 시작하는 waste(낭비하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "waive는 권리나 요금 등을 '포기하다, 면제하다'다. i가 없는 wave는 '흔들다'다.",
+  "confusionReason": "wave와 waive는 발음이 같다. wave는 '흔들다, 파도'이고, waive는 권리나 요금 등을 '포기하다, 면제하다'다.",
+  "comparison": [
+   "wave: 동사: 흔들다 / 명사: 파도",
+   "waive: 동사: (권리를) 포기하다, (요금을) 면제하다"
+  ],
+  "example": {
+   "en": "He chose to waive his right to a lawyer.",
+   "ko": "그는 변호사의 도움을 받을 권리를 포기하기로 했다."
+  }
+ },
+ {
+  "id": "q_0066_c1",
+  "rev": 1,
+  "group": "wave / waive",
+  "cause": "sound",
+  "difficulty": "advanced",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The bank agreed to ____ the fee because the mistake was its own.",
+  "answer": "waive",
+  "options": [
+   {
+    "text": "waive",
+    "isAnswer": true,
+    "from": "waive (포기하다)",
+    "rationale": "정답. 요금을 받지 않기로 한다는 뜻이다."
+   },
+   {
+    "text": "wave",
+    "isAnswer": false,
+    "from": "wave (흔들다)",
+    "rationale": "'흔들다'라서 수수료와 어울리지 않는다. 발음은 waive와 같다."
+   },
+   {
+    "text": "weave",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'짜다, 엮다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "waver",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'흔들리다, 망설이다'라서 수수료를 목적어로 받으면 뜻이 통하지 않는다."
+   }
+  ],
+  "explanation": "실수가 은행 쪽에 있었다는 것이 수수료를 받지 않는 이유다. '(요금을) 면제하다'는 waive이고, 발음이 같은 wave는 '흔들다'다.",
+  "confusionReason": "wave와 waive는 발음이 같다. wave는 '흔들다, 파도'이고, waive는 권리나 요금 등을 '포기하다, 면제하다'다.",
+  "comparison": [
+   "wave: 동사: 흔들다 / 명사: 파도",
+   "waive: 동사: (권리를) 포기하다, (요금을) 면제하다"
+  ],
+  "sentenceKo": "실수가 은행 쪽에 있었기 때문에 은행은 수수료를 면제해 주기로 했다."
+ },
+ {
+  "id": "q_0067_m1",
+  "rev": 1,
+  "group": "exhausted / exhaustive",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "exhaustive",
+  "answer": "철저한",
+  "options": [
+   {
+    "text": "철저한",
+    "isAnswer": true,
+    "from": "exhaustive (철저한)",
+    "rationale": "정답. 하나도 빠뜨리지 않고 다 다룬다는 뜻이다."
+   },
+   {
+    "text": "기진맥진한",
+    "isAnswer": false,
+    "from": "exhausted (기진맥진한)",
+    "rationale": "-ed가 붙은 exhausted의 뜻이다."
+   },
+   {
+    "text": "과도한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "ex-로 시작하고 -ive로 끝나는 excessive(과도한)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "배타적인",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "ex-로 시작하고 -ive로 끝나는 exclusive(배타적인)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "exhaustive는 빠짐없이 다 다루는 '철저한'이다. -ed가 붙은 exhausted는 '기진맥진한'이다.",
+  "confusionReason": "둘 다 exhaust(다 써 버리다)에서 나왔다. -ed가 붙은 exhausted는 힘을 다 써서 '기진맥진한', -ive가 붙은 exhaustive는 빠짐없이 다 다루는 '철저한'이다.",
+  "comparison": [
+   "exhausted: 몹시 지친",
+   "exhaustive: 빠짐없이 철저한"
+  ],
+  "example": {
+   "en": "The police made an exhaustive search of the house.",
+   "ko": "경찰은 그 집을 철저하게 수색했다."
+  }
+ },
+ {
+  "id": "q_0067_c1",
+  "rev": 1,
+  "group": "exhausted / exhaustive",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "After running ten kilometers, I was completely ____.",
+  "answer": "exhausted",
+  "options": [
+   {
+    "text": "exhausted",
+    "isAnswer": true,
+    "from": "exhausted (기진맥진한)",
+    "rationale": "정답. 힘을 다 써서 몹시 지친 상태다."
+   },
+   {
+    "text": "exhaustive",
+    "isAnswer": false,
+    "from": "exhaustive (철저한)",
+    "rationale": "'철저한'이라서 달리고 난 뒤의 몸 상태를 나타내지 않는다."
+   },
+   {
+    "text": "exhausting",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'진을 빼는'이라서 지친 사람이 아니라 사람을 지치게 하는 일을 꾸민다."
+   },
+   {
+    "text": "excessive",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'과도한'이라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "10킬로미터를 달린 뒤의 몸 상태가 단서다. '기진맥진한'은 exhausted이고, -ive가 붙은 exhaustive는 '철저한'이다.",
+  "confusionReason": "둘 다 exhaust(다 써 버리다)에서 나왔다. -ed가 붙은 exhausted는 힘을 다 써서 '기진맥진한', -ive가 붙은 exhaustive는 빠짐없이 다 다루는 '철저한'이다.",
+  "comparison": [
+   "exhausted: 몹시 지친",
+   "exhaustive: 빠짐없이 철저한"
+  ],
+  "sentenceKo": "10킬로미터를 달리고 나니 나는 완전히 기진맥진했다."
+ },
+ {
+  "id": "q_0068_m1",
+  "rev": 1,
+  "group": "urban / urbane",
+  "cause": "affix",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "urbane",
+  "answer": "세련된",
+  "options": [
+   {
+    "text": "세련된",
+    "isAnswer": true,
+    "from": "urbane (세련된)",
+    "rationale": "정답. 사람의 말과 태도가 세련되고 점잖다는 뜻이다."
+   },
+   {
+    "text": "도시의",
+    "isAnswer": false,
+    "from": "urban (도시의)",
+    "rationale": "e가 없는 urban의 뜻이다."
+   },
+   {
+    "text": "교외의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "urban이 들어 있는 suburban(교외의)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "긴급한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 urgent(긴급한)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "urbane은 말과 태도가 '세련되고 점잖은'이다. e가 없는 urban은 '도시의'다.",
+  "confusionReason": "끝에 e 하나가 더 붙었을 뿐이다. urban은 '도시의', urbane은 사람의 말과 태도가 '세련되고 점잖은'이다.",
+  "comparison": [
+   "urban: 도시의",
+   "urbane: (사람이) 세련되고 점잖은"
+  ],
+  "example": {
+   "en": "The urbane host made every guest feel welcome.",
+   "ko": "세련된 주인은 모든 손님을 편안하게 맞이했다."
+  }
+ },
+ {
+  "id": "q_0068_c1",
+  "rev": 1,
+  "group": "urban / urbane",
+  "cause": "affix",
+  "difficulty": "advanced",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Traffic is a serious problem in big ____ areas like Seoul.",
+  "answer": "urban",
+  "options": [
+   {
+    "text": "urban",
+    "isAnswer": true,
+    "from": "urban (도시의)",
+    "rationale": "정답. urban areas는 '도시 지역'이다."
+   },
+   {
+    "text": "urbane",
+    "isAnswer": false,
+    "from": "urbane (세련된)",
+    "rationale": "'세련된'은 사람의 태도를 말해서 areas와 어울리지 않는다."
+   },
+   {
+    "text": "rural",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'시골의'라서 서울 같은 대도시와 맞지 않는다."
+   },
+   {
+    "text": "suburban",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'교외의'라서 서울 같은 대도시 자체를 가리키지 않는다."
+   }
+  ],
+  "explanation": "like Seoul(서울 같은)이 단서다. '도시의'는 urban이고, e가 붙은 urbane은 '세련된'이다.",
+  "confusionReason": "끝에 e 하나가 더 붙었을 뿐이다. urban은 '도시의', urbane은 사람의 말과 태도가 '세련되고 점잖은'이다.",
+  "comparison": [
+   "urban: 도시의",
+   "urbane: (사람이) 세련되고 점잖은"
+  ],
+  "sentenceKo": "서울 같은 대도시 지역에서는 교통이 심각한 문제다."
+ },
+ {
+  "id": "q_0069_m1",
+  "rev": 1,
+  "group": "tasteful / tasty",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "tasteful",
+  "answer": "품위 있는",
+  "options": [
+   {
+    "text": "품위 있는",
+    "isAnswer": true,
+    "from": "tasteful (품위 있는)",
+    "rationale": "정답. 취향이 좋고 고상하다는 뜻이다."
+   },
+   {
+    "text": "맛있는",
+    "isAnswer": false,
+    "from": "tasty (맛있는)",
+    "rationale": "tasty의 뜻이다."
+   },
+   {
+    "text": "맛없는",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "tasteless(맛없는)에서 떠올리기 쉬운 오답이다. tasteful은 음식 맛과 관계없다."
+   },
+   {
+    "text": "입맛이 까다로운",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "taste(입맛)에서 짐작하기 쉬운 오답이다. tasteful에 이 뜻은 없다."
+   }
+  ],
+  "explanation": "tasteful은 장식이나 옷차림이 '품위 있는'이다. 음식이 '맛있는'은 tasty다.",
+  "confusionReason": "둘 다 taste에서 나왔다. tasty는 음식이 '맛있는', tasteful은 옷차림이나 장식이 '품위 있는'이다.",
+  "comparison": [
+   "tasteful: (장식·옷차림이) 품위 있는",
+   "tasty: (음식이) 맛있는"
+  ],
+  "example": {
+   "en": "The hotel room was decorated in a simple, tasteful style.",
+   "ko": "호텔 방은 단순하고 품위 있게 꾸며져 있었다."
+  }
+ },
+ {
+  "id": "q_0069_c1",
+  "rev": 1,
+  "group": "tasteful / tasty",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "This soup is really ____. Can I have some more?",
+  "answer": "tasty",
+  "options": [
+   {
+    "text": "tasty",
+    "isAnswer": true,
+    "from": "tasty (맛있는)",
+    "rationale": "정답. 음식이 맛있다는 뜻이다."
+   },
+   {
+    "text": "tasteful",
+    "isAnswer": false,
+    "from": "tasteful (품위 있는)",
+    "rationale": "'품위 있는'은 장식이나 옷차림에 쓰고 음식 맛에는 쓰지 않는다."
+   },
+   {
+    "text": "tasteless",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'맛없는'이라서 더 먹고 싶다는 말과 맞지 않는다."
+   },
+   {
+    "text": "testy",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'짜증을 잘 내는'이라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "더 먹고 싶다는 말이 단서다. 음식이 '맛있는'은 tasty이고, tasteful은 '품위 있는'이다.",
+  "confusionReason": "둘 다 taste에서 나왔다. tasty는 음식이 '맛있는', tasteful은 옷차림이나 장식이 '품위 있는'이다.",
+  "comparison": [
+   "tasteful: (장식·옷차림이) 품위 있는",
+   "tasty: (음식이) 맛있는"
+  ],
+  "sentenceKo": "이 수프 정말 맛있다. 좀 더 먹어도 될까?"
+ },
+ {
+  "id": "q_0070_m1",
+  "rev": 1,
+  "group": "wide / widely",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "widely",
+  "answer": "널리",
+  "options": [
+   {
+    "text": "널리",
+    "isAnswer": true,
+    "from": "widely (널리)",
+    "rationale": "정답. 많은 사람이나 넓은 범위에 걸쳐 있다는 뜻이다."
+   },
+   {
+    "text": "활짝",
+    "isAnswer": false,
+    "from": "wide (활짝)",
+    "rationale": "-ly가 없는 wide의 뜻이다(wide open)."
+   },
+   {
+    "text": "현명하게",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 wisely(현명하게)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "거칠게",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 wildly(거칠게)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "widely는 '널리'다. 문이 '활짝' 열렸다고 할 때는 -ly가 없는 wide를 쓴다(wide open).",
+  "confusionReason": "-ly를 붙여야 부사가 된다고 생각하기 쉽지만 wide도 부사로 '활짝'(wide open)이다. widely는 '널리'(widely known)로 뜻이 다르다.",
+  "comparison": [
+   "wide: 부사: 활짝 (wide open)",
+   "widely: 부사: 널리 (widely known)"
+  ],
+  "example": {
+   "en": "English is widely used around the world.",
+   "ko": "영어는 전 세계에서 널리 쓰인다."
+  }
+ },
+ {
+  "id": "q_0070_c1",
+  "rev": 1,
+  "group": "wide / widely",
+  "cause": "affix",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The door was ____ open, so the cat walked right in.",
+  "answer": "wide",
+  "options": [
+   {
+    "text": "wide",
+    "isAnswer": true,
+    "from": "wide (활짝)",
+    "rationale": "정답. wide open은 '활짝 열린'이다."
+   },
+   {
+    "text": "widely",
+    "isAnswer": false,
+    "from": "widely (널리)",
+    "rationale": "'널리'라서 문이 열린 정도를 나타내지 않는다."
+   },
+   {
+    "text": "wildly",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'거칠게'라서 문이 열린 모양과 맞지 않는다."
+   },
+   {
+    "text": "wisely",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'현명하게'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "문이 얼마나 열렸는지를 말하는 자리다. '활짝 열린'은 wide open이고, widely는 '널리'다.",
+  "confusionReason": "-ly를 붙여야 부사가 된다고 생각하기 쉽지만 wide도 부사로 '활짝'(wide open)이다. widely는 '널리'(widely known)로 뜻이 다르다.",
+  "comparison": [
+   "wide: 부사: 활짝 (wide open)",
+   "widely: 부사: 널리 (widely known)"
+  ],
+  "sentenceKo": "문이 활짝 열려 있어서 고양이가 그대로 걸어 들어왔다."
+ },
+ {
+  "id": "q_0071_m1",
+  "rev": 1,
+  "group": "fall / fell",
+  "cause": "pos",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "fell",
+  "context": "The workers had to fell three old trees to build the road.",
+  "answer": "베어 넘기다",
+  "options": [
+   {
+    "text": "베어 넘기다",
+    "isAnswer": true,
+    "from": "fell (베어 넘기다)",
+    "rationale": "정답. to 뒤 동사원형으로 쓰였고 trees를 목적어로 받는다."
+   },
+   {
+    "text": "떨어지다",
+    "isAnswer": false,
+    "from": "fall (떨어지다)",
+    "rationale": "fell을 fall의 과거형으로 본 함정이다. 여기서는 to 뒤 동사원형 자리라 과거형으로 읽을 수 없다."
+   },
+   {
+    "text": "옮겨 심다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "나무와 관련돼 떠올리기 쉽지만 fell의 뜻이 아니다."
+   },
+   {
+    "text": "느끼다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 felt(feel의 과거형)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "to 뒤 동사원형 자리에 쓰였고 trees를 목적어로 받으므로 fell은 '베어 넘기다'다. fall의 과거형 fell(떨어졌다)과는 다른 단어다.",
+  "confusionReason": "fell을 fall(떨어지다)의 과거형으로만 알기 쉽다. 하지만 fell은 '(나무를) 베어 넘기다'라는 별개의 타동사이기도 하다.",
+  "comparison": [
+   "fall: 자동사: 떨어지다, 넘어지다 (과거형 fell)",
+   "fell: 타동사: (나무를) 베어 넘기다"
+  ],
+  "example": {
+   "en": "They felled the dead tree before it could fall on the house.",
+   "ko": "그들은 죽은 나무가 집 위로 쓰러지기 전에 베어 넘겼다."
+  }
+ },
+ {
+  "id": "q_0071_c1",
+  "rev": 1,
+  "group": "fall / fell",
+  "cause": "pos",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "Be careful not to ____ off the ladder.",
+  "answer": "fall",
+  "options": [
+   {
+    "text": "fall",
+    "isAnswer": true,
+    "from": "fall (떨어지다)",
+    "rationale": "정답. fall off는 '~에서 떨어지다'다."
+   },
+   {
+    "text": "fell",
+    "isAnswer": false,
+    "from": "fell (베어 넘기다)",
+    "rationale": "원형으로 쓰면 '(나무를) 베어 넘기다'라는 타동사라서 사람이 사다리에서 떨어진다는 뜻이 되지 않는다."
+   },
+   {
+    "text": "fill",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'채우다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "feel",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'느끼다'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "not to 뒤에서 사람이 사다리에서 '떨어지다'는 fall이다. fell은 fall의 과거형이기도 하지만 원형으로 쓰면 '(나무를) 베어 넘기다'다.",
+  "confusionReason": "fell을 fall(떨어지다)의 과거형으로만 알기 쉽다. 하지만 fell은 '(나무를) 베어 넘기다'라는 별개의 타동사이기도 하다.",
+  "comparison": [
+   "fall: 자동사: 떨어지다, 넘어지다 (과거형 fell)",
+   "fell: 타동사: (나무를) 베어 넘기다"
+  ],
+  "sentenceKo": "사다리에서 떨어지지 않게 조심해라."
+ },
+ {
+  "id": "q_0072_m1",
+  "rev": 1,
+  "group": "able / enable",
+  "cause": "pos",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "enable",
+  "answer": "가능하게 하다",
+  "options": [
+   {
+    "text": "가능하게 하다",
+    "isAnswer": true,
+    "from": "enable (가능하게 하다)",
+    "rationale": "정답. 무언가를 할 수 있게 만들어 준다는 뜻이다."
+   },
+   {
+    "text": "~할 수 있는",
+    "isAnswer": false,
+    "from": "able (~할 수 있는)",
+    "rationale": "en-이 없는 형용사 able의 뜻이다."
+   },
+   {
+    "text": "무력하게 하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 disable(무력하게 하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "강요하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "enable A to B처럼 사람 뒤에 to부정사가 오는 force(강요하다)와 섞어 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "enable은 '가능하게 하다'라는 동사다. 형용사 able(~할 수 있는)에 en-이 붙어 동사가 됐다.",
+  "confusionReason": "형용사 able에 en-이 붙어 동사 enable이 됐다. able은 '~할 수 있는'(be able to), enable은 '~이 ~할 수 있게 하다'(enable A to B)다.",
+  "comparison": [
+   "able: 형용사: ~할 수 있는 (be able to)",
+   "enable: 동사: ~이 ~할 수 있게 하다 (enable A to B)"
+  ],
+  "example": {
+   "en": "The scholarship enabled her to study abroad.",
+   "ko": "장학금이 그녀의 유학을 가능하게 했다."
+  }
+ },
+ {
+  "id": "q_0072_c1",
+  "rev": 1,
+  "group": "able / enable",
+  "cause": "pos",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "This app will ____ users to pay with their phones.",
+  "answer": "enable",
+  "options": [
+   {
+    "text": "enable",
+    "isAnswer": true,
+    "from": "enable (가능하게 하다)",
+    "rationale": "정답. enable A to B는 'A가 B할 수 있게 하다'다."
+   },
+   {
+    "text": "able",
+    "isAnswer": false,
+    "from": "able (~할 수 있는)",
+    "rationale": "형용사 '~할 수 있는'이라서 will 뒤 동사 자리에 맞지 않는다."
+   },
+   {
+    "text": "unable",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "형용사 '~할 수 없는'이라서 동사 자리에 맞지 않는다."
+   },
+   {
+    "text": "ability",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "명사 '능력'이라서 동사 자리에 맞지 않는다."
+   }
+  ],
+  "explanation": "will 뒤에 users를 목적어로 받는 동사가 와야 한다. '~할 수 있게 하다'는 enable이고, able은 형용사다.",
+  "confusionReason": "형용사 able에 en-이 붙어 동사 enable이 됐다. able은 '~할 수 있는'(be able to), enable은 '~이 ~할 수 있게 하다'(enable A to B)다.",
+  "comparison": [
+   "able: 형용사: ~할 수 있는 (be able to)",
+   "enable: 동사: ~이 ~할 수 있게 하다 (enable A to B)"
+  ],
+  "sentenceKo": "이 앱은 사용자가 휴대폰으로 결제할 수 있게 해 준다."
+ },
+ {
+  "id": "q_0073_m1",
+  "rev": 1,
+  "group": "refuse / deny",
+  "cause": "nuance",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "refuse",
+  "answer": "거절하다",
+  "options": [
+   {
+    "text": "거절하다",
+    "isAnswer": true,
+    "from": "refuse (거절하다)",
+    "rationale": "정답. 요청이나 제안을 받아들이지 않는다는 뜻이다."
+   },
+   {
+    "text": "부인하다",
+    "isAnswer": false,
+    "from": "deny (부인하다)",
+    "rationale": "deny의 뜻이다. 사실이 아니라고 말하는 것은 deny다."
+   },
+   {
+    "text": "혼동하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "끝이 같은 confuse(혼동하다)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "재사용하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "re-로 시작하는 reuse(재사용하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "refuse는 요청이나 제안을 '거절하다'다. 사실이 아니라고 '부인하다'는 deny다.",
+  "confusionReason": "둘 다 한국어로 '거부하다'로 옮기기 쉽다. refuse는 요청이나 제안을 '거절하다'이고, deny는 사실을 '부인하다'다.",
+  "comparison": [
+   "refuse: 요청·제안을 거절하다 (refuse to do)",
+   "deny: 사실이 아니라고 부인하다 (deny that ~)"
+  ],
+  "example": {
+   "en": "She refused to answer any more questions.",
+   "ko": "그녀는 더 이상 질문에 답하기를 거절했다."
+  }
+ },
+ {
+  "id": "q_0073_c1",
+  "rev": 1,
+  "group": "refuse / deny",
+  "cause": "nuance",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "He ____ that he had broken the window, but we all saw him do it.",
+  "answer": "denied",
+  "options": [
+   {
+    "text": "denied",
+    "isAnswer": true,
+    "from": "deny (부인하다)",
+    "rationale": "정답. 사실이 아니라고 부인했다는 뜻이다."
+   },
+   {
+    "text": "refused",
+    "isAnswer": false,
+    "from": "refuse (거절하다)",
+    "rationale": "'거절했다'는 요청이나 제안을 받지 않는 것이라 that절로 사실을 부정하는 뜻이 되지 않는다."
+   },
+   {
+    "text": "declined",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'정중히 거절했다'라서 refused와 같은 이유로 맞지 않는다."
+   },
+   {
+    "text": "defied",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'반항했다, 무시했다'라서 that절과 함께 쓰면 뜻이 통하지 않는다."
+   }
+  ],
+  "explanation": "우리가 다 봤다는 말로 보아 그는 사실을 부정한 것이다. 사실을 '부인하다'는 deny이고, refuse는 요청을 '거절하다'다.",
+  "confusionReason": "둘 다 한국어로 '거부하다'로 옮기기 쉽다. refuse는 요청이나 제안을 '거절하다'이고, deny는 사실을 '부인하다'다.",
+  "comparison": [
+   "refuse: 요청·제안을 거절하다 (refuse to do)",
+   "deny: 사실이 아니라고 부인하다 (deny that ~)"
+  ],
+  "sentenceKo": "그는 창문을 깬 것을 부인했지만, 우리는 모두 그가 깨는 것을 보았다."
+ },
+ {
+  "id": "q_0075_m1",
+  "rev": 1,
+  "group": "withstand / support",
+  "cause": "polarity",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "withstand",
+  "answer": "견디다",
+  "options": [
+   {
+    "text": "견디다",
+    "isAnswer": true,
+    "from": "withstand (견디다)",
+    "rationale": "정답. 압력이나 충격에 무너지지 않고 버틴다는 뜻이다."
+   },
+   {
+    "text": "지지하다",
+    "isAnswer": false,
+    "from": "support (지지하다)",
+    "rationale": "with를 '함께'로 읽어 짐작한 함정이다. '지지하다'는 support다."
+   },
+   {
+    "text": "함께하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "with(함께)와 stand(서다)를 그대로 합쳐 짐작한 오답이다."
+   },
+   {
+    "text": "철회하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "with-로 시작하는 withdraw(철회하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "withstand는 압력이나 충격을 '견디다'다. 여기서 with는 '함께'가 아니라 '맞서'라는 뜻이라 '지지하다'와는 거리가 멀다.",
+  "confusionReason": "with를 '함께'로 보면 '함께 서다, 편들다'로 짐작하기 쉽다. withstand의 with는 withdraw처럼 '맞서'라는 뜻이고, withstand는 '견디다, 버티다'다.",
+  "comparison": [
+   "withstand: 압력·충격을 견디다, 버티다",
+   "support: 지지하다, 받치다"
+  ],
+  "example": {
+   "en": "These windows can withstand very strong winds.",
+   "ko": "이 창문들은 아주 강한 바람도 견딜 수 있다."
+  }
+ },
+ {
+  "id": "q_0075_c1",
+  "rev": 1,
+  "group": "withstand / support",
+  "cause": "polarity",
+  "difficulty": "intermediate",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The bridge was built to ____ strong earthquakes.",
+  "answer": "withstand",
+  "options": [
+   {
+    "text": "withstand",
+    "isAnswer": true,
+    "from": "withstand (견디다)",
+    "rationale": "정답. 지진에 무너지지 않고 버틴다는 뜻이다."
+   },
+   {
+    "text": "support",
+    "isAnswer": false,
+    "from": "support (지지하다)",
+    "rationale": "'지지하다, 받치다'라서 지진을 목적어로 받으면 뜻이 통하지 않는다."
+   },
+   {
+    "text": "withdraw",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'철회하다, 빼내다'라서 문맥에 맞지 않는다."
+   },
+   {
+    "text": "withhold",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'주지 않다, 보류하다'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "다리가 지진에 무너지지 않도록 지었다는 문맥이 단서다. '견디다'는 withstand이고, support는 '지지하다'다.",
+  "confusionReason": "with를 '함께'로 보면 '함께 서다, 편들다'로 짐작하기 쉽다. withstand의 with는 withdraw처럼 '맞서'라는 뜻이고, withstand는 '견디다, 버티다'다.",
+  "comparison": [
+   "withstand: 압력·충격을 견디다, 버티다",
+   "support: 지지하다, 받치다"
+  ],
+  "sentenceKo": "그 다리는 강한 지진을 견디도록 지어졌다."
+ },
+ {
+  "id": "q_0076_m1",
+  "rev": 1,
+  "group": "padding / down jacket",
+  "cause": "konglish",
+  "difficulty": "basic",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "padding",
+  "answer": "충전재",
+  "options": [
+   {
+    "text": "충전재",
+    "isAnswer": true,
+    "from": "padding (충전재)",
+    "rationale": "정답. 옷이나 상자 속을 채우는 재료다."
+   },
+   {
+    "text": "패딩 점퍼",
+    "isAnswer": false,
+    "from": "down jacket (패딩 점퍼)",
+    "rationale": "한국식 '패딩'에서 떠올린 함정이다. 그런 외투는 down jacket이다."
+   },
+   {
+    "text": "노 젓기",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 paddling(노 젓기)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "자물쇠",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "pad-로 시작하는 padlock(자물쇠)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "padding은 옷이나 상자 속을 채우는 '충전재'다. 한국어 '패딩'처럼 겨울 외투를 말할 때는 down jacket이나 puffer jacket을 쓴다.",
+  "confusionReason": "한국에서 '패딩'은 두툼한 겨울 외투를 말한다. 영어 padding은 옷이나 물건 속에 넣는 충전재이고, 그런 외투는 down jacket이나 puffer jacket이라고 한다.",
+  "comparison": [
+   "padding: 충전재, 속을 채우는 재료",
+   "down jacket: 오리털·거위털로 채운 겨울 외투"
+  ],
+  "example": {
+   "en": "The box had thick padding to protect the glass.",
+   "ko": "상자 안에는 유리를 보호하는 두꺼운 충전재가 들어 있었다."
+  }
+ },
+ {
+  "id": "q_0076_c1",
+  "rev": 1,
+  "group": "padding / down jacket",
+  "cause": "konglish",
+  "difficulty": "basic",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "It's minus ten degrees outside, so put on your warm ____.",
+  "answer": "down jacket",
+  "options": [
+   {
+    "text": "down jacket",
+    "isAnswer": true,
+    "from": "down jacket (패딩 점퍼)",
+    "rationale": "정답. 오리털이나 거위털로 채운 겨울 외투다."
+   },
+   {
+    "text": "padding",
+    "isAnswer": false,
+    "from": "padding (충전재)",
+    "rationale": "'충전재'라서 입는 외투를 가리키지 않는다. 한국식 '패딩'에서 온 함정이다."
+   },
+   {
+    "text": "life jacket",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'구명조끼'라서 추위를 막는 옷이 아니다."
+   },
+   {
+    "text": "tank top",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'민소매 셔츠'라서 영하의 날씨에 입을 옷이 아니다."
+   }
+  ],
+  "explanation": "영하 10도에 입는 따뜻한 외투가 필요하다. 영어로는 down jacket이고, padding은 그 안에 든 '충전재'다.",
+  "confusionReason": "한국에서 '패딩'은 두툼한 겨울 외투를 말한다. 영어 padding은 옷이나 물건 속에 넣는 충전재이고, 그런 외투는 down jacket이나 puffer jacket이라고 한다.",
+  "comparison": [
+   "padding: 충전재, 속을 채우는 재료",
+   "down jacket: 오리털·거위털로 채운 겨울 외투"
+  ],
+  "sentenceKo": "밖은 영하 10도이니 따뜻한 패딩 점퍼를 입어라."
+ },
+ {
+  "id": "q_0077_m1",
+  "rev": 1,
+  "group": "interior / decor",
+  "cause": "konglish",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "interior",
+  "context": "The interior of the car was very hot after a day in the sun.",
+  "answer": "내부",
+  "options": [
+   {
+    "text": "내부",
+    "isAnswer": true,
+    "from": "interior (내부)",
+    "rationale": "정답. 차의 안쪽 공간을 말한다."
+   },
+   {
+    "text": "실내 장식",
+    "isAnswer": false,
+    "from": "decor (실내 장식)",
+    "rationale": "한국식 '인테리어'에서 떠올린 함정이다. 실내 장식은 decor다."
+   },
+   {
+    "text": "면접",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 interview(면접)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "중간 휴식",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "inter-로 시작하는 interval(중간 휴식)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "interior는 건물이나 물건의 '내부'다. 한국어 '인테리어'처럼 실내 장식을 말할 때는 decor나 interior design을 쓴다.",
+  "confusionReason": "한국에서 '인테리어'는 실내 장식을 뜻한다. 영어 interior는 건물이나 물건의 '내부'이고, 실내 장식은 decor나 interior design이라고 한다.",
+  "comparison": [
+   "interior: 내부, 안쪽",
+   "decor: 실내 장식, 꾸밈새"
+  ],
+  "example": {
+   "en": "The interior of the cave was cool and quiet.",
+   "ko": "동굴 내부는 서늘하고 조용했다."
+  }
+ },
+ {
+  "id": "q_0077_m2",
+  "rev": 1,
+  "group": "interior / decor",
+  "cause": "konglish",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "decor",
+  "answer": "실내 장식",
+  "options": [
+   {
+    "text": "실내 장식",
+    "isAnswer": true,
+    "from": "decor (실내 장식)",
+    "rationale": "정답. 방이나 가게를 꾸며 놓은 모양새다."
+   },
+   {
+    "text": "내부",
+    "isAnswer": false,
+    "from": "interior (내부)",
+    "rationale": "interior의 뜻이다. decor는 공간 자체가 아니라 꾸밈새를 말한다."
+   },
+   {
+    "text": "예절",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "철자가 닮은 decorum(예절)에서 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "해독",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "de-로 시작하는 decode(해독하다)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "decor는 방이나 가게의 '실내 장식'이다. 한국에서 '인테리어'라고 부르는 것이 이것이고, 영어 interior는 '내부'다.",
+  "confusionReason": "한국에서 '인테리어'는 실내 장식을 뜻한다. 영어 interior는 건물이나 물건의 '내부'이고, 실내 장식은 decor나 interior design이라고 한다.",
+  "comparison": [
+   "interior: 내부, 안쪽",
+   "decor: 실내 장식, 꾸밈새"
+  ],
+  "example": {
+   "en": "The cafe's decor is simple, with white walls and wooden tables.",
+   "ko": "그 카페의 실내 장식은 흰 벽과 나무 탁자로 단순하다."
+  }
+ },
+ {
+  "id": "q_0078_m1",
+  "rev": 1,
+  "group": "back number / jersey number",
+  "cause": "konglish",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+  "word": "back number",
+  "answer": "과월호",
+  "options": [
+   {
+    "text": "과월호",
+    "isAnswer": true,
+    "from": "back number (과월호)",
+    "rationale": "정답. 이미 지나간 달에 나온 잡지나 신문이다."
+   },
+   {
+    "text": "등번호",
+    "isAnswer": false,
+    "from": "jersey number (등번호)",
+    "rationale": "한국식 '백넘버'에서 떠올린 함정이다. 등번호는 jersey number다."
+   },
+   {
+    "text": "끝자리 숫자",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "back(뒤)과 number(숫자)를 그대로 합쳐 짐작한 오답이다."
+   },
+   {
+    "text": "후보 선수",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "back에서 backup(예비)을 떠올려 짐작한 오답이다."
+   }
+  ],
+  "explanation": "back number는 잡지나 신문의 '과월호'다. 선수의 등번호는 jersey number나 uniform number라고 한다.",
+  "confusionReason": "한국에서 선수의 '백넘버'는 등번호를 뜻한다. 영어 back number는 잡지의 '지난 호(과월호)'이고, 등번호는 jersey number나 uniform number라고 한다.",
+  "comparison": [
+   "back number: 잡지·신문의 과월호",
+   "jersey number: 선수의 등번호"
+  ],
+  "example": {
+   "en": "I found a back number of the magazine at a used bookstore.",
+   "ko": "헌책방에서 그 잡지의 과월호를 찾았다."
+  }
+ },
+ {
+  "id": "q_0078_c1",
+  "rev": 1,
+  "group": "back number / jersey number",
+  "cause": "konglish",
+  "difficulty": "advanced",
+  "type": "cloze_choice",
+  "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+  "sentence": "The player's ____ is 7, and fans wear shirts with that number.",
+  "answer": "jersey number",
+  "options": [
+   {
+    "text": "jersey number",
+    "isAnswer": true,
+    "from": "jersey number (등번호)",
+    "rationale": "정답. 선수 유니폼에 적힌 등번호다."
+   },
+   {
+    "text": "back number",
+    "isAnswer": false,
+    "from": "back number (과월호)",
+    "rationale": "'과월호'라서 선수의 번호를 가리키지 않는다. 한국식 '백넘버'에서 온 함정이다."
+   },
+   {
+    "text": "phone number",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'전화번호'라서 팬들이 셔츠에 새기는 선수의 번호와 맞지 않는다."
+   },
+   {
+    "text": "room number",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'방 번호'라서 문맥에 맞지 않는다."
+   }
+  ],
+  "explanation": "팬들이 셔츠에 새기는 선수의 번호, 즉 등번호는 jersey number다. 한국에서 쓰는 '백넘버'는 영어에서 잡지의 '과월호'다.",
+  "confusionReason": "한국에서 선수의 '백넘버'는 등번호를 뜻한다. 영어 back number는 잡지의 '지난 호(과월호)'이고, 등번호는 jersey number나 uniform number라고 한다.",
+  "comparison": [
+   "back number: 잡지·신문의 과월호",
+   "jersey number: 선수의 등번호"
+  ],
+  "sentenceKo": "그 선수의 등번호는 7번이고, 팬들은 그 번호가 적힌 셔츠를 입는다."
+ },
+ {
+  "id": "q_0079_m1",
+  "rev": 1,
+  "group": "even (평평한·짝수의)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "even",
+  "context": "The floor isn't even, so the table keeps shaking.",
+  "answer": "평평한",
+  "options": [
+   {
+    "text": "평평한",
+    "isAnswer": true,
+    "from": "even (평평한)",
+    "rationale": "정답. 바닥이 울퉁불퉁하지 않고 고르다는 뜻이다."
+   },
+   {
+    "text": "심지어",
+    "isAnswer": false,
+    "from": "even (심지어)",
+    "rationale": "아는 뜻 '심지어'에서 떠올린 함정이다. 여기서는 isn't 뒤에서 바닥의 상태를 나타낸다."
+   },
+   {
+    "text": "짝수의",
+    "isAnswer": false,
+    "from": "even (짝수의)",
+    "rationale": "even의 다른 뜻이지만 수에 대해 쓴다. 바닥과는 어울리지 않는다."
+   },
+   {
+    "text": "단단한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "바닥과 관련돼 떠올리기 쉽지만 even의 뜻이 아니다."
+   }
+  ],
+  "explanation": "바닥이 even하지 않아 탁자가 흔들린다는 문맥이다. 이때 even은 '평평한'이고, '심지어'는 부사로 쓸 때의 뜻이다.",
+  "confusionReason": "even을 '심지어'로만 알기 쉽다. 형용사로는 '평평한, 고른', 수에 대해서는 '짝수의'라는 뜻으로 쓴다.",
+  "comparison": [
+   "even: 부사: 심지어, ~조차",
+   "even: 형용사: 평평한, 고른",
+   "even: 형용사: 짝수의"
+  ],
+  "example": {
+   "en": "We need an even piece of ground to set up the tent.",
+   "ko": "텐트를 치려면 평평한 땅이 필요하다."
+  }
+ },
+ {
+  "id": "q_0079_m2",
+  "rev": 1,
+  "group": "even (평평한·짝수의)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "even",
+  "context": "Two, four and six are all even numbers.",
+  "answer": "짝수의",
+  "options": [
+   {
+    "text": "짝수의",
+    "isAnswer": true,
+    "from": "even (짝수의)",
+    "rationale": "정답. 2로 나누어떨어지는 수를 말한다."
+   },
+   {
+    "text": "평평한",
+    "isAnswer": false,
+    "from": "even (평평한)",
+    "rationale": "even의 다른 뜻이지만 바닥이나 표면에 쓴다."
+   },
+   {
+    "text": "심지어",
+    "isAnswer": false,
+    "from": "even (심지어)",
+    "rationale": "아는 뜻 '심지어'에서 떠올린 함정이다. 여기서는 numbers를 꾸민다."
+   },
+   {
+    "text": "홀수의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "반대 뜻인 odd(홀수의)와 섞기 쉬운 오답이다. 2, 4, 6은 짝수다."
+   }
+  ],
+  "explanation": "2, 4, 6을 가리키는 even numbers는 '짝수'다. '홀수'는 odd numbers다.",
+  "confusionReason": "even을 '심지어'로만 알기 쉽다. 형용사로는 '평평한, 고른', 수에 대해서는 '짝수의'라는 뜻으로 쓴다.",
+  "comparison": [
+   "even: 부사: 심지어, ~조차",
+   "even: 형용사: 평평한, 고른",
+   "even: 형용사: 짝수의"
+  ],
+  "example": {
+   "en": "Only houses with even numbers are on this side of the street.",
+   "ko": "길의 이쪽에는 짝수 번지 집들만 있다."
+  }
+ },
+ {
+  "id": "q_0080_m1",
+  "rev": 1,
+  "group": "express (급행의·명시적인)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "express",
+  "context": "We took the express train and got there in two hours.",
+  "answer": "급행의",
+  "options": [
+   {
+    "text": "급행의",
+    "isAnswer": true,
+    "from": "express (급행의)",
+    "rationale": "정답. 중간 역에 덜 서고 빠르게 가는 열차다."
+   },
+   {
+    "text": "표현하다",
+    "isAnswer": false,
+    "from": "express (표현하다)",
+    "rationale": "아는 뜻 '표현하다'에서 떠올린 함정이다. 여기서는 train을 꾸미는 말로 쓰였다."
+   },
+   {
+    "text": "명시적인",
+    "isAnswer": false,
+    "from": "express (명시적인)",
+    "rationale": "express의 다른 뜻이지만 허락이나 규정에 쓴다."
+   },
+   {
+    "text": "수출용의",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "ex-로 시작하는 export(수출)에서 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "train 앞의 express는 '급행의'다. 빨리 간다는 뜻이고, '표현하다'는 동사로 쓸 때의 뜻이다.",
+  "confusionReason": "express를 '표현하다'로만 알기 쉽다. 형용사로는 '급행의'(express train), 허락이나 규정에 대해서는 '명시적인'이라는 뜻으로도 쓴다.",
+  "comparison": [
+   "express: 동사: 표현하다",
+   "express: 형용사: 급행의, 빠른",
+   "express: 형용사: 명시적인, 분명히 밝힌"
+  ],
+  "example": {
+   "en": "The express bus doesn't stop at small towns.",
+   "ko": "급행 버스는 작은 마을에 서지 않는다."
+  }
+ },
+ {
+  "id": "q_0080_m2",
+  "rev": 1,
+  "group": "express (급행의·명시적인)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "express",
+  "context": "You need the owner's express permission to use this photo.",
+  "answer": "명시적인",
+  "options": [
+   {
+    "text": "명시적인",
+    "isAnswer": true,
+    "from": "express (명시적인)",
+    "rationale": "정답. 말이나 글로 분명히 밝힌 허락이다."
+   },
+   {
+    "text": "급행의",
+    "isAnswer": false,
+    "from": "express (급행의)",
+    "rationale": "express의 다른 뜻이지만 열차나 버스, 배송에 쓴다."
+   },
+   {
+    "text": "표현하다",
+    "isAnswer": false,
+    "from": "express (표현하다)",
+    "rationale": "아는 뜻 '표현하다'에서 떠올린 함정이다. 여기서는 permission을 꾸미는 말로 쓰였다."
+   },
+   {
+    "text": "긴급한",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "'급행'의 빠르다는 느낌에서 떠올리기 쉽지만 express의 뜻이 아니다."
+   }
+  ],
+  "explanation": "permission(허락) 앞의 express는 말이나 글로 분명히 밝힌, 즉 '명시적인'이다. 빠르다는 뜻의 '급행의'는 열차나 버스에 쓴다.",
+  "confusionReason": "express를 '표현하다'로만 알기 쉽다. 형용사로는 '급행의'(express train), 허락이나 규정에 대해서는 '명시적인'이라는 뜻으로도 쓴다.",
+  "comparison": [
+   "express: 동사: 표현하다",
+   "express: 형용사: 급행의, 빠른",
+   "express: 형용사: 명시적인, 분명히 밝힌"
+  ],
+  "example": {
+   "en": "The contract has an express rule against pets.",
+   "ko": "그 계약서에는 반려동물을 금지하는 명시적인 규정이 있다."
+  }
+ },
+ {
+  "id": "q_0081_m1",
+  "rev": 1,
+  "group": "appreciate (가치가 오르다·제대로 이해하다)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "appreciate",
+  "context": "Our house has appreciated a lot since we bought it.",
+  "answer": "가치가 오르다",
+  "options": [
+   {
+    "text": "가치가 오르다",
+    "isAnswer": true,
+    "from": "appreciate (가치가 오르다)",
+    "rationale": "정답. 집의 값이 올랐다는 뜻이다."
+   },
+   {
+    "text": "감사하다",
+    "isAnswer": false,
+    "from": "appreciate (감사하다)",
+    "rationale": "아는 뜻 '감사하다'에서 떠올린 함정이다. 주어가 집이라 맞지 않는다."
+   },
+   {
+    "text": "제대로 이해하다",
+    "isAnswer": false,
+    "from": "appreciate (제대로 이해하다)",
+    "rationale": "appreciate의 다른 뜻이지만 사람이 주어일 때 쓴다."
+   },
+   {
+    "text": "감상하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "appreciate의 다른 뜻으로 사람이 예술이나 음악을 즐길 때 쓴다. 집이 주어인 이 문장과는 맞지 않는다."
+   }
+  ],
+  "explanation": "주어가 집(house)이고 목적어가 없다. 이때 appreciate는 '가치가 오르다'이고, 가치가 떨어지는 것은 depreciate다.",
+  "confusionReason": "appreciate를 '감사하다'로만 알기 쉽다. 사람이 주어면 '제대로 이해하다', 집이나 돈이 주어면 '가치가 오르다'라는 뜻으로도 많이 쓴다.",
+  "comparison": [
+   "appreciate: 감사하다 (I appreciate your help)",
+   "appreciate: 가치가 오르다 (집값·통화 등)",
+   "appreciate: 제대로 이해하다 (appreciate how ~)"
+  ],
+  "example": {
+   "en": "Land in this area has appreciated quickly.",
+   "ko": "이 지역 땅은 가치가 빠르게 올랐다."
+  }
+ },
+ {
+  "id": "q_0081_m2",
+  "rev": 1,
+  "group": "appreciate (가치가 오르다·제대로 이해하다)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "appreciate",
+  "context": "I don't think you appreciate how serious this problem is.",
+  "answer": "제대로 이해하다",
+  "options": [
+   {
+    "text": "제대로 이해하다",
+    "isAnswer": true,
+    "from": "appreciate (제대로 이해하다)",
+    "rationale": "정답. 일의 무게를 제대로 알아차린다는 뜻이다."
+   },
+   {
+    "text": "감사하다",
+    "isAnswer": false,
+    "from": "appreciate (감사하다)",
+    "rationale": "아는 뜻 '감사하다'에서 떠올린 함정이다. how serious 이하를 목적어로 받는 문장과 맞지 않는다."
+   },
+   {
+    "text": "가치가 오르다",
+    "isAnswer": false,
+    "from": "appreciate (가치가 오르다)",
+    "rationale": "appreciate의 다른 뜻이지만 집이나 돈의 값이 오를 때 쓴다."
+   },
+   {
+    "text": "감상하다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "appreciate의 다른 뜻이지만 예술이나 음악을 즐길 때 쓴다."
+   }
+  ],
+  "explanation": "how serious this problem is(이 문제가 얼마나 심각한지)를 목적어로 받는다. 이때 appreciate는 '제대로 이해하다'다.",
+  "confusionReason": "appreciate를 '감사하다'로만 알기 쉽다. 사람이 주어면 '제대로 이해하다', 집이나 돈이 주어면 '가치가 오르다'라는 뜻으로도 많이 쓴다.",
+  "comparison": [
+   "appreciate: 감사하다 (I appreciate your help)",
+   "appreciate: 가치가 오르다 (집값·통화 등)",
+   "appreciate: 제대로 이해하다 (appreciate how ~)"
+  ],
+  "example": {
+   "en": "Few people appreciate how hard farmers work.",
+   "ko": "농부들이 얼마나 열심히 일하는지 제대로 이해하는 사람은 드물다."
+  }
+ }
+]

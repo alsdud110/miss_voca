@@ -1,0 +1,194 @@
+{
+  "id": "g_0511",
+  "title": "peerless / ordinary",
+  "members": [
+    "w_peerless#s1",
+    "w_ordinary#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-less를 \"없는·못한\"으로 읽어 \"보잘것없는\"으로 짐작하기 쉽다. peer는 \"대등한 사람\"이라 peerless는 \"견줄 상대가 없는\", 즉 최고라는 뜻이다.",
+  "comparison": [
+    {
+      "member": "w_peerless#s1",
+      "point": "비할 데 없는, 최고의"
+    },
+    {
+      "member": "w_ordinary#s1",
+      "point": "평범한, 보통의"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0511_m1",
+      "type": "meaning_choice",
+      "target": "w_peerless#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "비할 데 없는",
+          "isAnswer": true,
+          "from": "w_peerless#s1",
+          "rationale": "정답. 견줄 만한 상대가 없을 만큼 뛰어나다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "평범한",
+          "isAnswer": false,
+          "from": "w_ordinary#s1",
+          "rationale": "정반대에 가까운 ordinary의 뜻이다. -less를 부정으로 읽으면 이쪽으로 짐작하기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "보잘것없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-less를 \"가치가 없는\"으로 읽어 짐작한 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "동료가 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "peer(또래·동료)에 -less를 그대로 붙여 짐작한 오답이다."
+        }
+      ],
+      "explanation": "peer는 \"대등한 상대\"이고 peerless는 그런 상대가 없다는 뜻, 곧 \"비할 데 없는\"이다. 깎아내리는 말이 아니라 최고라는 칭찬이며, 평범한(ordinary)과는 반대다.",
+      "example": {
+        "en": "The pianist gave a peerless performance that night.",
+        "ko": "그 피아니스트는 그날 밤 비할 데 없는 연주를 했다.",
+        "surface": "peerless"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0511_c1",
+      "type": "cloze_choice",
+      "target": "w_peerless#s1",
+      "stem": {
+        "en": "Her ____ skill on the violin won her first prize in every contest she entered.",
+        "ko": "그녀는 비할 데 없는 바이올린 실력으로 나가는 대회마다 1등을 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "peerless",
+          "isAnswer": true,
+          "from": "w_peerless#s1",
+          "rationale": "정답. 모든 대회에서 1등을 할 만큼 \"비할 데 없는\" 실력이다."
+        },
+        {
+          "id": "b",
+          "text": "ordinary",
+          "isAnswer": false,
+          "from": "w_ordinary#s1",
+          "rationale": "\"평범한\" 실력으로는 모든 대회 1등이라는 결과와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "careless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부주의한\"이라 1등을 했다는 문맥과 어긋난다."
+        },
+        {
+          "id": "d",
+          "text": "pointless",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"무의미한\"이라 실력을 칭찬하는 문맥과 어긋난다."
+        }
+      ],
+      "explanation": "won her first prize in every contest가 단서다. 이런 실력은 \"비할 데 없는\" peerless다. -less가 붙었지만 ordinary(평범한)와 반대 쪽 뜻이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0511_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0511_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

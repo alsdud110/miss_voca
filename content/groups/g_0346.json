@@ -1,0 +1,194 @@
+{
+  "id": "g_0346",
+  "title": "censor / sensor",
+  "members": [
+    "w_censor#s1",
+    "w_sensor#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. censor는 책·영화 등을 \"검열하다\", sensor는 빛·움직임 등을 알아내는 \"감지기\"다.",
+  "comparison": [
+    {
+      "member": "w_censor#s1",
+      "point": "c로 시작: 검열하다"
+    },
+    {
+      "member": "w_sensor#s1",
+      "point": "s로 시작: 감지기"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0346_c1",
+      "type": "cloze_choice",
+      "target": "w_sensor#s1",
+      "stem": {
+        "en": "The light turns on when the ____ detects movement.",
+        "ko": "감지기가 움직임을 알아채면 불이 켜진다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sensor",
+          "isAnswer": true,
+          "from": "w_sensor#s1",
+          "rationale": "정답. 움직임을 알아내는 장치는 감지기다."
+        },
+        {
+          "id": "b",
+          "text": "censor",
+          "isAnswer": false,
+          "from": "w_censor#s1",
+          "rationale": "발음이 같지만 명사로는 \"검열관\"이라 움직임을 감지하는 장치가 아니다."
+        },
+        {
+          "id": "c",
+          "text": "census",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"인구 조사\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "censure",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비난\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "detects movement(움직임을 감지한다)가 단서다. 감지하는 장치는 sensor이고, 발음이 같은 censor는 \"검열하다, 검열관\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0346_m1",
+      "type": "meaning_choice",
+      "target": "w_censor#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "검열하다",
+          "isAnswer": true,
+          "from": "w_censor#s1",
+          "rationale": "정답. 책·영화·뉴스에서 문제가 되는 부분을 살펴 빼거나 막는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "감지하다",
+          "isAnswer": false,
+          "from": "w_sensor#s1",
+          "rationale": "발음이 같은 sensor(감지기)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "비난하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 censure(비난하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "동의하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 consent(동의하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "censor는 \"검열하다\"이다. 발음이 같은 sensor는 \"감지기\"다.",
+      "example": {
+        "en": "The film was censored before it was shown on TV.",
+        "ko": "그 영화는 TV에 방영되기 전에 검열되었다.",
+        "surface": "censored"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0346_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0346_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

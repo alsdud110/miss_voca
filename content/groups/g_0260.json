@@ -1,0 +1,195 @@
+{
+  "id": "g_0260",
+  "title": "coach (장거리 버스)",
+  "members": [
+    "w_coach#s1",
+    "w_coach#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "운동 \"코치\"로만 알기 쉽다. coach는 도시 사이를 다니는 \"장거리 버스\"도 뜻한다.",
+  "comparison": [
+    {
+      "member": "w_coach#s1",
+      "point": "운동 지도자, 코치"
+    },
+    {
+      "member": "w_coach#s2",
+      "point": "도시 사이를 다니는 장거리 버스"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0260_m1",
+      "type": "meaning_choice",
+      "target": "w_coach#s2",
+      "context": "We took a coach from London to Manchester.",
+      "options": [
+        {
+          "id": "a",
+          "text": "장거리 버스",
+          "isAnswer": true,
+          "from": "w_coach#s2",
+          "rationale": "정답. 도시 사이를 타고 간 버스다."
+        },
+        {
+          "id": "b",
+          "text": "코치",
+          "isAnswer": false,
+          "from": "w_coach#s1",
+          "rationale": "아는 뜻에서 온 함정이다. 사람은 타고 갈 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "택시",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "타고 가는 것이라 떠올리기 쉽지만 taxi의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "비행기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "두 도시를 오간다는 문맥에서 떠올리기 쉽지만 plane의 뜻이다."
+        }
+      ],
+      "explanation": "took a coach from A to B의 coach는 \"장거리 버스\"이다. 아는 뜻 \"코치\"는 사람이라 타고 갈 수 없다.",
+      "example": {
+        "en": "The coach to the airport leaves every thirty minutes.",
+        "ko": "공항행 장거리 버스는 30분마다 출발한다.",
+        "surface": "coach"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0260_m2",
+      "type": "meaning_choice",
+      "target": "w_coach#s1",
+      "context": "The players listened carefully to their coach before the match.",
+      "options": [
+        {
+          "id": "a",
+          "text": "코치",
+          "isAnswer": true,
+          "from": "w_coach#s1",
+          "rationale": "정답. 경기 전에 선수들에게 지시하는 지도자다."
+        },
+        {
+          "id": "b",
+          "text": "장거리 버스",
+          "isAnswer": false,
+          "from": "w_coach#s2",
+          "rationale": "coach의 다른 뜻이지만 선수들이 말을 듣는 대상이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "주장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "선수들을 이끄는 captain의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "심판",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "경기와 관련된 referee의 뜻이다."
+        }
+      ],
+      "explanation": "선수들이 말을 듣는 coach는 운동 \"코치\"이다. 타고 다니는 coach는 \"장거리 버스\"이다.",
+      "example": {
+        "en": "Our coach made us run ten laps after practice.",
+        "ko": "코치는 연습이 끝난 뒤 우리에게 운동장을 열 바퀴 돌게 했다.",
+        "surface": "coach"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0260_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0260_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

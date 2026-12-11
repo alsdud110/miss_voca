@@ -1,0 +1,196 @@
+{
+  "id": "g_0107",
+  "title": "find / found",
+  "members": [
+    "w_find#s1",
+    "w_found#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "found는 find(찾다)의 과거형이면서 따로 \"설립하다\"라는 동사의 원형이기도 하다. 설립하다의 과거형은 founded다.",
+  "comparison": [
+    {
+      "member": "w_find#s1",
+      "point": "find - found - found: 찾다"
+    },
+    {
+      "member": "w_found#s1",
+      "point": "found - founded - founded: 설립하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0107_m1",
+      "type": "meaning_choice",
+      "target": "w_found#s1",
+      "context": "Her grandfather founded this bakery in 1960.",
+      "options": [
+        {
+          "id": "a",
+          "text": "설립하다",
+          "isAnswer": true,
+          "from": "w_found#s1",
+          "rationale": "정답. founded는 found(설립하다)의 과거형이다."
+        },
+        {
+          "id": "b",
+          "text": "찾다",
+          "isAnswer": false,
+          "from": "w_find#s1",
+          "rationale": "find의 과거형 found에서 떠올린 함정이다. find의 과거형은 founded가 아니다."
+        },
+        {
+          "id": "c",
+          "text": "자금을 대다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fund(자금을 대다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "물려받다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "할아버지와 빵집이라는 문맥에서 떠올리기 쉽지만 founded의 뜻이 아니다."
+        }
+      ],
+      "explanation": "founded는 found(설립하다)의 과거형이다. find(찾다)의 과거형은 -ed가 없는 found다.",
+      "example": {
+        "en": "They plan to found a new school in the village.",
+        "ko": "그들은 그 마을에 새 학교를 설립할 계획이다.",
+        "surface": "found"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0107_c1",
+      "type": "cloze_choice",
+      "target": "w_find#s1",
+      "stem": {
+        "en": "Yesterday I ____ my lost keys under the sofa.",
+        "ko": "어제 나는 잃어버린 열쇠를 소파 밑에서 찾았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "found",
+          "isAnswer": true,
+          "from": "w_find#s1",
+          "rationale": "정답. find(찾다)의 과거형은 found다."
+        },
+        {
+          "id": "b",
+          "text": "founded",
+          "isAnswer": false,
+          "from": "w_found#s1",
+          "rationale": "\"설립했다\"라서 열쇠를 찾았다는 뜻이 되지 않는다. found를 원형으로 보고 -ed를 붙인 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "funded",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"자금을 댔다\"라서 열쇠를 목적어로 받는 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "fined",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"벌금을 물렸다\"라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "잃어버린 열쇠를 소파 밑에서 찾은 상황이다. find의 과거형은 found이고, founded는 \"설립했다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0107_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0107_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

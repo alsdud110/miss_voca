@@ -1,0 +1,197 @@
+{
+  "id": "g_0276",
+  "title": "bazaar / bizarre",
+  "members": [
+    "w_bazaar#s1",
+    "w_bizarre#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 거의 같다. bazaar는 명사 \"바자회, 시장\"이고, bizarre는 형용사 \"기이한\"이다.",
+  "comparison": [
+    {
+      "member": "w_bazaar#s1",
+      "point": "명사: 바자회, 장터"
+    },
+    {
+      "member": "w_bizarre#s1",
+      "point": "형용사: 기이한, 별난"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0276_m1",
+      "type": "meaning_choice",
+      "target": "w_bizarre#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기이한",
+          "isAnswer": true,
+          "from": "w_bizarre#s1",
+          "rationale": "정답. 아주 이상하고 별나다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "바자회",
+          "isAnswer": false,
+          "from": "w_bazaar#s1",
+          "rationale": "발음이 거의 같은 bazaar의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "기발한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국어 \"기이한\"과 소리가 닮아 고르기 쉽지만 bizarre에는 \"재치 있다\"는 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "야만적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 barbaric(야만적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "bizarre는 \"기이한\"이다. 발음이 거의 같은 bazaar는 물건을 파는 \"바자회, 장터\"이다.",
+      "example": {
+        "en": "He told me a bizarre story about a talking cat.",
+        "ko": "그는 말하는 고양이에 관한 기이한 이야기를 해 주었다.",
+        "surface": "bizarre"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0276_m2",
+      "type": "meaning_choice",
+      "target": "w_bazaar#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "바자회",
+          "isAnswer": true,
+          "from": "w_bazaar#s1",
+          "rationale": "정답. 물건을 팔아 돈을 모으는 장터다."
+        },
+        {
+          "id": "b",
+          "text": "기이한",
+          "isAnswer": false,
+          "from": "w_bizarre#s1",
+          "rationale": "발음이 거의 같은 bizarre의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "이발사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 barber(이발사)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "광장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "장터와 관련된 plaza(광장)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "bazaar는 \"바자회, 장터\"이다. 발음이 거의 같은 bizarre는 \"기이한\"이라는 형용사다.",
+      "example": {
+        "en": "We sold cookies at the school bazaar.",
+        "ko": "우리는 학교 바자회에서 쿠키를 팔았다.",
+        "surface": "bazaar"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0276_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0276_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

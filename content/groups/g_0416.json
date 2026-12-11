@@ -1,0 +1,194 @@
+{
+  "id": "g_0416",
+  "title": "coarse / course",
+  "members": [
+    "w_coarse#s1",
+    "w_course#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. coarse는 \"거친\", course는 \"강좌·과정\"이다.",
+  "comparison": [
+    {
+      "member": "w_coarse#s1",
+      "point": "형용사: 거친 (-oa-)"
+    },
+    {
+      "member": "w_course#s1",
+      "point": "명사: 강좌, 과정 (-ou-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0416_m1",
+      "type": "meaning_choice",
+      "target": "w_coarse#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "거친",
+          "isAnswer": true,
+          "from": "w_coarse#s1",
+          "rationale": "정답. 천이나 표면이 매끄럽지 않은 것이다."
+        },
+        {
+          "id": "b",
+          "text": "강좌",
+          "isAnswer": false,
+          "from": "w_course#s1",
+          "rationale": "발음이 같은 course의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "목이 쉰",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 hoarse의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "당연한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 course가 들어간 of course(당연히)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "coarse는 표면이나 천이 \"거친\"이다. 발음이 같은 course는 \"강좌·과정\"이다.",
+      "example": {
+        "en": "This towel feels coarse on my skin.",
+        "ko": "이 수건은 피부에 닿으면 거칠게 느껴진다.",
+        "surface": "coarse"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0416_c1",
+      "type": "cloze_choice",
+      "target": "w_course#s1",
+      "stem": {
+        "en": "She signed up for a cooking ____ at the community center.",
+        "ko": "그녀는 주민 센터에서 요리 강좌에 등록했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "course",
+          "isAnswer": true,
+          "from": "w_course#s1",
+          "rationale": "정답. sign up for a course는 \"강좌에 등록하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "coarse",
+          "isAnswer": false,
+          "from": "w_coarse#s1",
+          "rationale": "발음은 같지만 \"거친\"이라는 형용사라 등록할 대상이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "curse",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"저주\"라서 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "source",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"원천, 출처\"라서 등록할 대상이 아니다."
+        }
+      ],
+      "explanation": "등록(sign up)하는 대상은 강좌라서 course다. 발음이 같은 coarse는 \"거친\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0416_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0416_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

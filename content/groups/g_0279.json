@@ -1,0 +1,194 @@
+{
+  "id": "g_0279",
+  "title": "favorable / favorite",
+  "members": [
+    "w_favorable#s1",
+    "w_favorite#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 favor(호의, 좋아함)에서 나왔다. favorite는 \"가장 좋아하는\"이고, favorable은 \"호의적인, 유리한\"이다.",
+  "comparison": [
+    {
+      "member": "w_favorable#s1",
+      "point": "호의적인, 유리한 (a favorable response)"
+    },
+    {
+      "member": "w_favorite#s1",
+      "point": "가장 좋아하는 (my favorite food)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0279_m1",
+      "type": "meaning_choice",
+      "target": "w_favorable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "호의적인",
+          "isAnswer": true,
+          "from": "w_favorable#s1",
+          "rationale": "정답. 찬성하거나 좋게 보는 태도를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "가장 좋아하는",
+          "isAnswer": false,
+          "from": "w_favorite#s1",
+          "rationale": "같은 favor 계열인 favorite의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "유명한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 famous(유명한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "익숙한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 familiar(익숙한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "favorable은 \"호의적인, 유리한\"이다. \"가장 좋아하는\"은 favorite이다.",
+      "example": {
+        "en": "The new plan got a favorable response from the staff.",
+        "ko": "새 계획은 직원들에게서 호의적인 반응을 얻었다.",
+        "surface": "favorable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0279_c1",
+      "type": "cloze_choice",
+      "target": "w_favorite#s1",
+      "stem": {
+        "en": "Pizza is my ____ food; I could eat it every day.",
+        "ko": "피자는 내가 가장 좋아하는 음식이라 매일 먹을 수도 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "favorite",
+          "isAnswer": true,
+          "from": "w_favorite#s1",
+          "rationale": "정답. my favorite ~는 \"내가 가장 좋아하는 ~\"이다."
+        },
+        {
+          "id": "b",
+          "text": "favorable",
+          "isAnswer": false,
+          "from": "w_favorable#s1",
+          "rationale": "\"호의적인, 유리한\"이라 음식을 꾸미면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "familiar",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"익숙한\"이라 \"매일 먹을 수 있다\"는 이유와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "faithful",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"충실한\"이라 음식을 꾸미지 않는다."
+        }
+      ],
+      "explanation": "매일 먹을 수 있을 만큼 좋아한다는 문맥이다. \"가장 좋아하는\"은 favorite이고 favorable은 \"호의적인\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0279_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0279_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0374",
+  "title": "inflammable / nonflammable",
+  "members": [
+    "w_inflammable#s1",
+    "w_nonflammable#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "in-을 부정의 접두사로 보고 inflammable을 \"불에 안 타는\"으로 짐작하기 쉽다. 실제로는 flammable과 같은 \"불에 잘 타는\"이고, 불에 안 타는 것은 nonflammable이다.",
+  "comparison": [
+    {
+      "member": "w_inflammable#s1",
+      "point": "불에 잘 타는 (flammable과 같은 뜻)"
+    },
+    {
+      "member": "w_nonflammable#s1",
+      "point": "불에 타지 않는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0374_m1",
+      "type": "meaning_choice",
+      "target": "w_inflammable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "불에 잘 타는",
+          "isAnswer": true,
+          "from": "w_inflammable#s1",
+          "rationale": "정답. flammable과 같은 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "불에 타지 않는",
+          "isAnswer": false,
+          "from": "w_nonflammable#s1",
+          "rationale": "in-을 부정으로 짐작한 함정이다. 이 뜻은 nonflammable이다."
+        },
+        {
+          "id": "c",
+          "text": "부풀릴 수 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 inflatable(부풀릴 수 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "녹기 쉬운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "불·열과 관련된 문맥에서 떠올리기 쉽지만 inflammable의 뜻이 아니다."
+        }
+      ],
+      "explanation": "inflammable의 in-은 부정이 아니다. flammable과 같은 \"불에 잘 타는\"이고, 불에 타지 않는 것은 nonflammable이다.",
+      "example": {
+        "en": "Keep inflammable liquids away from the stove.",
+        "ko": "불에 잘 타는 액체는 가스레인지에서 멀리 두어라.",
+        "surface": "inflammable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0374_c1",
+      "type": "cloze_choice",
+      "target": "w_nonflammable#s1",
+      "stem": {
+        "en": "Firefighters wear suits made of ____ material so the suits won't catch fire.",
+        "ko": "소방관은 옷에 불이 붙지 않도록 불에 타지 않는 소재로 만든 옷을 입는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "nonflammable",
+          "isAnswer": true,
+          "from": "w_nonflammable#s1",
+          "rationale": "정답. \"불에 타지 않는\"이라 불이 붙지 않게 한다는 목적과 맞는다."
+        },
+        {
+          "id": "b",
+          "text": "inflammable",
+          "isAnswer": false,
+          "from": "w_inflammable#s1",
+          "rationale": "in-이 붙었지만 \"불에 잘 타는\"이라 목적과 정반대다."
+        },
+        {
+          "id": "c",
+          "text": "flammable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"불에 잘 타는\"이라 목적과 정반대다."
+        },
+        {
+          "id": "d",
+          "text": "inflatable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮았지만 \"부풀릴 수 있는\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "so the suits won't catch fire(옷에 불이 붙지 않게)가 단서다. 불에 타지 않는 것은 nonflammable이다. inflammable은 in-이 붙었어도 \"불에 잘 타는\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0374_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0374_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

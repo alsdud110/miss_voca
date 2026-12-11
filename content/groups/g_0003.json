@@ -1,0 +1,230 @@
+{
+  "id": "g_0003",
+  "title": "principal / principle",
+  "members": [
+    "w_principal#s1",
+    "w_principal#s2",
+    "w_principle#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. principal은 \"주요한\" 또는 \"교장\", principle은 \"원칙\"이다.",
+  "comparison": [
+    {
+      "member": "w_principal#s1",
+      "point": "형용사: 가장 중요한, 주된"
+    },
+    {
+      "member": "w_principal#s2",
+      "point": "명사: 학교의 교장"
+    },
+    {
+      "member": "w_principle#s1",
+      "point": "명사: 행동의 기준이 되는 원칙"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0003_m1",
+      "type": "meaning_choice",
+      "target": "w_principle#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "원칙",
+          "isAnswer": true,
+          "from": "w_principle#s1",
+          "rationale": "정답. 판단과 행동의 기준이 되는 생각이다."
+        },
+        {
+          "id": "b",
+          "text": "교장",
+          "isAnswer": false,
+          "from": "w_principal#s2",
+          "rationale": "발음이 같은 principal의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "원금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "principal에 있는 금융 용어 뜻이다. principle에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "우선순위",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "priority와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "principle은 \"원칙\"이다. 발음이 같은 principal은 \"주요한\", \"교장\"이다.",
+      "example": {
+        "en": "She refused to lie because it was against her principles.",
+        "ko": "그녀는 자신의 원칙에 어긋나서 거짓말하기를 거부했다.",
+        "surface": "principles"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0003_m2",
+      "type": "meaning_choice",
+      "target": "w_principal#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "주요한",
+          "isAnswer": true,
+          "from": "w_principal#s1",
+          "rationale": "정답. 여럿 가운데 가장 중요한 것을 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "원칙적인",
+          "isAnswer": false,
+          "from": "w_principle#s1",
+          "rationale": "발음이 같은 principle(원칙)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "c",
+          "text": "원시적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "primitive와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "private와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "형용사 principal은 \"주요한\"이다. \"원칙\"은 발음이 같은 principle이다.",
+      "example": {
+        "en": "Tourism is the principal industry on the island.",
+        "ko": "관광업은 그 섬의 주요한 산업이다.",
+        "surface": "principal"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0003_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0003_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

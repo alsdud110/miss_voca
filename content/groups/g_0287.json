@@ -1,0 +1,194 @@
+{
+  "id": "g_0287",
+  "title": "sink / drown",
+  "members": [
+    "w_sink#s1",
+    "w_drown#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"물에 빠지다\"로 떠올리기 쉽다. sink는 물체가 물 밑으로 \"가라앉다\"이고, drown은 사람·동물이 물에 빠져 \"죽다(익사하다)\"이다.",
+  "comparison": [
+    {
+      "member": "w_sink#s1",
+      "point": "물체가 물 밑으로 가라앉다"
+    },
+    {
+      "member": "w_drown#s1",
+      "point": "사람·동물이 물에 빠져 죽다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0287_m1",
+      "type": "meaning_choice",
+      "target": "w_drown#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "익사하다",
+          "isAnswer": true,
+          "from": "w_drown#s1",
+          "rationale": "정답. 물에 빠져 숨이 막혀 죽는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "가라앉다",
+          "isAnswer": false,
+          "from": "w_sink#s1",
+          "rationale": "sink의 뜻이다. 물체가 물 밑으로 내려가는 것을 말한다."
+        },
+        {
+          "id": "c",
+          "text": "헤엄치다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "물과 관련된 swim(헤엄치다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "졸다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 drowse(졸다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "drown은 물에 빠져 \"익사하다\"이다. 배나 돌처럼 물체가 물 밑으로 내려가는 것은 sink이다.",
+      "example": {
+        "en": "Three people nearly drowned when the boat tipped over.",
+        "ko": "배가 뒤집혀 세 사람이 익사할 뻔했다.",
+        "surface": "drowned"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0287_c1",
+      "type": "cloze_choice",
+      "target": "w_sink#s1",
+      "stem": {
+        "en": "The heavy stone will ____ to the bottom of the lake.",
+        "ko": "무거운 돌은 호수 바닥으로 가라앉을 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sink",
+          "isAnswer": true,
+          "from": "w_sink#s1",
+          "rationale": "정답. 물체가 물 밑으로 \"가라앉다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "drown",
+          "isAnswer": false,
+          "from": "w_drown#s1",
+          "rationale": "사람·동물이 물에 빠져 죽는 것이라 돌에는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "float",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"뜨다\"라서 무거운 돌이 바닥으로 간다는 말과 어긋난다."
+        },
+        {
+          "id": "d",
+          "text": "swim",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"헤엄치다\"라서 돌에 쓰지 않는다."
+        }
+      ],
+      "explanation": "주어가 돌(물체)이고 to the bottom(바닥으로)이 단서다. 물체가 가라앉는 것은 sink이고 drown은 사람·동물의 익사다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0287_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0287_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

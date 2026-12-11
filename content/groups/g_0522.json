@@ -1,0 +1,205 @@
+{
+  "id": "g_0522",
+  "title": "pore / pour",
+  "members": [
+    "w_pore#s1",
+    "w_pore#s2",
+    "w_pour#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. pore는 \"모공\"이고 pore over는 \"자세히 보다\"이다. pour는 \"붓다\"이다.",
+  "comparison": [
+    {
+      "member": "w_pore#s1",
+      "point": "명사: 모공"
+    },
+    {
+      "member": "w_pore#s2",
+      "point": "동사: (pore over) 자세히 보다"
+    },
+    {
+      "member": "w_pour#s1",
+      "point": "동사: 붓다, 따르다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0522_m1",
+      "type": "meaning_choice",
+      "target": "w_pore#s2",
+      "context": "He pored over the map for an hour before the hike.",
+      "options": [
+        {
+          "id": "a",
+          "text": "자세히 보다",
+          "isAnswer": true,
+          "from": "w_pore#s2",
+          "rationale": "정답. pore over는 꼼꼼히 들여다본다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "붓다",
+          "isAnswer": false,
+          "from": "w_pour#s1",
+          "rationale": "발음이 같은 pour의 뜻이다. 지도 위에 무엇을 붓는 문맥이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "구멍을 뚫다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "명사 pore(모공, 작은 구멍)에서 짐작하기 쉬운 오답이다. pore는 이런 뜻의 동사로 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "흘끗 보다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "보는 동작이지만 한 시간 동안 들여다본다는 문맥과 반대다."
+        }
+      ],
+      "explanation": "pore over는 \"자세히 보다\"이다. 한 시간 동안 지도를 들여다본 것이다. 발음이 같은 pour는 \"붓다\"다.",
+      "example": {
+        "en": "She pored over the old letters, reading every word.",
+        "ko": "그녀는 옛 편지를 한 단어도 빠짐없이 자세히 보았다.",
+        "surface": "pored"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0522_c1",
+      "type": "cloze_choice",
+      "target": "w_pour#s1",
+      "stem": {
+        "en": "Could you ____ some milk into my cup?",
+        "ko": "내 컵에 우유 좀 따라 줄래?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pour",
+          "isAnswer": true,
+          "from": "w_pour#s1",
+          "rationale": "정답. 액체를 컵에 \"붓다·따르다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "pore",
+          "isAnswer": false,
+          "from": "w_pore#s1",
+          "rationale": "\"모공\", pore over는 \"자세히 보다\"라서 우유를 따르는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "poor",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 비슷한 \"가난한\"이라 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "peer",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"응시하다\"라서 우유를 컵에 넣는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "milk into my cup이 단서다. 액체를 따르는 것은 pour다. 발음이 같은 pore는 \"모공\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0522_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "약한 오답 \"접다\"를 명사 pore(모공·작은 구멍)에서 오는 \"구멍을 뚫다\"로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 약한 오답 \"접다\"를 명사 pore(모공·작은 구멍)에서 오는 \"구멍을 뚫다\"로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0522_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

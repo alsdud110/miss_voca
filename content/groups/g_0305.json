@@ -1,0 +1,195 @@
+{
+  "id": "g_0305",
+  "title": "patient (참을성 있는·환자)",
+  "members": [
+    "w_patient#s1",
+    "w_patient#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "patient는 형용사로 \"참을성 있는\", 명사로 \"환자\"다. 두 뜻 중 하나만 알면 다른 쪽 문장에서 뜻을 잘못 잡기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_patient#s1",
+      "point": "형용사: 참을성 있는"
+    },
+    {
+      "member": "w_patient#s2",
+      "point": "명사: 환자"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0305_m1",
+      "type": "meaning_choice",
+      "target": "w_patient#s2",
+      "context": "The nurse checked on each patient every hour.",
+      "options": [
+        {
+          "id": "a",
+          "text": "환자",
+          "isAnswer": true,
+          "from": "w_patient#s2",
+          "rationale": "정답. 간호사가 돌보는 사람이다."
+        },
+        {
+          "id": "b",
+          "text": "인내심",
+          "isAnswer": false,
+          "from": "w_patient#s1",
+          "rationale": "형용사 \"참을성 있는\"에서 떠올린 함정이다. 인내심은 patience다."
+        },
+        {
+          "id": "c",
+          "text": "보호자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "병원 문맥에서 떠올리기 쉽지만 patient의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "방문객",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "병원 문맥에서 떠올리기 쉽지만 visitor의 뜻이다."
+        }
+      ],
+      "explanation": "each 뒤에 와서 간호사가 살피는 대상이니 명사 \"환자\"다. 형용사로 쓰이면 \"참을성 있는\"이다.",
+      "example": {
+        "en": "The doctor spent twenty minutes with each patient.",
+        "ko": "의사는 환자 한 명마다 20분씩 들였다.",
+        "surface": "patient"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0305_m2",
+      "type": "meaning_choice",
+      "target": "w_patient#s1",
+      "context": "Please be patient; the bus will come soon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "참을성 있는",
+          "isAnswer": true,
+          "from": "w_patient#s1",
+          "rationale": "정답. 버스가 곧 오니 참고 기다리라는 말이다."
+        },
+        {
+          "id": "b",
+          "text": "아픈",
+          "isAnswer": false,
+          "from": "w_patient#s2",
+          "rationale": "명사 \"환자\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "열정적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 passionate(열정적인)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "시간을 잘 지키는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "버스 문맥에서 떠올리기 쉽지만 punctual의 뜻이다."
+        }
+      ],
+      "explanation": "be patient는 \"참고 기다려라\"이다. 버스가 곧 온다는 뒷말이 단서다. 명사로 쓰일 때만 \"환자\"다.",
+      "example": {
+        "en": "Our teacher is very patient with slow learners.",
+        "ko": "우리 선생님은 배우는 속도가 느린 학생에게 무척 참을성이 있다.",
+        "surface": "patient"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0305_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0305_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

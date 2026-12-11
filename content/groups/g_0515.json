@@ -1,0 +1,194 @@
+{
+  "id": "g_0515",
+  "title": "near / nearly",
+  "members": [
+    "w_near#s1",
+    "w_nearly#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "-ly를 붙이면 \"가까이\"의 부사가 될 것 같지만 nearly는 \"거의\"다. 거리가 가깝다는 말은 near로 한다.",
+  "comparison": [
+    {
+      "member": "w_near#s1",
+      "point": "~ 가까이에 (거리)"
+    },
+    {
+      "member": "w_nearly#s1",
+      "point": "거의 (정도)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0515_m1",
+      "type": "meaning_choice",
+      "target": "w_nearly#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "거의",
+          "isAnswer": true,
+          "from": "w_nearly#s1",
+          "rationale": "정답. 어떤 정도에 아주 가깝다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "가까이",
+          "isAnswer": false,
+          "from": "w_near#s1",
+          "rationale": "-ly 없는 near의 뜻이다. -ly를 붙여 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "가까스로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"겨우\"라는 뜻의 barely와 섞기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "새로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 newly의 뜻이다."
+        }
+      ],
+      "explanation": "nearly는 \"거의\"다. 거리가 \"가까이\"라는 뜻은 -ly 없는 near가 맡는다.",
+      "example": {
+        "en": "It took nearly two hours to get home in the snow.",
+        "ko": "눈 때문에 집에 가는 데 거의 두 시간이 걸렸다.",
+        "surface": "nearly"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0515_c1",
+      "type": "cloze_choice",
+      "target": "w_near#s1",
+      "stem": {
+        "en": "My school is ____ my house, so I can walk there in five minutes.",
+        "ko": "학교가 집 가까이에 있어서 5분이면 걸어서 간다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "near",
+          "isAnswer": true,
+          "from": "w_near#s1",
+          "rationale": "정답. my house 앞에서 \"~ 가까이에\"라는 거리를 나타낸다."
+        },
+        {
+          "id": "b",
+          "text": "nearly",
+          "isAnswer": false,
+          "from": "w_nearly#s1",
+          "rationale": "\"거의\"라서 장소를 나타내는 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "neatly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"깔끔하게\"라서 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "newly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"새로\"라서 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "5분이면 걸어간다는 것은 거리가 가깝다는 뜻이다. \"~ 가까이에\"는 near로 쓴다. nearly는 \"거의\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0515_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0515_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

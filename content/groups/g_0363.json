@@ -1,0 +1,200 @@
+{
+  "id": "g_0363",
+  "title": "tip (끝·조언)",
+  "members": [
+    "w_tip#s1",
+    "w_tip#s2",
+    "w_tip#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "tip을 식당에서 주는 \"팁(봉사료)\"으로만 알기 쉽다. 가느다란 것의 \"끝\", 쓸모 있는 \"조언\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_tip#s1",
+      "point": "봉사료 (식당에서 주는 팁)"
+    },
+    {
+      "member": "w_tip#s2",
+      "point": "뾰족하거나 가느다란 것의 끝"
+    },
+    {
+      "member": "w_tip#s3",
+      "point": "쓸모 있는 조언, 요령"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0363_m1",
+      "type": "meaning_choice",
+      "target": "w_tip#s2",
+      "context": "The tip of my pen broke.",
+      "options": [
+        {
+          "id": "a",
+          "text": "끝",
+          "isAnswer": true,
+          "from": "w_tip#s2",
+          "rationale": "정답. 펜의 뾰족한 \"끝\"이다."
+        },
+        {
+          "id": "b",
+          "text": "봉사료",
+          "isAnswer": false,
+          "from": "w_tip#s1",
+          "rationale": "아는 뜻 \"팁(봉사료)\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "조언",
+          "isAnswer": false,
+          "from": "w_tip#s3",
+          "rationale": "tip의 다른 뜻이지만 펜이 부러졌다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "뚜껑",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "펜에서 짐작하기 쉽지만 cap이다. tip의 뜻이 아니다."
+        }
+      ],
+      "explanation": "the tip of my pen은 \"펜 끝\"이다. 아는 뜻 \"봉사료\"로는 펜이 부러졌다는 문장이 통하지 않는다.",
+      "example": {
+        "en": "I burned the tip of my finger on the stove.",
+        "ko": "나는 난로에 손가락 끝을 데었다.",
+        "surface": "tip"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0363_m2",
+      "type": "meaning_choice",
+      "target": "w_tip#s3",
+      "context": "Here is a useful tip for saving money on travel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "조언",
+          "isAnswer": true,
+          "from": "w_tip#s3",
+          "rationale": "정답. 여행 경비를 아끼는 데 쓸모 있는 \"조언\"이다."
+        },
+        {
+          "id": "b",
+          "text": "봉사료",
+          "isAnswer": false,
+          "from": "w_tip#s1",
+          "rationale": "아는 뜻 \"팁(봉사료)\"에서 떠올린 함정이다. 돈을 아끼는 방법이라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "끝",
+          "isAnswer": false,
+          "from": "w_tip#s2",
+          "rationale": "tip의 다른 뜻이지만 이 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "할인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "saving money(돈 아끼기)에서 짐작하기 쉽지만 tip의 뜻이 아니다."
+        }
+      ],
+      "explanation": "a useful tip for ~ing는 \"~하는 데 쓸모 있는 조언\"이다. 아는 뜻 \"봉사료\"와 헷갈리지 않도록 for 뒤 내용을 본다.",
+      "example": {
+        "en": "My teacher gave me a tip for remembering new words.",
+        "ko": "선생님이 새 단어를 외우는 데 도움이 되는 조언을 해 주셨다.",
+        "surface": "tip"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0363_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0363_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0451",
+  "title": "colonel / kernel",
+  "members": [
+    "w_colonel#s1",
+    "w_kernel#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "colonel은 철자와 달리 kernel과 발음이 같다. colonel은 군대 계급 \"대령\", kernel은 곡식의 \"알맹이\"다.",
+  "comparison": [
+    {
+      "member": "w_colonel#s1",
+      "point": "군대 계급, 대령 (철자 colonel)"
+    },
+    {
+      "member": "w_kernel#s1",
+      "point": "곡식의 낟알, 알맹이 (철자 kernel)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0451_m1",
+      "type": "meaning_choice",
+      "target": "w_colonel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "대령",
+          "isAnswer": true,
+          "from": "w_colonel#s1",
+          "rationale": "정답. 군대의 계급 이름이다."
+        },
+        {
+          "id": "b",
+          "text": "알맹이",
+          "isAnswer": false,
+          "from": "w_kernel#s1",
+          "rationale": "발음이 같은 kernel의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "식민지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 colony(식민지)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기둥",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 column(기둥)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "colonel은 군대 계급 \"대령\"이다. 철자와 달리 kernel(알맹이)과 똑같이 발음한다.",
+      "example": {
+        "en": "The colonel gave orders to his officers.",
+        "ko": "대령은 장교들에게 명령을 내렸다.",
+        "surface": "colonel"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0451_m2",
+      "type": "meaning_choice",
+      "target": "w_kernel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "알맹이",
+          "isAnswer": true,
+          "from": "w_kernel#s1",
+          "rationale": "정답. 곡식의 낟알이나 씨앗의 속이다."
+        },
+        {
+          "id": "b",
+          "text": "대령",
+          "isAnswer": false,
+          "from": "w_colonel#s1",
+          "rationale": "발음이 같은 colonel의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "개집",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 kennel(개집)과 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "식민지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 colonel의 철자에서 colony(식민지)를 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "kernel은 곡식의 \"알맹이\"다. 발음이 똑같은 colonel은 \"대령\"이다.",
+      "example": {
+        "en": "Each kernel of corn popped in the hot oil.",
+        "ko": "뜨거운 기름 속에서 옥수수 알맹이가 하나씩 터졌다.",
+        "surface": "kernel"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0451_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0451_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

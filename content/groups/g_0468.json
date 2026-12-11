@@ -1,0 +1,200 @@
+{
+  "id": "g_0468",
+  "title": "hold (개최하다·수용하다)",
+  "members": [
+    "w_hold#s1",
+    "w_hold#s2",
+    "w_hold#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "hold를 \"잡다\"로만 알기 쉽다. 행사를 hold하면 \"개최하다\"이고, 공간이 사람을 hold하면 \"수용하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_hold#s1",
+      "point": "동사: 손으로 잡다"
+    },
+    {
+      "member": "w_hold#s2",
+      "point": "동사: 행사·회의를 개최하다"
+    },
+    {
+      "member": "w_hold#s3",
+      "point": "동사: 공간이 사람·물건을 수용하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0468_m1",
+      "type": "meaning_choice",
+      "target": "w_hold#s2",
+      "context": "The school will hold a music festival next month.",
+      "options": [
+        {
+          "id": "a",
+          "text": "개최하다",
+          "isAnswer": true,
+          "from": "w_hold#s2",
+          "rationale": "정답. 행사를 열다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "잡다",
+          "isAnswer": false,
+          "from": "w_hold#s1",
+          "rationale": "아는 뜻 \"잡다\"에서 떠올린 함정이다. 축제는 손으로 잡을 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "수용하다",
+          "isAnswer": false,
+          "from": "w_hold#s3",
+          "rationale": "hold의 다른 뜻이지만 주어가 공간이고 목적어가 사람·물건일 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "보유하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hold a record(기록을 보유하다)에서 떠올리기 쉽지만 축제와는 쓰지 않는다."
+        }
+      ],
+      "explanation": "목적어가 a music festival(음악 축제)이다. 행사를 목적어로 받으면 hold는 \"개최하다\"이다.",
+      "example": {
+        "en": "The city holds a fireworks show every summer.",
+        "ko": "그 도시는 매년 여름 불꽃놀이 행사를 개최한다.",
+        "surface": "holds"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0468_m2",
+      "type": "meaning_choice",
+      "target": "w_hold#s3",
+      "context": "This hall can hold 500 people.",
+      "options": [
+        {
+          "id": "a",
+          "text": "수용하다",
+          "isAnswer": true,
+          "from": "w_hold#s3",
+          "rationale": "정답. 공간에 사람이 들어갈 수 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "잡다",
+          "isAnswer": false,
+          "from": "w_hold#s1",
+          "rationale": "아는 뜻 \"잡다\"에서 떠올린 함정이다. 강당은 손으로 잡을 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "개최하다",
+          "isAnswer": false,
+          "from": "w_hold#s2",
+          "rationale": "hold의 다른 뜻이지만 목적어가 행사일 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "고용하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "사람 500명을 목적어로 받아 떠올리기 쉽지만 강당이 사람을 고용할 수는 없다."
+        }
+      ],
+      "explanation": "주어가 This hall(이 강당)이고 목적어가 500 people이다. 공간이 사람을 hold하면 \"수용하다\"이다.",
+      "example": {
+        "en": "The new stadium can hold 40,000 fans.",
+        "ko": "새 경기장은 관중 4만 명을 수용할 수 있다.",
+        "surface": "hold"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0468_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0468_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

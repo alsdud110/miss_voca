@@ -1,0 +1,205 @@
+{
+  "id": "g_0431",
+  "title": "present (참석한·현재의)",
+  "members": [
+    "w_present#s1",
+    "w_present#s2",
+    "w_present#s3",
+    "w_present#s4"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "present를 \"선물\"로만 알기 쉽다. 형용사 present는 \"참석한\"(be present at), 명사 앞에서는 \"현재의\"이고, 동사로는 \"발표하다\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_present#s1",
+      "point": "명사: 선물"
+    },
+    {
+      "member": "w_present#s2",
+      "point": "형용사(be present): 참석한"
+    },
+    {
+      "member": "w_present#s3",
+      "point": "형용사(명사 앞): 현재의"
+    },
+    {
+      "member": "w_present#s4",
+      "point": "동사: 발표하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0431_m1",
+      "type": "meaning_choice",
+      "target": "w_present#s2",
+      "context": "All the students were present at the meeting.",
+      "options": [
+        {
+          "id": "a",
+          "text": "참석한",
+          "isAnswer": true,
+          "from": "w_present#s2",
+          "rationale": "정답. be present at은 \"~에 참석하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "현재의",
+          "isAnswer": false,
+          "from": "w_present#s3",
+          "rationale": "present의 다른 뜻이지만 명사 앞에서 꾸밀 때 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "선물로 받은",
+          "isAnswer": false,
+          "from": "w_present#s1",
+          "rationale": "아는 뜻 \"선물\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "발표하는",
+          "isAnswer": false,
+          "from": "w_present#s4",
+          "rationale": "동사 present(발표하다)에서 떠올린 함정이다. 여기서는 be동사 뒤 형용사다."
+        }
+      ],
+      "explanation": "be동사 뒤의 present at은 \"~에 참석한\"이다. 아는 뜻 \"선물\"이나 명사 앞의 \"현재의\"와 구별한다.",
+      "example": {
+        "en": "Twenty people were present at the dinner.",
+        "ko": "저녁 모임에는 스무 명이 참석했다.",
+        "surface": "present"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0431_m2",
+      "type": "meaning_choice",
+      "target": "w_present#s3",
+      "context": "Our present plan is to stay here until spring.",
+      "options": [
+        {
+          "id": "a",
+          "text": "현재의",
+          "isAnswer": true,
+          "from": "w_present#s3",
+          "rationale": "정답. 명사 plan 앞에서 \"지금의\"라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "참석한",
+          "isAnswer": false,
+          "from": "w_present#s2",
+          "rationale": "present의 다른 뜻이지만 be present at처럼 사람에게 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "선물로 받은",
+          "isAnswer": false,
+          "from": "w_present#s1",
+          "rationale": "아는 뜻 \"선물\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "발표하는",
+          "isAnswer": false,
+          "from": "w_present#s4",
+          "rationale": "동사 present(발표하다)에서 떠올린 함정이다."
+        }
+      ],
+      "explanation": "명사 앞의 present는 \"현재의\"이다. 사람이 자리에 있다는 뜻의 \"참석한\"은 be present로 쓴다.",
+      "example": {
+        "en": "The present owner of the shop is my aunt.",
+        "ko": "그 가게의 현재 주인은 우리 이모다.",
+        "surface": "present"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0431_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0431_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

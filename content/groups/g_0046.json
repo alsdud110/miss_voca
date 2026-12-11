@@ -1,0 +1,200 @@
+{
+  "id": "g_0046",
+  "title": "spring (샘·용수철)",
+  "members": [
+    "w_spring#s1",
+    "w_spring#s2",
+    "w_spring#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"봄\"으로만 알기 쉽다. spring은 땅에서 물이 솟는 \"샘\", 튀어 오르는 \"용수철\"이라는 뜻도 있다.",
+  "comparison": [
+    {
+      "member": "w_spring#s1",
+      "point": "계절: 봄"
+    },
+    {
+      "member": "w_spring#s2",
+      "point": "물이 솟는 샘"
+    },
+    {
+      "member": "w_spring#s3",
+      "point": "튀어 오르는 용수철"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0046_m1",
+      "type": "meaning_choice",
+      "target": "w_spring#s2",
+      "context": "The villagers get their water from a spring in the hills.",
+      "options": [
+        {
+          "id": "a",
+          "text": "샘",
+          "isAnswer": true,
+          "from": "w_spring#s2",
+          "rationale": "정답. 언덕에서 물이 솟아나는 곳이다."
+        },
+        {
+          "id": "b",
+          "text": "봄",
+          "isAnswer": false,
+          "from": "w_spring#s1",
+          "rationale": "아는 뜻에서 온 함정이다. 봄에서 물을 얻는다는 해석은 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "용수철",
+          "isAnswer": false,
+          "from": "w_spring#s3",
+          "rationale": "spring의 다른 뜻이지만 물을 얻는 곳이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "저수지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "물을 얻는 곳이라는 문맥에서 떠올리기 쉽지만 spring의 뜻이 아니다."
+        }
+      ],
+      "explanation": "물을 얻는 곳(get water from)이라 spring은 \"샘\"이다. 아는 뜻 \"봄\"이나 \"용수철\"로는 문장이 통하지 않는다.",
+      "example": {
+        "en": "We drank cold water from a mountain spring.",
+        "ko": "우리는 산속 샘에서 차가운 물을 마셨다.",
+        "surface": "spring"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0046_m2",
+      "type": "meaning_choice",
+      "target": "w_spring#s3",
+      "context": "The old sofa was so worn that you could feel the springs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "용수철",
+          "isAnswer": true,
+          "from": "w_spring#s3",
+          "rationale": "정답. 낡은 소파 속의 용수철이 느껴진다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "봄",
+          "isAnswer": false,
+          "from": "w_spring#s1",
+          "rationale": "아는 뜻에서 온 함정이다. 소파에서 봄을 느낀다는 해석은 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "샘",
+          "isAnswer": false,
+          "from": "w_spring#s2",
+          "rationale": "spring의 다른 뜻이지만 소파 안에 있을 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "쿠션",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소파라는 문맥에서 떠올리기 쉽지만 spring의 뜻이 아니다."
+        }
+      ],
+      "explanation": "낡은 소파 속에서 느껴지는 것이라 springs는 \"용수철\"이다. 계절 \"봄\"이나 물이 솟는 \"샘\"으로는 맞지 않는다.",
+      "example": {
+        "en": "A spring inside the pen pushes the tip out.",
+        "ko": "펜 안의 용수철이 펜 끝을 밀어낸다.",
+        "surface": "spring"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0046_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0046_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

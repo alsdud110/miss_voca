@@ -1,0 +1,201 @@
+{
+  "id": "g_0545",
+  "title": "free / freely",
+  "members": [
+    "w_free#s1",
+    "w_freely#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "free에 -ly를 붙이면 부사가 되니 같은 뜻이라고 짐작하기 쉽다. 하지만 부사 free는 주로 \"무료로\", freely는 \"자유롭게\"로 뜻이 갈린다.",
+  "comparison": [
+    {
+      "member": "w_free#s1",
+      "point": "부사: 무료로 (eat free, get in free)"
+    },
+    {
+      "member": "w_freely#s1",
+      "point": "부사: 자유롭게, 제약 없이"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0545_m1",
+      "type": "meaning_choice",
+      "target": "w_freely#s1",
+      "context": "The doctor loosened his collar so he could breathe freely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "자유롭게",
+          "isAnswer": true,
+          "from": "w_freely#s1",
+          "rationale": "정답. 깃을 풀어 막힘 없이 숨 쉰다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "무료로",
+          "isAnswer": false,
+          "from": "w_free#s1",
+          "rationale": "부사 free의 뜻이다. 숨 쉬는 일은 돈과 관계가 없어 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "자주",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "frequently와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "공정하게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fairly와 소리가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "깃을 풀어 막힘 없이 숨 쉬게 한 것이므로 freely는 \"자유롭게\"다. 돈을 내지 않는다는 \"무료로\"는 보통 -ly 없는 부사 free로 쓴다.",
+      "example": {
+        "en": "Birds fly freely across the border.",
+        "ko": "새들은 국경을 넘어 자유롭게 날아다닌다.",
+        "surface": "freely"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0545_m2",
+      "type": "meaning_choice",
+      "target": "w_free#s1",
+      "context": "Kids under six eat free here, so we paid for only two meals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "무료로",
+          "isAnswer": true,
+          "from": "w_free#s1",
+          "rationale": "정답. 아이 몫은 돈을 내지 않아 두 끼 값만 냈다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "자유롭게",
+          "isAnswer": false,
+          "from": "w_freely#s1",
+          "rationale": "freely의 뜻이다. 뒤의 \"두 끼 값만 냈다\"를 보면 돈 이야기다."
+        },
+        {
+          "id": "c",
+          "text": "신선하게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fresh와 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "자주",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "frequently와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "eat free는 \"무료로 먹다\"다. 뒤에서 두 끼 값만 냈다고 하니 돈 이야기다. \"자유롭게\"는 보통 freely로 쓴다.",
+      "example": {
+        "en": "Members can park free on weekends.",
+        "ko": "회원은 주말에 무료로 주차할 수 있다.",
+        "surface": "free"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0545_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "freely available처럼 \"무료로\"에 가깝게 읽히는 쓰임이 있어 문맥 문장을 넣고, \"-ly가 붙으면 돈과 관계없다\"는 단정을 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: freely available처럼 \"무료로\"에 가깝게 읽히는 쓰임이 있어 문맥 문장을 넣고, \"-ly가 붙으면 돈과 관계없다\"는 단정을 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0545_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

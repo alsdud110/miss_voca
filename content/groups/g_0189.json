@@ -1,0 +1,200 @@
+{
+  "id": "g_0189",
+  "title": "credit (공로·학점)",
+  "members": [
+    "w_credit#s1",
+    "w_credit#s2",
+    "w_credit#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"신용(카드)\"으로만 알기 쉽다. credit은 어떤 일을 해낸 데 대한 \"공로·인정\", 대학 수업의 \"학점\"으로도 자주 쓴다.",
+  "comparison": [
+    {
+      "member": "w_credit#s1",
+      "point": "신용: 외상·대출의 바탕이 되는 믿음"
+    },
+    {
+      "member": "w_credit#s2",
+      "point": "공로: give credit to ~"
+    },
+    {
+      "member": "w_credit#s3",
+      "point": "학점: a three-credit course"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0189_m1",
+      "type": "meaning_choice",
+      "target": "w_credit#s2",
+      "context": "The coach gave all the credit for the win to his players.",
+      "options": [
+        {
+          "id": "a",
+          "text": "공로",
+          "isAnswer": true,
+          "from": "w_credit#s2",
+          "rationale": "정답. 승리를 이끈 데 대한 인정을 선수들에게 돌렸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "신용",
+          "isAnswer": false,
+          "from": "w_credit#s1",
+          "rationale": "아는 뜻 \"신용\"에서 온 함정이다. 승리에 대한 신용을 준다는 말은 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "학점",
+          "isAnswer": false,
+          "from": "w_credit#s3",
+          "rationale": "credit의 다른 뜻이지만 운동 경기의 승리와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "신조",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 creed(신조)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "give the credit for ~ to ...는 \"~의 공로를 …에게 돌리다\"이다. 아는 뜻 \"신용\"과는 다르다.",
+      "example": {
+        "en": "She deserves credit for finishing the project on time.",
+        "ko": "그녀는 프로젝트를 제때 끝낸 공로를 인정받을 만하다.",
+        "surface": "credit"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0189_m2",
+      "type": "meaning_choice",
+      "target": "w_credit#s3",
+      "context": "This course is worth three credits, and you need 130 to graduate.",
+      "options": [
+        {
+          "id": "a",
+          "text": "학점",
+          "isAnswer": true,
+          "from": "w_credit#s3",
+          "rationale": "정답. 수업을 들으면 받는 점수 단위다."
+        },
+        {
+          "id": "b",
+          "text": "신용",
+          "isAnswer": false,
+          "from": "w_credit#s1",
+          "rationale": "아는 뜻 \"신용\"에서 온 함정이다. 졸업에 필요한 130이라는 말과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "공로",
+          "isAnswer": false,
+          "from": "w_credit#s2",
+          "rationale": "credit의 다른 뜻이지만 수업의 단위를 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "신조",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 creed(신조)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "course(수업)와 to graduate(졸업하려면)가 단서다. 수업의 단위인 credit은 \"학점\"이다.",
+      "example": {
+        "en": "I am taking 18 credits this semester.",
+        "ko": "나는 이번 학기에 18학점을 듣고 있다.",
+        "surface": "credits"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0189_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0189_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}
