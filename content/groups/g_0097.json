@@ -1,0 +1,195 @@
+{
+  "id": "g_0097",
+  "title": "sacred / scared",
+  "members": [
+    "w_sacred#s1",
+    "w_scared#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "a와 c의 자리만 바뀐다(sac-/sca-). sacred는 \"신성한\", scared는 \"겁먹은\"이다.",
+  "comparison": [
+    {
+      "member": "w_sacred#s1",
+      "point": "sa-c-red: 신성한"
+    },
+    {
+      "member": "w_scared#s1",
+      "point": "s-ca-red: 겁먹은"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0097_m1",
+      "type": "meaning_choice",
+      "target": "w_sacred#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "신성한",
+          "isAnswer": true,
+          "from": "w_sacred#s1",
+          "rationale": "정답. 종교적으로 받들어 함부로 할 수 없는 것을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "겁먹은",
+          "isAnswer": false,
+          "from": "w_scared#s1",
+          "rationale": "글자 자리만 바뀐 scared의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "흉터가 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 scarred(흉터가 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비밀의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 secret(비밀의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sacred는 \"신성한\"이다. a와 c의 자리가 바뀐 scared는 \"겁먹은\"이다.",
+      "example": {
+        "en": "This mountain is sacred to the local people.",
+        "ko": "이 산은 그 지역 사람들에게 신성한 곳이다.",
+        "surface": "sacred"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0097_m2",
+      "type": "meaning_choice",
+      "target": "w_scared#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "겁먹은",
+          "isAnswer": true,
+          "from": "w_scared#s1",
+          "rationale": "정답. 무서워하는 상태를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "신성한",
+          "isAnswer": false,
+          "from": "w_sacred#s1",
+          "rationale": "글자 자리만 바뀐 sacred의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "흉터가 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "r이 하나 더 있는 scarred(흉터가 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "부족한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 scarce(부족한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "scared는 \"겁먹은\"이다. a와 c의 자리가 바뀐 sacred는 \"신성한\"이다.",
+      "example": {
+        "en": "The little boy was scared of the dark.",
+        "ko": "그 어린 소년은 어둠을 무서워했다.",
+        "surface": "scared"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0097_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0097_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

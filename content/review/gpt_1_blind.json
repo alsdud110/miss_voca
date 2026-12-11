@@ -1,0 +1,224 @@
+[
+  {
+    "id": "q_0001_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "adopt",
+    "options": [
+      "1. 채택하다",
+      "2. 적응하다",
+      "3. 숙달하다",
+      "4. 각색하다"
+    ]
+  },
+  {
+    "id": "q_0001_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "Children often ____ to life in a new country faster than adults.",
+    "options": [
+      "1. adopt",
+      "2. adapt",
+      "3. adorn",
+      "4. admit"
+    ]
+  },
+  {
+    "id": "q_0002_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "momentous",
+    "options": [
+      "1. 중대한",
+      "2. 순간적인",
+      "3. 기념하는",
+      "4. 추진력 있는"
+    ]
+  },
+  {
+    "id": "q_0002_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "The pain was only ____ and went away after a few seconds.",
+    "options": [
+      "1. mandatory",
+      "2. momentary",
+      "3. monetary",
+      "4. momentous"
+    ]
+  },
+  {
+    "id": "q_0003_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "principle",
+    "options": [
+      "1. 원금",
+      "2. 원칙",
+      "3. 우선순위",
+      "4. 교장"
+    ]
+  },
+  {
+    "id": "q_0003_m2",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "principal",
+    "options": [
+      "1. 사적인",
+      "2. 원시적인",
+      "3. 주요한",
+      "4. 원칙적인"
+    ]
+  },
+  {
+    "id": "q_0004_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "From her smile, I ____ that the interview had gone well.",
+    "options": [
+      "1. implied",
+      "2. referred",
+      "3. conferred",
+      "4. inferred"
+    ]
+  },
+  {
+    "id": "q_0004_c2",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "His tone seemed to ____ that he was unhappy with the plan.",
+    "options": [
+      "1. refer",
+      "2. infer",
+      "3. confer",
+      "4. imply"
+    ]
+  },
+  {
+    "id": "q_0005_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "invaluable",
+    "options": [
+      "1. 유효하지 않은",
+      "2. 매우 귀중한",
+      "3. 가치 없는",
+      "4. 평가되지 않은"
+    ]
+  },
+  {
+    "id": "q_0005_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "Your help was ____; we could not have finished without you.",
+    "options": [
+      "1. unavailable",
+      "2. valueless",
+      "3. invaluable",
+      "4. invalid"
+    ]
+  },
+  {
+    "id": "q_0006_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "claim",
+    "options": [
+      "1. 주장하다",
+      "2. 사과하다",
+      "3. 불평하다",
+      "4. 보고하다"
+    ]
+  },
+  {
+    "id": "q_0006_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "The customer called to ____ about the broken phone.",
+    "options": [
+      "1. compete",
+      "2. claim",
+      "3. comply",
+      "4. complain"
+    ]
+  },
+  {
+    "id": "q_0007_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "address",
+    "context": "We need to address this problem before the launch.",
+    "options": [
+      "1. 다루다",
+      "2. 보고하다",
+      "3. 연설하다",
+      "4. 주소를 적다"
+    ]
+  },
+  {
+    "id": "q_0007_m2",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "address",
+    "context": "The president will address the nation tonight.",
+    "options": [
+      "1. 다루다",
+      "2. 주소를 적다",
+      "3. 연설하다",
+      "4. 방문하다"
+    ]
+  },
+  {
+    "id": "q_0008_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "hardly",
+    "options": [
+      "1. 딱딱하게",
+      "2. 거의 ~않다",
+      "3. 어렵게",
+      "4. 열심히"
+    ]
+  },
+  {
+    "id": "q_0008_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "She studied ____ every night and passed the exam.",
+    "options": [
+      "1. hardy",
+      "2. hard",
+      "3. harden",
+      "4. hardly"
+    ]
+  },
+  {
+    "id": "q_0009_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "quite",
+    "options": [
+      "1. 겨우",
+      "2. 꽤",
+      "3. 조용히",
+      "4. 자주"
+    ]
+  },
+  {
+    "id": "q_0009_m2",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "quiet",
+    "options": [
+      "1. 상당한",
+      "2. 재빠른",
+      "3. 조용한",
+      "4. 엄격한"
+    ]
+  },
+  {
+    "id": "q_0010_m1",
+    "instruction": "다음 단어의 뜻으로 가장 알맞은 것은?",
+    "word": "cunning",
+    "options": [
+      "1. 부정행위",
+      "2. 교활한",
+      "3. 성실한",
+      "4. 수줍은"
+    ]
+  },
+  {
+    "id": "q_0010_c1",
+    "instruction": "빈칸에 들어갈 가장 알맞은 단어는?",
+    "sentence": "He was caught ____ on the math test.",
+    "options": [
+      "1. cheering",
+      "2. charging",
+      "3. cheating",
+      "4. cunning"
+    ]
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "id": "g_0536",
+  "title": "save (저축하다·아끼다)",
+  "members": [
+    "w_save#s1",
+    "w_save#s2",
+    "w_save#s3",
+    "w_save#s4"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "save를 \"구하다\"나 \"저장하다\"로만 알기 쉽다. 돈을 \"저축하다\", 시간·힘을 \"아끼다\"라는 뜻으로도 자주 쓴다.",
+  "comparison": [
+    {
+      "member": "w_save#s1",
+      "point": "위험에서 구조하다"
+    },
+    {
+      "member": "w_save#s2",
+      "point": "파일을 저장하다"
+    },
+    {
+      "member": "w_save#s3",
+      "point": "돈을 저축하다"
+    },
+    {
+      "member": "w_save#s4",
+      "point": "시간·힘을 아끼다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0536_m1",
+      "type": "meaning_choice",
+      "target": "w_save#s3",
+      "context": "She saves 100 dollars every month to buy a new laptop.",
+      "options": [
+        {
+          "id": "a",
+          "text": "저축하다",
+          "isAnswer": true,
+          "from": "w_save#s3",
+          "rationale": "정답. 노트북을 사려고 돈을 모아 두는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "구조하다",
+          "isAnswer": false,
+          "from": "w_save#s1",
+          "rationale": "save의 다른 뜻이지만 돈을 목적어로 하는 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "저장하다",
+          "isAnswer": false,
+          "from": "w_save#s2",
+          "rationale": "save의 다른 뜻이지만 파일·데이터에 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "벌다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈과 함께 떠올리기 쉽지만 save의 뜻이 아니다. \"벌다\"는 earn이다."
+        }
+      ],
+      "explanation": "노트북을 사려고 매달 돈을 모으는 것이므로 save는 \"저축하다\"이다. 아는 뜻 \"구조하다·저장하다\"는 사람이나 파일이 목적어일 때다.",
+      "example": {
+        "en": "He is saving money for a trip to Japan.",
+        "ko": "그는 일본 여행을 가려고 돈을 저축하고 있다.",
+        "surface": "saving"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0536_m2",
+      "type": "meaning_choice",
+      "target": "w_save#s4",
+      "context": "Taking the subway will save you thirty minutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "아끼다",
+          "isAnswer": true,
+          "from": "w_save#s4",
+          "rationale": "정답. 지하철을 타면 30분이 덜 든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "구조하다",
+          "isAnswer": false,
+          "from": "w_save#s1",
+          "rationale": "save의 다른 뜻이지만 thirty minutes와 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "저장하다",
+          "isAnswer": false,
+          "from": "w_save#s2",
+          "rationale": "save의 다른 뜻이지만 파일·데이터에 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "쓰다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시간과 함께 떠올리기 쉽지만 반대 방향의 뜻이다. \"쓰다\"는 spend다."
+        }
+      ],
+      "explanation": "시간이 목적어로 오면 save는 \"아끼다\"이다. 지하철을 타면 30분을 덜 쓴다는 말이다.",
+      "example": {
+        "en": "Using a dishwasher saves a lot of time.",
+        "ko": "식기세척기를 쓰면 시간을 많이 아낄 수 있다.",
+        "surface": "saves"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0536_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0536_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

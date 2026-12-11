@@ -1,0 +1,234 @@
+{
+  "id": "g_0005",
+  "title": "invaluable / valueless",
+  "members": [
+    "w_invaluable#s1",
+    "w_valueless#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "in-을 부정 접두사로 보고 \"가치 없는\"으로 짐작하기 쉽다. 실제로는 값을 매길 수 없을 만큼 귀중하다는 뜻이다.",
+  "comparison": [
+    {
+      "member": "w_invaluable#s1",
+      "point": "값을 매길 수 없을 만큼 귀중한"
+    },
+    {
+      "member": "w_valueless#s1",
+      "point": "가치가 없는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0005_m1",
+      "type": "meaning_choice",
+      "target": "w_invaluable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "매우 귀중한",
+          "isAnswer": true,
+          "from": "w_invaluable#s1",
+          "rationale": "정답. 값을 매길 수 없을 만큼 귀하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "가치 없는",
+          "isAnswer": false,
+          "from": "w_valueless#s1",
+          "rationale": "in-을 부정으로 읽은 함정이다. 이 뜻은 valueless다."
+        },
+        {
+          "id": "c",
+          "text": "유효하지 않은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "invalid의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "평가되지 않은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "value(평가하다)에 in-을 붙여 짐작하기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "invaluable은 \"가치가 없다\"가 아니라 \"값을 매길 수 없을 만큼 귀중하다\"이다.",
+      "example": {
+        "en": "Her advice was invaluable to me.",
+        "ko": "그녀의 조언은 내게 더없이 소중했다.",
+        "surface": "invaluable"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0005_c1",
+      "type": "cloze_choice",
+      "target": "w_invaluable#s1",
+      "stem": {
+        "en": "Your help was ____; we could not have finished without you.",
+        "ko": "네 도움이 정말 큰 힘이 됐어. 너 없이는 끝내지 못했을 거야."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "invaluable",
+          "isAnswer": true,
+          "from": "w_invaluable#s1",
+          "rationale": "정답. 없었으면 끝내지 못했을 만큼 귀했다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "valueless",
+          "isAnswer": false,
+          "from": "w_valueless#s1",
+          "rationale": "\"가치 없는\"이라서 뒤 문장과 정반대다."
+        },
+        {
+          "id": "c",
+          "text": "invalid",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"유효하지 않은\"이라서 뒤 문장과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "unavailable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"구할 수 없는\"이라서 도움을 받아 끝냈다는 뒤 문장과 맞지 않는다."
+        }
+      ],
+      "explanation": "뒤의 \"너 없이는 끝내지 못했을 것\"이 단서다. 매우 귀중했다는 invaluable이 들어간다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0005_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "예문 번역 자연스럽게"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0005_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "문장 번역 자연스럽게"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

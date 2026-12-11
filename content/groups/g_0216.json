@@ -1,0 +1,193 @@
+{
+  "id": "g_0216",
+  "title": "during / for",
+  "members": [
+    "w_during#s1",
+    "w_for#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 \"~ 동안\"으로 외운다. during 뒤에는 방학·영화처럼 기간의 이름이, for 뒤에는 3일처럼 기간의 길이가 온다.",
+  "comparison": [
+    {
+      "member": "w_during#s1",
+      "point": "기간의 이름 앞: during the movie, during the vacation"
+    },
+    {
+      "member": "w_for#s1",
+      "point": "기간의 길이 앞: for three days, for two hours"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0216_c1",
+      "type": "cloze_choice",
+      "target": "w_during#s1",
+      "stem": {
+        "en": "I fell asleep ____ the movie.",
+        "ko": "나는 영화를 보는 동안 잠들었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "during",
+          "isAnswer": true,
+          "from": "w_during#s1",
+          "rationale": "정답. the movie라는 기간의 이름 앞이다."
+        },
+        {
+          "id": "b",
+          "text": "for",
+          "isAnswer": false,
+          "from": "w_for#s1",
+          "rationale": "기간의 길이 앞에 쓴다. for the movie는 \"영화를 위해\"로 읽혀 뜻이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "while",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~하는 동안\"이지만 뒤에 주어와 동사가 있는 절이 와야 한다."
+        },
+        {
+          "id": "d",
+          "text": "since",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~ 이후로\"라서 한 번 잠든 일과 어울리지 않는다."
+        }
+      ],
+      "explanation": "the movie는 길이가 아니라 어떤 일이 벌어진 기간이다. 이럴 때는 during을 쓴다. for는 three days처럼 길이 앞에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0216_c2",
+      "type": "cloze_choice",
+      "target": "w_for#s1",
+      "stem": {
+        "en": "We stayed in Busan ____ three days.",
+        "ko": "우리는 부산에서 사흘 동안 머물렀다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "for",
+          "isAnswer": true,
+          "from": "w_for#s1",
+          "rationale": "정답. three days라는 기간의 길이 앞이다."
+        },
+        {
+          "id": "b",
+          "text": "during",
+          "isAnswer": false,
+          "from": "w_during#s1",
+          "rationale": "기간의 이름 앞에 쓴다. three days 같은 길이 앞에는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "while",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "뒤에 절이 와야 해서 three days 앞에 올 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "since",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~ 이후로\"라서 시작 시점 앞에 쓴다. 길이 앞에는 쓰지 않는다."
+        }
+      ],
+      "explanation": "three days는 얼마나 오래인지를 나타내는 길이다. 길이 앞에는 for를 쓴다. during은 the summer처럼 기간의 이름 앞에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0216_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0216_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

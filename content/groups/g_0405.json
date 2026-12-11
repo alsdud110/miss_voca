@@ -1,0 +1,195 @@
+{
+  "id": "g_0405",
+  "title": "stair / stare",
+  "members": [
+    "w_stair#s1",
+    "w_stare#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. stair는 \"계단\", stare는 \"빤히 쳐다보다\"로 철자도 끝부분만 다르다.",
+  "comparison": [
+    {
+      "member": "w_stair#s1",
+      "point": "명사: 계단 (-air)"
+    },
+    {
+      "member": "w_stare#s1",
+      "point": "동사: 빤히 쳐다보다 (-are)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0405_m1",
+      "type": "meaning_choice",
+      "target": "w_stare#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "빤히 쳐다보다",
+          "isAnswer": true,
+          "from": "w_stare#s1",
+          "rationale": "정답. 한곳을 오래 쳐다보는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "계단을 오르다",
+          "isAnswer": false,
+          "from": "w_stair#s1",
+          "rationale": "발음이 같은 stair(계단)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "시작하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 start의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "굶주리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 starve의 뜻이다."
+        }
+      ],
+      "explanation": "stare는 눈을 떼지 않고 빤히 쳐다보는 것이다. 발음이 같은 stair는 \"계단\"이다.",
+      "example": {
+        "en": "Please don't stare at people on the subway.",
+        "ko": "지하철에서 사람들을 빤히 쳐다보지 마세요.",
+        "surface": "stare"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0405_m2",
+      "type": "meaning_choice",
+      "target": "w_stair#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "계단",
+          "isAnswer": true,
+          "from": "w_stair#s1",
+          "rationale": "정답. 보통 복수형 stairs로 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "응시",
+          "isAnswer": false,
+          "from": "w_stare#s1",
+          "rationale": "발음이 같은 stare(빤히 쳐다봄)의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "별",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 star의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "의자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 chair의 뜻이다."
+        }
+      ],
+      "explanation": "stair는 계단 한 칸이고, 보통 stairs로 계단 전체를 말한다. 발음이 같은 stare는 \"빤히 쳐다보다\"이다.",
+      "example": {
+        "en": "He sat on the bottom stair to tie his shoes.",
+        "ko": "그는 신발 끈을 매려고 맨 아래 계단에 앉았다.",
+        "surface": "stair"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0405_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0405_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

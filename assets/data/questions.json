@@ -1,0 +1,76 @@
+[
+  {
+    "id": "q_0001_m1", "type": "meaning_choice", "target": "w_momentous#s1", "context": null,
+    "options": [
+      { "id": "a", "text": "중대한", "isAnswer": true, "from": "w_momentous#s1", "rationale": "정답. 결과가 큰 사건이나 결정에 쓴다." },
+      { "id": "b", "text": "순간적인", "isAnswer": false, "from": "w_momentary#s1", "rationale": "momentary의 뜻이다." },
+      { "id": "c", "text": "추진력 있는", "isAnswer": false, "from": null, "rationale": "momentum(추진력)에서 떠올리기 쉬운 오답이다." },
+      { "id": "d", "text": "기념하는", "isAnswer": false, "from": null, "rationale": "memorial과 섞어 떠올리기 쉬운 오답이다." }
+    ],
+    "explanation": "momentous는 결과가 크고 중요한 일에 쓴다. 철자가 닮은 momentary는 '순간적인'이다.",
+    "example": { "en": "Moving abroad was a momentous decision for the family.", "ko": "해외 이주는 가족에게 중대한 결정이었다.", "surface": "momentous" },
+    "difficulty": "intermediate", "rev": 1, "status": "approved"
+  },
+  {
+    "id": "q_0002_m1", "type": "meaning_choice", "target": "w_considerate#s1", "context": null,
+    "options": [
+      { "id": "a", "text": "배려하는", "isAnswer": true, "from": "w_considerate#s1", "rationale": "정답. 남의 감정이나 사정을 헤아린다는 뜻이다." },
+      { "id": "b", "text": "상당한", "isAnswer": false, "from": "w_considerable#s1", "rationale": "considerable의 뜻이다." },
+      { "id": "c", "text": "신중하게 고른", "isAnswer": false, "from": null, "rationale": "consider(숙고하다)에서 짐작하기 쉬운 오답이다." },
+      { "id": "d", "text": "일관된", "isAnswer": false, "from": null, "rationale": "consistent의 뜻이다." }
+    ],
+    "explanation": "considerate는 사람의 성품을 말할 때 '배려심 있는'이다. considerable은 양이 '상당한'이다.",
+    "example": { "en": "It was considerate of you to call first.", "ko": "먼저 전화해 주다니 배려심이 깊으시네요.", "surface": "considerate" },
+    "difficulty": "intermediate", "rev": 1, "status": "approved"
+  },
+  {
+    "id": "q_0002_c1", "type": "cloze_choice", "target": "w_considerable#s1",
+    "stem": { "en": "The repair took a ____ amount of time.", "ko": "수리에 상당한 시간이 걸렸다." },
+    "options": [
+      { "id": "a", "text": "considerable", "isAnswer": true, "from": "w_considerable#s1", "rationale": "정답. amount를 꾸며 양이 '상당한'이다." },
+      { "id": "b", "text": "considerate", "isAnswer": false, "from": "w_considerate#s1", "rationale": "사람의 성품에 쓰는 말이라 시간의 양에는 맞지 않는다." },
+      { "id": "c", "text": "considering", "isAnswer": false, "from": null, "rationale": "'~을 고려하면'이라는 전치사·접속사로, 명사 앞을 꾸미지 않는다." },
+      { "id": "d", "text": "consideration", "isAnswer": false, "from": null, "rationale": "명사라서 amount 앞에서 형용사 자리에 올 수 없다." }
+    ],
+    "explanation": "양이나 정도가 크다는 말은 considerable이다.",
+    "example": null,
+    "difficulty": "intermediate", "rev": 1, "status": "approved"
+  },
+  {
+    "id": "q_0003_m1", "type": "meaning_choice", "target": "w_invaluable#s1", "context": null,
+    "options": [
+      { "id": "a", "text": "매우 귀중한", "isAnswer": true, "from": "w_invaluable#s1", "rationale": "정답. 값을 매길 수 없을 만큼 귀하다." },
+      { "id": "b", "text": "가치 없는", "isAnswer": false, "from": "w_valueless#s1", "rationale": "in-을 부정으로 읽은 함정이다. 이 뜻은 valueless다." },
+      { "id": "c", "text": "유효하지 않은", "isAnswer": false, "from": null, "rationale": "invalid의 뜻이다." },
+      { "id": "d", "text": "평가되지 않은", "isAnswer": false, "from": null, "rationale": "철자에서 짐작하기 쉬운 오답이다." }
+    ],
+    "explanation": "invaluable은 '가치가 없다'가 아니라 '값을 매길 수 없을 만큼 귀중하다'이다.",
+    "example": { "en": "Her advice was invaluable to me.", "ko": "그녀의 조언은 나에게 매우 귀중했다.", "surface": "invaluable" },
+    "difficulty": "intermediate", "rev": 1, "status": "approved"
+  },
+  {
+    "id": "q_0004_m1", "type": "meaning_choice", "target": "w_cunning#s1", "context": null,
+    "options": [
+      { "id": "a", "text": "교활한", "isAnswer": true, "from": "w_cunning#s1", "rationale": "정답. 꾀를 써서 남을 속이는 데 능하다." },
+      { "id": "b", "text": "시험 부정행위", "isAnswer": false, "from": "w_cheating#s1", "rationale": "콩글리시 '컨닝'의 뜻이다. 영어로는 cheating이다." },
+      { "id": "c", "text": "수줍어하는", "isAnswer": false, "from": null, "rationale": "관련 없는 오답이다." },
+      { "id": "d", "text": "성실한", "isAnswer": false, "from": null, "rationale": "관련 없는 오답이다." }
+    ],
+    "explanation": "cunning은 '교활한'이라는 형용사다. 시험 부정행위는 cheating이다.",
+    "example": { "en": "The fox in the story is cunning.", "ko": "이야기 속 여우는 교활하다.", "surface": "cunning" },
+    "difficulty": "basic", "rev": 1, "status": "approved"
+  },
+  {
+    "id": "q_0005_c1", "type": "cloze_choice", "target": "w_affect#s1",
+    "stem": { "en": "Lack of sleep can ____ your concentration.", "ko": "수면 부족은 집중력에 영향을 줄 수 있다." },
+    "options": [
+      { "id": "a", "text": "affect", "isAnswer": true, "from": "w_affect#s1", "rationale": "정답. can 뒤에 동사 원형이 온다." },
+      { "id": "b", "text": "effect", "isAnswer": false, "from": "w_effect#s1", "rationale": "보통 명사로 쓴다. 동사 effect는 '(변화를) 일으키다'로 뜻이 다르다." },
+      { "id": "c", "text": "infect", "isAnswer": false, "from": null, "rationale": "'감염시키다'라서 문맥에 맞지 않는다." },
+      { "id": "d", "text": "defect", "isAnswer": false, "from": null, "rationale": "명사로 '결함'이다." }
+    ],
+    "explanation": "동사 자리에 '영향을 주다'가 필요하므로 affect다.",
+    "example": null,
+    "difficulty": "basic", "rev": 1, "status": "approved"
+  }
+]

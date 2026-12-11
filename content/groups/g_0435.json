@@ -1,0 +1,200 @@
+{
+  "id": "g_0435",
+  "title": "cover (취재하다·충당하다)",
+  "members": [
+    "w_cover#s1",
+    "w_cover#s2",
+    "w_cover#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "cover를 \"덮다\"로만 알기 쉽다. 기자가 사건을 cover하면 \"취재하다\", 돈이 비용을 cover하면 \"충당하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_cover#s1",
+      "point": "위를 덮다"
+    },
+    {
+      "member": "w_cover#s2",
+      "point": "기자가 사건을 취재하다"
+    },
+    {
+      "member": "w_cover#s3",
+      "point": "돈이 비용을 충당하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0435_m1",
+      "type": "meaning_choice",
+      "target": "w_cover#s2",
+      "context": "She was sent to Paris to cover the election for the newspaper.",
+      "options": [
+        {
+          "id": "a",
+          "text": "취재하다",
+          "isAnswer": true,
+          "from": "w_cover#s2",
+          "rationale": "정답. 신문사를 위해 선거를 취재하러 간 것이다."
+        },
+        {
+          "id": "b",
+          "text": "덮다",
+          "isAnswer": false,
+          "from": "w_cover#s1",
+          "rationale": "아는 뜻 \"덮다\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "충당하다",
+          "isAnswer": false,
+          "from": "w_cover#s3",
+          "rationale": "cover의 다른 뜻이지만 돈이 비용을 감당할 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "발견하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cover가 들어 있는 discover의 뜻이다."
+        }
+      ],
+      "explanation": "신문사(newspaper)를 위해 선거를 cover하는 것은 \"취재하다\"이다. 아는 뜻 \"덮다\"와는 다르다.",
+      "example": {
+        "en": "Many reporters came to cover the big fire.",
+        "ko": "많은 기자가 큰 화재를 취재하러 왔다.",
+        "surface": "cover"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0435_m2",
+      "type": "meaning_choice",
+      "target": "w_cover#s3",
+      "context": "My part-time job barely covers my rent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "충당하다",
+          "isAnswer": true,
+          "from": "w_cover#s3",
+          "rationale": "정답. 아르바이트로 번 돈이 집세를 겨우 감당한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "덮다",
+          "isAnswer": false,
+          "from": "w_cover#s1",
+          "rationale": "아는 뜻 \"덮다\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "취재하다",
+          "isAnswer": false,
+          "from": "w_cover#s2",
+          "rationale": "cover의 다른 뜻이지만 기자가 사건을 다룰 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "회복하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cover가 들어 있는 recover의 뜻이다."
+        }
+      ],
+      "explanation": "돈이 비용(rent)을 cover하면 \"충당하다\"이다. 아는 뜻 \"덮다\"와는 다르다.",
+      "example": {
+        "en": "Will fifty dollars cover the cost of the tickets?",
+        "ko": "50달러로 표값을 충당할 수 있을까?",
+        "surface": "cover"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0435_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0435_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

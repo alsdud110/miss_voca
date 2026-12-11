@@ -1,0 +1,195 @@
+{
+  "id": "g_0129",
+  "title": "mania / enthusiast",
+  "members": [
+    "w_mania#s1",
+    "w_enthusiast#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어 \"마니아\"는 무언가를 열렬히 좋아하는 사람이다. 영어 mania는 사람이 아니라 \"열광\" 자체를 뜻하고, 그런 사람은 enthusiast라고 한다.",
+  "comparison": [
+    {
+      "member": "w_mania#s1",
+      "point": "광적인 열중, 열광 (사람이 아님)"
+    },
+    {
+      "member": "w_enthusiast#s1",
+      "point": "어떤 분야를 열렬히 좋아하는 사람"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0129_m1",
+      "type": "meaning_choice",
+      "target": "w_mania#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "열광",
+          "isAnswer": true,
+          "from": "w_mania#s1",
+          "rationale": "정답. 어떤 것에 지나치게 빠져드는 상태나 유행이다."
+        },
+        {
+          "id": "b",
+          "text": "애호가",
+          "isAnswer": false,
+          "from": "w_enthusiast#s1",
+          "rationale": "한국어 \"마니아\"의 뜻이다. 영어에서 이런 사람은 enthusiast라고 한다."
+        },
+        {
+          "id": "c",
+          "text": "미치광이",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 maniac의 뜻이다. mania는 사람을 가리키지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "취미",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마니아\"에서 떠올리기 쉬운 함정이지만 mania의 뜻이 아니다."
+        }
+      ],
+      "explanation": "영어 mania는 사람이 아니라 \"열광\"이다. 한국어 \"마니아\"처럼 좋아하는 사람을 말할 때는 enthusiast를 쓴다.",
+      "example": {
+        "en": "There was a mania for the new toy across the country.",
+        "ko": "전국이 새 장난감에 열광했다.",
+        "surface": "mania"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0129_m2",
+      "type": "meaning_choice",
+      "target": "w_enthusiast#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "열광",
+          "isAnswer": false,
+          "from": "w_mania#s1",
+          "rationale": "mania의 뜻이다. 사람이 아니라 상태를 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "애호가",
+          "isAnswer": true,
+          "from": "w_enthusiast#s1",
+          "rationale": "정답. 어떤 분야를 열렬히 좋아하는 사람이다."
+        },
+        {
+          "id": "c",
+          "text": "열정",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 계열의 명사 enthusiasm의 뜻이다. enthusiast는 사람이다."
+        },
+        {
+          "id": "d",
+          "text": "전문가",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마니아\"가 전문가처럼 잘 안다는 인상에서 온 함정이다. 좋아하는 것과 전문가는 다르다."
+        }
+      ],
+      "explanation": "enthusiast는 무언가를 열렬히 좋아하는 \"애호가\"이다. 한국어 \"마니아\"에 해당하며, 영어 mania는 \"열광\"이다.",
+      "example": {
+        "en": "My uncle is a jazz enthusiast with hundreds of records.",
+        "ko": "삼촌은 음반을 수백 장 가진 재즈 애호가다.",
+        "surface": "enthusiast"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0129_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0129_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

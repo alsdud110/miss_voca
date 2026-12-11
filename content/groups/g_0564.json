@@ -1,0 +1,195 @@
+{
+  "id": "g_0564",
+  "title": "half / halve",
+  "members": [
+    "w_half#s1",
+    "w_halve#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "f와 v 한 글자만 다르고 발음도 거의 같다. half는 명사 \"절반\", halve는 동사 \"반으로 줄이다\"이다.",
+  "comparison": [
+    {
+      "member": "w_half#s1",
+      "point": "명사: 절반 (-f)"
+    },
+    {
+      "member": "w_halve#s1",
+      "point": "동사: 반으로 줄이다, 반으로 나누다 (-ve)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0564_c1",
+      "type": "cloze_choice",
+      "target": "w_halve#s1",
+      "stem": {
+        "en": "The new engine will ____ fuel use, from ten liters to five.",
+        "ko": "새 엔진은 연료 사용량을 10리터에서 5리터로 반으로 줄일 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "halve",
+          "isAnswer": true,
+          "from": "w_halve#s1",
+          "rationale": "정답. will 뒤 동사 자리이고, 10에서 5로 \"반으로 줄이다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "half",
+          "isAnswer": false,
+          "from": "w_half#s1",
+          "rationale": "명사 \"절반\"이라 will 뒤 동사 자리와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "halt",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"멈추다\"라 10에서 5로 줄인다는 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "have",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"가지다\"라 줄인다는 뜻이 나오지 않는다."
+        }
+      ],
+      "explanation": "10리터에서 5리터가 되니 \"반으로 줄이다\"라는 동사가 필요하다. 동사는 -ve로 끝나는 halve다. half는 명사 \"절반\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0564_c2",
+      "type": "cloze_choice",
+      "target": "w_half#s1",
+      "stem": {
+        "en": "I ate ____ of the pizza and saved the rest for later.",
+        "ko": "나는 피자의 절반을 먹고 나머지는 나중에 먹으려고 남겨 두었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "half",
+          "isAnswer": true,
+          "from": "w_half#s1",
+          "rationale": "정답. ate 뒤 명사 자리이고, 나머지를 남겼으니 \"절반\"이다."
+        },
+        {
+          "id": "b",
+          "text": "halve",
+          "isAnswer": false,
+          "from": "w_halve#s1",
+          "rationale": "동사 \"반으로 줄이다\"라 ate 뒤 명사 자리와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "whole",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"전부\"는 the whole of로 써야 하고, 나머지를 남겼다는 내용과도 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hall",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"복도\"라 피자와 어울리지 않는다."
+        }
+      ],
+      "explanation": "먹은 양을 나타내는 명사가 필요하고 나머지를 남겼으니 \"절반\"이다. 명사는 half다. halve는 동사 \"반으로 줄이다\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0564_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0564_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

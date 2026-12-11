@@ -1,0 +1,194 @@
+{
+  "id": "g_0299",
+  "title": "sell / cell",
+  "members": [
+    "w_sell#s1",
+    "w_cell#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. sell은 동사 \"팔다\", cell은 생물의 \"세포\"나 작은 방을 뜻하는 명사다.",
+  "comparison": [
+    {
+      "member": "w_sell#s1",
+      "point": "동사: 팔다"
+    },
+    {
+      "member": "w_cell#s1",
+      "point": "명사: 세포"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0299_m1",
+      "type": "meaning_choice",
+      "target": "w_cell#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "세포",
+          "isAnswer": true,
+          "from": "w_cell#s1",
+          "rationale": "정답. 생물의 몸을 이루는 가장 작은 단위다."
+        },
+        {
+          "id": "b",
+          "text": "판매",
+          "isAnswer": false,
+          "from": "w_sell#s1",
+          "rationale": "발음이 같은 sell(팔다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "지하실",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cellar(지하실)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "껍데기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 shell(껍데기)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "cell은 생물의 \"세포\"다. 발음이 같은 sell은 \"팔다\"라는 동사다.",
+      "example": {
+        "en": "Your body makes millions of new cells every day.",
+        "ko": "우리 몸은 매일 수백만 개의 새 세포를 만든다.",
+        "surface": "cells"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0299_c1",
+      "type": "cloze_choice",
+      "target": "w_sell#s1",
+      "stem": {
+        "en": "They plan to ____ their old car and buy a new one.",
+        "ko": "그들은 헌 차를 팔고 새 차를 살 계획이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sell",
+          "isAnswer": true,
+          "from": "w_sell#s1",
+          "rationale": "정답. 헌 차를 \"팔고\" 새 차를 산다는 흐름이다."
+        },
+        {
+          "id": "b",
+          "text": "cell",
+          "isAnswer": false,
+          "from": "w_cell#s1",
+          "rationale": "발음이 같지만 명사 \"세포\"라 to 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "sale",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"판매\"라는 명사라 to 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "tell",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"말하다\"라서 차를 목적어로 하면 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "헌 차를 팔고(sell) 새 차를 산다(buy)는 대비가 단서다. 발음이 같은 cell은 \"세포\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0299_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0299_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

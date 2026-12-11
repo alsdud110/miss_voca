@@ -1,0 +1,194 @@
+{
+  "id": "g_0134",
+  "title": "bread / breed",
+  "members": [
+    "w_bread#s1",
+    "w_breed#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "ea와 ee만 다르다. bread는 \"빵\", breed는 동물을 \"사육하다\"(명사로는 품종)이다.",
+  "comparison": [
+    {
+      "member": "w_bread#s1",
+      "point": "명사: 빵 (ea)"
+    },
+    {
+      "member": "w_breed#s1",
+      "point": "동사: 동물을 길러 번식시키다 (ee)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0134_m1",
+      "type": "meaning_choice",
+      "target": "w_breed#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "빵을 굽다",
+          "isAnswer": false,
+          "from": "w_bread#s1",
+          "rationale": "ea와 ee만 다른 bread(빵)에서 떠올린 함정이다."
+        },
+        {
+          "id": "b",
+          "text": "숨 쉬다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 breathe의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "사육하다",
+          "isAnswer": true,
+          "from": "w_breed#s1",
+          "rationale": "정답. 동물을 길러 새끼를 치게 하는 것이다."
+        },
+        {
+          "id": "d",
+          "text": "피 흘리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "r 대신 l이 들어간 bleed의 뜻이다."
+        }
+      ],
+      "explanation": "breed는 동물을 \"사육하다\"이다. ea가 들어간 bread는 \"빵\"이다.",
+      "example": {
+        "en": "The farmer breeds horses for racing.",
+        "ko": "그 농부는 경주용 말을 사육한다.",
+        "surface": "breeds"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0134_c1",
+      "type": "cloze_choice",
+      "target": "w_bread#s1",
+      "stem": {
+        "en": "She bought a loaf of ____ and some milk.",
+        "ko": "그녀는 빵 한 덩이와 우유를 샀다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "breed",
+          "isAnswer": false,
+          "from": "w_breed#s1",
+          "rationale": "\"품종, 사육하다\"라서 a loaf of 뒤에 올 수 없다."
+        },
+        {
+          "id": "b",
+          "text": "braid",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"땋은 머리\"라서 가게에서 우유와 함께 사는 것이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "beard",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"턱수염\"이라 문맥에 맞지 않는다. 철자가 닮은 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "bread",
+          "isAnswer": true,
+          "from": "w_bread#s1",
+          "rationale": "정답. a loaf of bread는 \"빵 한 덩이\"이다."
+        }
+      ],
+      "explanation": "a loaf of(한 덩이)가 단서다. \"빵\"은 bread이고 ee가 들어간 breed는 \"사육하다, 품종\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0134_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0134_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

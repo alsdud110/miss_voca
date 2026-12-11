@@ -1,0 +1,195 @@
+{
+  "id": "g_0126",
+  "title": "life / live",
+  "members": [
+    "w_life#s1",
+    "w_live#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "f와 v 한 글자만 다르다. life는 명사 \"삶\", live는 동사 \"살다\"이다.",
+  "comparison": [
+    {
+      "member": "w_life#s1",
+      "point": "명사: 삶, 생명 (-fe)"
+    },
+    {
+      "member": "w_live#s1",
+      "point": "동사: 살다 (-ve)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0126_c1",
+      "type": "cloze_choice",
+      "target": "w_live#s1",
+      "stem": {
+        "en": "Many people want to ____ near the sea after they retire.",
+        "ko": "많은 사람이 은퇴한 뒤 바닷가 근처에서 살고 싶어 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "life",
+          "isAnswer": false,
+          "from": "w_life#s1",
+          "rationale": "명사 \"삶\"이라 want to 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "leave",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"떠나다\"라서 near the sea와 함께 쓰면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "live",
+          "isAnswer": true,
+          "from": "w_live#s1",
+          "rationale": "정답. want to 뒤 동사 자리이고 near the sea와 이어져 \"바닷가 근처에 살다\"가 된다."
+        },
+        {
+          "id": "d",
+          "text": "lift",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"들어 올리다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "want to 뒤에 동사가 와야 하고, near the sea가 사는 곳을 나타낸다. 동사 \"살다\"는 live이고 life는 명사 \"삶\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0126_c2",
+      "type": "cloze_choice",
+      "target": "w_life#s1",
+      "stem": {
+        "en": "She spent her whole ____ helping poor children.",
+        "ko": "그녀는 평생을 가난한 아이들을 돕는 데 바쳤다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "live",
+          "isAnswer": false,
+          "from": "w_live#s1",
+          "rationale": "동사 \"살다\"라서 her whole 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "leaf",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"잎\"이라 사람이 일생을 보낸다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lift",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "명사로는 \"승강기, 태워 주기\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "life",
+          "isAnswer": true,
+          "from": "w_life#s1",
+          "rationale": "정답. her whole 뒤 명사 자리이고 \"그녀의 삶 전체\"가 된다."
+        }
+      ],
+      "explanation": "spent her whole ____(~ 전체를 보냈다)이 단서다. 명사 \"삶\"은 life이고, v로 끝나는 live는 동사 \"살다\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0126_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0126_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

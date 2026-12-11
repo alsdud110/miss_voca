@@ -1,0 +1,195 @@
+{
+  "id": "g_0523",
+  "title": "yoke / yolk",
+  "members": [
+    "w_yoke#s1",
+    "w_yolk#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "yolk의 l이 소리 나지 않아 두 단어의 발음이 같다. yoke는 \"멍에\", yolk는 달걀 \"노른자\"다.",
+  "comparison": [
+    {
+      "member": "w_yoke#s1",
+      "point": "멍에, 속박 (l 없음)"
+    },
+    {
+      "member": "w_yolk#s1",
+      "point": "노른자 (l 묵음)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0523_m1",
+      "type": "meaning_choice",
+      "target": "w_yolk#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "노른자",
+          "isAnswer": true,
+          "from": "w_yolk#s1",
+          "rationale": "정답. 달걀 속의 노란 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "멍에",
+          "isAnswer": false,
+          "from": "w_yoke#s1",
+          "rationale": "발음이 같은 yoke의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "흰자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "달걀의 다른 부분(white)이다. yolk는 노란 부분이다."
+        },
+        {
+          "id": "d",
+          "text": "농담",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 joke에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "yolk는 달걀 \"노른자\"이고 l은 소리 나지 않는다. 발음이 같은 yoke는 \"멍에\"다.",
+      "example": {
+        "en": "I only eat the yolk of a boiled egg.",
+        "ko": "나는 삶은 달걀의 노른자만 먹는다.",
+        "surface": "yolk"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0523_m2",
+      "type": "meaning_choice",
+      "target": "w_yoke#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "멍에",
+          "isAnswer": true,
+          "from": "w_yoke#s1",
+          "rationale": "정답. 소 두 마리의 목을 함께 묶는 나무 틀이다."
+        },
+        {
+          "id": "b",
+          "text": "노른자",
+          "isAnswer": false,
+          "from": "w_yolk#s1",
+          "rationale": "발음이 같은 yolk의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "농담",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 joke에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "달걀 껍질",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "노른자(yolk)와 섞어 달걀 쪽으로 짐작한 오답이다."
+        }
+      ],
+      "explanation": "yoke는 소의 목에 얹는 \"멍에\"이고, 비유로 \"속박\"도 된다. 발음이 같은 yolk는 \"노른자\"다.",
+      "example": {
+        "en": "The farmer put a wooden yoke on the two cows.",
+        "ko": "농부는 소 두 마리에 나무 멍에를 씌웠다.",
+        "surface": "yoke"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0523_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0523_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

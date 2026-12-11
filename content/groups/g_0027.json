@@ -1,0 +1,196 @@
+{
+  "id": "g_0027",
+  "title": "altar / alter",
+  "members": [
+    "w_altar#s1",
+    "w_alter#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같고 a와 e 한 글자만 다르다. altar는 명사 \"제단\", alter는 동사 \"바꾸다\"이다.",
+  "comparison": [
+    {
+      "member": "w_altar#s1",
+      "point": "명사: 제단 (-ar)"
+    },
+    {
+      "member": "w_alter#s1",
+      "point": "동사: 바꾸다 (-er)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0027_m1",
+      "type": "meaning_choice",
+      "target": "w_alter#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "바꾸다",
+          "isAnswer": true,
+          "from": "w_alter#s1",
+          "rationale": "정답. 계획·옷 등의 일부를 고쳐 바꾸는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "제단을 쌓다",
+          "isAnswer": false,
+          "from": "w_altar#s1",
+          "rationale": "소리가 같은 altar(제단)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "경고하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 alert(경고하다)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "번갈아 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 alternate(번갈아 하다)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "alter는 동사 \"바꾸다\"이다. 발음이 같은 altar는 명사 \"제단\"이다.",
+      "example": {
+        "en": "We had to alter our plans because of the rain.",
+        "ko": "비 때문에 우리는 계획을 바꿔야 했다.",
+        "surface": "alter"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0027_c1",
+      "type": "cloze_choice",
+      "target": "w_altar#s1",
+      "stem": {
+        "en": "The couple stood before the ____ and made their wedding vows.",
+        "ko": "두 사람은 제단 앞에 서서 결혼 서약을 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "altar",
+          "isAnswer": true,
+          "from": "w_altar#s1",
+          "rationale": "정답. 결혼식에서 신랑 신부가 서는 \"제단\"이다."
+        },
+        {
+          "id": "b",
+          "text": "alter",
+          "isAnswer": false,
+          "from": "w_alter#s1",
+          "rationale": "동사 \"바꾸다\"라서 the 뒤 장소 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "alert",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"경보, 경계\"라서 결혼 서약을 하는 장소가 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "halter",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "말에 씌우는 \"고삐\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "결혼 서약을 하는 장소가 단서다. \"제단\"은 -ar로 끝나는 altar이고, alter는 \"바꾸다\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0027_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0027_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

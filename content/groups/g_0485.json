@@ -1,0 +1,196 @@
+{
+  "id": "g_0485",
+  "title": "whole / hole",
+  "members": [
+    "w_whole#s1",
+    "w_hole#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "발음이 같다. whole은 빠진 것 없는 \"전체의\", hole은 \"구멍\"이다. w는 소리 나지 않는다.",
+  "comparison": [
+    {
+      "member": "w_whole#s1",
+      "point": "w가 붙음: 전체의"
+    },
+    {
+      "member": "w_hole#s1",
+      "point": "w가 없음: 구멍"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0485_m1",
+      "type": "meaning_choice",
+      "target": "w_hole#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "구멍",
+          "isAnswer": true,
+          "from": "w_hole#s1",
+          "rationale": "정답. 뚫리거나 파인 곳이다."
+        },
+        {
+          "id": "b",
+          "text": "전체",
+          "isAnswer": false,
+          "from": "w_whole#s1",
+          "rationale": "발음이 같은 whole(전체의)의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "역할",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 role(역할)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기둥",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 pole(기둥)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "hole은 \"구멍\"이다. 발음이 같은 whole은 \"전체의\"이다.",
+      "example": {
+        "en": "There is a hole in my sock.",
+        "ko": "내 양말에 구멍이 났다.",
+        "surface": "hole"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0485_c1",
+      "type": "cloze_choice",
+      "target": "w_whole#s1",
+      "stem": {
+        "en": "She was so hungry that she ate the ____ pizza by herself.",
+        "ko": "그녀는 너무 배가 고파서 피자 한 판을 혼자 다 먹었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "whole",
+          "isAnswer": true,
+          "from": "w_whole#s1",
+          "rationale": "정답. 피자 전체를 다 먹었다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "hole",
+          "isAnswer": false,
+          "from": "w_hole#s1",
+          "rationale": "발음은 같지만 \"구멍\"이라서 피자를 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "holy",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"신성한\"이라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hold",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"잡다\"라는 동사라서 피자 앞에 올 수 없다."
+        }
+      ],
+      "explanation": "so hungry(배가 너무 고픈)와 by herself(혼자서)가 단서다. 피자 \"전체\"는 whole이고, 발음이 같은 hole은 \"구멍\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0485_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0485_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

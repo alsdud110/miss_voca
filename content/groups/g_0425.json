@@ -1,0 +1,199 @@
+{
+  "id": "g_0425",
+  "title": "guest / customer / passenger",
+  "members": [
+    "w_guest#s1",
+    "w_customer#s1",
+    "w_passenger#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로는 모두 \"손님\"이라 부를 수 있다. guest는 초대받거나 묵는 손님, customer는 가게에서 물건을 사는 고객, passenger는 탈것에 탄 승객이다.",
+  "comparison": [
+    {
+      "member": "w_guest#s1",
+      "point": "초대받은 손님, 호텔에 묵는 손님"
+    },
+    {
+      "member": "w_customer#s1",
+      "point": "가게·회사의 고객"
+    },
+    {
+      "member": "w_passenger#s1",
+      "point": "버스·비행기 등의 승객"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0425_c1",
+      "type": "cloze_choice",
+      "target": "w_guest#s1",
+      "stem": {
+        "en": "We invited fifty ____ to our wedding.",
+        "ko": "우리는 결혼식에 손님 50명을 초대했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "guests",
+          "isAnswer": true,
+          "from": "w_guest#s1",
+          "rationale": "정답. 결혼식에 초대한 사람은 guest다."
+        },
+        {
+          "id": "b",
+          "text": "customers",
+          "isAnswer": false,
+          "from": "w_customer#s1",
+          "rationale": "가게의 고객이라 결혼식에 초대하는 사람과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "passengers",
+          "isAnswer": false,
+          "from": "w_passenger#s1",
+          "rationale": "탈것의 승객이라 결혼식과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "pedestrians",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보행자\"라서 초대 대상과 맞지 않는다."
+        }
+      ],
+      "explanation": "invited와 wedding이 단서다. 초대받은 손님은 guest이고, 가게 손님은 customer, 탈것의 손님은 passenger다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0425_m1",
+      "type": "meaning_choice",
+      "target": "w_customer#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "고객",
+          "isAnswer": true,
+          "from": "w_customer#s1",
+          "rationale": "정답. 가게나 회사에서 물건·서비스를 사는 사람이다."
+        },
+        {
+          "id": "b",
+          "text": "승객",
+          "isAnswer": false,
+          "from": "w_passenger#s1",
+          "rationale": "같은 \"손님\"으로 묶이는 passenger의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "초대받은 손님",
+          "isAnswer": false,
+          "from": "w_guest#s1",
+          "rationale": "같은 \"손님\"으로 묶이는 guest의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "관습",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "customer 안에 든 custom(관습)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "customer는 가게의 \"고객\"이다. 초대받은 손님은 guest, 탈것의 승객은 passenger다.",
+      "example": {
+        "en": "The shop gives free coffee to every customer.",
+        "ko": "그 가게는 모든 고객에게 커피를 무료로 준다.",
+        "surface": "customer"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0425_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0425_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

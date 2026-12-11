@@ -1,0 +1,197 @@
+{
+  "id": "g_0567",
+  "title": "indispensable / dispensable",
+  "members": [
+    "w_indispensable#s1",
+    "w_dispensable#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [
+    "affix"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "in-과 dis-가 함께 있어 \"필요 없는\"으로 짐작하기 쉽다. 실제로 indispensable은 \"없어서는 안 될\"이고, \"없어도 되는\"은 in-이 없는 dispensable이다.",
+  "comparison": [
+    {
+      "member": "w_indispensable#s1",
+      "point": "없어서는 안 될, 꼭 필요한 (in-)"
+    },
+    {
+      "member": "w_dispensable#s1",
+      "point": "없어도 되는, 꼭 필요하지 않은"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0567_m1",
+      "type": "meaning_choice",
+      "target": "w_indispensable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "없어서는 안 될",
+          "isAnswer": true,
+          "from": "w_indispensable#s1",
+          "rationale": "정답. 빠지면 안 될 만큼 꼭 필요하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "없어도 되는",
+          "isAnswer": false,
+          "from": "w_dispensable#s1",
+          "rationale": "dispensable의 뜻이다. dis-를 보고 반대로 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "일회용의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "disposable과 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "반박할 수 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "indisputable과 in-dis-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "indispensable은 \"없어서는 안 될\"이다. dispensable(없어도 되는)에 in-이 붙어 뜻이 뒤집혔다.",
+      "example": {
+        "en": "A good dictionary is indispensable for learning a language.",
+        "ko": "좋은 사전은 언어를 배우는 데 없어서는 안 된다.",
+        "surface": "indispensable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0567_m2",
+      "type": "meaning_choice",
+      "target": "w_dispensable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "없어도 되는",
+          "isAnswer": true,
+          "from": "w_dispensable#s1",
+          "rationale": "정답. 꼭 필요하지 않아 빼도 된다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "없어서는 안 될",
+          "isAnswer": false,
+          "from": "w_indispensable#s1",
+          "rationale": "indispensable의 뜻이다. in-이 붙으면 뜻이 뒤집힌다."
+        },
+        {
+          "id": "c",
+          "text": "일회용의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "disposable과 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "반박할 수 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "disputable과 dis-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "dispensable은 \"없어도 되는\"이다. in-이 붙은 indispensable은 반대로 \"없어서는 안 될\"이다.",
+      "example": {
+        "en": "We left behind anything dispensable to keep our bags light.",
+        "ko": "가방을 가볍게 하려고 없어도 되는 것은 모두 두고 갔다.",
+        "surface": "dispensable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0567_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0567_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

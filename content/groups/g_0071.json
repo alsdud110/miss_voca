@@ -1,0 +1,200 @@
+{
+  "id": "g_0071",
+  "title": "fall / fell",
+  "members": [
+    "w_fall#s1",
+    "w_fell#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "fell을 fall(떨어지다)의 과거형으로만 알기 쉽다. 하지만 fell은 '(나무를) 베어 넘기다'라는 별개의 타동사이기도 하다.",
+  "comparison": [
+    {
+      "member": "w_fall#s1",
+      "point": "자동사: 떨어지다, 넘어지다 (과거형 fell)"
+    },
+    {
+      "member": "w_fell#s1",
+      "point": "타동사: (나무를) 베어 넘기다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0071_m1",
+      "type": "meaning_choice",
+      "target": "w_fell#s1",
+      "context": "The workers had to fell three old trees to build the road.",
+      "options": [
+        {
+          "id": "a",
+          "text": "베어 넘기다",
+          "isAnswer": true,
+          "from": "w_fell#s1",
+          "rationale": "정답. to 뒤 동사원형으로 쓰였고 trees를 목적어로 받는다."
+        },
+        {
+          "id": "b",
+          "text": "떨어지다",
+          "isAnswer": false,
+          "from": "w_fall#s1",
+          "rationale": "fell을 fall의 과거형으로 본 함정이다. 여기서는 to 뒤 동사원형 자리라 과거형으로 읽을 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "옮겨 심다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "나무와 관련돼 떠올리기 쉽지만 fell의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "느끼다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 felt(feel의 과거형)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "to 뒤 동사원형 자리에 쓰였고 trees를 목적어로 받으므로 fell은 '베어 넘기다'다. fall의 과거형 fell(떨어졌다)과는 다른 단어다.",
+      "example": {
+        "en": "They felled the dead tree before it could fall on the house.",
+        "ko": "그들은 죽은 나무가 집 위로 쓰러지기 전에 베어 넘겼다.",
+        "surface": "felled"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0071_c1",
+      "type": "cloze_choice",
+      "target": "w_fall#s1",
+      "stem": {
+        "en": "A ripe apple ____ from the tree and hit me on the head.",
+        "ko": "익은 사과가 나무에서 떨어져 내 머리에 맞았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fell",
+          "isAnswer": true,
+          "from": "w_fall#s1",
+          "rationale": "정답. fall(떨어지다)의 과거형으로, 사과가 나무에서 떨어졌다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "felled",
+          "isAnswer": false,
+          "from": "w_fell#s1",
+          "rationale": "fell('(나무를) 베어 넘기다')의 과거형이라 누군가가 무엇을 베어 넘겼다는 뜻이 된다. 사과가 스스로 떨어진 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "filled",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fill('채우다')의 과거형이라 문맥에 맞지 않는다. 철자가 fell과 닮았다."
+        },
+        {
+          "id": "d",
+          "text": "felt",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "feel('느끼다')의 과거형이라 문맥에 맞지 않는다. 철자가 fell과 닮았다."
+        }
+      ],
+      "explanation": "사과가 나무에서 떨어진 지난 일이므로 fall의 과거형 fell이 맞다. '(나무를) 베어 넘기다'라는 동사 fell의 과거형은 felled라서 뜻이 전혀 다르다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0071_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0071_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X9/R10: 'not to ___' 원형 자리라 fall의 과거형을 아는 것만으로 풀림. fell(떨어졌다)/felled(베어 넘겼다) 구분 문제로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문장·선택지 교체. 원형 자리(not to ___)에서 fall/fell을 고르는 것은 시제 문법만으로 풀려 혼동(fell=베어 넘기다)을 겨냥하지 못함. 과거형 fell vs felled로 바꿈"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

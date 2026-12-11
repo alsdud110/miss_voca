@@ -1,0 +1,194 @@
+{
+  "id": "g_0324",
+  "title": "spec / qualification",
+  "members": [
+    "w_spec#s1",
+    "w_qualification#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국에서 학력·자격증·경력을 \"스펙\"이라고 하지만 영어 spec은 제품의 성능이나 규격, 곧 \"사양\"이다. 취업에 필요한 조건은 qualifications라고 한다.",
+  "comparison": [
+    {
+      "member": "w_spec#s1",
+      "point": "제품·기계의 사양 (specification)"
+    },
+    {
+      "member": "w_qualification#s1",
+      "point": "일을 맡을 자격, 자격 요건"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0324_m1",
+      "type": "meaning_choice",
+      "target": "w_spec#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "사양",
+          "isAnswer": true,
+          "from": "w_spec#s1",
+          "rationale": "정답. specification을 줄인 말로 제품의 성능과 규격을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "자격",
+          "isAnswer": false,
+          "from": "w_qualification#s1",
+          "rationale": "한국식 \"스펙\"에서 떠올린 함정이다. 사람의 자격은 qualification이다."
+        },
+        {
+          "id": "c",
+          "text": "경력",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국식 \"스펙\"에 들어가는 것이라 떠올리기 쉽지만 spec의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "학력",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국식 \"스펙\"에 들어가는 것이라 떠올리기 쉽지만 spec의 뜻이 아니다."
+        }
+      ],
+      "explanation": "영어 spec은 제품의 \"사양\"이다. 취업 \"스펙\"은 qualifications로 쓴다.",
+      "example": {
+        "en": "Check the specs before you buy a new laptop.",
+        "ko": "새 노트북을 사기 전에 사양을 확인해라.",
+        "surface": "specs"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0324_c1",
+      "type": "cloze_choice",
+      "target": "w_qualification#s1",
+      "stem": {
+        "en": "Her ____ for the job include a law degree and five years of experience.",
+        "ko": "그녀가 그 일에 갖춘 자격으로는 법학 학위와 5년 경력이 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "qualifications",
+          "isAnswer": true,
+          "from": "w_qualification#s1",
+          "rationale": "정답. 학위·경력처럼 일을 맡을 자격이다."
+        },
+        {
+          "id": "b",
+          "text": "specs",
+          "isAnswer": false,
+          "from": "w_spec#s1",
+          "rationale": "제품의 \"사양\"이라 사람의 학위와 경력을 가리키지 않는다. 한국식 \"스펙\"에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "quotations",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"인용문, 견적\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "quantities",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"양, 수량\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "사람(Her)이 가진 학위와 경력이 단서다. 사람의 자격은 qualifications이고, spec은 제품의 \"사양\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0324_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0324_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

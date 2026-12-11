@@ -1,0 +1,195 @@
+{
+  "id": "g_0449",
+  "title": "ethic / ethnic",
+  "members": [
+    "w_ethic#s1",
+    "w_ethnic#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "n 한 글자만 다르다. ethic은 \"윤리\", ethnic은 \"민족의\"다.",
+  "comparison": [
+    {
+      "member": "w_ethic#s1",
+      "point": "명사: 윤리, 도덕적 원칙 (work ethic)"
+    },
+    {
+      "member": "w_ethnic#s1",
+      "point": "형용사: 민족의 (ethnic group)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0449_m1",
+      "type": "meaning_choice",
+      "target": "w_ethnic#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "민족의",
+          "isAnswer": true,
+          "from": "w_ethnic#s1",
+          "rationale": "정답. 같은 문화·언어를 가진 민족과 관련된다."
+        },
+        {
+          "id": "b",
+          "text": "윤리적인",
+          "isAnswer": false,
+          "from": "w_ethic#s1",
+          "rationale": "n이 빠진 ethic(윤리)에서 떠올린 함정이다. \"윤리적인\"은 ethical이다."
+        },
+        {
+          "id": "c",
+          "text": "미학적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 aesthetic(미학적인)과 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "체육의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-th-로 철자가 닮은 athletic(운동의, 체육의)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ethnic은 \"민족의\"이다. n이 빠진 ethic은 \"윤리\"이고, \"윤리적인\"은 ethical이다.",
+      "example": {
+        "en": "The city is home to many different ethnic groups.",
+        "ko": "그 도시에는 여러 민족 집단이 살고 있다.",
+        "surface": "ethnic"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0449_m2",
+      "type": "meaning_choice",
+      "target": "w_ethic#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "윤리",
+          "isAnswer": true,
+          "from": "w_ethic#s1",
+          "rationale": "정답. 행동의 옳고 그름에 대한 원칙이다."
+        },
+        {
+          "id": "b",
+          "text": "민족",
+          "isAnswer": false,
+          "from": "w_ethnic#s1",
+          "rationale": "n 하나가 더 있는 ethnic(민족의)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "미학",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 aesthetics(미학)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "서사시",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자 모양이 닮은 epic(서사시)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ethic은 \"윤리\"다. work ethic은 \"직업 윤리\"다. n이 들어간 ethnic은 \"민족의\"이다.",
+      "example": {
+        "en": "He has a strong work ethic and never misses a deadline.",
+        "ko": "그는 직업 윤리가 투철해 마감을 놓친 적이 없다.",
+        "surface": "ethic"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0449_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0449_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

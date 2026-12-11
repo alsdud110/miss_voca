@@ -1,0 +1,195 @@
+{
+  "id": "g_0544",
+  "title": "descent / descend",
+  "members": [
+    "w_descent#s1",
+    "w_descend#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "끝 한 글자(t/d)만 다르다. -t로 끝나는 descent는 명사 \"하강\", -d로 끝나는 descend는 동사 \"내려가다\"이다.",
+  "comparison": [
+    {
+      "member": "w_descent#s1",
+      "point": "명사: 하강 (끝이 -t)"
+    },
+    {
+      "member": "w_descend#s1",
+      "point": "동사: 내려가다 (끝이 -d)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0544_c1",
+      "type": "cloze_choice",
+      "target": "w_descent#s1",
+      "stem": {
+        "en": "The plane began its slow ____ toward the airport.",
+        "ko": "비행기는 공항을 향해 천천히 하강하기 시작했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "descent",
+          "isAnswer": true,
+          "from": "w_descent#s1",
+          "rationale": "정답. its slow 뒤 명사 자리이고, 비행기가 내려가는 \"하강\"이다."
+        },
+        {
+          "id": "b",
+          "text": "descend",
+          "isAnswer": false,
+          "from": "w_descend#s1",
+          "rationale": "\"내려가다\"라는 동사라서 its slow 뒤 명사 자리와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "decent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 형용사 \"괜찮은\"이라 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "dissent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 \"반대 의견\"이라 비행기와 어울리지 않는다."
+        }
+      ],
+      "explanation": "비행기가 공항으로 내려가는 \"하강\"이 들어갈 명사 자리다. 명사는 -t로 끝나는 descent다. -d로 끝나는 descend는 동사다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0544_c2",
+      "type": "cloze_choice",
+      "target": "w_descend#s1",
+      "stem": {
+        "en": "Hold the handrail as you ____ the stairs.",
+        "ko": "계단을 내려갈 때는 난간을 잡아라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "descend",
+          "isAnswer": true,
+          "from": "w_descend#s1",
+          "rationale": "정답. you 뒤 동사 자리이고, 계단을 \"내려가다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "descent",
+          "isAnswer": false,
+          "from": "w_descent#s1",
+          "rationale": "명사 \"하강\"이라 you 뒤 동사 자리와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "decent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 형용사 \"괜찮은\"이라 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "depend",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "de-로 시작하고 -d로 끝나 닮았지만 \"의존하다\"라서 계단과 맞지 않는다."
+        }
+      ],
+      "explanation": "주어 you 뒤에 계단을 \"내려가다\"라는 동사가 와야 한다. 동사는 -d로 끝나는 descend다. -t로 끝나는 descent는 명사 \"하강\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0544_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0544_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

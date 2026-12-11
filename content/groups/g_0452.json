@@ -1,0 +1,199 @@
+{
+  "id": "g_0452",
+  "title": "peak / peek / pique",
+  "members": [
+    "w_peak#s1",
+    "w_peek#s1",
+    "w_pique#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "세 단어 모두 발음이 같다. peak는 \"꼭대기\", peek는 \"엿보다\", pique는 호기심을 \"돋우다\"이다. pique one's curiosity를 peak로 잘못 쓰는 일이 많다.",
+  "comparison": [
+    {
+      "member": "w_peak#s1",
+      "point": "명사: 산의 꼭대기, 절정 (-ea-)"
+    },
+    {
+      "member": "w_peek#s1",
+      "point": "동사: 몰래 엿보다 (-ee-)"
+    },
+    {
+      "member": "w_pique#s1",
+      "point": "동사: 호기심·관심을 돋우다 (-ique)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0452_m1",
+      "type": "meaning_choice",
+      "target": "w_peak#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "꼭대기",
+          "isAnswer": true,
+          "from": "w_peak#s1",
+          "rationale": "정답. 산의 가장 높은 곳, 또는 절정이다."
+        },
+        {
+          "id": "b",
+          "text": "엿보기",
+          "isAnswer": false,
+          "from": "w_peek#s1",
+          "rationale": "발음이 같은 peek(엿보다)의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "불쾌감",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 pique의 명사 뜻(불쾌감)이다."
+        },
+        {
+          "id": "d",
+          "text": "부리",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모음이 같은 beak(부리)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "peak는 산의 \"꼭대기\"나 절정이다. 발음이 같은 peek는 \"엿보다\", pique는 \"호기심을 돋우다\"이다.",
+      "example": {
+        "en": "We reached the peak just before sunset.",
+        "ko": "우리는 해 지기 직전에 꼭대기에 올랐다.",
+        "surface": "peak"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0452_c1",
+      "type": "cloze_choice",
+      "target": "w_pique#s1",
+      "stem": {
+        "en": "The strange title ____ my curiosity, so I bought the book.",
+        "ko": "이상한 제목이 호기심을 돋워서 나는 그 책을 샀다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "piqued",
+          "isAnswer": true,
+          "from": "w_pique#s1",
+          "rationale": "정답. pique one's curiosity는 \"호기심을 돋우다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "peaked",
+          "isAnswer": false,
+          "from": "w_peak#s1",
+          "rationale": "발음이 같아 흔히 잘못 쓰는 말이다. peak는 \"절정에 이르다\"라서 curiosity를 목적어로 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "peeked",
+          "isAnswer": false,
+          "from": "w_peek#s1",
+          "rationale": "\"엿보았다\"라서 제목이 주어로 올 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "picked",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"골랐다\"라서 제목이 호기심을 고른다는 말이 되어 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "my curiosity(내 호기심)가 목적어이고 그래서 책을 샀다. 호기심을 \"돋우다\"는 pique다. 발음이 같은 peak, peek와 철자를 구분해야 한다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0452_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0452_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

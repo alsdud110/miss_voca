@@ -1,0 +1,235 @@
+{
+  "id": "g_0009",
+  "title": "quite / quiet",
+  "members": [
+    "w_quite#s1",
+    "w_quiet#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "e와 t의 순서만 다르다. quite는 \"꽤\", quiet는 \"조용한\"이다.",
+  "comparison": [
+    {
+      "member": "w_quite#s1",
+      "point": "부사: 꽤 (끝이 -te)"
+    },
+    {
+      "member": "w_quiet#s1",
+      "point": "형용사: 조용한 (끝이 -et)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0009_m1",
+      "type": "meaning_choice",
+      "target": "w_quite#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "꽤",
+          "isAnswer": true,
+          "from": "w_quite#s1",
+          "rationale": "정답. 정도가 어느 수준 이상이라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "조용히",
+          "isAnswer": false,
+          "from": "w_quiet#s1",
+          "rationale": "quiet(조용한)·quietly(조용히)에서 온 오답이다."
+        },
+        {
+          "id": "c",
+          "text": "겨우",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "정도를 나타내는 말이라 헷갈리기 쉽지만 quite의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "그만",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 quit(그만두다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "quite는 \"꽤\"이다. 철자가 닮은 quiet는 \"조용한\"이다.",
+      "example": {
+        "en": "The test was quite difficult.",
+        "ko": "시험이 꽤 어려웠다.",
+        "surface": "quite"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0009_m2",
+      "type": "meaning_choice",
+      "target": "w_quiet#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "조용한",
+          "isAnswer": true,
+          "from": "w_quiet#s1",
+          "rationale": "정답. 소리가 거의 없다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "상당한",
+          "isAnswer": false,
+          "from": "w_quite#s1",
+          "rationale": "quite(꽤)의 정도 뜻에서 떠올린 오답이다. \"상당한\"에 해당하는 형용사는 considerable이다."
+        },
+        {
+          "id": "c",
+          "text": "재빠른",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "quick과 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "예스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 quaint(예스러운)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "quiet는 \"조용한\"이다. 철자가 닮은 quite는 \"꽤\"이다.",
+      "example": {
+        "en": "The streets were quiet after midnight.",
+        "ko": "자정이 지나자 거리가 조용했다.",
+        "surface": "quiet"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0009_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "약한 오답 \"자주\" → \"그만\"(quit)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0009_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "약한 오답 \"엄격한\" → \"예스러운\"(quaint), 해설 보완"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

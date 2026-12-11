@@ -1,0 +1,234 @@
+{
+  "id": "g_0002",
+  "title": "momentary / momentous",
+  "members": [
+    "w_momentary#s1",
+    "w_momentous#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 moment에서 나왔고 끝만 다르다. momentary는 \"순간의\", momentous는 \"중대한\"이다.",
+  "comparison": [
+    {
+      "member": "w_momentary#s1",
+      "point": "아주 짧은 시간 동안의"
+    },
+    {
+      "member": "w_momentous#s1",
+      "point": "결과가 큰, 역사에 남을 만한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0002_m1",
+      "type": "meaning_choice",
+      "target": "w_momentous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "중대한",
+          "isAnswer": true,
+          "from": "w_momentous#s1",
+          "rationale": "정답. 결과가 큰 사건이나 결정에 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "순간적인",
+          "isAnswer": false,
+          "from": "w_momentary#s1",
+          "rationale": "끝이 다른 momentary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "추진력 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "momentum(추진력)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "현재의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "moment(지금 이 순간)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "momentous는 결과가 크고 중요한 일에 쓴다. 끝이 다른 momentary는 \"순간적인\"이다.",
+      "example": {
+        "en": "Moving abroad was a momentous decision for the family.",
+        "ko": "해외 이주는 가족에게 중대한 결정이었다.",
+        "surface": "momentous"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0002_c1",
+      "type": "cloze_choice",
+      "target": "w_momentary#s1",
+      "stem": {
+        "en": "The pain was only ____ and went away after a few seconds.",
+        "ko": "통증은 잠깐뿐이었고 몇 초 뒤에 사라졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "momentary",
+          "isAnswer": true,
+          "from": "w_momentary#s1",
+          "rationale": "정답. 몇 초 만에 사라졌으니 \"순간적인\"이다."
+        },
+        {
+          "id": "b",
+          "text": "momentous",
+          "isAnswer": false,
+          "from": "w_momentous#s1",
+          "rationale": "\"중대한\"은 사건·결정의 중요성을 나타내는 말이다. 통증이 얼마나 짧았는지를 말하는 이 문장에는 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "monetary",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"돈의, 통화의\"라서 몸의 통증을 설명하는 이 문장에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "monumental",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"엄청난\"이라서 only, 몇 초 만에 사라졌다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "after a few seconds가 단서다. 아주 짧았다는 뜻의 momentary가 들어간다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0002_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "약한 오답 \"기념하는\" → \"현재의\""
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0002_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "오답 해설 단정 완화(momentous·monetary), mandatory → monumental"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

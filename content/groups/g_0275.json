@@ -1,0 +1,194 @@
+{
+  "id": "g_0275",
+  "title": "pillar / pillow",
+  "members": [
+    "w_pillar#s1",
+    "w_pillow#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 pill-로 시작하고 끝만 다르다. pillar는 \"기둥\", pillow는 \"베개\"이다.",
+  "comparison": [
+    {
+      "member": "w_pillar#s1",
+      "point": "건물을 받치는 기둥 (-ar)"
+    },
+    {
+      "member": "w_pillow#s1",
+      "point": "잘 때 머리를 받치는 베개 (-ow)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0275_m1",
+      "type": "meaning_choice",
+      "target": "w_pillar#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기둥",
+          "isAnswer": true,
+          "from": "w_pillar#s1",
+          "rationale": "정답. 지붕이나 건물을 받치는 세로 기둥이다."
+        },
+        {
+          "id": "b",
+          "text": "베개",
+          "isAnswer": false,
+          "from": "w_pillow#s1",
+          "rationale": "철자가 닮은 pillow의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "알약",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 같은 pill(알약)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "버드나무",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "pillow와 철자가 닮은 willow(버드나무)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "pillar는 \"기둥\"이다. 끝이 -ow인 pillow는 \"베개\"이다.",
+      "example": {
+        "en": "The old temple roof rests on four stone pillars.",
+        "ko": "그 오래된 절의 지붕은 돌기둥 네 개가 받치고 있다.",
+        "surface": "pillars"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0275_c1",
+      "type": "cloze_choice",
+      "target": "w_pillow#s1",
+      "stem": {
+        "en": "I can't sleep without a soft ____ under my head.",
+        "ko": "나는 머리 밑에 푹신한 베개가 없으면 잠을 못 잔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pillow",
+          "isAnswer": true,
+          "from": "w_pillow#s1",
+          "rationale": "정답. 잘 때 머리 밑에 두는 \"베개\"이다."
+        },
+        {
+          "id": "b",
+          "text": "pillar",
+          "isAnswer": false,
+          "from": "w_pillar#s1",
+          "rationale": "\"기둥\"이라 머리 밑에 두고 잔다는 말이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "willow",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"버드나무\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "pill",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"알약\"이라 머리 밑에 푹신하게 둔다는 말이 되지 않는다."
+        }
+      ],
+      "explanation": "sleep, soft, under my head가 단서다. 머리를 받치는 것은 pillow(베개)이고 pillar는 \"기둥\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0275_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0275_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

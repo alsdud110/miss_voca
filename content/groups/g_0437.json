@@ -1,0 +1,194 @@
+{
+  "id": "g_0437",
+  "title": "conscious / conscientious",
+  "members": [
+    "w_conscious#s1",
+    "w_conscientious#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 con-sci-로 시작하고 끝만 다르다. conscious는 \"의식하는\", conscientious는 일을 꼼꼼히 하는 \"성실한\"이다.",
+  "comparison": [
+    {
+      "member": "w_conscious#s1",
+      "point": "무언가를 알고 의식한다"
+    },
+    {
+      "member": "w_conscientious#s1",
+      "point": "맡은 일을 꼼꼼하고 양심적으로 한다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0437_m1",
+      "type": "meaning_choice",
+      "target": "w_conscientious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "성실한",
+          "isAnswer": true,
+          "from": "w_conscientious#s1",
+          "rationale": "정답. 맡은 일을 꼼꼼하고 책임감 있게 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "의식하는",
+          "isAnswer": false,
+          "from": "w_conscious#s1",
+          "rationale": "앞부분이 같은 conscious의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "과학적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자 속 -scien-에서 scientific(과학적인)을 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "논란이 많은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 contentious(논란이 많은)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "conscientious는 일을 꼼꼼하고 책임감 있게 하는 \"성실한\"이다. 앞부분이 같은 conscious는 \"의식하는\"이다.",
+      "example": {
+        "en": "She is a conscientious student who never misses a deadline.",
+        "ko": "그녀는 마감을 한 번도 놓친 적 없는 성실한 학생이다.",
+        "surface": "conscientious"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0437_c1",
+      "type": "cloze_choice",
+      "target": "w_conscious#s1",
+      "stem": {
+        "en": "She was ____ of the risks, but she decided to go ahead anyway.",
+        "ko": "그녀는 위험을 알고 있었지만 그래도 밀고 나가기로 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "conscious",
+          "isAnswer": true,
+          "from": "w_conscious#s1",
+          "rationale": "정답. be conscious of ~는 \"~을 의식하다, 알고 있다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "conscientious",
+          "isAnswer": false,
+          "from": "w_conscientious#s1",
+          "rationale": "\"성실한\"이라서 of the risks와 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "contentious",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"논란이 많은\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "conspicuous",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"눈에 띄는\"이라서 of the risks와 이어지지 않는다."
+        }
+      ],
+      "explanation": "빈칸 뒤 of the risks와 \"그래도 밀고 나갔다\"가 단서다. 위험을 알고 있었다는 뜻이므로 conscious다. conscientious는 \"성실한\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0437_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0437_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

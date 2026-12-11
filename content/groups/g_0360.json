@@ -1,0 +1,195 @@
+{
+  "id": "g_0360",
+  "title": "muffler / scarf",
+  "members": [
+    "w_muffler#s1",
+    "w_scarf#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국에서 \"머플러\"는 목도리를 말한다. 영어에서는 목도리를 보통 scarf라고 하고, 미국 영어에서 muffler는 주로 자동차 \"소음기\"를 가리킨다.",
+  "comparison": [
+    {
+      "member": "w_muffler#s1",
+      "point": "미국 영어에서 주로 자동차 배기 소음기"
+    },
+    {
+      "member": "w_scarf#s1",
+      "point": "목에 두르는 목도리, 스카프"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0360_m1",
+      "type": "meaning_choice",
+      "target": "w_muffler#s1",
+      "context": "The mechanic said the car's muffler was broken.",
+      "options": [
+        {
+          "id": "a",
+          "text": "소음기",
+          "isAnswer": true,
+          "from": "w_muffler#s1",
+          "rationale": "정답. 정비사가 말하는 자동차 부품이므로 배기 소음기다."
+        },
+        {
+          "id": "b",
+          "text": "목도리",
+          "isAnswer": false,
+          "from": "w_scarf#s1",
+          "rationale": "한국식 \"머플러\"에서 온 함정이다. 자동차 부품을 말하는 이 문맥에는 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "운전대",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "자동차 부품이라 떠올리기 쉽지만 steering wheel이다."
+        },
+        {
+          "id": "d",
+          "text": "장갑",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "목도리와 함께 떠올리기 쉬운 겨울 소품이지만 muffler의 뜻이 아니다."
+        }
+      ],
+      "explanation": "정비사(mechanic)와 자동차(car)가 단서다. 이때 muffler는 \"소음기\"다. 목도리는 영어로 보통 scarf라고 한다.",
+      "example": {
+        "en": "A loud noise was coming from the old truck's muffler.",
+        "ko": "낡은 트럭의 소음기에서 큰 소리가 났다.",
+        "surface": "muffler"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0360_m2",
+      "type": "meaning_choice",
+      "target": "w_scarf#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "목도리",
+          "isAnswer": true,
+          "from": "w_scarf#s1",
+          "rationale": "정답. 목에 두르는 천이다."
+        },
+        {
+          "id": "b",
+          "text": "소음기",
+          "isAnswer": false,
+          "from": "w_muffler#s1",
+          "rationale": "함께 헷갈리는 muffler(미국 영어)의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "흉터",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 scar(흉터)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "앞치마",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "천으로 된 옷가지라 떠올리기 쉽지만 apron이다."
+        }
+      ],
+      "explanation": "scarf는 목에 두르는 \"목도리\"다. 한국에서 \"머플러\"라고 부르는 것이 영어로는 보통 scarf다.",
+      "example": {
+        "en": "She wrapped a warm scarf around her neck.",
+        "ko": "그녀는 따뜻한 목도리를 목에 둘렀다.",
+        "surface": "scarf"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0360_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0360_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

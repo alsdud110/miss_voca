@@ -1,0 +1,201 @@
+{
+  "id": "g_0482",
+  "title": "fragrant / flagrant",
+  "members": [
+    "w_fragrant#s1",
+    "w_flagrant#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "r과 l 한 글자만 다르다. fragrant는 \"향기로운\", flagrant는 잘못이 뻔히 드러나는 \"노골적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_fragrant#s1",
+      "point": "r: 향기로운"
+    },
+    {
+      "member": "w_flagrant#s1",
+      "point": "l: (잘못이) 노골적인, 뻔한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0482_m1",
+      "type": "meaning_choice",
+      "target": "w_flagrant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "노골적인",
+          "isAnswer": true,
+          "from": "w_flagrant#s1",
+          "rationale": "정답. 잘못이 숨김없이 뻔히 드러난다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "향기로운",
+          "isAnswer": false,
+          "from": "w_fragrant#s1",
+          "rationale": "한 글자 다른 fragrant의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "깨지기 쉬운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fragile(깨지기 쉬운)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "떠돌아다니는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 vagrant(떠돌아다니는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "flagrant는 잘못이 뻔히 드러나는 \"노골적인\"이다. r이 들어간 fragrant는 \"향기로운\"이다.",
+      "example": {
+        "en": "Copying a friend's homework is a flagrant violation of the rules.",
+        "ko": "친구 숙제를 베끼는 것은 노골적인 규칙 위반이다.",
+        "surface": "flagrant"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0482_m2",
+      "type": "meaning_choice",
+      "target": "w_fragrant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "향기로운",
+          "isAnswer": true,
+          "from": "w_fragrant#s1",
+          "rationale": "정답. 좋은 냄새가 난다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "노골적인",
+          "isAnswer": false,
+          "from": "w_flagrant#s1",
+          "rationale": "한 글자 다른 flagrant의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "깨지기 쉬운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fragile(깨지기 쉬운)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "조각난",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fragment(조각)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "fragrant는 좋은 냄새가 나는 \"향기로운\"이다. l이 들어간 flagrant는 \"노골적인\"이다.",
+      "example": {
+        "en": "The garden was full of fragrant roses.",
+        "ko": "정원은 향기로운 장미로 가득했다.",
+        "surface": "fragrant"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0482_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X6: flagrant breaking of the rules 어색, flagrant violation이 자연스러운 결합"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 예문 수정: \"a flagrant breaking of the rules\" → \"a flagrant violation of the rules\"(관용 결합)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0482_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

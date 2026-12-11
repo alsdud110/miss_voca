@@ -1,0 +1,22 @@
+[
+{"id":"q_0001_m1","answer":1,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0001_c1","answer":2,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0002_m1","answer":1,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0002_c1","answer":2,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0003_m1","answer":2,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0003_m2","answer":3,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0004_c1","answer":4,"confidence":"높음","multipleAnswers":[1],"why":"implied도 문법적으로 가능하며, 그녀의 미소를 근거로 면접이 잘되었다는 사실을 간접적으로 전달했다는 의미로 해석할 수 있다.","broken":false},
+{"id":"q_0004_c2","answer":4,"confidence":"높음","multipleAnswers":[2],"why":"infer에는 imply와 동일하게 암시하다라는 뜻으로 사용되는 용법도 있다. 현대 영어에서는 논란이 있는 용법이지만 사전에 등재되어 있다.","broken":false},
+{"id":"q_0005_m1","answer":2,"confidence":"높음","multipleAnswers":[3],"why":"invaluable에는 현대의 일반적인 의미인 매우 귀중한 외에도 가치 없는이라는 폐어적 용법이 존재한다.","broken":false},
+{"id":"q_0005_c1","answer":3,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0006_m1","answer":1,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0006_c1","answer":4,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0007_m1","answer":1,"confidence":"높음","multipleAnswers":[3,4],"why":"address는 연설하다와 주소를 적다라는 뜻으로도 실제 사용된다. 다만 제시된 문맥에서는 1번만 적절하다.","broken":false},
+{"id":"q_0007_m2","answer":3,"confidence":"높음","multipleAnswers":[1,2],"why":"address는 문제 등을 다루다와 주소를 적다라는 뜻으로도 실제 사용된다. 다만 제시된 문맥에서는 3번만 적절하다.","broken":false},
+{"id":"q_0008_m1","answer":2,"confidence":"높음","multipleAnswers":[1,3,4],"why":"hardly에는 옛 용법으로 단단하게 또는 거칠게, 어렵게 또는 힘겹게, 열심히 또는 힘차게라는 의미가 존재한다.","broken":false},
+{"id":"q_0008_c1","answer":2,"confidence":"높음","multipleAnswers":[4],"why":"hardly every night를 매일 밤 공부한 것은 거의 아니라는 의미로 해석할 수 있다. 공부 빈도가 낮았지만 시험에 합격했다는 내용도 논리적으로 가능하다.","broken":false},
+{"id":"q_0009_m1","answer":2,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0009_m2","answer":3,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0010_m1","answer":2,"confidence":"높음","multipleAnswers":[],"why":"","broken":false},
+{"id":"q_0010_c1","answer":3,"confidence":"높음","multipleAnswers":[],"why":"","broken":false}
+]

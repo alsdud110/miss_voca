@@ -1,0 +1,194 @@
+{
+  "id": "g_0291",
+  "title": "white / correction fluid",
+  "members": [
+    "w_white#s1",
+    "w_correction_fluid#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서는 수정액을 \"화이트\"라고 부르지만 영어 white는 색 이름 \"흰색\"이다. 수정액은 correction fluid, 수정 테이프는 correction tape이다.",
+  "comparison": [
+    {
+      "member": "w_white#s1",
+      "point": "흰색 (색 이름)"
+    },
+    {
+      "member": "w_correction_fluid#s1",
+      "point": "수정액, 한국어 \"화이트\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0291_m1",
+      "type": "meaning_choice",
+      "target": "w_correction_fluid#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "수정액",
+          "isAnswer": true,
+          "from": "w_correction_fluid#s1",
+          "rationale": "정답. 잘못 쓴 글씨를 덮는 흰 액체다."
+        },
+        {
+          "id": "b",
+          "text": "흰색",
+          "isAnswer": false,
+          "from": "w_white#s1",
+          "rationale": "white의 뜻이다. 한국어 \"화이트\"(수정액)를 영어 white로 착각하기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "지우개",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "잘못 쓴 것을 고친다는 점에서 떠올리기 쉽지만 eraser이다."
+        },
+        {
+          "id": "d",
+          "text": "접착제",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fluid(액체)에서 떠올리기 쉽지만 glue이다."
+        }
+      ],
+      "explanation": "correction fluid는 \"수정액\"이다. 한국어로 \"화이트\"라 부르지만 영어 white는 \"흰색\"일 뿐이다.",
+      "example": {
+        "en": "I covered the wrong word with correction fluid.",
+        "ko": "나는 틀린 단어를 수정액으로 덮었다.",
+        "surface": "correction fluid"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0291_c1",
+      "type": "cloze_choice",
+      "target": "w_correction_fluid#s1",
+      "stem": {
+        "en": "Can I borrow your ____? I need to cover a spelling mistake in ink.",
+        "ko": "수정액 좀 빌려줄래? 펜으로 쓴 철자 실수를 덮어야 해."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "correction fluid",
+          "isAnswer": true,
+          "from": "w_correction_fluid#s1",
+          "rationale": "정답. 펜으로 쓴 글씨를 덮는 \"수정액\"이다."
+        },
+        {
+          "id": "b",
+          "text": "white",
+          "isAnswer": false,
+          "from": "w_white#s1",
+          "rationale": "한국어 \"화이트\"에 끌린 함정이다. 영어 white는 \"흰색\"이라 빌리는 물건이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "ruler",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"자\"라서 글씨를 덮지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "stapler",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"스테이플러\"라서 글씨를 덮지 못한다."
+        }
+      ],
+      "explanation": "cover a spelling mistake in ink(펜 글씨 실수를 덮다)가 단서다. 수정액은 correction fluid이고 white는 \"흰색\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0291_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0291_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

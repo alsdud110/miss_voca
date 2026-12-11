@@ -1,0 +1,200 @@
+{
+  "id": "g_0362",
+  "title": "figure (인물·몸매)",
+  "members": [
+    "w_figure#s1",
+    "w_figure#s2",
+    "w_figure#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "figure를 \"숫자\"로만 알기 쉽다. 사회에서 이름난 \"인물\", 사람의 \"몸매\"라는 뜻으로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_figure#s1",
+      "point": "숫자, 수치"
+    },
+    {
+      "member": "w_figure#s2",
+      "point": "이름난 인물 (a leading figure)"
+    },
+    {
+      "member": "w_figure#s3",
+      "point": "몸매 (a slim figure)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0362_m1",
+      "type": "meaning_choice",
+      "target": "w_figure#s2",
+      "context": "She became a leading figure in the fight against pollution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "인물",
+          "isAnswer": true,
+          "from": "w_figure#s2",
+          "rationale": "정답. a leading figure는 어떤 분야를 이끄는 \"주요 인물\"이다."
+        },
+        {
+          "id": "b",
+          "text": "숫자",
+          "isAnswer": false,
+          "from": "w_figure#s1",
+          "rationale": "아는 뜻 \"숫자\"에서 떠올린 함정이다. 사람(She)을 가리키는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "몸매",
+          "isAnswer": false,
+          "from": "w_figure#s3",
+          "rationale": "figure의 다른 뜻이지만 오염과의 싸움을 이끈다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "그림",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "figure의 다른 뜻(책 속 그림·도표)이다. 이 문맥에는 맞지 않는다."
+        }
+      ],
+      "explanation": "She became a leading figure에서 figure는 사람, 곧 \"인물\"이다. 아는 뜻 \"숫자\"로는 문장이 통하지 않는다.",
+      "example": {
+        "en": "He is a well-known figure in the music world.",
+        "ko": "그는 음악계에서 잘 알려진 인물이다.",
+        "surface": "figure"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0362_m2",
+      "type": "meaning_choice",
+      "target": "w_figure#s3",
+      "context": "The dancer has a slim figure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "몸매",
+          "isAnswer": true,
+          "from": "w_figure#s3",
+          "rationale": "정답. a slim figure는 \"날씬한 몸매\"다."
+        },
+        {
+          "id": "b",
+          "text": "숫자",
+          "isAnswer": false,
+          "from": "w_figure#s1",
+          "rationale": "아는 뜻 \"숫자\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "인물",
+          "isAnswer": false,
+          "from": "w_figure#s2",
+          "rationale": "figure의 다른 뜻이지만 has a slim(날씬한 ~을 지녔다)과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "그림",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "figure의 다른 뜻(책 속 그림·도표)이다. 이 문맥에는 맞지 않는다."
+        }
+      ],
+      "explanation": "무용수가 날씬한 figure를 지녔다는 문장이므로 \"몸매\"다. 아는 뜻 \"숫자\"와는 관계없다.",
+      "example": {
+        "en": "He swims every day to keep his figure.",
+        "ko": "그는 몸매를 유지하려고 매일 수영한다.",
+        "surface": "figure"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0362_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0362_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

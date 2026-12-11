@@ -1,0 +1,194 @@
+{
+  "id": "g_0164",
+  "title": "borrow / lend",
+  "members": [
+    "w_borrow#s1",
+    "w_lend#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어 \"빌리다\"와 엮인다. borrow는 내가 남의 것을 받아 쓰는 것이고, lend는 내 것을 남에게 내주는 것이다. 방향이 반대다.",
+  "comparison": [
+    {
+      "member": "w_borrow#s1",
+      "point": "내가 받는다: borrow A from B"
+    },
+    {
+      "member": "w_lend#s1",
+      "point": "내가 내준다: lend B A, lend A to B"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0164_m1",
+      "type": "meaning_choice",
+      "target": "w_lend#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "빌려주다",
+          "isAnswer": true,
+          "from": "w_lend#s1",
+          "rationale": "정답. 내 것을 남에게 잠시 쓰게 하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "빌리다",
+          "isAnswer": false,
+          "from": "w_borrow#s1",
+          "rationale": "방향이 반대인 borrow의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "보내다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 send(보내다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "돌려주다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "빌리고 빌려주는 상황에서 떠올리기 쉬운 return의 뜻이다."
+        }
+      ],
+      "explanation": "lend는 내 것을 남에게 \"빌려주다\"이다. 내가 남의 것을 받아 쓰는 \"빌리다\"는 borrow다.",
+      "example": {
+        "en": "Could you lend me your umbrella? I will give it back tomorrow.",
+        "ko": "우산 좀 빌려줄 수 있니? 내일 돌려줄게.",
+        "surface": "lend"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0164_c1",
+      "type": "cloze_choice",
+      "target": "w_borrow#s1",
+      "stem": {
+        "en": "I had to ____ some money from my brother to buy the concert ticket.",
+        "ko": "나는 콘서트 표를 사려고 형에게 돈을 좀 빌려야 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "borrow",
+          "isAnswer": true,
+          "from": "w_borrow#s1",
+          "rationale": "정답. borrow A from B는 \"B에게서 A를 빌리다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "lend",
+          "isAnswer": false,
+          "from": "w_lend#s1",
+          "rationale": "\"빌려주다\"라서 from my brother(형에게서)와 방향이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "owe",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빚지다\"는 owe 사람 돈 형태로 쓰고 from과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "rent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈을 내고 물건·집을 빌리는 것이라 돈 자체를 빌린다는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "from my brother(형에게서)가 단서다. 돈이 나에게 오는 방향이므로 borrow다. lend는 반대로 내가 내주는 것이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0164_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0164_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

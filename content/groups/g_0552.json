@@ -1,0 +1,195 @@
+{
+  "id": "g_0552",
+  "title": "moral / mortal",
+  "members": [
+    "w_moral#s1",
+    "w_mortal#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "t 한 글자만 다르다. moral은 \"도덕적인\", t가 들어간 mortal은 \"죽을 운명인\"이다.",
+  "comparison": [
+    {
+      "member": "w_moral#s1",
+      "point": "도덕적인, 옳고 그름에 관한"
+    },
+    {
+      "member": "w_mortal#s1",
+      "point": "죽을 운명인 (t가 있다)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0552_m1",
+      "type": "meaning_choice",
+      "target": "w_mortal#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "죽을 운명인",
+          "isAnswer": true,
+          "from": "w_mortal#s1",
+          "rationale": "정답. 언젠가 반드시 죽는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "도덕적인",
+          "isAnswer": false,
+          "from": "w_moral#s1",
+          "rationale": "moral의 뜻이다. t 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "불멸의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "반대말 immortal과 헷갈려 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "정신적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "mental과 m-, -tal이 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "mortal은 \"죽을 운명인\"이다. im-이 붙은 immortal이 \"불멸의\"다. t가 없는 moral은 \"도덕적인\"이다.",
+      "example": {
+        "en": "All humans are mortal, so no one can live forever.",
+        "ko": "모든 인간은 죽을 운명이라 누구도 영원히 살 수 없다.",
+        "surface": "mortal"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0552_m2",
+      "type": "meaning_choice",
+      "target": "w_moral#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "도덕적인",
+          "isAnswer": true,
+          "from": "w_moral#s1",
+          "rationale": "정답. 옳고 그름에 관한 판단과 관련된다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "죽을 운명인",
+          "isAnswer": false,
+          "from": "w_mortal#s1",
+          "rationale": "mortal의 뜻이다. t 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "평범한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "normal과 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구두의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "oral이 단어 안에 들어 있어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "moral은 \"도덕적인\"이다. t가 들어간 mortal은 \"죽을 운명인\"이다.",
+      "example": {
+        "en": "Telling the truth was a moral choice for her.",
+        "ko": "진실을 말하는 것은 그녀에게 도덕적인 선택이었다.",
+        "surface": "moral"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0552_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0552_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

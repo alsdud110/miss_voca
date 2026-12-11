@@ -1,0 +1,195 @@
+{
+  "id": "g_0558",
+  "title": "cue / queue",
+  "members": [
+    "w_cue#s1",
+    "w_queue#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. cue는 행동을 시작하라는 \"신호\", queue는 차례를 기다리는 \"줄\"이다.",
+  "comparison": [
+    {
+      "member": "w_cue#s1",
+      "point": "행동을 시작하라는 신호"
+    },
+    {
+      "member": "w_queue#s1",
+      "point": "차례를 기다리는 줄 (주로 영국)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0558_m1",
+      "type": "meaning_choice",
+      "target": "w_queue#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "대기 줄",
+          "isAnswer": true,
+          "from": "w_queue#s1",
+          "rationale": "정답. 차례를 기다리며 늘어선 줄이다."
+        },
+        {
+          "id": "b",
+          "text": "신호",
+          "isAnswer": false,
+          "from": "w_cue#s1",
+          "rationale": "cue의 뜻이다. 발음이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "질문",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "question과 앞 철자 qu-가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "탐구",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "quest와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "queue는 \"대기 줄\"이고 영국에서 많이 쓴다(미국은 line). 발음이 같은 cue는 \"신호\"다.",
+      "example": {
+        "en": "There was a long queue outside the bakery.",
+        "ko": "빵집 밖에 긴 대기 줄이 있었다.",
+        "surface": "queue"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0558_m2",
+      "type": "meaning_choice",
+      "target": "w_cue#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "신호",
+          "isAnswer": true,
+          "from": "w_cue#s1",
+          "rationale": "정답. 무언가를 시작하라고 알려 주는 말이나 동작이다."
+        },
+        {
+          "id": "b",
+          "text": "대기 줄",
+          "isAnswer": false,
+          "from": "w_queue#s1",
+          "rationale": "queue의 뜻이다. 발음이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "치료",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cure와 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "곡선",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "curve와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "cue는 \"신호\"다. 배우가 무대에 나갈 때 받는 신호도 cue다. 발음이 같은 queue는 \"대기 줄\"이다.",
+      "example": {
+        "en": "The actor waited for his cue to walk on stage.",
+        "ko": "그 배우는 무대에 나갈 신호를 기다렸다.",
+        "surface": "cue"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0558_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0558_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

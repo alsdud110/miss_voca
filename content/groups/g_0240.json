@@ -1,0 +1,195 @@
+{
+  "id": "g_0240",
+  "title": "carve / curve",
+  "members": [
+    "w_carve#s1",
+    "w_curve#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "a와 u 한 글자만 다르다. carve는 깎아서 \"조각하다\", curve는 휘어진 \"곡선\"이다.",
+  "comparison": [
+    {
+      "member": "w_carve#s1",
+      "point": "동사: 깎거나 새겨 만들다 (a)"
+    },
+    {
+      "member": "w_curve#s1",
+      "point": "명사: 휘어진 선 (u)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0240_m1",
+      "type": "meaning_choice",
+      "target": "w_carve#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "조각하다",
+          "isAnswer": true,
+          "from": "w_carve#s1",
+          "rationale": "정답. 나무나 돌을 깎아 모양을 만든다."
+        },
+        {
+          "id": "b",
+          "text": "휘다",
+          "isAnswer": false,
+          "from": "w_curve#s1",
+          "rationale": "u가 들어간 curve(곡선, 휘다)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "갈망하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "r과 a의 자리가 바뀐 crave의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "치료하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cure의 뜻이다."
+        }
+      ],
+      "explanation": "carve는 깎거나 새겨서 \"조각하다\"이다. u가 들어간 curve는 \"곡선\"이다.",
+      "example": {
+        "en": "He carved a small bird out of wood.",
+        "ko": "그는 나무로 작은 새를 조각했다.",
+        "surface": "carved"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0240_m2",
+      "type": "meaning_choice",
+      "target": "w_curve#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "곡선",
+          "isAnswer": true,
+          "from": "w_curve#s1",
+          "rationale": "정답. 휘어진 선이다."
+        },
+        {
+          "id": "b",
+          "text": "조각",
+          "isAnswer": false,
+          "from": "w_carve#s1",
+          "rationale": "a가 들어간 carve(조각하다)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "동굴",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cave의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "치료법",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cure의 뜻이다."
+        }
+      ],
+      "explanation": "curve는 휘어진 \"곡선\"이다. a가 들어간 carve는 \"조각하다\"이다.",
+      "example": {
+        "en": "Drive slowly because this road has many sharp curves.",
+        "ko": "이 길에는 급한 곡선 구간이 많으니 천천히 운전해라.",
+        "surface": "curves"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0240_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0240_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

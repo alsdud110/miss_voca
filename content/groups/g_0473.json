@@ -1,0 +1,200 @@
+{
+  "id": "g_0473",
+  "title": "comprise / compromise",
+  "members": [
+    "w_comprise#s1",
+    "w_compromise#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "comprise에 mo가 끼면 compromise가 된다. comprise는 \"~로 구성되다\", compromise는 \"타협하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_comprise#s1",
+      "point": "전체가 부분들로 이루어지다"
+    },
+    {
+      "member": "w_compromise#s1",
+      "point": "서로 양보해 합의하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0473_m1",
+      "type": "meaning_choice",
+      "target": "w_comprise#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "구성되다",
+          "isAnswer": true,
+          "from": "w_comprise#s1",
+          "rationale": "정답. 전체가 여러 부분으로 이루어진다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "타협하다",
+          "isAnswer": false,
+          "from": "w_compromise#s1",
+          "rationale": "철자가 닮은 compromise의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "약속하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "compromise 속에 든 promise(약속하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "압축하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분 compr-가 같은 compress(압축하다)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "comprise는 전체가 부분들로 \"구성되다\"라는 뜻이다. mo가 낀 compromise는 \"타협하다\"이다.",
+      "example": {
+        "en": "The class comprises twenty students from five countries.",
+        "ko": "그 반은 다섯 나라에서 온 학생 스무 명으로 구성된다.",
+        "surface": "comprises"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0473_c1",
+      "type": "cloze_choice",
+      "target": "w_compromise#s1",
+      "stem": {
+        "en": "After hours of talks, both sides agreed to ____ on the price.",
+        "ko": "몇 시간의 대화 끝에 양쪽은 가격에서 타협하기로 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "compromise",
+          "isAnswer": true,
+          "from": "w_compromise#s1",
+          "rationale": "정답. 양쪽이 조금씩 양보해 가격에 합의한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "comprise",
+          "isAnswer": false,
+          "from": "w_comprise#s1",
+          "rationale": "\"~로 구성되다\"라서 양쪽이 합의한다는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "promise",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"약속하다\"는 on the price와 이어 쓰지 않아 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "comprehend",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이해하다\"는 on the price와 이어지지 않는다."
+        }
+      ],
+      "explanation": "both sides agreed(양쪽이 동의했다)가 단서다. 서로 양보해 합의하는 것은 compromise이고, comprise는 \"구성되다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0473_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X2: 정답 \"구성하다\"는 논란 용법(constitute) 쪽이고 해설 \"구성되다\"와 어긋남. W: 놀라게 하다(surprise) 약함"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 정답 뜻을 \"구성하다\"→\"구성되다\"(표준 뜻, 해설과 일치), 약한 오답 \"놀라게 하다\"→\"압축하다\"(compress)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0473_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

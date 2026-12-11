@@ -1,0 +1,206 @@
+{
+  "id": "g_0190",
+  "title": "fast (금식하다·단단히)",
+  "members": [
+    "w_fast#s1",
+    "w_fast#s2",
+    "w_fast#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"빠른\"으로만 알기 쉽다. 동사 fast는 \"금식하다\", stuck fast·hold fast의 fast는 \"단단히\"라는 뜻이다.",
+  "comparison": [
+    {
+      "member": "w_fast#s1",
+      "point": "형용사: 빠른"
+    },
+    {
+      "member": "w_fast#s2",
+      "point": "동사: 금식하다"
+    },
+    {
+      "member": "w_fast#s3",
+      "point": "부사: 단단히(stuck fast)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0190_m1",
+      "type": "meaning_choice",
+      "target": "w_fast#s2",
+      "context": "The doctor told me to fast for twelve hours before the blood test.",
+      "options": [
+        {
+          "id": "a",
+          "text": "금식하다",
+          "isAnswer": true,
+          "from": "w_fast#s2",
+          "rationale": "정답. 피검사 전에 일정 시간 음식을 먹지 않는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "서두르다",
+          "isAnswer": false,
+          "from": "w_fast#s1",
+          "rationale": "아는 뜻 \"빠른\"에서 짐작한 함정이다. fast는 동사로 \"서두르다\"가 아니다."
+        },
+        {
+          "id": "c",
+          "text": "잔치하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 feast(잔치를 벌이다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "고정하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 fasten(고정하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "피검사 전 열두 시간 동안 하라는 것이므로 fast는 \"금식하다\"이다. 아는 뜻 \"빠른\"으로는 문장이 통하지 않는다.",
+      "example": {
+        "en": "Some people fast for a day to rest their stomachs.",
+        "ko": "어떤 사람들은 위를 쉬게 하려고 하루 동안 금식한다.",
+        "surface": "fast"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0190_m2",
+      "type": "meaning_choice",
+      "target": "w_fast#s3",
+      "context": "The old door was stuck fast, and we could not open it.",
+      "options": [
+        {
+          "id": "a",
+          "text": "단단히",
+          "isAnswer": true,
+          "from": "w_fast#s3",
+          "rationale": "정답. 꽉 끼어 움직이지 않는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "빨리",
+          "isAnswer": false,
+          "from": "w_fast#s1",
+          "rationale": "아는 뜻 \"빠른\"에서 온 함정이다. 오래된 문이 \"빨리\" 끼었다고 읽으면 어색하고, 열 수 없었다는 뒤 내용도 설명하지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "금식하며",
+          "isAnswer": false,
+          "from": "w_fast#s2",
+          "rationale": "fast의 다른 뜻(금식하다)이지만 문에는 쓸 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "먼저",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 first(먼저)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "we could not open it(문을 열 수 없었다)이 단서다. stuck fast는 \"단단히 끼어\"라는 뜻이다. 아는 뜻 \"빠른\"과는 다르다.",
+      "example": {
+        "en": "Hold fast to the rope and do not let go.",
+        "ko": "밧줄을 단단히 잡고 놓지 마라.",
+        "surface": "fast"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0190_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0190_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: '빨리'가 '열 수 없었다'와 모순된다는 해설 논리가 약함. surface 표기"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: '빨리' 오답 해설을 문맥에 맞게 고치고 예문 surface를 Hold fast에서 fast로 바로잡음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

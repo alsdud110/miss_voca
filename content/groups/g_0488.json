@@ -1,0 +1,194 @@
+{
+  "id": "g_0488",
+  "title": "sail / sale",
+  "members": [
+    "w_sail#s1",
+    "w_sale#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "발음이 같다. sail은 배로 \"항해하다\", sale은 \"판매\"다.",
+  "comparison": [
+    {
+      "member": "w_sail#s1",
+      "point": "동사: 항해하다 (배, 돛)"
+    },
+    {
+      "member": "w_sale#s1",
+      "point": "명사: 판매, 할인 판매"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0488_m1",
+      "type": "meaning_choice",
+      "target": "w_sail#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "항해하다",
+          "isAnswer": true,
+          "from": "w_sail#s1",
+          "rationale": "정답. 배를 타고 바다를 건너간다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "판매하다",
+          "isAnswer": false,
+          "from": "w_sale#s1",
+          "rationale": "발음이 같은 sale(판매)에서 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "실패하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 fail(실패하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "우편으로 보내다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 mail(우편으로 보내다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sail은 배로 \"항해하다\"이다. 발음이 같은 sale은 \"판매\"다.",
+      "example": {
+        "en": "They plan to sail around the island next summer.",
+        "ko": "그들은 내년 여름에 배를 타고 섬을 한 바퀴 항해할 계획이다.",
+        "surface": "sail"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0488_c1",
+      "type": "cloze_choice",
+      "target": "w_sale#s1",
+      "stem": {
+        "en": "These shoes are on ____ this week, so they are 30 percent cheaper.",
+        "ko": "이 신발은 이번 주에 할인 판매 중이라서 30퍼센트 더 싸다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sale",
+          "isAnswer": true,
+          "from": "w_sale#s1",
+          "rationale": "정답. on sale은 \"할인 판매 중\"이다."
+        },
+        {
+          "id": "b",
+          "text": "sail",
+          "isAnswer": false,
+          "from": "w_sail#s1",
+          "rationale": "발음은 같지만 \"항해하다, 돛\"이라서 신발 가격과 관계가 없다."
+        },
+        {
+          "id": "c",
+          "text": "sell",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"팔다\"라는 동사라서 on 뒤에 올 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "seal",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"봉인, 물개\"라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "30 percent cheaper(30퍼센트 더 싼)가 단서다. \"할인 판매 중\"은 on sale이고, 발음이 같은 sail은 \"항해하다\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0488_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0488_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

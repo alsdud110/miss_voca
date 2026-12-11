@@ -1,0 +1,194 @@
+{
+  "id": "g_0486",
+  "title": "dual / duel",
+  "members": [
+    "w_dual#s1",
+    "w_duel#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 거의 같다. dual은 \"이중의\", duel은 두 사람이 겨루는 \"결투\"다.",
+  "comparison": [
+    {
+      "member": "w_dual#s1",
+      "point": "형용사: 이중의"
+    },
+    {
+      "member": "w_duel#s1",
+      "point": "명사: 결투"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0486_m1",
+      "type": "meaning_choice",
+      "target": "w_duel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "결투",
+          "isAnswer": true,
+          "from": "w_duel#s1",
+          "rationale": "정답. 두 사람이 정해진 방식으로 싸우는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "이중",
+          "isAnswer": false,
+          "from": "w_dual#s1",
+          "rationale": "발음이 같은 dual(이중의)의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "연료",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 fuel(연료)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "보석",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 jewel(보석)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "duel은 두 사람이 싸우는 \"결투\"다. 발음이 같은 dual은 \"이중의\"이다.",
+      "example": {
+        "en": "In the movie, two knights fought a duel at sunrise.",
+        "ko": "영화에서 두 기사가 해 뜰 무렵 결투를 벌였다.",
+        "surface": "duel"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0486_c1",
+      "type": "cloze_choice",
+      "target": "w_dual#s1",
+      "stem": {
+        "en": "She has ____ citizenship, so she holds both a Korean and an American passport.",
+        "ko": "그녀는 이중 국적이라서 한국 여권과 미국 여권을 둘 다 가지고 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "dual",
+          "isAnswer": true,
+          "from": "w_dual#s1",
+          "rationale": "정답. 국적이 두 개라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "duel",
+          "isAnswer": false,
+          "from": "w_duel#s1",
+          "rationale": "발음은 같지만 \"결투\"라서 국적을 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "dull",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지루한\"이라서 여권이 두 개라는 뒤 내용과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "due",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"예정된\"이라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "both a Korean and an American passport(여권 두 개)가 단서다. \"이중의\"는 dual이고, 발음이 같은 duel은 \"결투\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0486_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0486_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

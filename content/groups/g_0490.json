@@ -1,0 +1,194 @@
+{
+  "id": "g_0490",
+  "title": "tolerable / tolerant",
+  "members": [
+    "w_tolerable#s1",
+    "w_tolerant#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "같은 tolerate(참다)에서 끝만 다르다. tolerable은 상황이 \"참을 만한\", tolerant는 사람이 \"관대한\"이다.",
+  "comparison": [
+    {
+      "member": "w_tolerable#s1",
+      "point": "-able: (상황이) 참을 만한"
+    },
+    {
+      "member": "w_tolerant#s1",
+      "point": "-ant: (사람이) 관대한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0490_m1",
+      "type": "meaning_choice",
+      "target": "w_tolerant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "관대한",
+          "isAnswer": true,
+          "from": "w_tolerant#s1",
+          "rationale": "정답. 남의 생각이나 행동을 너그럽게 받아들인다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "참을 만한",
+          "isAnswer": false,
+          "from": "w_tolerable#s1",
+          "rationale": "끝이 -able인 tolerable의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "견딜 수 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "tolerable의 반대말 intolerable(견딜 수 없는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "허용된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "동사 tolerate의 과거분사 tolerated(허용된)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "tolerant는 사람이 너그러운 \"관대한\"이다. 끝이 -able인 tolerable은 \"참을 만한\"이다.",
+      "example": {
+        "en": "Our teacher is tolerant of different opinions.",
+        "ko": "우리 선생님은 다른 의견에 관대하다.",
+        "surface": "tolerant"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0490_c1",
+      "type": "cloze_choice",
+      "target": "w_tolerable#s1",
+      "stem": {
+        "en": "The pain was ____, so she decided not to take any medicine.",
+        "ko": "통증이 참을 만해서 그녀는 약을 먹지 않기로 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "tolerable",
+          "isAnswer": true,
+          "from": "w_tolerable#s1",
+          "rationale": "정답. 통증이 참을 수 있는 정도였다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "tolerant",
+          "isAnswer": false,
+          "from": "w_tolerant#s1",
+          "rationale": "\"관대한\"은 사람에게 쓰는 말이라 통증을 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "intolerable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"견딜 수 없는\"이라서 약을 먹지 않기로 했다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "terrible",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"끔찍한\"이라서 약을 먹지 않기로 했다는 뒤 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "decided not to take any medicine(약을 먹지 않기로 했다)이 단서다. 통증이 \"참을 만한\" 것은 tolerable이고, tolerant는 사람이 \"관대한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0490_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0490_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

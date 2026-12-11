@@ -1,0 +1,194 @@
+{
+  "id": "g_0383",
+  "title": "muscle / mussel",
+  "members": [
+    "w_muscle#s1",
+    "w_mussel#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. muscle은 몸의 \"근육\"이고, mussel은 먹는 조개의 하나인 \"홍합\"이다.",
+  "comparison": [
+    {
+      "member": "w_muscle#s1",
+      "point": "명사: 근육 (c는 소리 나지 않는다)"
+    },
+    {
+      "member": "w_mussel#s1",
+      "point": "명사: 홍합"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0383_m1",
+      "type": "meaning_choice",
+      "target": "w_mussel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "홍합",
+          "isAnswer": true,
+          "from": "w_mussel#s1",
+          "rationale": "정답. 검은 껍데기를 가진 조개의 하나다."
+        },
+        {
+          "id": "b",
+          "text": "근육",
+          "isAnswer": false,
+          "from": "w_muscle#s1",
+          "rationale": "발음이 같은 muscle의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "굴",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 바다 조개류인 oyster(굴)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "새우",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "해산물이라는 점에서 떠올리기 쉽지만 새우는 shrimp다."
+        }
+      ],
+      "explanation": "mussel은 조개의 하나인 \"홍합\"이다. 발음이 같은 muscle은 \"근육\"이다.",
+      "example": {
+        "en": "We had mussels cooked in white wine for dinner.",
+        "ko": "우리는 저녁으로 화이트 와인에 익힌 홍합을 먹었다.",
+        "surface": "mussels"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0383_c1",
+      "type": "cloze_choice",
+      "target": "w_muscle#s1",
+      "stem": {
+        "en": "Lifting weights helps build ____ in your arms and legs.",
+        "ko": "역기를 들면 팔다리의 근육을 키우는 데 도움이 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "muscle",
+          "isAnswer": true,
+          "from": "w_muscle#s1",
+          "rationale": "정답. 역기를 들어 키우는 것은 근육이다."
+        },
+        {
+          "id": "b",
+          "text": "mussel",
+          "isAnswer": false,
+          "from": "w_mussel#s1",
+          "rationale": "발음이 같지만 \"홍합\"이라 팔다리에서 키울 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "muzzle",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮았지만 \"(동물의) 주둥이\"라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "missile",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮았지만 \"미사일\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "Lifting weights(역기 들기)와 in your arms and legs(팔다리에)가 단서다. 몸의 근육은 muscle이고, 발음이 같은 mussel은 \"홍합\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0383_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0383_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

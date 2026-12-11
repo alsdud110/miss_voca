@@ -1,0 +1,194 @@
+{
+  "id": "g_0381",
+  "title": "cereal / serial",
+  "members": [
+    "w_cereal#s1",
+    "w_serial#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. cereal은 아침에 먹는 \"시리얼\"이고, serial은 잇따라 이어지는 \"연쇄적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_cereal#s1",
+      "point": "명사: 곡물로 만든 시리얼"
+    },
+    {
+      "member": "w_serial#s1",
+      "point": "형용사: 연쇄적인 (serial killer)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0381_m1",
+      "type": "meaning_choice",
+      "target": "w_serial#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "연쇄적인",
+          "isAnswer": true,
+          "from": "w_serial#s1",
+          "rationale": "정답. 같은 일이 잇따라 되풀이된다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "시리얼",
+          "isAnswer": false,
+          "from": "w_cereal#s1",
+          "rationale": "발음이 같은 cereal의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "진지한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분 철자가 닮은 serious(진지한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "공중의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-rial로 끝나는 aerial(공중의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "serial은 같은 일이 잇따라 일어나는 \"연쇄적인\"이다. 발음이 같은 cereal은 먹는 \"시리얼\"이다.",
+      "example": {
+        "en": "Police finally caught the serial thief after six break-ins.",
+        "ko": "경찰은 여섯 번의 침입 끝에 연쇄 절도범을 마침내 잡았다.",
+        "surface": "serial"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0381_c1",
+      "type": "cloze_choice",
+      "target": "w_cereal#s1",
+      "stem": {
+        "en": "I eat a bowl of ____ with milk every morning.",
+        "ko": "나는 매일 아침 시리얼 한 그릇을 우유에 말아 먹는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cereal",
+          "isAnswer": true,
+          "from": "w_cereal#s1",
+          "rationale": "정답. 우유와 함께 그릇에 먹는 것은 시리얼이다."
+        },
+        {
+          "id": "b",
+          "text": "serial",
+          "isAnswer": false,
+          "from": "w_serial#s1",
+          "rationale": "발음이 같지만 \"연쇄적인\"이라 먹을 것이 되지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "cellar",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮았지만 \"지하 저장고\"라 먹을 것이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "cedar",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분 철자가 닮았지만 \"삼나무\"라 먹을 것이 아니다."
+        }
+      ],
+      "explanation": "a bowl of(한 그릇)와 with milk(우유와 함께)가 단서다. 먹는 것은 cereal이고, 발음이 같은 serial은 \"연쇄적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0381_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0381_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

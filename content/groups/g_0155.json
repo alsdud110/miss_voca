@@ -1,0 +1,200 @@
+{
+  "id": "g_0155",
+  "title": "draw (끌어모으다·무승부)",
+  "members": [
+    "w_draw#s1",
+    "w_draw#s2",
+    "w_draw#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"그리다\"로만 알기 쉽다. 사람이나 관심을 \"끌어모으다\", 경기에서는 명사로 \"무승부\"라는 뜻도 있다.",
+  "comparison": [
+    {
+      "member": "w_draw#s1",
+      "point": "동사: 그림을 그리다"
+    },
+    {
+      "member": "w_draw#s2",
+      "point": "동사: 사람·관심을 끌어모으다"
+    },
+    {
+      "member": "w_draw#s3",
+      "point": "명사: 무승부 (end in a draw)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0155_m1",
+      "type": "meaning_choice",
+      "target": "w_draw#s2",
+      "context": "The festival draws thousands of visitors every year.",
+      "options": [
+        {
+          "id": "a",
+          "text": "끌어모으다",
+          "isAnswer": true,
+          "from": "w_draw#s2",
+          "rationale": "정답. 축제가 많은 사람을 불러 모은다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "그리다",
+          "isAnswer": false,
+          "from": "w_draw#s1",
+          "rationale": "아는 뜻 \"그리다\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "비기다",
+          "isAnswer": false,
+          "from": "w_draw#s3",
+          "rationale": "경기에서 쓰는 draw의 뜻이라 축제와 방문객 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "초대하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "방문객이라는 말에서 떠올리기 쉽지만 draw의 뜻이 아니다. 초대하다는 invite이다."
+        }
+      ],
+      "explanation": "목적어가 visitors(방문객)이면 draw는 \"끌어모으다\"이다. 아는 뜻 \"그리다\"로 읽으면 뜻이 통하지 않는다.",
+      "example": {
+        "en": "The new park has drawn large crowds since it opened.",
+        "ko": "새 공원은 문을 연 뒤로 많은 사람을 끌어모았다.",
+        "surface": "drawn"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0155_m2",
+      "type": "meaning_choice",
+      "target": "w_draw#s3",
+      "context": "The game ended in a draw, one to one.",
+      "options": [
+        {
+          "id": "a",
+          "text": "그림",
+          "isAnswer": false,
+          "from": "w_draw#s1",
+          "rationale": "아는 뜻 \"그리다\"에서 떠올린 함정이다. 그림은 drawing이다."
+        },
+        {
+          "id": "b",
+          "text": "무승부",
+          "isAnswer": true,
+          "from": "w_draw#s3",
+          "rationale": "정답. end in a draw는 \"무승부로 끝나다\"이다."
+        },
+        {
+          "id": "c",
+          "text": "추첨",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "draw에 이 뜻도 있지만 1 대 1로 끝난 경기 문맥에서는 아니다."
+        },
+        {
+          "id": "d",
+          "text": "연장전",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "경기 문맥에서 떠올리기 쉽지만 draw의 뜻이 아니다."
+        }
+      ],
+      "explanation": "one to one(1 대 1)이 단서다. 경기가 ended in a draw면 \"무승부\"이다. 아는 뜻 \"그리다\"와는 관계없다.",
+      "example": {
+        "en": "Neither team scored, so the match was a draw.",
+        "ko": "두 팀 모두 득점하지 못해 경기는 무승부였다.",
+        "surface": "draw"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0155_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0155_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

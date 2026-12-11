@@ -1,0 +1,200 @@
+{
+  "id": "g_0152",
+  "title": "capital (자본·대문자)",
+  "members": [
+    "w_capital#s1",
+    "w_capital#s2",
+    "w_capital#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"수도\"로만 알기 쉽다. 사업 이야기에서는 \"자본\", 글자 이야기에서는 \"대문자\"로 쓴다.",
+  "comparison": [
+    {
+      "member": "w_capital#s1",
+      "point": "나라의 수도"
+    },
+    {
+      "member": "w_capital#s2",
+      "point": "사업에 쓰는 돈, 자본"
+    },
+    {
+      "member": "w_capital#s3",
+      "point": "대문자 (in capitals)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0152_m1",
+      "type": "meaning_choice",
+      "target": "w_capital#s2",
+      "context": "They need more capital to open a second store.",
+      "options": [
+        {
+          "id": "a",
+          "text": "수도",
+          "isAnswer": false,
+          "from": "w_capital#s1",
+          "rationale": "아는 뜻 \"수도\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "b",
+          "text": "대문자",
+          "isAnswer": false,
+          "from": "w_capital#s3",
+          "rationale": "capital의 다른 뜻이지만 가게를 여는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "자본",
+          "isAnswer": true,
+          "from": "w_capital#s2",
+          "rationale": "정답. 가게를 하나 더 여는 데 필요한 돈이다."
+        },
+        {
+          "id": "d",
+          "text": "본사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"중심\"이라는 느낌에서 떠올리기 쉬운 오답이다. capital의 뜻이 아니다."
+        }
+      ],
+      "explanation": "가게를 열려면 돈이 필요하다는 문맥이라 capital은 \"자본\"이다. \"수도\"는 나라 이야기를 할 때의 뜻이다.",
+      "example": {
+        "en": "Starting a factory requires a lot of capital.",
+        "ko": "공장을 세우려면 많은 자본이 필요하다.",
+        "surface": "capital"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0152_m2",
+      "type": "meaning_choice",
+      "target": "w_capital#s3",
+      "context": "Write your name in capitals at the top of the form.",
+      "options": [
+        {
+          "id": "a",
+          "text": "수도",
+          "isAnswer": false,
+          "from": "w_capital#s1",
+          "rationale": "아는 뜻 \"수도\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "b",
+          "text": "자본",
+          "isAnswer": false,
+          "from": "w_capital#s2",
+          "rationale": "capital의 다른 뜻이지만 이름을 쓰는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "서명",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "이름을 쓴다는 문맥에서 떠올리기 쉽지만 capital의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "대문자",
+          "isAnswer": true,
+          "from": "w_capital#s3",
+          "rationale": "정답. in capitals는 \"대문자로\"이다."
+        }
+      ],
+      "explanation": "Write your name in capitals는 이름을 \"대문자로\" 쓰라는 말이다. 돈 이야기면 \"자본\", 나라 이야기면 \"수도\"이다.",
+      "example": {
+        "en": "The sign was written in capitals so everyone could read it.",
+        "ko": "그 표지판은 누구나 읽을 수 있게 대문자로 쓰여 있었다.",
+        "surface": "capitals"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0152_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0152_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

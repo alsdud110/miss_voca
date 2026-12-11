@@ -1,0 +1,196 @@
+{
+  "id": "g_0162",
+  "title": "alike / like",
+  "members": [
+    "w_alike#s1",
+    "w_like#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"비슷하다\"는 생각과 이어진다. alike는 \"비슷한\"이라는 형용사로 주로 be·look 뒤에 오고, like는 뒤에 명사를 받아 \"~처럼\"을 나타낸다.",
+  "comparison": [
+    {
+      "member": "w_alike#s1",
+      "point": "형용사: 비슷한(The twins look alike.)"
+    },
+    {
+      "member": "w_like#s1",
+      "point": "전치사: ~처럼(sing like a bird)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0162_m1",
+      "type": "meaning_choice",
+      "target": "w_alike#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "비슷한",
+          "isAnswer": true,
+          "from": "w_alike#s1",
+          "rationale": "정답. 둘 이상이 서로 닮았다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "~처럼",
+          "isAnswer": false,
+          "from": "w_like#s1",
+          "rationale": "모양이 닮은 like의 뜻이다. like는 뒤에 명사를 받는다."
+        },
+        {
+          "id": "c",
+          "text": "~할 것 같은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 likely의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "혼자인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 alone(혼자인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "alike는 \"비슷한\"이라는 형용사다. 뒤에 명사를 받아 \"~처럼\"을 뜻하는 것은 like다.",
+      "example": {
+        "en": "My brother and I are alike in many ways.",
+        "ko": "형과 나는 여러 면에서 비슷하다.",
+        "surface": "alike"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0162_c1",
+      "type": "cloze_choice",
+      "target": "w_like#s1",
+      "stem": {
+        "en": "She sings ____ a professional singer, though she never took lessons.",
+        "ko": "그녀는 레슨을 받은 적이 없는데도 전문 가수처럼 노래한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "like",
+          "isAnswer": true,
+          "from": "w_like#s1",
+          "rationale": "정답. 뒤에 명사 a professional singer를 받아 \"~처럼\"을 나타낸다."
+        },
+        {
+          "id": "b",
+          "text": "alike",
+          "isAnswer": false,
+          "from": "w_alike#s1",
+          "rationale": "\"비슷한\"이라는 형용사라 뒤에 명사를 바로 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "likely",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~할 것 같은\"이라 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "likewise",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마찬가지로\"라서 뒤에 명사를 받아 비교하지 않는다."
+        }
+      ],
+      "explanation": "빈칸 뒤에 명사 a professional singer가 온다. 명사를 받아 \"~처럼\"을 나타내는 것은 like이고, alike는 They look alike처럼 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0162_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0162_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

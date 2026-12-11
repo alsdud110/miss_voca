@@ -1,0 +1,205 @@
+{
+  "id": "g_0102",
+  "title": "literal / literate / literary",
+  "members": [
+    "w_literal#s1",
+    "w_literate#s1",
+    "w_literary#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 letter(글자)와 관련된 말에서 왔고 끝(-al/-ate/-ary)만 다르다. literal은 \"문자 그대로의\", literate는 \"글을 읽고 쓸 줄 아는\", literary는 \"문학의\"이다.",
+  "comparison": [
+    {
+      "member": "w_literal#s1",
+      "point": "-al: 문자 그대로의"
+    },
+    {
+      "member": "w_literate#s1",
+      "point": "-ate: 글을 읽고 쓸 줄 아는"
+    },
+    {
+      "member": "w_literary#s1",
+      "point": "-ary: 문학의"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0102_m1",
+      "type": "meaning_choice",
+      "target": "w_literate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "읽고 쓸 줄 아는",
+          "isAnswer": true,
+          "from": "w_literate#s1",
+          "rationale": "정답. 글을 읽고 쓰는 능력이 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "문자 그대로의",
+          "isAnswer": false,
+          "from": "w_literal#s1",
+          "rationale": "끝만 다른 literal의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "문학의",
+          "isAnswer": false,
+          "from": "w_literary#s1",
+          "rationale": "끝만 다른 literary의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "진보적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 liberal(진보적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "literate는 글을 '읽고 쓸 줄 아는'이다. 끝이 다른 literal은 '문자 그대로의', literary는 '문학의'이다.",
+      "example": {
+        "en": "Almost all adults in the country are literate.",
+        "ko": "그 나라는 거의 모든 성인이 글을 읽고 쓸 줄 안다.",
+        "surface": "literate"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0102_c1",
+      "type": "cloze_choice",
+      "target": "w_literary#s1",
+      "stem": {
+        "en": "She won a ____ prize for her first novel.",
+        "ko": "그녀는 첫 소설로 문학상을 받았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "literary",
+          "isAnswer": true,
+          "from": "w_literary#s1",
+          "rationale": "정답. 소설에 주는 상은 literary prize(문학상)다."
+        },
+        {
+          "id": "b",
+          "text": "literal",
+          "isAnswer": false,
+          "from": "w_literal#s1",
+          "rationale": "\"문자 그대로의\"라서 상의 종류를 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "literate",
+          "isAnswer": false,
+          "from": "w_literate#s1",
+          "rationale": "\"글을 읽고 쓸 줄 아는\"이라서 상을 꾸미는 말로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "liberal",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"자유로운, 진보적인\"이라서 소설에 받은 상과 맞지 않는다."
+        }
+      ],
+      "explanation": "novel(소설)이 단서다. \"문학의\"는 literary이고, literal은 \"문자 그대로의\", literate는 \"글을 읽고 쓸 줄 아는\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0102_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "R12/W: 정답만 길고 반대말 오답과 짝이 되어 답이 드러남. 정답 문구 단축, 오답 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 정답만 길고 반대말 오답(글을 모르는)과 짝을 이뤄 답이 드러나 '읽고 쓸 줄 아는'으로 줄이고 오답을 liberal(진보적인)로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0102_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

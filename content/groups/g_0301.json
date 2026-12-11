@@ -1,0 +1,199 @@
+{
+  "id": "g_0301",
+  "title": "wage / salary / fee",
+  "members": [
+    "w_wage#s1",
+    "w_salary#s1",
+    "w_fee#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 한국어로 \"보수, 돈\"에 가깝다. wage는 시간·주 단위 임금, salary는 달·해 단위로 정해진 급여, fee는 전문 서비스나 입장 등에 내는 요금이다.",
+  "comparison": [
+    {
+      "member": "w_wage#s1",
+      "point": "시간·주 단위로 받는 임금"
+    },
+    {
+      "member": "w_salary#s1",
+      "point": "달·해 단위로 정해 받는 월급·연봉"
+    },
+    {
+      "member": "w_fee#s1",
+      "point": "서비스·입장 등에 내는 요금"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0301_m1",
+      "type": "meaning_choice",
+      "target": "w_fee#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "요금",
+          "isAnswer": true,
+          "from": "w_fee#s1",
+          "rationale": "정답. 상담·입장·가입처럼 서비스를 받고 내는 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "월급",
+          "isAnswer": false,
+          "from": "w_salary#s1",
+          "rationale": "함께 헷갈리는 salary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "임금",
+          "isAnswer": false,
+          "from": "w_wage#s1",
+          "rationale": "함께 헷갈리는 wage의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "벌금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈을 내는 일이라 떠올리기 쉽지만 벌금은 fine이다."
+        }
+      ],
+      "explanation": "fee는 서비스나 입장에 대해 내는 \"요금\"이다. 일한 대가로 받는 돈은 wage(임금)나 salary(월급)이다.",
+      "example": {
+        "en": "The museum charges a small fee for children.",
+        "ko": "그 박물관은 어린이에게 적은 요금을 받는다.",
+        "surface": "fee"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0301_c1",
+      "type": "cloze_choice",
+      "target": "w_wage#s1",
+      "stem": {
+        "en": "Factory workers here earn a ____ of fifteen dollars an hour.",
+        "ko": "이곳 공장 노동자들은 시간당 15달러의 임금을 받는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "wage",
+          "isAnswer": true,
+          "from": "w_wage#s1",
+          "rationale": "정답. 시간 단위로 받는 임금이다."
+        },
+        {
+          "id": "b",
+          "text": "salary",
+          "isAnswer": false,
+          "from": "w_salary#s1",
+          "rationale": "달·해 단위로 정해진 급여라 an hour(시간당)와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "fee",
+          "isAnswer": false,
+          "from": "w_fee#s1",
+          "rationale": "서비스에 내는 요금이라 노동자가 받는 돈과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "fare",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"운임, 교통 요금\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "an hour(시간당)가 단서다. 시간 단위 임금은 wage이고, salary는 달·해 단위로 정해진 급여다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0301_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0301_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

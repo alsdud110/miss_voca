@@ -1,0 +1,195 @@
+{
+  "id": "g_0351",
+  "title": "defensive / defensible",
+  "members": [
+    "w_defensive#s1",
+    "w_defensible#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 defend에서 나왔고 끝만 다르다. defensive는 태도가 \"방어적인\", defensible은 장소·주장을 \"방어할 수 있는\"이다.",
+  "comparison": [
+    {
+      "member": "w_defensive#s1",
+      "point": "-ive: 공격을 막으려는, 방어적인"
+    },
+    {
+      "member": "w_defensible#s1",
+      "point": "-ible: 지켜 낼 수 있는, 옹호할 수 있는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0351_m1",
+      "type": "meaning_choice",
+      "target": "w_defensible#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "방어할 수 있는",
+          "isAnswer": true,
+          "from": "w_defensible#s1",
+          "rationale": "정답. 장소나 주장을 지켜 낼 수 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "방어적인",
+          "isAnswer": false,
+          "from": "w_defensive#s1",
+          "rationale": "끝이 다른 defensive의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "결함 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 defective(결함 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "확실한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 definite(확실한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "defensible은 \"방어할 수 있는\"이다. -ive로 끝나는 defensive는 \"방어적인\"이다.",
+      "example": {
+        "en": "The hill was easily defensible against attack.",
+        "ko": "그 언덕은 공격을 쉽게 방어할 수 있는 곳이었다.",
+        "surface": "defensible"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0351_m2",
+      "type": "meaning_choice",
+      "target": "w_defensive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "방어적인",
+          "isAnswer": true,
+          "from": "w_defensive#s1",
+          "rationale": "정답. 공격이나 비판을 막으려는 태도를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "방어할 수 있는",
+          "isAnswer": false,
+          "from": "w_defensible#s1",
+          "rationale": "끝이 다른 defensible의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "공격적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 같은 offensive(공격적인)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "결정적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 decisive(결정적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "defensive는 \"방어적인\"이다. -ible로 끝나는 defensible은 \"방어할 수 있는\"이다.",
+      "example": {
+        "en": "He becomes defensive whenever someone criticizes his work.",
+        "ko": "그는 누가 자기 작업을 비판할 때마다 방어적으로 변한다.",
+        "surface": "defensive"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0351_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0351_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0262",
+  "title": "right / rightly",
+  "members": [
+    "w_right#s4",
+    "w_rightly#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "right도 부사로 쓰여 -ly를 붙인 rightly와 같은 뜻일 것 같다. 부사 right는 \"바로\"(right here, right back)이고, rightly는 \"당연히, 정당하게\"이다.",
+  "comparison": [
+    {
+      "member": "w_right#s4",
+      "point": "부사: 바로, 곧장 (right in front, right away)"
+    },
+    {
+      "member": "w_rightly#s1",
+      "point": "부사: 당연히, 그럴 만하게 (rightly proud)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0262_m1",
+      "type": "meaning_choice",
+      "target": "w_rightly#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "당연히",
+          "isAnswer": true,
+          "from": "w_rightly#s1",
+          "rationale": "정답. 그렇게 하거나 느낄 만한 이유가 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "곧바로",
+          "isAnswer": false,
+          "from": "w_right#s4",
+          "rationale": "부사 right의 뜻이다(right away). -ly를 붙여도 같은 뜻일 거라 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "오른쪽으로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "right의 아는 뜻 \"오른쪽\"에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "밝게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 brightly(밝게)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "rightly는 \"당연히, 정당하게\"이다. \"곧바로, 바로\"는 -ly 없는 부사 right이다(right away, right here).",
+      "example": {
+        "en": "She was rightly proud of the prize she had won.",
+        "ko": "그녀가 자기가 받은 상을 자랑스러워한 것은 당연했다.",
+        "surface": "rightly"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0262_c1",
+      "type": "cloze_choice",
+      "target": "w_right#s4",
+      "stem": {
+        "en": "The bus stop is ____ in front of the school gate.",
+        "ko": "버스 정류장은 학교 정문 바로 앞에 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "right",
+          "isAnswer": true,
+          "from": "w_right#s4",
+          "rationale": "정답. 위치를 나타내는 말 앞에서 right는 \"바로\"이다."
+        },
+        {
+          "id": "b",
+          "text": "rightly",
+          "isAnswer": false,
+          "from": "w_rightly#s1",
+          "rationale": "\"당연히, 정당하게\"라서 위치를 꾸미는 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "brightly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"밝게\"라서 정류장 위치와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "tightly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-ly로 끝나는 \"꽉, 단단히\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "in front of(~ 앞에) 앞에서 위치를 강조하는 \"바로\"는 right이다. rightly는 \"당연히\"라서 위치를 꾸미지 않는다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0262_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0262_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

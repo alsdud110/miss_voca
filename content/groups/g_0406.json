@@ -1,0 +1,194 @@
+{
+  "id": "g_0406",
+  "title": "stare / glance",
+  "members": [
+    "w_stare#s1",
+    "w_glance#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"보다\"로 옮기기 쉽다. stare는 오래 빤히 쳐다보는 것이고, glance는 잠깐 흘끗 보는 것이다.",
+  "comparison": [
+    {
+      "member": "w_stare#s1",
+      "point": "오래, 눈을 떼지 않고 본다"
+    },
+    {
+      "member": "w_glance#s1",
+      "point": "잠깐, 재빨리 본다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0406_c1",
+      "type": "cloze_choice",
+      "target": "w_stare#s1",
+      "stem": {
+        "en": "The child ____ at the stranger for a full minute without blinking.",
+        "ko": "아이는 눈도 깜빡이지 않고 꼬박 1분 동안 낯선 사람을 빤히 쳐다봤다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "stared",
+          "isAnswer": true,
+          "from": "w_stare#s1",
+          "rationale": "정답. 1분 동안 눈도 깜빡이지 않았으니 오래 빤히 본 것이다."
+        },
+        {
+          "id": "b",
+          "text": "glanced",
+          "isAnswer": false,
+          "from": "w_glance#s1",
+          "rationale": "잠깐 흘끗 보는 것이라 \"꼬박 1분 동안\"과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "starred",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 star의 과거형으로 \"주연을 맡았다\"라서 at과 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "glowed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 glow의 과거형으로 \"빛났다\"라서 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "for a full minute without blinking이 단서다. 오래 빤히 보는 것은 stare이고, glance는 잠깐 흘끗 보는 것이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0406_m1",
+      "type": "meaning_choice",
+      "target": "w_glance#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "흘끗 보다",
+          "isAnswer": true,
+          "from": "w_glance#s1",
+          "rationale": "정답. 잠깐 재빨리 보는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "빤히 쳐다보다",
+          "isAnswer": false,
+          "from": "w_stare#s1",
+          "rationale": "뜻이 닮은 stare의 뜻이다. 보는 시간이 정반대다."
+        },
+        {
+          "id": "c",
+          "text": "노려보다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 glare의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "응시하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "뜻이 닮은 gaze의 뜻이다. 오래 바라보는 쪽이다."
+        }
+      ],
+      "explanation": "glance는 잠깐 흘끗 보는 것이다. 오래 빤히 쳐다보는 것은 stare다.",
+      "example": {
+        "en": "She glanced at the clock and kept reading.",
+        "ko": "그녀는 시계를 흘끗 보고는 계속 책을 읽었다.",
+        "surface": "glanced"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0406_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0406_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

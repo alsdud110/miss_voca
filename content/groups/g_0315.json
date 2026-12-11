@@ -1,0 +1,194 @@
+{
+  "id": "g_0315",
+  "title": "responsible / responsive",
+  "members": [
+    "w_responsible#s1",
+    "w_responsive#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 respond(응답하다)와 관련된 말이고 끝만 다르다. responsible은 \"책임 있는\", responsive는 \"반응이 빠른\"이다.",
+  "comparison": [
+    {
+      "member": "w_responsible#s1",
+      "point": "책임이 있는 (be responsible for)"
+    },
+    {
+      "member": "w_responsive#s1",
+      "point": "빠르게 반응하는 (be responsive to)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0315_m1",
+      "type": "meaning_choice",
+      "target": "w_responsive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "반응이 빠른",
+          "isAnswer": true,
+          "from": "w_responsive#s1",
+          "rationale": "정답. 요청이나 변화에 즉각 반응한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "책임 있는",
+          "isAnswer": false,
+          "from": "w_responsible#s1",
+          "rationale": "끝만 다른 responsible의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "존경할 만한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 respectable(존경할 만한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "호흡의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 respiratory(호흡의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "responsive는 요청이나 변화에 \"반응이 빠른\"이다. \"책임 있는\"은 responsible이다.",
+      "example": {
+        "en": "The company is very responsive to customer complaints.",
+        "ko": "그 회사는 고객 불만에 아주 빠르게 반응한다.",
+        "surface": "responsive"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0315_c1",
+      "type": "cloze_choice",
+      "target": "w_responsible#s1",
+      "stem": {
+        "en": "Parents are ____ for their children's safety.",
+        "ko": "부모는 자녀의 안전에 책임이 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "responsible",
+          "isAnswer": true,
+          "from": "w_responsible#s1",
+          "rationale": "정답. be responsible for는 \"~에 책임이 있다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "responsive",
+          "isAnswer": false,
+          "from": "w_responsive#s1",
+          "rationale": "\"반응이 빠른\"이라서 자녀의 안전에 대한 의무를 말하지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "respectable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"존경할 만한\"이라서 for와 함께 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "respective",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"각자의\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "부모가 자녀의 안전을 맡는다는 의무가 단서다. \"책임 있는\"은 responsible이고, responsive는 \"반응이 빠른\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0315_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0315_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

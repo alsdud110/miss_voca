@@ -1,0 +1,194 @@
+{
+  "id": "g_0179",
+  "title": "emphasis / emphasize",
+  "members": [
+    "w_emphasis#s1",
+    "w_emphasize#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "끝만 다르다. -sis로 끝나는 emphasis는 명사 \"강조\", -size로 끝나는 emphasize는 동사 \"강조하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_emphasis#s1",
+      "point": "명사: 강조(put emphasis on ~)"
+    },
+    {
+      "member": "w_emphasize#s1",
+      "point": "동사: 강조하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0179_m1",
+      "type": "meaning_choice",
+      "target": "w_emphasis#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "강조",
+          "isAnswer": true,
+          "from": "w_emphasis#s1",
+          "rationale": "정답. 어떤 것이 중요하다고 힘주어 드러내는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "강조하다",
+          "isAnswer": false,
+          "from": "w_emphasize#s1",
+          "rationale": "끝이 -size인 동사 emphasize의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "공감",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 empathy(공감)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "단호함",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 계열의 emphatic(단호한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "emphasis는 명사 \"강조\"다. 동사 \"강조하다\"는 emphasize다.",
+      "example": {
+        "en": "Our school puts great emphasis on reading.",
+        "ko": "우리 학교는 독서를 아주 강조한다.",
+        "surface": "emphasis"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0179_c1",
+      "type": "cloze_choice",
+      "target": "w_emphasize#s1",
+      "stem": {
+        "en": "Teachers often ____ the importance of reading every day.",
+        "ko": "선생님들은 매일 책을 읽는 것이 중요하다고 자주 강조한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "emphasize",
+          "isAnswer": true,
+          "from": "w_emphasize#s1",
+          "rationale": "정답. 주어 Teachers 뒤 동사 자리이고 \"강조하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "emphasis",
+          "isAnswer": false,
+          "from": "w_emphasis#s1",
+          "rationale": "명사 \"강조\"라서 이 문장의 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "empathize",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"공감하다\"는 empathize with 형태로 쓰고 the importance를 바로 받지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "emphatic",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"단호한\"이라는 형용사라 이 문장의 동사 자리에 맞지 않는다."
+        }
+      ],
+      "explanation": "주어 Teachers 뒤에 오는 동사 자리다. 동사 \"강조하다\"는 emphasize이고, emphasis는 명사 \"강조\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0179_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0179_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

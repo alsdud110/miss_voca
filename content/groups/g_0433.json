@@ -1,0 +1,195 @@
+{
+  "id": "g_0433",
+  "title": "grave (무덤·심각한)",
+  "members": [
+    "w_grave#s1",
+    "w_grave#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "grave는 명사로 \"무덤\"이고, 형용사로는 \"심각한\"이다. 한쪽 뜻만 알면 다른 뜻으로 쓰인 문장을 잘못 읽는다.",
+  "comparison": [
+    {
+      "member": "w_grave#s1",
+      "point": "명사: 무덤"
+    },
+    {
+      "member": "w_grave#s2",
+      "point": "형용사: 심각한 (grave mistake)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0433_m1",
+      "type": "meaning_choice",
+      "target": "w_grave#s2",
+      "context": "He made a grave mistake that cost the company millions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "심각한",
+          "isAnswer": true,
+          "from": "w_grave#s2",
+          "rationale": "정답. 회사에 수백만의 손해를 입힌 실수이니 심각하다."
+        },
+        {
+          "id": "b",
+          "text": "무덤의",
+          "isAnswer": false,
+          "from": "w_grave#s1",
+          "rationale": "명사 grave(무덤)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "감사하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 grateful의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "중력의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 gravity(중력)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "명사 앞의 형용사 grave는 \"심각한\"이다. 명사 grave는 \"무덤\"이다.",
+      "example": {
+        "en": "The country is facing a grave shortage of water.",
+        "ko": "그 나라는 심각한 물 부족을 겪고 있다.",
+        "surface": "grave"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0433_m2",
+      "type": "meaning_choice",
+      "target": "w_grave#s1",
+      "context": "They put flowers on their grandfather's grave.",
+      "options": [
+        {
+          "id": "a",
+          "text": "무덤",
+          "isAnswer": true,
+          "from": "w_grave#s1",
+          "rationale": "정답. 할아버지의 무덤에 꽃을 놓았다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "심각함",
+          "isAnswer": false,
+          "from": "w_grave#s2",
+          "rationale": "형용사 grave(심각한)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "자갈",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 gravel의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "동굴",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자와 소리가 닮은 cave의 뜻이다."
+        }
+      ],
+      "explanation": "꽃을 놓는 곳이니 명사 grave는 \"무덤\"이다. 형용사로 쓰면 \"심각한\"이다.",
+      "example": {
+        "en": "We visited the grave of a famous poet.",
+        "ko": "우리는 유명한 시인의 무덤을 찾아갔다.",
+        "surface": "grave"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0433_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0433_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

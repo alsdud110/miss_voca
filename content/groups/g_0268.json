@@ -1,0 +1,199 @@
+{
+  "id": "g_0268",
+  "title": "respectful / respective / respectable",
+  "members": [
+    "w_respectful#s1",
+    "w_respective#s1",
+    "w_respectable#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "셋 다 respect에서 나왔지만 끝에 따라 뜻이 갈린다. -ful은 \"존중하는 태도의(공손한)\", -able은 \"존경받을 만한\", respective는 \"각각의\"이다.",
+  "comparison": [
+    {
+      "member": "w_respectful#s1",
+      "point": "남을 존중하는, 공손한"
+    },
+    {
+      "member": "w_respective#s1",
+      "point": "각자의, 각각의"
+    },
+    {
+      "member": "w_respectable#s1",
+      "point": "존경받을 만한, 점잖은"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0268_m1",
+      "type": "meaning_choice",
+      "target": "w_respective#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "각각의",
+          "isAnswer": true,
+          "from": "w_respective#s1",
+          "rationale": "정답. 여럿이 저마다 따로 가진 것을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "공손한",
+          "isAnswer": false,
+          "from": "w_respectful#s1",
+          "rationale": "같은 respect 계열인 respectful의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "존경할 만한",
+          "isAnswer": false,
+          "from": "w_respectable#s1",
+          "rationale": "같은 respect 계열인 respectable의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "장래의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 prospective(장래의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "respective는 \"각각의\"이다. 존중·존경과 관련된 뜻은 respectful(공손한), respectable(존경할 만한) 쪽이다.",
+      "example": {
+        "en": "After the meeting, we went back to our respective offices.",
+        "ko": "회의가 끝난 뒤 우리는 각각의 사무실로 돌아갔다.",
+        "surface": "respective"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0268_c1",
+      "type": "cloze_choice",
+      "target": "w_respectful#s1",
+      "stem": {
+        "en": "Please be ____ to the elderly and speak politely.",
+        "ko": "어르신들께 공손하게 대하고 예의 바르게 말하세요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "respectful",
+          "isAnswer": true,
+          "from": "w_respectful#s1",
+          "rationale": "정답. be respectful to ~는 \"~에게 공손하게 대하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "respective",
+          "isAnswer": false,
+          "from": "w_respective#s1",
+          "rationale": "\"각각의\"라서 사람을 대하는 태도를 말할 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "respectable",
+          "isAnswer": false,
+          "from": "w_respectable#s1",
+          "rationale": "\"존경받을 만한\"은 남이 그 사람을 평가하는 말이라 \"~에게 공손하라\"는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "resentful",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"분개하는\"이라 \"예의 바르게 말하라\"와 어긋난다."
+        }
+      ],
+      "explanation": "speak politely(예의 바르게 말하다)가 단서다. 남을 존중하는 태도는 respectful이다. respectable은 \"존경받을 만한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0268_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0268_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

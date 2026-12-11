@@ -1,0 +1,200 @@
+{
+  "id": "g_0367",
+  "title": "embarrassed / embarrassing",
+  "members": [
+    "w_embarrassed#s1",
+    "w_embarrassing#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "끝만 -ed와 -ing로 다르다. embarrassed는 사람이 \"당황한\" 것이고, embarrassing은 상황이 사람을 \"난처하게 만드는\" 것이다.",
+  "comparison": [
+    {
+      "member": "w_embarrassed#s1",
+      "point": "-ed: 사람이 당황한 상태"
+    },
+    {
+      "member": "w_embarrassing#s1",
+      "point": "-ing: 상황·일이 사람을 난처하게 만드는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0367_m1",
+      "type": "meaning_choice",
+      "target": "w_embarrassing#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "난처하게 만드는",
+          "isAnswer": true,
+          "from": "w_embarrassing#s1",
+          "rationale": "정답. 상황이나 일이 사람을 민망하게 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "당황한",
+          "isAnswer": false,
+          "from": "w_embarrassed#s1",
+          "rationale": "-ed로 끝나는 embarrassed의 뜻이다. 사람이 느끼는 상태를 말한다."
+        },
+        {
+          "id": "c",
+          "text": "껴안는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 embrace(껴안다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "부끄럽게 여기는",
+          "isAnswer": false,
+          "from": "w_ashamed#s1",
+          "rationale": "뜻이 비슷한 ashamed의 뜻이다. 사람이 느끼는 마음이라 embarrassing의 뜻이 아니다."
+        }
+      ],
+      "explanation": "embarrassing은 상황이나 일이 사람을 \"난처하게 만드는\" 것이다. 사람이 당황한 상태는 -ed로 끝나는 embarrassed다.",
+      "example": {
+        "en": "Forgetting my lines on stage was really embarrassing.",
+        "ko": "무대에서 대사를 잊어버린 건 정말 난처한 일이었다.",
+        "surface": "embarrassing"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0367_c1",
+      "type": "cloze_choice",
+      "target": "w_embarrassed#s1",
+      "stem": {
+        "en": "Everyone laughed at my mistake, and my face turned red. I felt so ____.",
+        "ko": "모두가 내 실수를 보고 웃었고 얼굴이 빨개졌다. 나는 무척 당황했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "embarrassed",
+          "isAnswer": true,
+          "from": "w_embarrassed#s1",
+          "rationale": "정답. 내가 느낀 상태라서 -ed 형태다."
+        },
+        {
+          "id": "b",
+          "text": "embarrassing",
+          "isAnswer": false,
+          "from": "w_embarrassing#s1",
+          "rationale": "\"남을 난처하게 만드는\"이라 I felt 뒤에서 내 기분을 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "embarrassment",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"당황함\"이라는 명사라 felt so 뒤에 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "embraced",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 embrace(껴안다)의 형태다. \"따뜻이 받아들여진\"이라 웃음거리가 되어 얼굴이 빨개진 상황과 맞지 않는다."
+        }
+      ],
+      "explanation": "얼굴이 빨개진 내 기분을 말하므로 사람의 상태를 나타내는 embarrassed다. embarrassing은 상황이 사람을 난처하게 만든다는 뜻이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0367_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 예문 번역 \"정말 나를 난처하게 만들었다\" 번역투"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 예문 번역을 자연스럽게 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0367_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

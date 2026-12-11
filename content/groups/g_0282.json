@@ -1,0 +1,206 @@
+{
+  "id": "g_0282",
+  "title": "gracious / graceful",
+  "members": [
+    "w_gracious#s1",
+    "w_graceful#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 grace에서 나왔다. graceful은 동작·모습이 \"우아한\"이고, gracious는 사람을 대하는 태도가 정중하고 \"친절한\"이다.",
+  "comparison": [
+    {
+      "member": "w_gracious#s1",
+      "point": "사람을 대하는 태도가 친절하고 정중한"
+    },
+    {
+      "member": "w_graceful#s1",
+      "point": "동작·모습이 우아한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0282_m1",
+      "type": "meaning_choice",
+      "target": "w_graceful#s1",
+      "context": "The ballet dancer moved across the stage with graceful steps.",
+      "options": [
+        {
+          "id": "a",
+          "text": "우아한",
+          "isAnswer": true,
+          "from": "w_graceful#s1",
+          "rationale": "정답. 동작이나 모습이 아름답고 부드러운 것이다."
+        },
+        {
+          "id": "b",
+          "text": "친절한",
+          "isAnswer": false,
+          "from": "w_gracious#s1",
+          "rationale": "같은 grace 계열인 gracious의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "감사하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 grateful(감사하는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "자비로운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "gracious가 신·왕에 대해 쓰일 때의 뜻이다. graceful에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "graceful은 동작·모습이 \"우아한\"이다. 사람을 친절하고 정중하게 대하는 것은 gracious이다.",
+      "example": {
+        "en": "She is the most graceful dancer in the class.",
+        "ko": "그녀는 반에서 가장 우아한 무용수다.",
+        "surface": "graceful"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0282_c1",
+      "type": "cloze_choice",
+      "target": "w_gracious#s1",
+      "stem": {
+        "en": "The queen was ____ to the poor children and gave them gifts.",
+        "ko": "여왕은 가난한 아이들을 친절하게 대하며 선물을 주었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "gracious",
+          "isAnswer": true,
+          "from": "w_gracious#s1",
+          "rationale": "정답. be gracious to ~는 \"~에게 친절하고 너그럽다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "graceful",
+          "isAnswer": false,
+          "from": "w_graceful#s1",
+          "rationale": "동작·모습이 \"우아한\"이라 \"아이들에게 ~하다\"라는 태도를 말하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "glorious",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"영광스러운\"이라 아이들을 대하는 태도와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "grave",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"심각한, 엄숙한\"이라 선물을 준다는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "to the poor children(아이들에게)과 gave them gifts가 단서다. 남을 대하는 친절한 태도는 gracious이고 graceful은 \"우아한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0282_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: graceful의 \"예의 바르고 친절한\" 뜻(Collins·Cambridge) 때문에 문맥 없이 친절한도 정답 후보 → 동작을 말하는 문맥 문장 추가"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 문장 추가: graceful에 \"(어려운 상황에서도) 예의 바르고 친절한\" 뜻이 사전에 있어(Collins·Cambridge) 문맥 없이 친절한이 정답 후보가 됨"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0282_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 번역이 and를 \"친절해서\"로 옮겨 없는 인과를 더함 → 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 번역 수정: 영어에 없는 인과(\"친절해서\")를 뺌"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

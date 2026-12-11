@@ -1,0 +1,201 @@
+{
+  "id": "g_0289",
+  "title": "rinse / conditioner",
+  "members": [
+    "w_rinse#s1",
+    "w_conditioner#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서 머릿결 제품을 \"린스\"라고 부르지만 영어로는 conditioner이다. 영어 rinse는 동사로 물로 \"헹구다\"이다.",
+  "comparison": [
+    {
+      "member": "w_rinse#s1",
+      "point": "동사: 물로 헹구다"
+    },
+    {
+      "member": "w_conditioner#s1",
+      "point": "명사: 머릿결 제품, 한국어 \"린스\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0289_m1",
+      "type": "meaning_choice",
+      "target": "w_rinse#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "헹구다",
+          "isAnswer": true,
+          "from": "w_rinse#s1",
+          "rationale": "정답. 물로 씻어 내는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "린스를 바르다",
+          "isAnswer": false,
+          "from": "w_conditioner#s1",
+          "rationale": "한국어 \"린스\"에서 떠올린 함정이다. 그 제품은 영어로 conditioner이다."
+        },
+        {
+          "id": "c",
+          "text": "문지르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "씻는 동작에서 떠올리기 쉽지만 rub의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "말리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "머리 감기 과정에서 떠올리기 쉽지만 dry의 뜻이다."
+        }
+      ],
+      "explanation": "동사 rinse는 물로 \"헹구다\"이다. 한국어 \"린스\"라고 부르는 머릿결 제품은 conditioner이다.",
+      "example": {
+        "en": "Rinse your mouth with water after eating.",
+        "ko": "먹은 뒤에는 물로 입을 헹궈라.",
+        "surface": "Rinse"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0289_m2",
+      "type": "meaning_choice",
+      "target": "w_conditioner#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "린스",
+          "isAnswer": true,
+          "from": "w_conditioner#s1",
+          "rationale": "정답. 샴푸 뒤에 머릿결을 부드럽게 하려고 바르는 제품이다."
+        },
+        {
+          "id": "b",
+          "text": "헹굼",
+          "isAnswer": false,
+          "from": "w_rinse#s1",
+          "rationale": "rinse의 뜻이다. 이름이 \"린스\"와 같아 헷갈리기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "샴푸",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "머리를 감을 때 함께 쓰는 shampoo(샴푸)에서 떠올리기 쉬운 오답이다. 샴푸와 린스(conditioner)는 다른 제품이다."
+        },
+        {
+          "id": "d",
+          "text": "염색약",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "머리에 바르는 제품이지만 hair dye의 뜻이다."
+        }
+      ],
+      "explanation": "한국어로 \"린스\"라 부르는 머릿결 제품은 영어로 conditioner이다. rinse는 \"헹구다, 헹굼\"이다.",
+      "example": {
+        "en": "This conditioner makes my hair soft and smooth.",
+        "ko": "이 린스를 쓰면 머리카락이 부드럽고 매끄러워진다.",
+        "surface": "conditioner"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0289_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0289_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: conditioner = air conditioner가 사전(Random House 미국판)에 실림 → 에어컨 오답을 샴푸로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 에어컨→샴푸: conditioner가 미국 사전(Random House)에 air conditioner의 뜻으로 실려 있어 복수 정답 위험"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

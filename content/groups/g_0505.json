@@ -1,0 +1,201 @@
+{
+  "id": "g_0505",
+  "title": "long (갈망하다)",
+  "members": [
+    "w_long#s1",
+    "w_long#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"긴\"으로만 알기 쉽다. 동사 long for ~는 \"~을 갈망하다, 몹시 그리워하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_long#s1",
+      "point": "형용사: 긴"
+    },
+    {
+      "member": "w_long#s2",
+      "point": "동사: 갈망하다 (long for ~)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0505_m1",
+      "type": "meaning_choice",
+      "target": "w_long#s2",
+      "context": "After six months abroad, I long for my mother's cooking.",
+      "options": [
+        {
+          "id": "a",
+          "text": "갈망하다",
+          "isAnswer": true,
+          "from": "w_long#s2",
+          "rationale": "정답. long for ~는 \"~을 몹시 바라다, 그리워하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "길게 늘이다",
+          "isAnswer": false,
+          "from": "w_long#s1",
+          "rationale": "아는 뜻 \"긴\"에서 짐작한 함정이다. long은 이 뜻의 동사로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "속하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 belong(속하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "오래 머물다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"긴 시간\"에서 짐작하기 쉬운 오답이다. long은 이 뜻의 동사로 쓰지 않는다."
+        }
+      ],
+      "explanation": "주어 I 뒤 동사로 쓰였고 for가 이어진다. long for ~는 \"~을 갈망하다\"이다.",
+      "example": {
+        "en": "Many city workers long for a quiet life in the country.",
+        "ko": "많은 도시 직장인이 시골의 조용한 삶을 갈망한다.",
+        "surface": "long"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0505_m2",
+      "type": "meaning_choice",
+      "target": "w_long#s1",
+      "context": "We waited a long time for the bus in the rain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "긴",
+          "isAnswer": true,
+          "from": "w_long#s1",
+          "rationale": "정답. a long time은 \"긴 시간\"이다."
+        },
+        {
+          "id": "b",
+          "text": "갈망하는",
+          "isAnswer": false,
+          "from": "w_long#s2",
+          "rationale": "뒤에 for가 있어 long for(갈망하다)로 착각하기 쉬운 함정이다. 여기서는 time을 꾸민다."
+        },
+        {
+          "id": "c",
+          "text": "속한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 belong(속하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "외로운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 lonely(외로운)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "long이 a와 time 사이에서 time을 꾸민다. for는 wait for(기다리다)에 붙은 말이라 long for가 아니다.",
+      "example": {
+        "en": "It was a long day, so I went to bed early.",
+        "ko": "긴 하루여서 나는 일찍 잠자리에 들었다.",
+        "surface": "long"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0505_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0505_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "rejected",
+          "notes": "탈락(R01): a long time의 \"긴\"은 누구나 아는 뜻이고, long ... for(갈망하다) 함정은 단어가 떨어져 있어 작동하지 않는다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "탈락(R01): a long time의 \"긴\"은 누구나 아는 뜻이고, long ... for(갈망하다) 함정은 단어가 떨어져 있어 작동하지 않는다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

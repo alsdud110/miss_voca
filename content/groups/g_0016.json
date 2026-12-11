@@ -1,0 +1,194 @@
+{
+  "id": "g_0016",
+  "title": "lose / miss",
+  "members": [
+    "w_lose#s1",
+    "w_miss#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 \"놓치다·잃다\"로 겹쳐 보인다. lose는 가지고 있던 물건을 잃어버리는 것이고, miss는 기회·교통편을 놓치는 것이다.",
+  "comparison": [
+    {
+      "member": "w_lose#s1",
+      "point": "가지고 있던 것을 잃어버리다"
+    },
+    {
+      "member": "w_miss#s1",
+      "point": "버스·기회·장면을 놓치다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0016_m1",
+      "type": "meaning_choice",
+      "target": "w_lose#s1",
+      "context": "I lost my glasses and can't find them anywhere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "잃어버리다",
+          "isAnswer": true,
+          "from": "w_lose#s1",
+          "rationale": "정답. 가지고 있던 안경이 어디 있는지 모르게 된 것이다."
+        },
+        {
+          "id": "b",
+          "text": "놓치다",
+          "isAnswer": false,
+          "from": "w_miss#s1",
+          "rationale": "함께 헷갈리는 miss의 뜻이다. 버스나 기회를 놓칠 때 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "지다",
+          "isAnswer": false,
+          "from": "w_lose#s2",
+          "rationale": "lose의 다른 뜻이지만 경기·싸움에서 쓴다. 안경과는 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "느슨하게 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 loose·loosen에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "안경을 어디서도 찾을 수 없다는 문맥이라 lose는 \"잃어버리다\"이다. 버스나 기회를 \"놓치다\"는 miss다.",
+      "example": {
+        "en": "Many people lose their umbrellas on rainy days.",
+        "ko": "비 오는 날에는 우산을 잃어버리는 사람이 많다.",
+        "surface": "lose"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0016_c1",
+      "type": "cloze_choice",
+      "target": "w_miss#s1",
+      "stem": {
+        "en": "Hurry up, or we'll ____ the last train.",
+        "ko": "서둘러, 안 그러면 막차를 놓친다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "miss",
+          "isAnswer": true,
+          "from": "w_miss#s1",
+          "rationale": "정답. 기차·버스를 제때 타지 못하는 것은 miss다."
+        },
+        {
+          "id": "b",
+          "text": "lose",
+          "isAnswer": false,
+          "from": "w_lose#s1",
+          "rationale": "가지고 있던 것을 잃어버리는 말이라 기차를 놓치는 데는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lack",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부족하다\"라서 기차를 목적어로 쓰면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mix",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"섞다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "서두르지 않으면 막차를 타지 못한다는 문맥이다. 교통편을 놓치는 것은 miss이고, lose는 가진 물건을 잃어버리는 것이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0016_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0016_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

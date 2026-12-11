@@ -1,0 +1,200 @@
+{
+  "id": "g_0477",
+  "title": "desert / dessert",
+  "members": [
+    "w_desert#s1",
+    "w_dessert#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "s가 하나면 desert, 둘이면 dessert다. desert는 \"사막\", dessert는 식사 뒤에 먹는 \"후식\"이다.",
+  "comparison": [
+    {
+      "member": "w_desert#s1",
+      "point": "s 하나: 사막"
+    },
+    {
+      "member": "w_dessert#s1",
+      "point": "s 둘: 후식"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0477_m1",
+      "type": "meaning_choice",
+      "target": "w_dessert#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "후식",
+          "isAnswer": true,
+          "from": "w_dessert#s1",
+          "rationale": "정답. 식사 끝에 먹는 단 음식이다."
+        },
+        {
+          "id": "b",
+          "text": "사막",
+          "isAnswer": false,
+          "from": "w_desert#s1",
+          "rationale": "s가 하나인 desert의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "반찬",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "음식과 관련된 말이라 끌리기 쉽지만 dessert는 식사 뒤에 먹는 단 음식이다."
+        },
+        {
+          "id": "d",
+          "text": "모래 언덕",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "desert(사막)에서 연상하기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "dessert는 식사 끝에 먹는 \"후식\"이다. s가 하나인 desert는 \"사막\"이다.",
+      "example": {
+        "en": "We had ice cream for dessert after dinner.",
+        "ko": "우리는 저녁을 먹고 후식으로 아이스크림을 먹었다.",
+        "surface": "dessert"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0477_c1",
+      "type": "cloze_choice",
+      "target": "w_desert#s1",
+      "stem": {
+        "en": "Camels can walk for days across the hot, dry ____.",
+        "ko": "낙타는 덥고 메마른 사막을 며칠 동안 걸을 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "desert",
+          "isAnswer": true,
+          "from": "w_desert#s1",
+          "rationale": "정답. 덥고 메마른 땅이 사막이다."
+        },
+        {
+          "id": "b",
+          "text": "dessert",
+          "isAnswer": false,
+          "from": "w_dessert#s1",
+          "rationale": "\"후식\"이라서 걸어서 건너는 곳이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "debt",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빚\"이라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "desk",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자 des-가 같은 desk(책상)라서 낙타가 며칠씩 걸어 건너는 곳이 될 수 없다."
+        }
+      ],
+      "explanation": "hot, dry와 낙타가 걸어서 건넌다는 내용이 단서다. 사막은 s가 하나인 desert이고, dessert는 \"후식\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0477_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0477_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "W: dozen은 desert와 철자·소리 연관이 없어 보자마자 지워짐"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 약한 오답 교체: dozen → desk(철자 des-가 같음)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

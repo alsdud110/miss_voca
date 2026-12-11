@@ -1,0 +1,194 @@
+{
+  "id": "g_0288",
+  "title": "handle / wheel",
+  "members": [
+    "w_handle#s1",
+    "w_wheel#s2"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서는 자동차 운전대를 \"핸들\"이라 부르지만 영어로는 (steering) wheel이다. 영어 handle은 문이나 가방의 \"손잡이\"이다.",
+  "comparison": [
+    {
+      "member": "w_handle#s1",
+      "point": "문·가방·컵의 손잡이"
+    },
+    {
+      "member": "w_wheel#s2",
+      "point": "자동차 운전대 (steering wheel)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0288_m1",
+      "type": "meaning_choice",
+      "target": "w_handle#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "손잡이",
+          "isAnswer": true,
+          "from": "w_handle#s1",
+          "rationale": "정답. 손으로 쥐는 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "운전대",
+          "isAnswer": false,
+          "from": "w_wheel#s2",
+          "rationale": "한국어 \"핸들\"의 뜻이다. 영어로는 (steering) wheel이다."
+        },
+        {
+          "id": "c",
+          "text": "바퀴",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "자동차 \"핸들\"에서 떠올린 wheel의 기본 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "손바닥",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hand(손)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "영어 handle은 \"손잡이\"이다. 한국어로 자동차 \"핸들\"이라 부르는 운전대는 wheel이다.",
+      "example": {
+        "en": "The handle of my bag broke on the way home.",
+        "ko": "집에 오는 길에 가방 손잡이가 부러졌다.",
+        "surface": "handle"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0288_c1",
+      "type": "cloze_choice",
+      "target": "w_wheel#s2",
+      "stem": {
+        "en": "Keep both hands on the ____ while you are driving.",
+        "ko": "운전하는 동안에는 두 손을 운전대에 올려 두어라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "wheel",
+          "isAnswer": true,
+          "from": "w_wheel#s2",
+          "rationale": "정답. 자동차 운전대는 (steering) wheel이다."
+        },
+        {
+          "id": "b",
+          "text": "handle",
+          "isAnswer": false,
+          "from": "w_handle#s1",
+          "rationale": "한국어 \"핸들\"에 끌린 함정이다. 영어 handle은 \"손잡이\"이고 자동차 운전대를 말하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "horn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"경적\"이라 운전 중 두 손을 올려 두는 곳이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "mirror",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"거울\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "driving(운전하는)과 both hands가 단서다. 자동차 운전대는 wheel이다. 한국어 \"핸들\"은 영어 handle과 뜻이 다르다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0288_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0288_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "g_0168",
+  "title": "crown / clown",
+  "members": [
+    "w_crown#s1",
+    "w_clown#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "sound"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "r과 l 한 글자만 다르고, 한국어로는 둘 다 \"크라운/클라운\"으로 비슷하게 들린다. crown은 \"왕관\", clown은 \"광대\"다.",
+  "comparison": [
+    {
+      "member": "w_crown#s1",
+      "point": "왕이 머리에 쓰는 관"
+    },
+    {
+      "member": "w_clown#s1",
+      "point": "서커스에서 사람을 웃기는 광대"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0168_m1",
+      "type": "meaning_choice",
+      "target": "w_clown#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "광대",
+          "isAnswer": true,
+          "from": "w_clown#s1",
+          "rationale": "정답. 우스운 분장으로 사람을 웃기는 사람이다."
+        },
+        {
+          "id": "b",
+          "text": "왕관",
+          "isAnswer": false,
+          "from": "w_crown#s1",
+          "rationale": "r과 l만 다른 crown의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "군중",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 crowd(군중)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구름",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cloud(구름)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "clown은 \"광대\"다. l 대신 r이 들어간 crown은 \"왕관\"이다.",
+      "example": {
+        "en": "The clown made the children laugh with his big red nose.",
+        "ko": "광대는 커다란 빨간 코로 아이들을 웃게 했다.",
+        "surface": "clown"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0168_m2",
+      "type": "meaning_choice",
+      "target": "w_crown#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "왕관",
+          "isAnswer": true,
+          "from": "w_crown#s1",
+          "rationale": "정답. 왕이나 여왕이 머리에 쓰는 관이다."
+        },
+        {
+          "id": "b",
+          "text": "광대",
+          "isAnswer": false,
+          "from": "w_clown#s1",
+          "rationale": "r과 l만 다른 clown의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "군중",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 crowd(군중)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구름",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cloud(구름)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "crown은 \"왕관\"이다. r 대신 l이 들어간 clown은 \"광대\"다.",
+      "example": {
+        "en": "The queen wore a gold crown covered with jewels.",
+        "ko": "여왕은 보석이 박힌 금관을 썼다.",
+        "surface": "crown"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0168_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0168_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

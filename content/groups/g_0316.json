@@ -1,0 +1,194 @@
+{
+  "id": "g_0316",
+  "title": "compulsive / compulsory",
+  "members": [
+    "w_compulsive#s1",
+    "w_compulsory#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 compel(강요하다)과 관련되고 끝만 다르다. compulsive는 마음속 충동을 못 이기는 \"강박적인\", compulsory는 규칙이 시키는 \"의무적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_compulsive#s1",
+      "point": "충동을 억누르지 못하는"
+    },
+    {
+      "member": "w_compulsory#s1",
+      "point": "규칙상 꼭 해야 하는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0316_m1",
+      "type": "meaning_choice",
+      "target": "w_compulsory#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "의무적인",
+          "isAnswer": true,
+          "from": "w_compulsory#s1",
+          "rationale": "정답. 규칙이나 법으로 꼭 해야 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "강박적인",
+          "isAnswer": false,
+          "from": "w_compulsive#s1",
+          "rationale": "끝만 다른 compulsive의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "포괄적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 comprehensive(포괄적인)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "경쟁적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 competitive(경쟁적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "compulsory는 규칙으로 정해져 꼭 해야 하는 \"의무적인\"이다. 마음속 충동을 못 이기는 \"강박적인\"은 compulsive이다.",
+      "example": {
+        "en": "Wearing a helmet is compulsory on this construction site.",
+        "ko": "이 공사장에서는 안전모 착용이 의무다.",
+        "surface": "compulsory"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0316_c1",
+      "type": "cloze_choice",
+      "target": "w_compulsive#s1",
+      "stem": {
+        "en": "He is a ____ gambler who cannot stop betting even when he loses.",
+        "ko": "그는 돈을 잃어도 도박을 멈추지 못하는 강박적인 도박꾼이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "compulsive",
+          "isAnswer": true,
+          "from": "w_compulsive#s1",
+          "rationale": "정답. 충동을 억누르지 못하는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "compulsory",
+          "isAnswer": false,
+          "from": "w_compulsory#s1",
+          "rationale": "\"의무적인\"이라서 사람(도박꾼)을 꾸미면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "comprehensive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"포괄적인\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "complimentary",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"칭찬하는, 무료의\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "멈추지 못한다(cannot stop)가 단서다. 충동을 못 이기는 것은 compulsive이고, compulsory는 규칙상 \"의무적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0316_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0316_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

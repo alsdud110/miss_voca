@@ -1,0 +1,206 @@
+{
+  "id": "g_0304",
+  "title": "ensure / insure",
+  "members": [
+    "w_ensure#s1",
+    "w_insure#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음과 철자가 비슷하고 둘 다 \"확보하다, 보장하다\"처럼 들린다. ensure는 어떤 일이 반드시 되게 하는 것이고, insure는 보험을 드는 것이다.",
+  "comparison": [
+    {
+      "member": "w_ensure#s1",
+      "point": "반드시 그렇게 되게 하다"
+    },
+    {
+      "member": "w_insure#s1",
+      "point": "집·차·건강 등을 보험에 들다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0304_m1",
+      "type": "meaning_choice",
+      "target": "w_ensure#s1",
+      "context": "Check the address twice to ensure the package arrives safely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "확실히 하다",
+          "isAnswer": true,
+          "from": "w_ensure#s1",
+          "rationale": "정답. 어떤 일이 반드시 그렇게 되도록 하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "보험에 들다",
+          "isAnswer": false,
+          "from": "w_insure#s1",
+          "rationale": "발음이 비슷한 insure의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "견디다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 endure(견디다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비난하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 censure(비난하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ensure는 어떤 일이 반드시 되도록 \"확실히 하다\"이다. 보험과 관련된 말은 insure이다.",
+      "example": {
+        "en": "Please ensure that all the windows are closed before you leave.",
+        "ko": "나가기 전에 창문이 모두 닫혔는지 확실히 해 주세요.",
+        "surface": "ensure"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0304_c1",
+      "type": "cloze_choice",
+      "target": "w_insure#s1",
+      "stem": {
+        "en": "The house was ____ for $300,000, so the owners got the money after the fire.",
+        "ko": "그 집은 30만 달러짜리 보험에 들어 있어서 주인은 화재 뒤 그 돈을 받았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "insured",
+          "isAnswer": true,
+          "from": "w_insure#s1",
+          "rationale": "정답. 보험에 들어 있어 화재 뒤 보험금을 받았다는 흐름이다."
+        },
+        {
+          "id": "b",
+          "text": "ensured",
+          "isAnswer": false,
+          "from": "w_ensure#s1",
+          "rationale": "\"확실히 했다\"라서 금액(for $300,000)과 함께 쓰면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "endured",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"견뎠다\"라서 집과 금액을 함께 쓰면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "censured",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비난받았다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "금액(for $300,000)과 화재 뒤 돈을 받았다는 내용이 단서다. 보험에 드는 것은 insure이고, ensure는 \"확실히 하다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0304_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: 사전(Random House)에 ensure = insure 뜻이 실림 → 문맥 없으면 보험에 들다도 정답 후보. 문맥 문장 추가"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 문장 추가: ensure에 insure(보험에 들다) 뜻이 사전(Random House)에 실려 있어 문맥 없이 보험에 들다가 정답 후보가 됨"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0304_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "rejected",
+          "notes": "X3/R02: ensure = insure 뜻이 사전(Random House)에 실려 ensured도 정답 후보. 보험 문맥에서 ensure를 배제할 수 없어 탈락"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "탈락(R02): 사전(Random House)에 ensure = insure가 실려 있어 \"The house was ensured for $300,000\"도 정답 후보가 된다. 보험 문맥에서는 ensure를 배제할 문장을 만들 수 없다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

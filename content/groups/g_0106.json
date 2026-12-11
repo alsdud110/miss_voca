@@ -1,0 +1,194 @@
+{
+  "id": "g_0106",
+  "title": "just / justly",
+  "members": [
+    "w_just#s1",
+    "w_justly#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "just를 \"방금, 단지\"로 알고 있으면 justly도 그 뜻의 부사로 짐작하기 쉽다. justly는 형용사 just(공정한)에서 온 \"정당하게\"이다.",
+  "comparison": [
+    {
+      "member": "w_just#s1",
+      "point": "부사: 방금 (단지라는 뜻도)"
+    },
+    {
+      "member": "w_justly#s1",
+      "point": "부사: 정당하게, 마땅히"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0106_m1",
+      "type": "meaning_choice",
+      "target": "w_justly#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "정당하게",
+          "isAnswer": true,
+          "from": "w_justly#s1",
+          "rationale": "정답. 공정하고 마땅한 방식으로라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "방금",
+          "isAnswer": false,
+          "from": "w_just#s1",
+          "rationale": "부사 just의 뜻이다. justly에는 이 뜻이 없다."
+        },
+        {
+          "id": "c",
+          "text": "단지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "부사 just의 다른 뜻이다. justly에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "겨우",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "부사 just(겨우, 간신히)에서 떠올리기 쉬운 오답이다. justly에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "justly는 형용사 just(공정한)에서 온 \"정당하게\"이다. \"방금, 단지\"는 -ly 없는 부사 just다.",
+      "example": {
+        "en": "The judge treated everyone justly.",
+        "ko": "판사는 모든 사람을 공정하게 대했다.",
+        "surface": "justly"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0106_c1",
+      "type": "cloze_choice",
+      "target": "w_just#s1",
+      "stem": {
+        "en": "The bus has ____ left, so we have to wait for the next one.",
+        "ko": "버스가 방금 떠나서 우리는 다음 버스를 기다려야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "just",
+          "isAnswer": true,
+          "from": "w_just#s1",
+          "rationale": "정답. has just left는 \"방금 떠났다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "justly",
+          "isAnswer": false,
+          "from": "w_justly#s1",
+          "rationale": "\"정당하게\"라서 버스가 떠났다는 문장과 맞지 않는다. -ly를 붙여 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "jointly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"공동으로\"라서 버스가 떠났다는 문장과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mostly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"대부분\"이라서 버스 한 대가 떠났다는 문장과 맞지 않는다."
+        }
+      ],
+      "explanation": "다음 버스를 기다려야 한다는 내용이 단서다. \"방금\"은 just이고, justly는 \"정당하게\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0106_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0106_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0171",
+  "title": "pedal / peddle",
+  "members": [
+    "w_pedal#s1",
+    "w_peddle#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "발음이 거의 같다. pedal은 자전거 \"페달을 밟다\", peddle은 물건을 들고 \"팔러 다니다\"이다.",
+  "comparison": [
+    {
+      "member": "w_pedal#s1",
+      "point": "자전거 페달을 밟다"
+    },
+    {
+      "member": "w_peddle#s1",
+      "point": "물건을 들고 다니며 팔다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0171_m1",
+      "type": "meaning_choice",
+      "target": "w_peddle#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "팔러 다니다",
+          "isAnswer": true,
+          "from": "w_peddle#s1",
+          "rationale": "정답. 물건을 들고 이곳저곳 다니며 파는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "페달을 밟다",
+          "isAnswer": false,
+          "from": "w_pedal#s1",
+          "rationale": "발음이 거의 같은 pedal의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "간섭하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 meddle(간섭하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "노를 젓다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 paddle(노를 젓다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "peddle은 물건을 \"팔러 다니다\"이다. 소리가 같은 pedal은 자전거 \"페달을 밟다\"이다.",
+      "example": {
+        "en": "The old man peddled fruit from door to door.",
+        "ko": "노인은 집집마다 과일을 팔러 다녔다.",
+        "surface": "peddled"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0171_c1",
+      "type": "cloze_choice",
+      "target": "w_pedal#s1",
+      "stem": {
+        "en": "She had to ____ hard to ride her bike up the steep hill.",
+        "ko": "그녀는 자전거로 가파른 언덕을 오르려고 페달을 힘껏 밟아야 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pedal",
+          "isAnswer": true,
+          "from": "w_pedal#s1",
+          "rationale": "정답. 자전거의 페달을 밟는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "peddle",
+          "isAnswer": false,
+          "from": "w_peddle#s1",
+          "rationale": "\"팔러 다니다\"라서 자전거로 언덕을 오른다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "paddle",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"노를 젓다\"라서 자전거와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "meddle",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"간섭하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "ride her bike up the steep hill(자전거로 언덕을 오르다)이 단서다. 자전거는 pedal을 밟는다. peddle은 소리만 같은 \"팔러 다니다\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0171_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0171_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

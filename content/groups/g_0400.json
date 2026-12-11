@@ -1,0 +1,195 @@
+{
+  "id": "g_0400",
+  "title": "execute (처형하다)",
+  "members": [
+    "w_execute#s1",
+    "w_execute#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "execute를 계획을 \"실행하다\"로만 알기 쉽다. 사람이 목적어면 사형을 집행해 \"처형하다\"라는 뜻이 된다.",
+  "comparison": [
+    {
+      "member": "w_execute#s1",
+      "point": "계획·명령을 실행하다"
+    },
+    {
+      "member": "w_execute#s2",
+      "point": "사람을 처형하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0400_m1",
+      "type": "meaning_choice",
+      "target": "w_execute#s2",
+      "context": "The king ordered the traitor to be executed at dawn.",
+      "options": [
+        {
+          "id": "a",
+          "text": "처형하다",
+          "isAnswer": true,
+          "from": "w_execute#s2",
+          "rationale": "정답. 반역자를 새벽에 사형시킨다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "실행하다",
+          "isAnswer": false,
+          "from": "w_execute#s1",
+          "rationale": "아는 뜻 \"실행하다\"에서 떠올린 함정이다. 목적어가 사람(the traitor)이면 이 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "추방하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "왕이 반역자를 벌한다는 문맥에서 떠올리기 쉽지만 exile의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "체포하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "반역자라는 문맥에서 떠올리기 쉽지만 arrest의 뜻이다."
+        }
+      ],
+      "explanation": "목적어가 사람(the traitor, 반역자)이다. 이때 execute는 \"처형하다\"이다. 계획이나 명령이 목적어일 때는 \"실행하다\"이다.",
+      "example": {
+        "en": "The prisoner was executed in 1820.",
+        "ko": "그 죄수는 1820년에 처형되었다.",
+        "surface": "executed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0400_m2",
+      "type": "meaning_choice",
+      "target": "w_execute#s1",
+      "context": "The team executed the plan perfectly and won the game.",
+      "options": [
+        {
+          "id": "a",
+          "text": "실행하다",
+          "isAnswer": true,
+          "from": "w_execute#s1",
+          "rationale": "정답. 세운 계획을 그대로 해냈다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "처형하다",
+          "isAnswer": false,
+          "from": "w_execute#s2",
+          "rationale": "execute의 다른 뜻이지만 목적어가 사람일 때 쓴다. 계획은 처형할 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "계획하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "the plan에서 떠올리기 쉽지만 execute는 계획을 세우는 것이 아니라 해내는 것이다."
+        },
+        {
+          "id": "d",
+          "text": "면제하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 exempt(면제하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "목적어가 the plan(계획)이므로 execute는 \"실행하다\"이다. 사람이 목적어면 \"처형하다\"가 된다.",
+      "example": {
+        "en": "The workers executed the boss's orders without any questions.",
+        "ko": "직원들은 사장의 지시를 아무 질문 없이 실행했다.",
+        "surface": "executed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0400_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0400_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

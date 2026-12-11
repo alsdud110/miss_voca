@@ -1,0 +1,194 @@
+{
+  "id": "g_0475",
+  "title": "interested / interesting",
+  "members": [
+    "w_interested#s1",
+    "w_interesting#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "같은 interest에서 끝만 -ed와 -ing로 다르다. interested는 관심을 느끼는 사람, interesting은 관심을 끄는 대상에 쓴다.",
+  "comparison": [
+    {
+      "member": "w_interested#s1",
+      "point": "-ed: 관심을 느끼는 쪽(사람)"
+    },
+    {
+      "member": "w_interesting#s1",
+      "point": "-ing: 흥미를 느끼게 하는 쪽(대상)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0475_m1",
+      "type": "meaning_choice",
+      "target": "w_interesting#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "흥미로운",
+          "isAnswer": true,
+          "from": "w_interesting#s1",
+          "rationale": "정답. 대상이 관심을 끈다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "관심 있는",
+          "isAnswer": false,
+          "from": "w_interested#s1",
+          "rationale": "-ed가 붙은 interested의 뜻이다. 관심을 느끼는 사람에게 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "이자가 붙는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "명사 interest(이자)에서 짐작하기 쉬운 오답이다. interesting에는 이 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "신이 난",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-ed/-ing 짝인 excited(신이 난)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "interesting은 대상이 관심을 끄는 \"흥미로운\"이다. 관심을 느끼는 사람 쪽은 -ed가 붙은 interested다.",
+      "example": {
+        "en": "The museum has an interesting collection of old maps.",
+        "ko": "그 박물관에는 옛 지도들의 흥미로운 수집품이 있다.",
+        "surface": "interesting"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0475_c1",
+      "type": "cloze_choice",
+      "target": "w_interested#s1",
+      "stem": {
+        "en": "The students were not ____ in the lecture, so many of them fell asleep.",
+        "ko": "학생들은 강의에 관심이 없어서 많은 학생이 잠들었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "interested",
+          "isAnswer": true,
+          "from": "w_interested#s1",
+          "rationale": "정답. 학생들이 관심을 느끼지 못했다는 뜻이다. be interested in ~ 형태로 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "interesting",
+          "isAnswer": false,
+          "from": "w_interesting#s1",
+          "rationale": "\"흥미로운\"은 관심을 끄는 대상에 쓴다. 학생들이 강의를 듣다 잠든 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "bored",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지루해하지 않아서 잠들었다\"가 되어 앞뒤가 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "boring",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"학생들이 지루한 사람이 아니어서 잠들었다\"가 되어 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "주어가 강의를 듣는 학생이고, 그래서 잠들었다(fell asleep)는 결과가 단서다. 관심을 느끼는 쪽은 interested, 관심을 끄는 쪽은 interesting이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0475_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0475_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

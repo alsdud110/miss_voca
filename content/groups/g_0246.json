@@ -1,0 +1,194 @@
+{
+  "id": "g_0246",
+  "title": "incredible / incredulous",
+  "members": [
+    "w_incredible#s1",
+    "w_incredulous#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "같은 cred-(믿다)에서 나왔고 끝만 다르다. incredible은 믿기 어려울 만큼 \"놀라운\", incredulous는 사람이 \"믿지 않는\"이다.",
+  "comparison": [
+    {
+      "member": "w_incredible#s1",
+      "point": "믿기 어려울 만큼 놀라운 (대상에 쓴다)"
+    },
+    {
+      "member": "w_incredulous#s1",
+      "point": "믿지 않는 듯한 (사람·표정에 쓴다)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0246_m1",
+      "type": "meaning_choice",
+      "target": "w_incredulous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "믿지 않는",
+          "isAnswer": true,
+          "from": "w_incredulous#s1",
+          "rationale": "정답. 사람이 의심하며 믿지 않는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "놀라운",
+          "isAnswer": false,
+          "from": "w_incredible#s1",
+          "rationale": "-ible로 끝나는 incredible의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "잘 믿는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "in-이 없는 credulous의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "믿을 만한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "in-이 없는 credible의 뜻이다."
+        }
+      ],
+      "explanation": "incredulous는 사람이 \"믿지 않는\"이다. incredible은 믿기 어려울 만큼 \"놀라운\"이다.",
+      "example": {
+        "en": "She gave me an incredulous look when I told her the news.",
+        "ko": "내가 그 소식을 전하자 그녀는 믿지 않는 눈빛으로 나를 봤다.",
+        "surface": "incredulous"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0246_c1",
+      "type": "cloze_choice",
+      "target": "w_incredible#s1",
+      "stem": {
+        "en": "The view from the top of the mountain was absolutely ____.",
+        "ko": "산꼭대기에서 본 경치는 정말 놀라웠다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "incredible",
+          "isAnswer": true,
+          "from": "w_incredible#s1",
+          "rationale": "정답. 경치가 믿기 어려울 만큼 놀랍다."
+        },
+        {
+          "id": "b",
+          "text": "incredulous",
+          "isAnswer": false,
+          "from": "w_incredulous#s1",
+          "rationale": "\"믿지 않는\"이라 사람에게 쓴다. 경치는 믿거나 의심하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "credulous",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"잘 믿는\"이라 사람에게 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "inedible",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"먹을 수 없는\"이라 경치와 맞지 않는다."
+        }
+      ],
+      "explanation": "경치가 믿기 어려울 만큼 \"놀라운\" 것이므로 incredible이다. incredulous는 사람이 \"믿지 않는\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0246_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0246_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

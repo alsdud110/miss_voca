@@ -1,0 +1,200 @@
+{
+  "id": "g_0200",
+  "title": "fine (벌금·고운)",
+  "members": [
+    "w_fine#s1",
+    "w_fine#s2",
+    "w_fine#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "fine을 \"좋은, 괜찮은\"으로만 알기 쉽다. 명사로는 \"벌금\", 가루나 모래를 말할 때는 \"고운\"으로 쓴다.",
+  "comparison": [
+    {
+      "member": "w_fine#s1",
+      "point": "형용사: 좋은, 괜찮은"
+    },
+    {
+      "member": "w_fine#s2",
+      "point": "명사: 벌금"
+    },
+    {
+      "member": "w_fine#s3",
+      "point": "형용사: (가루·모래가) 고운"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0200_m1",
+      "type": "meaning_choice",
+      "target": "w_fine#s2",
+      "context": "He had to pay a fine because he parked in the wrong place.",
+      "options": [
+        {
+          "id": "a",
+          "text": "벌금",
+          "isAnswer": true,
+          "from": "w_fine#s2",
+          "rationale": "정답. 주차를 잘못해서 내야 하는 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "좋은 점",
+          "isAnswer": false,
+          "from": "w_fine#s1",
+          "rationale": "아는 뜻 \"좋은\"을 명사처럼 읽은 함정이다. pay a fine은 \"벌금을 내다\"이다."
+        },
+        {
+          "id": "c",
+          "text": "요금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "pay와 함께 떠올리기 쉬운 fee의 뜻이다. fine은 규칙을 어겨 내는 돈이다."
+        },
+        {
+          "id": "d",
+          "text": "보증금",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈을 낸다는 문맥에서 떠올리기 쉬운 deposit의 뜻이다."
+        }
+      ],
+      "explanation": "pay a fine은 \"벌금을 내다\"이고, 이유는 because 뒤의 잘못된 주차다. 형용사 fine(좋은)과 달리 여기서는 명사다.",
+      "example": {
+        "en": "The library charges a small fine for late books.",
+        "ko": "도서관은 늦게 반납한 책에 적은 벌금을 물린다.",
+        "surface": "fine"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0200_m2",
+      "type": "meaning_choice",
+      "target": "w_fine#s3",
+      "context": "The sand on this beach is as fine as flour.",
+      "options": [
+        {
+          "id": "a",
+          "text": "고운",
+          "isAnswer": true,
+          "from": "w_fine#s3",
+          "rationale": "정답. 밀가루만큼 입자가 잘고 곱다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "좋은",
+          "isAnswer": false,
+          "from": "w_fine#s1",
+          "rationale": "아는 뜻에서 온 함정이다. 밀가루와 견주는 것은 품질이 아니라 입자의 크기다."
+        },
+        {
+          "id": "c",
+          "text": "거친",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fine의 반대말 coarse의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "축축한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모래사장 문맥에서 떠올리기 쉬운 오답이다. fine에는 이런 뜻이 없다."
+        }
+      ],
+      "explanation": "as fine as flour(밀가루만큼)가 단서다. 입자가 잘다는 뜻이라 \"고운\"이다. 아는 뜻 \"좋은\"과 구분한다.",
+      "example": {
+        "en": "She sifted the fine powder into a bowl.",
+        "ko": "그녀는 고운 가루를 체에 걸러 그릇에 담았다.",
+        "surface": "fine"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0200_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0200_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

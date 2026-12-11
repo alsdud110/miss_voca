@@ -1,0 +1,207 @@
+{
+  "id": "g_0139",
+  "title": "judicial / judicious",
+  "members": [
+    "w_judicial#s1",
+    "w_judicious#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 judge 계열이고 끝만 다르다. judicial은 법원에 관한 \"사법의\", judicious는 판단이 현명한 \"분별 있는\"이다.",
+  "comparison": [
+    {
+      "member": "w_judicial#s1",
+      "point": "법원·재판에 관한 (-ial)"
+    },
+    {
+      "member": "w_judicious#s1",
+      "point": "판단이 현명한 (-ious)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0139_m1",
+      "type": "meaning_choice",
+      "target": "w_judicious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "분별 있는",
+          "isAnswer": true,
+          "from": "w_judicious#s1",
+          "rationale": "정답. 상황을 잘 판단해 현명하게 고른다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "사법의",
+          "isAnswer": false,
+          "from": "w_judicial#s1",
+          "rationale": "끝이 -ial인 judicial의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "맛있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-icious로 끝나는 delicious와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "편견 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "judge(판단하다)에서 prejudice(편견)를 떠올린 함정이다."
+        }
+      ],
+      "explanation": "judicious는 판단이 현명한 \"분별 있는\"이다. 끝이 -ial인 judicial은 \"사법의\"이다.",
+      "example": {
+        "en": "A judicious leader listens carefully before making a decision.",
+        "ko": "분별 있는 지도자는 결정을 내리기 전에 귀 기울여 듣는다.",
+        "surface": "judicious"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0139_m2",
+      "type": "meaning_choice",
+      "target": "w_judicial#s1",
+      "context": "The case is now in the hands of the judicial system.",
+      "options": [
+        {
+          "id": "a",
+          "text": "분별 있는",
+          "isAnswer": false,
+          "from": "w_judicious#s1",
+          "rationale": "끝이 -ious인 judicious의 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "사법의",
+          "isAnswer": true,
+          "from": "w_judicial#s1",
+          "rationale": "정답. 법원이나 재판에 관한 것이다."
+        },
+        {
+          "id": "c",
+          "text": "인공적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-icial로 끝나는 artificial의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "공식적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-icial로 끝나는 official의 뜻이다."
+        }
+      ],
+      "explanation": "judicial은 법원과 재판에 관한 \"사법의\"이다. 끝이 -ious인 judicious는 \"분별 있는\"이다.",
+      "example": {
+        "en": "Judges and courts make up the judicial branch of government.",
+        "ko": "판사와 법원이 정부의 사법부를 이룬다.",
+        "surface": "judicial"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0139_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 예문 번역 \"소금을 분별 있게 쓰면\"이 부자연스러움"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 예문 교체: \"소금을 분별 있게 쓰면\"은 어색한 한국어 → 사람의 판단을 말하는 예문으로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0139_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: judicial의 사전 뜻(showing judgment)과 오답 \"분별 있는\"이 겹칠 수 있음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 문장 추가: judicial에 \"판단력 있는, 비판적인(having or showing judgment)\" 뜻이 사전에 있어 \"분별 있는\"이 문맥 없이는 정답 후보가 됨. 예문도 문맥과 겹치지 않게 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

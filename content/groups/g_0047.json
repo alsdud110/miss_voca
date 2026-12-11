@@ -1,0 +1,200 @@
+{
+  "id": "g_0047",
+  "title": "state (상태·진술하다)",
+  "members": [
+    "w_state#s1",
+    "w_state#s2",
+    "w_state#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "미국의 \"주(州)\"나 \"국가\"로만 알기 쉽다. state는 \"상태\"라는 명사, \"진술하다\"라는 동사로도 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_state#s1",
+      "point": "명사: 주(州), 국가"
+    },
+    {
+      "member": "w_state#s2",
+      "point": "명사: 상태 (in a ... state)"
+    },
+    {
+      "member": "w_state#s3",
+      "point": "동사: 분명히 말하다, 진술하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0047_m1",
+      "type": "meaning_choice",
+      "target": "w_state#s2",
+      "context": "The house was in a terrible state after the storm.",
+      "options": [
+        {
+          "id": "a",
+          "text": "상태",
+          "isAnswer": true,
+          "from": "w_state#s2",
+          "rationale": "정답. 폭풍이 지난 뒤 집이 엉망인 상태였다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "주(州)",
+          "isAnswer": false,
+          "from": "w_state#s1",
+          "rationale": "아는 뜻에서 온 함정이다. 집이 끔찍한 주에 있었다는 해석은 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "국가",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "state의 다른 뜻이지만 in a terrible state 문맥에는 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "날씨",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "폭풍이라는 문맥에서 떠올리기 쉽지만 state의 뜻이 아니다."
+        }
+      ],
+      "explanation": "in a terrible state는 \"끔찍한 상태\"이다. 아는 뜻 \"주\"나 \"국가\"로는 집을 설명하는 문장이 되지 않는다.",
+      "example": {
+        "en": "She was in a state of shock after the news.",
+        "ko": "그 소식을 듣고 그녀는 충격에 빠진 상태였다.",
+        "surface": "state"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0047_m2",
+      "type": "meaning_choice",
+      "target": "w_state#s3",
+      "context": "In court, the man stated that he had been at home all night.",
+      "options": [
+        {
+          "id": "a",
+          "text": "진술하다",
+          "isAnswer": true,
+          "from": "w_state#s3",
+          "rationale": "정답. 법정에서 공식적으로 분명히 말한 것이다."
+        },
+        {
+          "id": "b",
+          "text": "상태",
+          "isAnswer": false,
+          "from": "w_state#s2",
+          "rationale": "state의 다른 뜻이지만 명사라서 that절을 이끄는 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "주(州)",
+          "isAnswer": false,
+          "from": "w_state#s1",
+          "rationale": "아는 뜻에서 온 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "서명하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "법정이라는 문맥에서 떠올리기 쉽지만 state의 뜻이 아니다."
+        }
+      ],
+      "explanation": "동사 stated 뒤에 that절이 와서 \"~라고 진술했다\"이다. 명사로 쓰면 \"상태\"나 \"주\"다.",
+      "example": {
+        "en": "The witness stated that the car was red.",
+        "ko": "목격자는 그 차가 빨간색이었다고 진술했다.",
+        "surface": "stated"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0047_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0047_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

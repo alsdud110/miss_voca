@@ -1,0 +1,194 @@
+{
+  "id": "g_0335",
+  "title": "expect / wait",
+  "members": [
+    "w_expect#s1",
+    "w_wait#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "expect를 \"기다리다\"로 옮기는 경우가 있어 wait와 섞인다. expect는 일이 일어날 것이라고 \"예상하다\"이고, wait는 시간을 보내며 \"기다리다\"다.",
+  "comparison": [
+    {
+      "member": "w_expect#s1",
+      "point": "일어날 것이라고 생각하다 (expect + 명사/that절)"
+    },
+    {
+      "member": "w_wait#s1",
+      "point": "시간을 보내며 기다리다 (wait for + 명사)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0335_c1",
+      "type": "cloze_choice",
+      "target": "w_wait#s1",
+      "stem": {
+        "en": "We had to ____ for the bus for twenty minutes.",
+        "ko": "우리는 버스를 20분 동안 기다려야 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "wait",
+          "isAnswer": true,
+          "from": "w_wait#s1",
+          "rationale": "정답. wait for ~는 \"~을 기다리다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "expect",
+          "isAnswer": false,
+          "from": "w_expect#s1",
+          "rationale": "\"예상하다\"라서 for twenty minutes처럼 시간을 보내며 기다리는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "except",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"제외하다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "export",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"수출하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "for the bus for twenty minutes(20분 동안 버스를)가 단서다. 시간을 보내며 기다리는 것은 wait다. expect는 일어날 일을 \"예상하다\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0335_m1",
+      "type": "meaning_choice",
+      "target": "w_expect#s1",
+      "context": "I expect it will rain tomorrow, so take an umbrella.",
+      "options": [
+        {
+          "id": "a",
+          "text": "예상하다",
+          "isAnswer": true,
+          "from": "w_expect#s1",
+          "rationale": "정답. 내일 비가 올 것이라고 생각한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "기다리다",
+          "isAnswer": false,
+          "from": "w_wait#s1",
+          "rationale": "함께 헷갈리는 wait의 뜻이다. 비가 오기를 기다린다는 문맥이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "제외하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 except(제외하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "검사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 inspect(검사하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "여기서 expect는 비가 올 것이라고 \"예상하다\"이다. 시간을 보내며 기다리는 것은 wait다.",
+      "example": {
+        "en": "Nobody expected the test to be so easy.",
+        "ko": "시험이 그렇게 쉬울 거라고는 아무도 예상하지 못했다.",
+        "surface": "expected"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0335_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0335_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0207",
+  "title": "incite / insight",
+  "members": [
+    "w_incite#s1",
+    "w_insight#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "incite와 insight는 발음이 같다. incite는 \"선동하다\", insight는 \"통찰력\"이다.",
+  "comparison": [
+    {
+      "member": "w_incite#s1",
+      "point": "동사: 선동하다, 부추기다"
+    },
+    {
+      "member": "w_insight#s1",
+      "point": "명사: 통찰력"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0207_m1",
+      "type": "meaning_choice",
+      "target": "w_incite#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "선동하다",
+          "isAnswer": true,
+          "from": "w_incite#s1",
+          "rationale": "정답. 폭력이나 소동을 일으키도록 부추긴다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "꿰뚫어 보다",
+          "isAnswer": false,
+          "from": "w_insight#s1",
+          "rationale": "소리가 같은 insight(통찰력)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "인용하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "뒷부분 cite의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "초대하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 invite의 뜻이다."
+        }
+      ],
+      "explanation": "incite는 폭력이나 소동을 \"선동하다\"이다. 소리가 같은 insight는 \"통찰력\"이다.",
+      "example": {
+        "en": "He was arrested for inciting violence.",
+        "ko": "그는 폭력을 선동한 혐의로 체포되었다.",
+        "surface": "inciting"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0207_m2",
+      "type": "meaning_choice",
+      "target": "w_insight#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "통찰력",
+          "isAnswer": true,
+          "from": "w_insight#s1",
+          "rationale": "정답. 사물의 본질을 꿰뚫어 보는 힘이다."
+        },
+        {
+          "id": "b",
+          "text": "선동",
+          "isAnswer": false,
+          "from": "w_incite#s1",
+          "rationale": "소리가 같은 incite(선동하다)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "시력",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "뒷부분 sight에서 떠올린 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "고집",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 insist(고집하다)에서 온 함정이다."
+        }
+      ],
+      "explanation": "insight는 \"통찰력\"이다. 소리가 같은 incite는 \"선동하다\"이다.",
+      "example": {
+        "en": "Her book shows deep insight into life in a small village.",
+        "ko": "그녀의 책은 작은 마을의 삶을 꿰뚫는 깊은 통찰력을 보여 준다.",
+        "surface": "insight"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0207_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0207_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0133",
+  "title": "shallow / swallow",
+  "members": [
+    "w_shallow#s1",
+    "w_swallow#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "h와 w 한 글자만 다르다. shallow는 형용사 \"얕은\", swallow는 동사 \"삼키다\"(명사로는 제비)이다.",
+  "comparison": [
+    {
+      "member": "w_shallow#s1",
+      "point": "형용사: 깊이가 얕은 (sh-)"
+    },
+    {
+      "member": "w_swallow#s1",
+      "point": "동사: 삼키다 (sw-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0133_c1",
+      "type": "cloze_choice",
+      "target": "w_shallow#s1",
+      "stem": {
+        "en": "The water here is ____, so small kids can play in it safely.",
+        "ko": "이곳은 물이 얕아서 어린아이들이 안전하게 놀 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "shallow",
+          "isAnswer": true,
+          "from": "w_shallow#s1",
+          "rationale": "정답. 물이 얕아서 아이들이 안전하다는 흐름이다."
+        },
+        {
+          "id": "b",
+          "text": "swallow",
+          "isAnswer": false,
+          "from": "w_swallow#s1",
+          "rationale": "\"삼키다\"라서 is 뒤에서 물의 상태를 나타낼 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "hollow",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"속이 빈\"이라 물을 설명하는 말로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mellow",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부드럽고 그윽한\"이라 아이들이 안전한 이유가 되지 않는다."
+        }
+      ],
+      "explanation": "so small kids can play safely(그래서 아이들이 안전하게 논다)가 단서다. \"얕은\"은 shallow이고 swallow는 \"삼키다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0133_m1",
+      "type": "meaning_choice",
+      "target": "w_swallow#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "얕아지다",
+          "isAnswer": false,
+          "from": "w_shallow#s1",
+          "rationale": "h 한 글자 차이인 shallow(얕은)에서 떠올린 함정이다."
+        },
+        {
+          "id": "b",
+          "text": "삼키다",
+          "isAnswer": true,
+          "from": "w_swallow#s1",
+          "rationale": "정답. 음식 따위를 목으로 넘기는 것이다."
+        },
+        {
+          "id": "c",
+          "text": "허락하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-llow로 끝나는 allow의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "따르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-llow로 끝나는 follow의 뜻이다."
+        }
+      ],
+      "explanation": "swallow는 \"삼키다\"이다. h 한 글자 차이인 shallow는 \"얕은\"이다.",
+      "example": {
+        "en": "Chew your food well before you swallow it.",
+        "ko": "음식은 삼키기 전에 잘 씹어라.",
+        "surface": "swallow"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0133_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0133_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

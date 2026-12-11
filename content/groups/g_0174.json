@@ -1,0 +1,194 @@
+{
+  "id": "g_0174",
+  "title": "classic / classical",
+  "members": [
+    "w_classic#s1",
+    "w_classical#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ic와 -ical만 다르다. classic은 \"전형적인, 일류의\"처럼 쓰고, 서양 고전 음악은 classical music이라고 한다. 한국어 \"클래식 음악\" 때문에 classic music이라고 하기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_classic#s1",
+      "point": "전형적인, 대표적인(a classic mistake)"
+    },
+    {
+      "member": "w_classical#s1",
+      "point": "고전 음악의(classical music)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0174_m1",
+      "type": "meaning_choice",
+      "target": "w_classic#s1",
+      "context": "Forgetting your passport on the day of a trip is a classic mistake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "전형적인",
+          "isAnswer": true,
+          "from": "w_classic#s1",
+          "rationale": "정답. 그런 일의 특징을 그대로 보여 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "고전 음악의",
+          "isAnswer": false,
+          "from": "w_classical#s1",
+          "rationale": "끝이 -ical인 classical의 뜻이다. 실수를 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "고급스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 classy(고급스러운)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "계급의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "class(계급)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "여기서 classic은 누구나 흔히 하는 \"전형적인\" 실수라는 뜻이다. 음악 갈래인 \"클래식\"은 classical로 쓴다.",
+      "example": {
+        "en": "Arguing over the TV remote is a classic family fight.",
+        "ko": "TV 리모컨을 두고 다투는 것은 전형적인 가족 싸움이다.",
+        "surface": "classic"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0174_c1",
+      "type": "cloze_choice",
+      "target": "w_classical#s1",
+      "stem": {
+        "en": "She enjoys ____ music such as Mozart and Bach.",
+        "ko": "그녀는 모차르트나 바흐 같은 고전 음악을 즐겨 듣는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "classical",
+          "isAnswer": true,
+          "from": "w_classical#s1",
+          "rationale": "정답. 서양 고전 음악은 classical music이다."
+        },
+        {
+          "id": "b",
+          "text": "classic",
+          "isAnswer": false,
+          "from": "w_classic#s1",
+          "rationale": "한국어 \"클래식 음악\"에서 온 함정이다. 음악 갈래는 classical music이라고 한다."
+        },
+        {
+          "id": "c",
+          "text": "clinical",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"임상의\"라서 음악과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "classified",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"기밀의, 분류된\"이라 음악 갈래를 나타내지 못한다."
+        }
+      ],
+      "explanation": "Mozart and Bach(모차르트와 바흐)가 단서다. 이런 서양 고전 음악은 classical music이라고 한다. classic은 \"전형적인, 명작의\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0174_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0174_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

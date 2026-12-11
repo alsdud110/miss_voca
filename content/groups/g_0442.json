@@ -1,0 +1,194 @@
+{
+  "id": "g_0442",
+  "title": "stand / lamp",
+  "members": [
+    "w_stand#s2",
+    "w_lamp#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서는 책상 조명을 \"스탠드\"라고 부른다. 영어로 이 조명은 (desk) lamp이고, stand는 물건을 올려 두는 받침대다.",
+  "comparison": [
+    {
+      "member": "w_stand#s2",
+      "point": "명사: 물건을 올려 두는 받침대"
+    },
+    {
+      "member": "w_lamp#s1",
+      "point": "명사: 책상·바닥에 두는 조명, 전등"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0442_c1",
+      "type": "cloze_choice",
+      "target": "w_lamp#s1",
+      "stem": {
+        "en": "It's getting dark. Can you turn on the desk ____?",
+        "ko": "어두워지고 있어. 책상 전등 좀 켜 줄래?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "lamp",
+          "isAnswer": true,
+          "from": "w_lamp#s1",
+          "rationale": "정답. 책상 조명은 desk lamp다."
+        },
+        {
+          "id": "b",
+          "text": "stand",
+          "isAnswer": false,
+          "from": "w_stand#s2",
+          "rationale": "한국식 \"스탠드\"에서 떠올린 함정이다. stand는 받침대라 켤 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "candle",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "불을 밝히는 물건이지만 turn on으로 켜지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "shelf",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"선반\"이라서 켤 수 없다."
+        }
+      ],
+      "explanation": "turn on(켜다)과 getting dark(어두워진다)가 단서다. 켜는 조명은 lamp다. 한국어 \"스탠드\"를 영어로 옮기면 stand가 아니다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0442_m1",
+      "type": "meaning_choice",
+      "target": "w_stand#s2",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "받침대",
+          "isAnswer": true,
+          "from": "w_stand#s2",
+          "rationale": "정답. 카메라·악보·케이크 등을 올려 두는 대다."
+        },
+        {
+          "id": "b",
+          "text": "전등",
+          "isAnswer": false,
+          "from": "w_lamp#s1",
+          "rationale": "한국식 \"스탠드\"(조명)에서 떠올린 함정이다. 조명은 lamp다."
+        },
+        {
+          "id": "c",
+          "text": "전구",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "조명과 관련해 떠올리기 쉽지만 bulb의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "스위치",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "조명과 관련해 떠올리기 쉽지만 switch의 뜻이다."
+        }
+      ],
+      "explanation": "명사 stand는 물건을 올려 두는 \"받침대\"다. 한국에서 말하는 조명 \"스탠드\"는 영어로 lamp다.",
+      "example": {
+        "en": "He set the camera on a stand to take a group photo.",
+        "ko": "그는 단체 사진을 찍으려고 카메라를 받침대에 올렸다.",
+        "surface": "stand"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0442_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0442_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

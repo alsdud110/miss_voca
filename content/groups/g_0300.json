@@ -1,0 +1,200 @@
+{
+  "id": "g_0300",
+  "title": "cell (감방·휴대전화)",
+  "members": [
+    "w_cell#s1",
+    "w_cell#s2",
+    "w_cell#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "\"세포\"로만 알기 쉽다. cell은 원래 작은 방을 뜻해서 교도소의 \"감방\"으로도 쓰고, 미국에서는 cell phone을 줄여 \"휴대전화\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_cell#s1",
+      "point": "생물의 세포"
+    },
+    {
+      "member": "w_cell#s2",
+      "point": "교도소의 감방"
+    },
+    {
+      "member": "w_cell#s3",
+      "point": "휴대전화 (미국식)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0300_m1",
+      "type": "meaning_choice",
+      "target": "w_cell#s2",
+      "context": "The prisoner spent ten years alone in a small cell.",
+      "options": [
+        {
+          "id": "a",
+          "text": "감방",
+          "isAnswer": true,
+          "from": "w_cell#s2",
+          "rationale": "정답. 죄수가 갇혀 지내는 작은 방이다."
+        },
+        {
+          "id": "b",
+          "text": "세포",
+          "isAnswer": false,
+          "from": "w_cell#s1",
+          "rationale": "아는 뜻 \"세포\"에서 떠올린 함정이다. 죄수가 지내는 곳과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "휴대전화",
+          "isAnswer": false,
+          "from": "w_cell#s3",
+          "rationale": "cell의 다른 뜻이지만 사람이 그 안에서 지낼 수는 없다."
+        },
+        {
+          "id": "d",
+          "text": "지하실",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 cellar(지하실)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "주어가 죄수(prisoner)이고 그 안에서 지냈다(spent ten years in)고 하니 cell은 \"감방\"이다. 아는 뜻 \"세포\"와는 관계가 없다.",
+      "example": {
+        "en": "The guard locked the cell door and walked away.",
+        "ko": "교도관은 감방 문을 잠그고 걸어갔다.",
+        "surface": "cell"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0300_m2",
+      "type": "meaning_choice",
+      "target": "w_cell#s3",
+      "context": "Call me on my cell if you get lost on the way.",
+      "options": [
+        {
+          "id": "a",
+          "text": "휴대전화",
+          "isAnswer": true,
+          "from": "w_cell#s3",
+          "rationale": "정답. 미국에서 cell phone을 줄여 쓰는 말이다."
+        },
+        {
+          "id": "b",
+          "text": "세포",
+          "isAnswer": false,
+          "from": "w_cell#s1",
+          "rationale": "아는 뜻 \"세포\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "감방",
+          "isAnswer": false,
+          "from": "w_cell#s2",
+          "rationale": "cell의 다른 뜻이지만 call me on과 함께 쓰이지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "무전기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "연락한다는 문맥에서 떠올리기 쉽지만 cell의 뜻이 아니다."
+        }
+      ],
+      "explanation": "call me on my ~(내 ~로 전화해)가 단서다. 이때 cell은 미국식으로 \"휴대전화\"이고, 영국에서는 mobile이라고 한다.",
+      "example": {
+        "en": "I left my cell at home, so I couldn't call you.",
+        "ko": "휴대전화를 집에 두고 와서 전화를 못 했다.",
+        "surface": "cell"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0300_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0300_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0569",
+  "title": "hot dog / corn dog",
+  "members": [
+    "w_hot_dog#s1",
+    "w_corn_dog#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서 \"핫도그\"라 하면 막대에 꽂아 튀긴 소시지를 떠올린다. 영어 hot dog은 길쭉한 빵에 소시지를 끼운 음식이고, 막대에 꽂은 것은 corn dog이다.",
+  "comparison": [
+    {
+      "member": "w_hot_dog#s1",
+      "point": "길쭉한 빵에 소시지를 끼운 것"
+    },
+    {
+      "member": "w_corn_dog#s1",
+      "point": "막대에 꽂아 반죽을 입혀 튀긴 소시지"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0569_m1",
+      "type": "meaning_choice",
+      "target": "w_hot_dog#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "소시지를 끼운 빵",
+          "isAnswer": true,
+          "from": "w_hot_dog#s1",
+          "rationale": "정답. 길쭉한 빵을 갈라 소시지를 끼운 음식이다."
+        },
+        {
+          "id": "b",
+          "text": "막대에 꽂은 튀김 소시지",
+          "isAnswer": false,
+          "from": "w_corn_dog#s1",
+          "rationale": "한국식 \"핫도그\"에서 온 함정이다. 영어로는 corn dog이다."
+        },
+        {
+          "id": "c",
+          "text": "매운 소시지 볶음",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hot을 \"매운\"으로 읽어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "뜨거운 국물 요리",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hot을 \"뜨거운\"으로 읽어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "영어 hot dog은 빵에 소시지를 끼운 음식이다. 한국에서 흔히 \"핫도그\"라 부르는, 막대에 꽂아 튀긴 것은 corn dog이다.",
+      "example": {
+        "en": "We bought hot dogs with mustard at the ballpark.",
+        "ko": "우리는 야구장에서 겨자를 뿌린 핫도그를 샀다.",
+        "surface": "hot dogs"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0569_m2",
+      "type": "meaning_choice",
+      "target": "w_corn_dog#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "막대에 꽂은 튀김 소시지",
+          "isAnswer": true,
+          "from": "w_corn_dog#s1",
+          "rationale": "정답. 소시지에 반죽을 입혀 막대에 꽂아 튀긴 음식이다."
+        },
+        {
+          "id": "b",
+          "text": "소시지를 끼운 빵",
+          "isAnswer": false,
+          "from": "w_hot_dog#s1",
+          "rationale": "hot dog의 뜻이다. 한국에서는 둘을 모두 \"핫도그\"라 불러 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "구운 옥수수 꼬치",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "corn(옥수수)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "옥수수 수프",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "corn(옥수수)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "corn dog은 막대에 꽂아 튀긴 소시지로, 한국에서 흔히 \"핫도그\"라 부르는 음식이다. 영어 hot dog은 빵에 소시지를 끼운 것이다.",
+      "example": {
+        "en": "The kids each had a corn dog at the fair.",
+        "ko": "아이들은 축제에서 막대에 꽂은 튀김 소시지를 하나씩 먹었다.",
+        "surface": "corn dog"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0569_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0569_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

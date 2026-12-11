@@ -1,0 +1,194 @@
+{
+  "id": "g_0277",
+  "title": "mail / male",
+  "members": [
+    "w_mail#s1",
+    "w_male#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "두 단어는 발음이 같다. mail은 \"우편\", male은 \"남성의, 수컷의\"이다.",
+  "comparison": [
+    {
+      "member": "w_mail#s1",
+      "point": "명사: 우편, 우편물"
+    },
+    {
+      "member": "w_male#s1",
+      "point": "형용사·명사: 남성(의), 수컷(의)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0277_m1",
+      "type": "meaning_choice",
+      "target": "w_male#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "남성의",
+          "isAnswer": true,
+          "from": "w_male#s1",
+          "rationale": "정답. 사람은 남자, 동물은 수컷을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "우편의",
+          "isAnswer": false,
+          "from": "w_mail#s1",
+          "rationale": "발음이 같은 mail(우편)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "여성의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "male이 들어 있는 female(여성의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "주된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 main(주된)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "male은 \"남성의, 수컷의\"이다. 발음이 같은 mail은 \"우편\"이다.",
+      "example": {
+        "en": "Most of the male students joined the soccer club.",
+        "ko": "남학생 대부분이 축구부에 들어갔다.",
+        "surface": "male"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0277_c1",
+      "type": "cloze_choice",
+      "target": "w_mail#s1",
+      "stem": {
+        "en": "I checked my ____ and found a letter from my aunt.",
+        "ko": "우편물을 확인해 보니 이모가 보낸 편지가 있었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "mail",
+          "isAnswer": true,
+          "from": "w_mail#s1",
+          "rationale": "정답. 편지가 들어 있는 \"우편물\"이다."
+        },
+        {
+          "id": "b",
+          "text": "male",
+          "isAnswer": false,
+          "from": "w_male#s1",
+          "rationale": "발음이 같지만 \"남성\"이라 편지를 찾았다는 말이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "meal",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"식사\"라서 편지와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "nail",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"손톱, 못\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "found a letter(편지를 찾았다)가 단서다. 편지가 오는 것은 mail(우편)이고, male은 \"남성\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0277_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0277_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

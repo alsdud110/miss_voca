@@ -1,0 +1,195 @@
+{
+  "id": "g_0209",
+  "title": "electric / electronic",
+  "members": [
+    "w_electric#s1",
+    "w_electronic#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 electr-로 시작한다. electric은 전기로 움직이는 \"전기의\", electronic은 전자 회로를 쓰는 \"전자의\"이다.",
+  "comparison": [
+    {
+      "member": "w_electric#s1",
+      "point": "전기의, 전기로 움직이는 (electric car, electric stove)"
+    },
+    {
+      "member": "w_electronic#s1",
+      "point": "전자의, 전자 회로를 쓰는 (electronic devices)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0209_m1",
+      "type": "meaning_choice",
+      "target": "w_electronic#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "전자의",
+          "isAnswer": true,
+          "from": "w_electronic#s1",
+          "rationale": "정답. 전자 회로를 쓰는 기기나 기술에 붙는다."
+        },
+        {
+          "id": "b",
+          "text": "전기의",
+          "isAnswer": false,
+          "from": "w_electric#s1",
+          "rationale": "끝만 다른 electric의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "선거의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 electoral의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "우아한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "el-e로 시작하는 elegant의 뜻이다."
+        }
+      ],
+      "explanation": "electronic은 전자 회로를 쓰는 \"전자의\"이다. electric은 전기로 움직이는 \"전기의\"이다.",
+      "example": {
+        "en": "The shop sells electronic devices such as phones and laptops.",
+        "ko": "그 가게는 휴대폰과 노트북 같은 전자 기기를 판다.",
+        "surface": "electronic"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0209_m2",
+      "type": "meaning_choice",
+      "target": "w_electric#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "전기의",
+          "isAnswer": true,
+          "from": "w_electric#s1",
+          "rationale": "정답. 전기로 움직이거나 전기를 쓰는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "전자의",
+          "isAnswer": false,
+          "from": "w_electronic#s1",
+          "rationale": "끝만 다른 electronic의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "선거의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 electoral의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "선별적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-lect-가 같은 selective의 뜻이다."
+        }
+      ],
+      "explanation": "electric은 전기로 움직이는 \"전기의\"이다. electronic은 전자 회로를 쓰는 \"전자의\"이다.",
+      "example": {
+        "en": "We cooked dinner on an electric stove.",
+        "ko": "우리는 전기 레인지로 저녁을 만들었다.",
+        "surface": "electric"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0209_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0209_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

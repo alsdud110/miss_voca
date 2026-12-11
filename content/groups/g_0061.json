@@ -1,0 +1,194 @@
+{
+  "id": "g_0061",
+  "title": "relay / rely",
+  "members": [
+    "w_relay#s1",
+    "w_rely#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "a 한 글자 차이다. relay는 '전달하다, 계주'이고, rely는 '의지하다'로 보통 rely on 형태로 쓴다.",
+  "comparison": [
+    {
+      "member": "w_relay#s1",
+      "point": "동사: 전달하다 / 명사: 계주"
+    },
+    {
+      "member": "w_rely#s1",
+      "point": "동사: 의지하다 (rely on)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0061_m1",
+      "type": "meaning_choice",
+      "target": "w_rely#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "의지하다",
+          "isAnswer": true,
+          "from": "w_rely#s1",
+          "rationale": "정답. 남이나 무언가에 기대어 도움을 받는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "전달하다",
+          "isAnswer": false,
+          "from": "w_relay#s1",
+          "rationale": "a가 들어간 relay의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "대답하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 reply(대답하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "지연시키다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "relay와 끝이 같은 delay(지연시키다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "rely는 '의지하다'로 보통 rely on 형태로 쓴다. a가 들어간 relay는 '전달하다'다.",
+      "example": {
+        "en": "Many old people rely on their children for help.",
+        "ko": "많은 노인이 자녀의 도움에 의지한다.",
+        "surface": "rely"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0061_c1",
+      "type": "cloze_choice",
+      "target": "w_relay#s1",
+      "stem": {
+        "en": "I asked her to ____ the message to the rest of the team.",
+        "ko": "나는 그녀에게 그 메시지를 팀의 나머지 사람들에게 전해 달라고 부탁했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "relay",
+          "isAnswer": true,
+          "from": "w_relay#s1",
+          "rationale": "정답. 받은 메시지를 다른 사람에게 넘겨준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "rely",
+          "isAnswer": false,
+          "from": "w_rely#s1",
+          "rationale": "'의지하다'는 rely on 형태로 쓰고 메시지를 전한다는 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "reply",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'답하다'라서 메시지를 다른 사람들에게 넘긴다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "relax",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'긴장을 풀다'라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "메시지를 다른 사람들에게 넘겨준다는 것이 단서다. '전달하다'는 relay이고, 한 글자 적은 rely는 '의지하다'다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0061_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0061_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

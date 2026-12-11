@@ -1,0 +1,194 @@
+{
+  "id": "g_0165",
+  "title": "cider / soda",
+  "members": [
+    "w_cider#s1",
+    "w_soda#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서 \"사이다\"는 레몬·라임 맛 탄산음료를 뜻한다. 영어 cider는 사과로 만든 음료(영국은 사과술, 미국은 사과 주스)이고, 단 탄산음료는 soda라고 한다.",
+  "comparison": [
+    {
+      "member": "w_cider#s1",
+      "point": "사과로 만든 음료(사과술·사과 주스)"
+    },
+    {
+      "member": "w_soda#s1",
+      "point": "단맛이 나는 탄산음료"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0165_m1",
+      "type": "meaning_choice",
+      "target": "w_cider#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "사과로 만든 음료",
+          "isAnswer": true,
+          "from": "w_cider#s1",
+          "rationale": "정답. 영국에서는 사과술, 미국에서는 거르지 않은 사과 주스를 주로 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "탄산음료",
+          "isAnswer": false,
+          "from": "w_soda#s1",
+          "rationale": "한국어 \"사이다\"에서 온 함정이다. 단 탄산음료는 soda다."
+        },
+        {
+          "id": "c",
+          "text": "레몬 맛 음료",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국 \"사이다\"의 맛에서 떠올린 오답이다. cider는 사과로 만든다."
+        },
+        {
+          "id": "d",
+          "text": "사과 식초",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cider vinegar(사과 식초)에서 떠올리기 쉬운 오답이다. 식초는 vinegar가 붙어야 한다."
+        }
+      ],
+      "explanation": "cider는 사과로 만든 음료다. 한국의 \"사이다\" 같은 단 탄산음료는 soda라고 한다.",
+      "example": {
+        "en": "In autumn, the farm sells fresh cider made from its own apples.",
+        "ko": "가을이면 그 농장은 직접 기른 사과로 만든 신선한 사과 음료를 판다.",
+        "surface": "cider"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0165_c1",
+      "type": "cloze_choice",
+      "target": "w_soda#s1",
+      "stem": {
+        "en": "Children should not drink too much sugary ____ such as cola.",
+        "ko": "아이들은 콜라 같은 단 탄산음료를 너무 많이 마시면 안 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "soda",
+          "isAnswer": true,
+          "from": "w_soda#s1",
+          "rationale": "정답. 콜라 같은 단 탄산음료다."
+        },
+        {
+          "id": "b",
+          "text": "cider",
+          "isAnswer": false,
+          "from": "w_cider#s1",
+          "rationale": "사과로 만든 음료라 콜라를 예로 들 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "vinegar",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"식초\"라 마실 거리로 콜라를 예로 들 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "sauce",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"소스\"라 마신다는 말과 맞지 않는다."
+        }
+      ],
+      "explanation": "such as cola(콜라 같은)가 단서다. 콜라 같은 단 탄산음료는 soda이고, cider는 사과로 만든 음료다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0165_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0165_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

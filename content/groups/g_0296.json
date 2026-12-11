@@ -1,0 +1,194 @@
+{
+  "id": "g_0296",
+  "title": "die / dye",
+  "members": [
+    "w_die#s1",
+    "w_dye#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. die는 \"죽다\", dye는 머리카락이나 천에 색을 들이는 \"염색하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_die#s1",
+      "point": "동사: 죽다 (과거형 died)"
+    },
+    {
+      "member": "w_dye#s1",
+      "point": "동사: 염색하다 (과거형 dyed)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0296_m1",
+      "type": "meaning_choice",
+      "target": "w_dye#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "염색하다",
+          "isAnswer": true,
+          "from": "w_dye#s1",
+          "rationale": "정답. 머리카락이나 천에 색을 들이는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "죽다",
+          "isAnswer": false,
+          "from": "w_die#s1",
+          "rationale": "발음이 같은 die의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "말리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 dry(말리다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "식사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 dine(식사하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "dye는 머리카락이나 천에 색을 들이는 \"염색하다\"이다. 발음이 같은 die는 \"죽다\"이다.",
+      "example": {
+        "en": "She decided to dye her hair brown for the new school year.",
+        "ko": "그녀는 새 학년을 맞아 머리를 갈색으로 염색하기로 했다.",
+        "surface": "dye"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0296_c1",
+      "type": "cloze_choice",
+      "target": "w_die#s1",
+      "stem": {
+        "en": "My grandfather ____ peacefully in his sleep at the age of 90.",
+        "ko": "할아버지는 아흔 살에 주무시다가 편안히 돌아가셨다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "died",
+          "isAnswer": true,
+          "from": "w_die#s1",
+          "rationale": "정답. die(죽다)의 과거형이다."
+        },
+        {
+          "id": "b",
+          "text": "dyed",
+          "isAnswer": false,
+          "from": "w_dye#s1",
+          "rationale": "발음이 같은 dye(염색하다)의 과거형이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "dined",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"식사했다\"라서 자면서 했다는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "dried",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"말랐다, 말렸다\"라서 사람에게 쓰면 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "in his sleep(자다가), at the age of 90(아흔 살에)이 단서다. \"죽었다\"는 died이고, 발음이 같은 dyed는 \"염색했다\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0296_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0296_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

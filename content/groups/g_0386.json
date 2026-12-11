@@ -1,0 +1,200 @@
+{
+  "id": "g_0386",
+  "title": "intense / intensive",
+  "members": [
+    "w_intense#s1",
+    "w_intensive#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "같은 어근에 끝만 다르다. intense는 감정·열·빛 등이 \"강렬한\"이고, intensive는 짧은 기간에 노력을 몰아 쏟는 \"집중적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_intense#s1",
+      "point": "감정·열·통증이 강렬한"
+    },
+    {
+      "member": "w_intensive#s1",
+      "point": "짧은 기간에 몰아서 하는, 집중적인"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0386_m1",
+      "type": "meaning_choice",
+      "target": "w_intensive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "집중적인",
+          "isAnswer": true,
+          "from": "w_intensive#s1",
+          "rationale": "정답. 짧은 기간에 많은 노력을 몰아 쏟는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "강렬한",
+          "isAnswer": false,
+          "from": "w_intense#s1",
+          "rationale": "끝만 다른 intense의 뜻이다. 감정이나 빛이 강렬하다고 할 때는 보통 intense를 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "의도적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 intentional(의도적인)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "긴장한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-tense가 들어 있는 tense(긴장한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "intensive는 짧은 기간에 노력을 몰아 쏟는 \"집중적인\"이다. 끝만 다른 intense는 감정이나 열이 \"강렬한\"이다.",
+      "example": {
+        "en": "She took an intensive English course for four weeks.",
+        "ko": "그녀는 4주 동안 집중적인 영어 과정을 들었다.",
+        "surface": "intensive"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0386_c1",
+      "type": "cloze_choice",
+      "target": "w_intensive#s1",
+      "stem": {
+        "en": "After the car accident, he spent two weeks in ____ care at the hospital.",
+        "ko": "교통사고 뒤 그는 병원 중환자실에서 집중 치료를 받으며 2주를 보냈다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "intensive",
+          "isAnswer": true,
+          "from": "w_intensive#s1",
+          "rationale": "정답. intensive care는 병원의 \"집중 치료(중환자실)\"다."
+        },
+        {
+          "id": "b",
+          "text": "intense",
+          "isAnswer": false,
+          "from": "w_intense#s1",
+          "rationale": "끝만 다른 \"강렬한\"이다. 병원의 집중 치료는 intense care라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "extensive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 \"광범위한\"이다. 병원에서 2주를 보낸 곳을 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "intentional",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"의도적인\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "사고 뒤 병원에서 지낸 곳을 묻는다. 중환자를 돌보는 \"집중 치료\"는 intensive care다. intense는 감정이나 열이 \"강렬한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0386_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: intensive는 사전에 marked by intensity 풀이도 있어 \"쓰지 않는다\" 단정은 과함"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 강렬한 오답 해설의 단정 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0386_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g_0387",
+  "title": "eventual / eventful",
+  "members": [
+    "w_eventual#s1",
+    "w_eventful#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 event에서 나왔고 끝만 다르다. eventual은 결국 그렇게 되는 \"최종적인\"이고, eventful은 일이 많이 일어난 \"다사다난한\"이다.",
+  "comparison": [
+    {
+      "member": "w_eventual#s1",
+      "point": "결국 그렇게 되는, 최종적인"
+    },
+    {
+      "member": "w_eventful#s1",
+      "point": "일이 많이 일어난, 다사다난한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0387_m1",
+      "type": "meaning_choice",
+      "target": "w_eventual#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "최종적인",
+          "isAnswer": true,
+          "from": "w_eventual#s1",
+          "rationale": "정답. 여러 일을 거쳐 결국 그렇게 된다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "다사다난한",
+          "isAnswer": false,
+          "from": "w_eventful#s1",
+          "rationale": "끝만 다른 eventful의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "가능한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "다른 유럽 언어에서 비슷한 단어가 \"가능한\"이라는 뜻이라 생기는 오해다. 현대 영어 eventual은 이 뜻으로 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "행사의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "event(행사)에서 짐작하기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "eventual은 결국 그렇게 되는 \"최종적인\"이다. 끝만 다른 eventful은 일이 많은 \"다사다난한\"이다.",
+      "example": {
+        "en": "The eventual winner was a 16-year-old girl from a small town.",
+        "ko": "최종 우승자는 작은 마을 출신의 열여섯 살 소녀였다.",
+        "surface": "eventual"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0387_c1",
+      "type": "cloze_choice",
+      "target": "w_eventful#s1",
+      "stem": {
+        "en": "It was an ____ year for me: I moved, changed jobs and got married.",
+        "ko": "나에게는 다사다난한 한 해였다. 이사하고, 직장을 옮기고, 결혼했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "eventful",
+          "isAnswer": true,
+          "from": "w_eventful#s1",
+          "rationale": "정답. 일이 많이 일어난 해라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "eventual",
+          "isAnswer": false,
+          "from": "w_eventual#s1",
+          "rationale": "\"최종적인\"이라 한 해를 꾸며 일이 많았다는 뜻을 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "evident",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 \"분명한\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "effortful",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-ful로 끝나 형태가 닮았지만 \"힘이 드는\"이라 여러 일을 나열한 뒤 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "콜론 뒤에 이사·이직·결혼이라는 여러 사건을 나열했다. 일이 많았던 해는 eventful이다. eventual은 \"최종적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0387_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: eventual=possible은 고어 용법으로 사전에 남아 있어 \"이 뜻이 없다\" 단정을 현대 영어로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 가능한 오답 해설을 현대 영어 기준으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0387_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

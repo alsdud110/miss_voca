@@ -1,0 +1,195 @@
+{
+  "id": "g_0440",
+  "title": "negligent / negligible",
+  "members": [
+    "w_negligent#s1",
+    "w_negligible#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 neglect(소홀히 하다)와 관련된 말로 끝만 다르다. negligent는 사람이 \"태만한\", negligible은 양이 \"미미한\"이다.",
+  "comparison": [
+    {
+      "member": "w_negligent#s1",
+      "point": "사람이 해야 할 주의를 다하지 않는다 (-ent)"
+    },
+    {
+      "member": "w_negligible#s1",
+      "point": "양·차이가 무시해도 될 만큼 작다 (-ible)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0440_m1",
+      "type": "meaning_choice",
+      "target": "w_negligible#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "미미한",
+          "isAnswer": true,
+          "from": "w_negligible#s1",
+          "rationale": "정답. 무시해도 될 만큼 작다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "태만한",
+          "isAnswer": false,
+          "from": "w_negligent#s1",
+          "rationale": "끝만 다른 negligent의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "방치된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 계열의 neglected(방치된)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "협상 가능한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 negotiable(협상 가능한)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "negligible은 무시해도 될 만큼 \"미미한\"이다. 끝이 -ent인 negligent는 사람이 할 일을 소홀히 하는 \"태만한\"이다.",
+      "example": {
+        "en": "The cost difference between the two plans is negligible.",
+        "ko": "두 요금제의 비용 차이는 미미하다.",
+        "surface": "negligible"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0440_m2",
+      "type": "meaning_choice",
+      "target": "w_negligent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "태만한",
+          "isAnswer": true,
+          "from": "w_negligent#s1",
+          "rationale": "정답. 해야 할 주의나 의무를 소홀히 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "미미한",
+          "isAnswer": false,
+          "from": "w_negligible#s1",
+          "rationale": "끝만 다른 negligible의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "방치된",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 계열의 neglected(방치된)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "부정적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 neg-로 같은 negative(부정적인)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "negligent는 해야 할 일을 소홀히 하는 \"태만한\"이다. 끝이 -ible인 negligible은 \"미미한\"이다.",
+      "example": {
+        "en": "The guard was negligent in his duties and often slept at work.",
+        "ko": "그 경비원은 근무에 태만해서 일하다 자주 잠들었다.",
+        "surface": "negligent"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0440_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0440_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0029",
+  "title": "role / roll",
+  "members": [
+    "w_role#s1",
+    "w_roll#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "발음이 같고 둘 다 \"롤\"로 들린다. role은 \"역할\", roll은 둘둘 만 \"두루마리\"(동사로는 구르다)다.",
+  "comparison": [
+    {
+      "member": "w_role#s1",
+      "point": "명사: 역할 (play a role)"
+    },
+    {
+      "member": "w_roll#s1",
+      "point": "명사: 두루마리, 한 롤 (동사로는 구르다)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0029_m1",
+      "type": "meaning_choice",
+      "target": "w_role#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "역할",
+          "isAnswer": true,
+          "from": "w_role#s1",
+          "rationale": "정답. play a role(역할을 하다)처럼 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "두루마리",
+          "isAnswer": false,
+          "from": "w_roll#s1",
+          "rationale": "소리가 같은 roll의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "규칙",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 rule(규칙)과 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구멍",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 hole(구멍)과 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "role은 \"역할\"이다. 발음이 같은 roll은 둘둘 만 \"두루마리\"나 동사 \"구르다\"다.",
+      "example": {
+        "en": "She played an important role in the project.",
+        "ko": "그녀는 그 프로젝트에서 중요한 역할을 했다.",
+        "surface": "role"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0029_c1",
+      "type": "cloze_choice",
+      "target": "w_roll#s1",
+      "stem": {
+        "en": "She bought a ____ of wrapping paper for the gifts.",
+        "ko": "그녀는 선물을 싸려고 포장지 한 롤을 샀다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "roll",
+          "isAnswer": true,
+          "from": "w_roll#s1",
+          "rationale": "정답. a roll of ~는 둘둘 만 \"한 롤(두루마리)\"이다."
+        },
+        {
+          "id": "b",
+          "text": "role",
+          "isAnswer": false,
+          "from": "w_role#s1",
+          "rationale": "\"역할\"이라 포장지와 함께 쓰면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "rule",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"규칙\"이라 포장지를 산다는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hole",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"구멍\"이라 포장지를 산다는 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "포장지를 샀다는 것이 단서다. 둘둘 만 한 묶음은 roll이고, role은 \"역할\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0029_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0029_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

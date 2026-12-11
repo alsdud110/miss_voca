@@ -1,0 +1,200 @@
+{
+  "id": "g_0364",
+  "title": "measure (조치·척도)",
+  "members": [
+    "w_measure#s1",
+    "w_measure#s2",
+    "w_measure#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "measure를 \"측정하다\"로만 알기 쉽다. 명사로는 문제를 해결하려는 \"조치\", 무언가를 판단하는 \"척도\"라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_measure#s1",
+      "point": "동사: 측정하다"
+    },
+    {
+      "member": "w_measure#s2",
+      "point": "명사: 조치 (주로 measures, take measures)"
+    },
+    {
+      "member": "w_measure#s3",
+      "point": "명사: 척도 (a measure of ~)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0364_m1",
+      "type": "meaning_choice",
+      "target": "w_measure#s2",
+      "context": "The city took new measures to reduce traffic.",
+      "options": [
+        {
+          "id": "a",
+          "text": "조치",
+          "isAnswer": true,
+          "from": "w_measure#s2",
+          "rationale": "정답. take measures는 \"조치를 취하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "측정",
+          "isAnswer": false,
+          "from": "w_measure#s1",
+          "rationale": "아는 뜻 \"측정하다\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "보물",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 treasure(보물)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기쁨",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 pleasure(기쁨)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "took new measures to reduce traffic은 \"교통량을 줄이려고 새 조치를 취했다\"이다. 아는 뜻 \"측정하다\"는 동사로 쓸 때다.",
+      "example": {
+        "en": "The school took safety measures after the accident.",
+        "ko": "학교는 사고 뒤 안전 조치를 취했다.",
+        "surface": "measures"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0364_m2",
+      "type": "meaning_choice",
+      "target": "w_measure#s3",
+      "context": "Money is not the only measure of success.",
+      "options": [
+        {
+          "id": "a",
+          "text": "척도",
+          "isAnswer": true,
+          "from": "w_measure#s3",
+          "rationale": "정답. a measure of ~는 \"~을 판단하는 척도\"다."
+        },
+        {
+          "id": "b",
+          "text": "조치",
+          "isAnswer": false,
+          "from": "w_measure#s2",
+          "rationale": "measure의 다른 뜻이지만 of success와 함께 \"성공의 ~\"를 말하는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "보물",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 treasure(보물)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기쁨",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 pleasure(기쁨)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "the only measure of success는 \"성공을 판단하는 유일한 척도\"다. 문제를 해결하려는 \"조치\"는 take measures로 쓴다.",
+      "example": {
+        "en": "Test scores are not a perfect measure of intelligence.",
+        "ko": "시험 점수가 지능의 완벽한 척도는 아니다.",
+        "surface": "measure"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0364_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0364_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

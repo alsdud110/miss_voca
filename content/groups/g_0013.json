@@ -1,0 +1,202 @@
+{
+  "id": "g_0013",
+  "title": "loss / lose",
+  "members": [
+    "w_loss#s1",
+    "w_lose#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "뜻이 이어져 있고 철자도 닮았다. loss는 명사 \"손실\", lose는 동사 \"잃어버리다\"이다.",
+  "comparison": [
+    {
+      "member": "w_loss#s1",
+      "point": "명사: 손실, 잃은 것"
+    },
+    {
+      "member": "w_lose#s1",
+      "point": "동사: 잃어버리다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0013_c1",
+      "type": "cloze_choice",
+      "target": "w_loss#s1",
+      "stem": {
+        "en": "The company reported a big ____ after sales fell sharply.",
+        "ko": "그 회사는 매출이 급격히 떨어진 뒤 큰 손실을 발표했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "loss",
+          "isAnswer": true,
+          "from": "w_loss#s1",
+          "rationale": "정답. a big 뒤 명사 자리이고 \"손실\"이다."
+        },
+        {
+          "id": "b",
+          "text": "lose",
+          "isAnswer": false,
+          "from": "w_lose#s1",
+          "rationale": "동사 \"잃어버리다\"라서 a big 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lost",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "lose의 과거·과거분사라서 a big 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "loose",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"느슨한\"이라 매출 하락 문맥과 맞지 않고 명사 자리에도 맞지 않는다."
+        }
+      ],
+      "explanation": "a big 뒤는 명사 자리이고, 매출이 떨어졌다는 것이 \"손실\"의 단서다. 명사는 loss, 동사 \"잃어버리다\"는 lose다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0013_m1",
+      "type": "meaning_choice",
+      "target": "w_loss#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "손실",
+          "isAnswer": true,
+          "from": "w_loss#s1",
+          "rationale": "정답. 잃거나 손해 본 것을 가리키는 명사다."
+        },
+        {
+          "id": "b",
+          "text": "잃어버리다",
+          "isAnswer": false,
+          "from": "w_lose#s1",
+          "rationale": "동사 lose의 뜻이다. loss는 명사다."
+        },
+        {
+          "id": "c",
+          "text": "느슨한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 loose의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "비용",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈 이야기에서 떠올리기 쉽지만 loss는 쓴 돈이 아니라 잃은 것이다."
+        }
+      ],
+      "explanation": "loss는 명사 \"손실\"이다. 뿌리가 같은 동사 \"잃어버리다\"는 lose다.",
+      "example": {
+        "en": "The flood caused a huge loss for local farmers.",
+        "ko": "홍수는 지역 농민들에게 큰 손실을 입혔다.",
+        "surface": "loss"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0013_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0013_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 해설의 \"같은 뜻의 동사\"는 부정확(loss와 lose는 뜻이 같은 것이 아니라 뿌리가 같다) → 문구 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 해설 \"같은 뜻의 동사\"를 \"뿌리가 같은 동사\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

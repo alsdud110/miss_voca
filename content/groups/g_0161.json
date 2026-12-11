@@ -1,0 +1,194 @@
+{
+  "id": "g_0161",
+  "title": "like / likely",
+  "members": [
+    "w_like#s1",
+    "w_likely#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly가 붙으면 \"~처럼\"의 부사가 될 것 같지만, likely는 \"~할 것 같은\"이라는 형용사다. 무엇과 같다는 뜻은 like로 나타낸다.",
+  "comparison": [
+    {
+      "member": "w_like#s1",
+      "point": "~처럼, ~와 같이"
+    },
+    {
+      "member": "w_likely#s1",
+      "point": "~할 것 같은(일어날 가능성이 높은)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0161_m1",
+      "type": "meaning_choice",
+      "target": "w_likely#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "~할 것 같은",
+          "isAnswer": true,
+          "from": "w_likely#s1",
+          "rationale": "정답. 일어날 가능성이 높다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "~처럼",
+          "isAnswer": false,
+          "from": "w_like#s1",
+          "rationale": "-ly가 없는 like의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "좋아하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "동사 like(좋아하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비슷하게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "like에 -ly를 붙이면 \"비슷하게\"가 될 것이라 짐작한 오답이다."
+        }
+      ],
+      "explanation": "likely는 \"~할 것 같은\"이다. 모양이 닮은 like는 \"~처럼\"이고, -ly가 붙었다고 \"비슷하게\"가 되지는 않는다.",
+      "example": {
+        "en": "It is likely that the store will be closed on the holiday.",
+        "ko": "그 가게는 공휴일에 문을 닫을 것 같다.",
+        "surface": "likely"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0161_c1",
+      "type": "cloze_choice",
+      "target": "w_likely#s1",
+      "stem": {
+        "en": "She is the student most ____ to win the prize this year.",
+        "ko": "그녀는 올해 그 상을 받을 가능성이 가장 높은 학생이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "likely",
+          "isAnswer": true,
+          "from": "w_likely#s1",
+          "rationale": "정답. most likely to ~는 \"~할 가능성이 가장 높은\"이다."
+        },
+        {
+          "id": "b",
+          "text": "like",
+          "isAnswer": false,
+          "from": "w_like#s1",
+          "rationale": "\"~처럼\"이라 most ~ to win 형태로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "alike",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비슷한\"이라 to win과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "lovely",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"사랑스러운\"이라 to win과 이어지지 않는다."
+        }
+      ],
+      "explanation": "most ____ to win(상을 받을 가능성이 가장 높은)이 단서다. 가능성을 나타내는 것은 likely이고, like는 \"~처럼\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0161_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0161_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

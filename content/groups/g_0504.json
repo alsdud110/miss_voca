@@ -1,0 +1,201 @@
+{
+  "id": "g_0504",
+  "title": "temple (관자놀이)",
+  "members": [
+    "w_temple#s1",
+    "w_temple#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"절, 신전\"으로만 알기 쉽다. temple은 눈과 귀 사이의 \"관자놀이\"라는 뜻도 있다.",
+  "comparison": [
+    {
+      "member": "w_temple#s1",
+      "point": "절·신전 같은 사원"
+    },
+    {
+      "member": "w_temple#s2",
+      "point": "머리 양옆의 관자놀이"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0504_m1",
+      "type": "meaning_choice",
+      "target": "w_temple#s2",
+      "context": "She pressed her fingers to her temples because of a bad headache.",
+      "options": [
+        {
+          "id": "a",
+          "text": "관자놀이",
+          "isAnswer": true,
+          "from": "w_temple#s2",
+          "rationale": "정답. 머리 양옆, 눈과 귀 사이의 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "사원",
+          "isAnswer": false,
+          "from": "w_temple#s1",
+          "rationale": "아는 뜻 \"절, 신전\"에서 떠올린 함정이다. her temples와 손가락을 댄다는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "이마",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "두통 문맥에서 떠올리기 쉽지만 이마는 forehead다."
+        },
+        {
+          "id": "d",
+          "text": "체온",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 temperature(체온)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "두통(headache) 때문에 자기 몸(her temples)에 손가락을 댔다. 이때 temple은 \"관자놀이\"다.",
+      "example": {
+        "en": "He rubbed his temples after hours of studying.",
+        "ko": "그는 몇 시간 공부한 뒤 관자놀이를 문질렀다.",
+        "surface": "temples"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0504_m2",
+      "type": "meaning_choice",
+      "target": "w_temple#s1",
+      "context": "We visited an old temple in the mountains where monks still live.",
+      "options": [
+        {
+          "id": "a",
+          "text": "사원",
+          "isAnswer": true,
+          "from": "w_temple#s1",
+          "rationale": "정답. 승려가 사는 산속의 절이다."
+        },
+        {
+          "id": "b",
+          "text": "관자놀이",
+          "isAnswer": false,
+          "from": "w_temple#s2",
+          "rationale": "temple의 다른 뜻이지만 신체 부위라서 방문하는 장소가 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "궁전",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "오래된 건물을 찾아간다는 문맥에서 떠올리기 쉽지만 궁전은 palace다."
+        },
+        {
+          "id": "d",
+          "text": "견본",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 template(견본)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "산속에 있고 승려(monks)가 사는 곳이다. 이때 temple은 \"사원(절)\"이다.",
+      "example": {
+        "en": "Many tourists visit the ancient temple every year.",
+        "ko": "해마다 많은 관광객이 그 오래된 사원을 찾는다.",
+        "surface": "temple"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0504_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0504_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "rejected",
+          "notes": "탈락(R01): 이미 아는 뜻 \"사원\"을 묻는 문제라 혼동 요소가 없다. monks·visited로 바로 풀린다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "탈락(R01): 이미 아는 뜻 \"사원\"을 묻는 문제라 혼동 요소가 없다. monks·visited로 바로 풀린다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

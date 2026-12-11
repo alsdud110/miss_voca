@@ -1,0 +1,200 @@
+{
+  "id": "g_0538",
+  "title": "yield (양보하다·굴복하다)",
+  "members": [
+    "w_yield#s1",
+    "w_yield#s2",
+    "w_yield#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "yield를 \"(결과를) 산출하다\"로만 알기 쉽다. 차에 길을 \"양보하다\", 압력에 \"굴복하다\"라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_yield#s1",
+      "point": "산출하다 (결과·수확을 내다)"
+    },
+    {
+      "member": "w_yield#s2",
+      "point": "양보하다 (길을 내주다)"
+    },
+    {
+      "member": "w_yield#s3",
+      "point": "굴복하다 (요구·압력에 지다)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0538_m1",
+      "type": "meaning_choice",
+      "target": "w_yield#s2",
+      "context": "Drivers must yield to people crossing the street.",
+      "options": [
+        {
+          "id": "a",
+          "text": "양보하다",
+          "isAnswer": true,
+          "from": "w_yield#s2",
+          "rationale": "정답. 길을 건너는 사람에게 먼저 가도록 길을 내준다."
+        },
+        {
+          "id": "b",
+          "text": "산출하다",
+          "isAnswer": false,
+          "from": "w_yield#s1",
+          "rationale": "아는 뜻 \"산출하다\"에서 온 함정이다. 사람에게 길을 내주는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "추월하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "도로라는 문맥에서 떠올리기 쉽지만 yield의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "경적을 울리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "운전이라는 문맥에서 떠올리기 쉽지만 yield의 뜻이 아니다."
+        }
+      ],
+      "explanation": "yield to + 사람(차)는 길을 \"양보하다\"이다. 아는 뜻 \"산출하다\"는 결과나 수확을 낼 때 쓴다.",
+      "example": {
+        "en": "The sign told us to yield to buses.",
+        "ko": "표지판에는 버스에 양보하라고 적혀 있었다.",
+        "surface": "yield"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0538_m2",
+      "type": "meaning_choice",
+      "target": "w_yield#s3",
+      "context": "After hours of arguing, he finally yielded to their demands.",
+      "options": [
+        {
+          "id": "a",
+          "text": "굴복하다",
+          "isAnswer": true,
+          "from": "w_yield#s3",
+          "rationale": "정답. 오래 버티다가 결국 요구에 졌다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "산출하다",
+          "isAnswer": false,
+          "from": "w_yield#s1",
+          "rationale": "아는 뜻 \"산출하다\"에서 온 함정이다. demands와 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "저항하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "반대 방향의 뜻이다. \"저항하다\"는 resist다."
+        },
+        {
+          "id": "d",
+          "text": "협상하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "논쟁이라는 문맥에서 떠올리기 쉽지만 yield의 뜻이 아니다."
+        }
+      ],
+      "explanation": "yield to + 요구·압력은 \"굴복하다\"이다. finally가 오래 버티다 졌다는 흐름을 보여 준다. 아는 뜻 \"산출하다\"와는 다르다.",
+      "example": {
+        "en": "The small country refused to yield to the threats of its neighbor.",
+        "ko": "그 작은 나라는 이웃 나라의 위협에 굴복하기를 거부했다.",
+        "surface": "yield"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0538_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0538_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

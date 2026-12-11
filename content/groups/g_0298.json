@@ -1,0 +1,199 @@
+{
+  "id": "g_0298",
+  "title": "die / dead / death",
+  "members": [
+    "w_die#s1",
+    "w_dead#s1",
+    "w_death#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "모두 \"죽음\"과 관련되어 한국어로는 비슷하게 기억된다. die는 동사, dead는 형용사, death는 명사라서 들어가는 자리가 다르다.",
+  "comparison": [
+    {
+      "member": "w_die#s1",
+      "point": "동사: 죽다"
+    },
+    {
+      "member": "w_dead#s1",
+      "point": "형용사: 죽은"
+    },
+    {
+      "member": "w_death#s1",
+      "point": "명사: 죽음"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0298_m1",
+      "type": "meaning_choice",
+      "target": "w_death#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "죽음",
+          "isAnswer": true,
+          "from": "w_death#s1",
+          "rationale": "정답. 죽는 일 자체를 가리키는 명사다."
+        },
+        {
+          "id": "b",
+          "text": "죽다",
+          "isAnswer": false,
+          "from": "w_die#s1",
+          "rationale": "동사 die의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "죽은",
+          "isAnswer": false,
+          "from": "w_dead#s1",
+          "rationale": "형용사 dead의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "깊이",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 depth(깊이)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "death는 명사 \"죽음\"이다. 동사 \"죽다\"는 die, 형용사 \"죽은\"은 dead이다.",
+      "example": {
+        "en": "The death of the old king made the whole country sad.",
+        "ko": "늙은 왕의 죽음은 온 나라를 슬프게 했다.",
+        "surface": "death"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0298_c1",
+      "type": "cloze_choice",
+      "target": "w_dead#s1",
+      "stem": {
+        "en": "The flowers in the vase are already ____, so let's throw them away.",
+        "ko": "꽃병의 꽃이 벌써 죽었으니 버리자."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "dead",
+          "isAnswer": true,
+          "from": "w_dead#s1",
+          "rationale": "정답. be동사 are 뒤에서 상태를 나타내는 형용사 \"죽은\"이다."
+        },
+        {
+          "id": "b",
+          "text": "die",
+          "isAnswer": false,
+          "from": "w_die#s1",
+          "rationale": "동사 원형이라 are 뒤에 올 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "death",
+          "isAnswer": false,
+          "from": "w_death#s1",
+          "rationale": "명사 \"죽음\"이라 꽃의 상태를 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "died",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "die의 과거형이라 are 뒤에 쓰지 않는다."
+        }
+      ],
+      "explanation": "are already 뒤에는 꽃의 상태를 나타내는 형용사가 온다. \"죽은\"은 dead이고, die는 동사, death는 명사다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0298_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0298_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

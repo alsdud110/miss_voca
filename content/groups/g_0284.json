@@ -1,0 +1,193 @@
+{
+  "id": "g_0284",
+  "title": "worth / worthy",
+  "members": [
+    "w_worth#s1",
+    "w_worthy#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"가치가 있는\"이라 같은 말로 알기 쉽다. worth는 전치사처럼 바로 명사나 -ing를 받고(worth seeing), worthy는 of가 필요하다(worthy of praise).",
+  "comparison": [
+    {
+      "member": "w_worth#s1",
+      "point": "worth + 명사/-ing (worth visiting)"
+    },
+    {
+      "member": "w_worthy#s1",
+      "point": "worthy of + 명사 (worthy of praise)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0284_c1",
+      "type": "cloze_choice",
+      "target": "w_worth#s1",
+      "stem": {
+        "en": "This museum is ____ visiting at least once.",
+        "ko": "이 박물관은 적어도 한 번은 가 볼 만하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "worth",
+          "isAnswer": true,
+          "from": "w_worth#s1",
+          "rationale": "정답. be worth -ing는 \"~할 가치가 있다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "worthy",
+          "isAnswer": false,
+          "from": "w_worthy#s1",
+          "rationale": "worthy는 of와 함께 쓴다(worthy of a visit). 바로 -ing를 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "valuable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"귀중한\"이라 뒤에 -ing를 받아 \"~할 만하다\"는 뜻을 만들지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "deserving",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"받을 만한\"이지만 deserving of ~로 쓰고 바로 -ing를 받지 않는다."
+        }
+      ],
+      "explanation": "빈칸 바로 뒤에 visiting(-ing)이 온다. -ing를 바로 받는 것은 worth이고, worthy는 of가 있어야 한다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0284_c2",
+      "type": "cloze_choice",
+      "target": "w_worthy#s1",
+      "stem": {
+        "en": "Her brave act is ____ of praise.",
+        "ko": "그녀의 용감한 행동은 칭찬받을 만하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "worthy",
+          "isAnswer": true,
+          "from": "w_worthy#s1",
+          "rationale": "정답. be worthy of ~는 \"~을 받을 만하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "worth",
+          "isAnswer": false,
+          "from": "w_worth#s1",
+          "rationale": "worth는 of 없이 바로 명사를 받는다(worth praising). worth of로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "valuable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"귀중한\"이라 of praise와 이어져 \"칭찬받을 만하다\"는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "capable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~할 수 있는\"이라 행동이 칭찬을 할 수 있다는 엉뚱한 뜻이 된다."
+        }
+      ],
+      "explanation": "빈칸 뒤에 of가 있다. of와 함께 \"~을 받을 만한\"을 만드는 것은 worthy이고, worth는 of 없이 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0284_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0284_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

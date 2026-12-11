@@ -1,0 +1,194 @@
+{
+  "id": "g_0412",
+  "title": "though / thought",
+  "members": [
+    "w_though#s1",
+    "w_thought#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "t 한 글자 차이다. though는 \"~이지만\"이라는 접속사이고, thought는 \"생각\"(또는 think의 과거형)이다.",
+  "comparison": [
+    {
+      "member": "w_though#s1",
+      "point": "접속사: ~이지만"
+    },
+    {
+      "member": "w_thought#s1",
+      "point": "명사: 생각 (끝에 t)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0412_m1",
+      "type": "meaning_choice",
+      "target": "w_thought#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "생각",
+          "isAnswer": true,
+          "from": "w_thought#s1",
+          "rationale": "정답. 명사로 \"생각\"이고, think의 과거형이기도 하다."
+        },
+        {
+          "id": "b",
+          "text": "~이지만",
+          "isAnswer": false,
+          "from": "w_though#s1",
+          "rationale": "t 하나가 빠진 though의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "목구멍",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 throat의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "가르침",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 -ought/-aught 모양인 taught(teach의 과거형)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "thought는 \"생각\"이다. 끝의 t가 빠진 though는 \"~이지만\"이라는 접속사다.",
+      "example": {
+        "en": "That is a good thought, but we have no time.",
+        "ko": "좋은 생각이지만 우리에게는 시간이 없다.",
+        "surface": "thought"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0412_c1",
+      "type": "cloze_choice",
+      "target": "w_though#s1",
+      "stem": {
+        "en": "We went hiking ____ it was raining hard.",
+        "ko": "비가 세차게 내렸지만 우리는 등산을 갔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "though",
+          "isAnswer": true,
+          "from": "w_though#s1",
+          "rationale": "정답. 비가 왔는데도 갔다는 양보의 접속사다."
+        },
+        {
+          "id": "b",
+          "text": "thought",
+          "isAnswer": false,
+          "from": "w_thought#s1",
+          "rationale": "\"생각\"(think의 과거형)이라서 두 문장을 이어 주지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "through",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~을 통과하여\"라서 뒤의 문장과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "tough",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"힘든\"이라서 이 자리에서 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "비가 세차게 왔는데도 갔다는 내용이라 \"~이지만\"인 though가 맞다. t가 붙은 thought는 \"생각\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0412_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0412_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "g_0213",
+  "title": "ready / readily",
+  "members": [
+    "w_ready#s1",
+    "w_readily#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "readily는 ready에 -ly가 붙은 꼴이라 \"준비하여\"로 짐작하기 쉽다. 실제 뜻은 \"선뜻, 쉽게\"이다.",
+  "comparison": [
+    {
+      "member": "w_ready#s1",
+      "point": "형용사: 준비된"
+    },
+    {
+      "member": "w_readily#s1",
+      "point": "부사: 선뜻, 쉽게"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0213_m1",
+      "type": "meaning_choice",
+      "target": "w_readily#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "선뜻",
+          "isAnswer": true,
+          "from": "w_readily#s1",
+          "rationale": "정답. 망설이지 않고 바로라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "미리 준비하여",
+          "isAnswer": false,
+          "from": "w_ready#s1",
+          "rationale": "ready(준비된)에 -ly를 붙여 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "실제로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 really의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "소리 내어",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분 read(읽다)에서 떠올린 함정이다."
+        }
+      ],
+      "explanation": "readily는 \"선뜻, 쉽게\"이다. ready(준비된)에서 \"미리 준비하여\"로 짐작하기 쉽지만 그런 뜻은 없다.",
+      "example": {
+        "en": "She readily agreed to help us.",
+        "ko": "그녀는 우리를 돕겠다고 선뜻 동의했다.",
+        "surface": "readily"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0213_c1",
+      "type": "cloze_choice",
+      "target": "w_ready#s1",
+      "stem": {
+        "en": "Pack your bags tonight so you're ____ to leave early.",
+        "ko": "일찍 떠날 준비가 되도록 오늘 밤 짐을 싸 둬라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "ready",
+          "isAnswer": true,
+          "from": "w_ready#s1",
+          "rationale": "정답. be ready to는 \"~할 준비가 되다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "readily",
+          "isAnswer": false,
+          "from": "w_readily#s1",
+          "rationale": "\"선뜻\"이라는 부사라 you're 뒤에서 뜻이 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "already",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이미\"라서 you're 뒤 to부정사와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "steady",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"꾸준한\"이라 짐을 싸 둔다는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "짐을 싸 두는 것은 떠날 \"준비가 된\" 상태를 만들기 위해서다. be ready to가 맞다. readily는 \"선뜻\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0213_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0213_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

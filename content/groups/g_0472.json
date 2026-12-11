@@ -1,0 +1,194 @@
+{
+  "id": "g_0472",
+  "title": "habit / custom",
+  "members": [
+    "w_habit#s1",
+    "w_custom#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"습관·관습\"처럼 들린다. habit은 한 사람의 버릇이고, custom은 사회나 집단이 지켜 온 관습이다.",
+  "comparison": [
+    {
+      "member": "w_habit#s1",
+      "point": "한 사람이 되풀이하는 버릇"
+    },
+    {
+      "member": "w_custom#s1",
+      "point": "사회·집단이 함께 지키는 관습"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0472_m1",
+      "type": "meaning_choice",
+      "target": "w_habit#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "습관",
+          "isAnswer": true,
+          "from": "w_habit#s1",
+          "rationale": "정답. 한 사람이 되풀이해서 하는 행동이다."
+        },
+        {
+          "id": "b",
+          "text": "관습",
+          "isAnswer": false,
+          "from": "w_custom#s1",
+          "rationale": "뜻이 닮은 custom의 뜻이다. 사회가 함께 지키는 방식을 말한다."
+        },
+        {
+          "id": "c",
+          "text": "서식지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 habitat(서식지)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "주민",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "habit이 들어 있는 inhabitant(주민)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "habit은 한 사람이 되풀이하는 \"습관\"이다. 사회나 집단이 지켜 온 \"관습\"은 custom이다.",
+      "example": {
+        "en": "Reading before bed is a good habit.",
+        "ko": "자기 전에 책을 읽는 것은 좋은 습관이다.",
+        "surface": "habit"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0472_c1",
+      "type": "cloze_choice",
+      "target": "w_custom#s1",
+      "stem": {
+        "en": "It is an old Korean ____ to bow deeply to elders on New Year's Day.",
+        "ko": "설날에 어른께 큰절을 하는 것은 한국의 오랜 관습이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "custom",
+          "isAnswer": true,
+          "from": "w_custom#s1",
+          "rationale": "정답. 한국 사회가 오랫동안 함께 지켜 온 방식이다."
+        },
+        {
+          "id": "b",
+          "text": "habit",
+          "isAnswer": false,
+          "from": "w_habit#s1",
+          "rationale": "한 사람의 버릇을 말해서 한 나라가 오래 지켜 온 예절과 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "costume",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"의상\"이라서 절하는 행동을 가리킬 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "customer",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"고객\"이라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "an old Korean(한국의 오랜)이 단서다. 사회가 함께 지켜 온 방식은 custom이고, habit은 한 사람의 버릇이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0472_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0472_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

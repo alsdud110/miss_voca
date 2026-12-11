@@ -1,0 +1,194 @@
+{
+  "id": "g_0310",
+  "title": "liberty / library",
+  "members": [
+    "w_liberty#s1",
+    "w_library#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "lib-로 시작하고 -ty와 -ry로 끝나 철자가 닮았다. liberty는 \"자유\", library는 \"도서관\"이다.",
+  "comparison": [
+    {
+      "member": "w_liberty#s1",
+      "point": "자유"
+    },
+    {
+      "member": "w_library#s1",
+      "point": "도서관"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0310_m1",
+      "type": "meaning_choice",
+      "target": "w_liberty#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "자유",
+          "isAnswer": true,
+          "from": "w_liberty#s1",
+          "rationale": "정답. 구속받지 않고 원하는 대로 할 수 있는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "도서관",
+          "isAnswer": false,
+          "from": "w_library#s1",
+          "rationale": "철자가 닮은 library의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "문학",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 literature(문학)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "서점",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "library와 섞어 떠올리기 쉬운 오답이다. 서점은 bookstore다."
+        }
+      ],
+      "explanation": "liberty는 \"자유\"다. 철자가 닮은 library는 \"도서관\"이다.",
+      "example": {
+        "en": "After the long war, the people finally won their liberty.",
+        "ko": "긴 전쟁 끝에 사람들은 마침내 자유를 얻었다.",
+        "surface": "liberty"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0310_c1",
+      "type": "cloze_choice",
+      "target": "w_library#s1",
+      "stem": {
+        "en": "You can borrow up to five books from the school ____.",
+        "ko": "학교 도서관에서 책을 다섯 권까지 빌릴 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "library",
+          "isAnswer": true,
+          "from": "w_library#s1",
+          "rationale": "정답. 책을 빌리는 곳은 도서관이다."
+        },
+        {
+          "id": "b",
+          "text": "liberty",
+          "isAnswer": false,
+          "from": "w_liberty#s1",
+          "rationale": "\"자유\"라서 책을 빌리는 곳이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "lottery",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"복권\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "literature",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"문학\"이라 책을 빌리는 장소가 되지 못한다."
+        }
+      ],
+      "explanation": "책을 빌린다(borrow books)는 것이 단서다. \"도서관\"은 library이고, 철자가 닮은 liberty는 \"자유\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0310_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0310_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0527",
+  "title": "corporal / corporate",
+  "members": [
+    "w_corporal#s1",
+    "w_corporate#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"몸\"을 뜻하는 라틴어 corpus 계열이라 모양이 닮았다. corporal은 \"신체의\"(corporal punishment 체벌), corporate는 \"기업의\"다.",
+  "comparison": [
+    {
+      "member": "w_corporal#s1",
+      "point": "신체의 (-al)"
+    },
+    {
+      "member": "w_corporate#s1",
+      "point": "기업의 (-ate)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0527_m1",
+      "type": "meaning_choice",
+      "target": "w_corporal#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "신체의",
+          "isAnswer": true,
+          "from": "w_corporal#s1",
+          "rationale": "정답. 몸에 관한 것이다. corporal punishment는 체벌이다."
+        },
+        {
+          "id": "b",
+          "text": "기업의",
+          "isAnswer": false,
+          "from": "w_corporate#s1",
+          "rationale": "끝만 다른 corporate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "협력하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 cooperate에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "시체의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "corpse(시체)에서 짐작하기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "corporal은 \"신체의\"로, corporal punishment(체벌)로 자주 쓴다. 끝이 -ate인 corporate는 \"기업의\"다.",
+      "example": {
+        "en": "Corporal punishment is not allowed in our schools.",
+        "ko": "우리 학교에서는 신체에 가하는 벌이 금지돼 있다.",
+        "surface": "Corporal"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0527_m2",
+      "type": "meaning_choice",
+      "target": "w_corporate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기업의",
+          "isAnswer": true,
+          "from": "w_corporate#s1",
+          "rationale": "정답. 회사·기업과 관련된 것이다."
+        },
+        {
+          "id": "b",
+          "text": "신체의",
+          "isAnswer": false,
+          "from": "w_corporal#s1",
+          "rationale": "끝만 다른 corporal의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "협력하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 cooperate에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "부패한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 corrupt에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "corporate는 corporation(기업)과 같은 계열로 \"기업의\"다. 끝이 -al인 corporal은 \"신체의\"다.",
+      "example": {
+        "en": "She left the corporate world to become a painter.",
+        "ko": "그녀는 기업 세계를 떠나 화가가 되었다.",
+        "surface": "corporate"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0527_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0527_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

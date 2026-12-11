@@ -1,0 +1,194 @@
+{
+  "id": "g_0313",
+  "title": "boarder / border",
+  "members": [
+    "w_boarder#s1",
+    "w_border#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "두 단어는 발음이 같다. boarder는 돈을 내고 남의 집에서 먹고 자는 \"하숙생\"이고, border는 나라와 나라 사이의 \"국경\"이다.",
+  "comparison": [
+    {
+      "member": "w_boarder#s1",
+      "point": "하숙생, 기숙사생 (board + -er)"
+    },
+    {
+      "member": "w_border#s1",
+      "point": "국경, 경계"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0313_m1",
+      "type": "meaning_choice",
+      "target": "w_boarder#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "하숙생",
+          "isAnswer": true,
+          "from": "w_boarder#s1",
+          "rationale": "정답. 돈을 내고 남의 집에서 먹고 자는 사람이다."
+        },
+        {
+          "id": "b",
+          "text": "국경",
+          "isAnswer": false,
+          "from": "w_border#s1",
+          "rationale": "발음이 같은 border의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "판자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 board(판자)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "이사회",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "board(이사회)에서 떠올리기 쉬운 오답이다. boarder에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "boarder는 남의 집에서 먹고 자는 \"하숙생\"이다. a가 빠진 border는 \"국경\"이다.",
+      "example": {
+        "en": "The family took in a boarder to help pay the rent.",
+        "ko": "그 가족은 집세를 보태려고 하숙생을 들였다.",
+        "surface": "boarder"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0313_c1",
+      "type": "cloze_choice",
+      "target": "w_border#s1",
+      "stem": {
+        "en": "You need a passport to cross the ____ into Canada.",
+        "ko": "국경을 넘어 캐나다로 가려면 여권이 필요하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "border",
+          "isAnswer": true,
+          "from": "w_border#s1",
+          "rationale": "정답. 여권을 들고 넘는 것은 국경이다."
+        },
+        {
+          "id": "b",
+          "text": "boarder",
+          "isAnswer": false,
+          "from": "w_boarder#s1",
+          "rationale": "\"하숙생\"이라서 넘는(cross) 대상이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "order",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"순서, 주문\"이라서 cross의 목적어로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "board",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"판자, 게시판\"이라서 여권과 함께 넘는 대상이 될 수 없다."
+        }
+      ],
+      "explanation": "passport(여권)와 cross ~ into Canada(넘어 캐나다로)가 단서다. \"국경\"은 border이고, 발음이 같은 boarder는 \"하숙생\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0313_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0313_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "g_0238",
+  "title": "flame / frame",
+  "members": [
+    "w_flame#s1",
+    "w_frame#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "sound"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "l과 r 한 글자만 다르고 한국어 화자에게는 소리도 비슷하다. flame은 \"불꽃\", frame은 액자 같은 \"틀\"이다.",
+  "comparison": [
+    {
+      "member": "w_flame#s1",
+      "point": "타오르는 불꽃 (l)"
+    },
+    {
+      "member": "w_frame#s1",
+      "point": "액자·창문의 틀 (r)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0238_m1",
+      "type": "meaning_choice",
+      "target": "w_flame#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "불꽃",
+          "isAnswer": true,
+          "from": "w_flame#s1",
+          "rationale": "정답. 타오르는 불의 혀 모양 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "틀",
+          "isAnswer": false,
+          "from": "w_frame#s1",
+          "rationale": "l을 r로 바꾼 frame의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "명성",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fame의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "연기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "불에서 떠올리기 쉽지만 smoke의 뜻이다."
+        }
+      ],
+      "explanation": "flame은 \"불꽃\"이다. l 대신 r이 들어간 frame은 \"틀\"이다.",
+      "example": {
+        "en": "The candle flame moved in the wind.",
+        "ko": "촛불의 불꽃이 바람에 흔들렸다.",
+        "surface": "flame"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0238_m2",
+      "type": "meaning_choice",
+      "target": "w_frame#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "틀",
+          "isAnswer": true,
+          "from": "w_frame#s1",
+          "rationale": "정답. 액자나 창문의 테두리다."
+        },
+        {
+          "id": "b",
+          "text": "불꽃",
+          "isAnswer": false,
+          "from": "w_flame#s1",
+          "rationale": "r을 l로 바꾼 flame의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "명성",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fame의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "농장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 farm의 뜻이다."
+        }
+      ],
+      "explanation": "frame은 액자나 창문의 \"틀\"이다. r 대신 l이 들어간 flame은 \"불꽃\"이다.",
+      "example": {
+        "en": "She put the photo in a wooden frame and hung it on the wall.",
+        "ko": "그녀는 사진을 나무 틀에 끼워 벽에 걸었다.",
+        "surface": "frame"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0238_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0238_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

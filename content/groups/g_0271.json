@@ -1,0 +1,195 @@
+{
+  "id": "g_0271",
+  "title": "flesh / fresh",
+  "members": [
+    "w_flesh#s1",
+    "w_fresh#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "l과 r 한 글자만 다르고, 한국어 화자가 l과 r 발음을 구분하기 어렵다. flesh는 명사 \"살\", fresh는 형용사 \"신선한\"이다.",
+  "comparison": [
+    {
+      "member": "w_flesh#s1",
+      "point": "명사: 살 (l)"
+    },
+    {
+      "member": "w_fresh#s1",
+      "point": "형용사: 신선한 (r)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0271_m1",
+      "type": "meaning_choice",
+      "target": "w_flesh#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "살",
+          "isAnswer": true,
+          "from": "w_flesh#s1",
+          "rationale": "정답. 뼈를 덮고 있는 몸의 부드러운 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "신선한",
+          "isAnswer": false,
+          "from": "w_fresh#s1",
+          "rationale": "r로 쓰는 fresh의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "섬광",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 flash(섬광)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "껍질",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "과일의 flesh(과육)에서 헷갈리기 쉽지만 껍질은 peel이나 skin이다."
+        }
+      ],
+      "explanation": "flesh는 사람·동물의 \"살\"이고 과일에서는 과육을 말한다. r로 쓰는 fresh는 \"신선한\"이다.",
+      "example": {
+        "en": "The thorn went deep into the flesh of my thumb.",
+        "ko": "가시가 엄지손가락 살 속 깊이 박혔다.",
+        "surface": "flesh"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0271_m2",
+      "type": "meaning_choice",
+      "target": "w_fresh#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "신선한",
+          "isAnswer": true,
+          "from": "w_fresh#s1",
+          "rationale": "정답. 막 만들거나 따서 상하지 않은 상태다."
+        },
+        {
+          "id": "b",
+          "text": "살찐",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "l로 쓰는 flesh(살)의 형용사 fleshy(살집 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "c",
+          "text": "살",
+          "isAnswer": false,
+          "from": "w_flesh#s1",
+          "rationale": "l로 쓰는 flesh의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "번쩍이는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 flashing(번쩍이는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "fresh는 \"신선한\"이다. l로 쓰는 flesh는 명사 \"살\"이라 철자 한 글자로 뜻이 바뀐다.",
+      "example": {
+        "en": "These strawberries are fresh from the farm.",
+        "ko": "이 딸기들은 농장에서 막 따 온 신선한 것이다.",
+        "surface": "fresh"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0271_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0271_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

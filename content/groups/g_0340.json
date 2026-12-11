@@ -1,0 +1,195 @@
+{
+  "id": "g_0340",
+  "title": "content (내용·만족하는)",
+  "members": [
+    "w_content#s1",
+    "w_content#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "content를 명사 \"내용\"으로만 알기 쉽다. 형용사로는 \"만족하는\"이며 이때는 뒤 음절에 강세가 온다.",
+  "comparison": [
+    {
+      "member": "w_content#s1",
+      "point": "명사: 내용 (CON-tent)"
+    },
+    {
+      "member": "w_content#s2",
+      "point": "형용사: 만족하는 (con-TENT), be content with ~"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0340_m1",
+      "type": "meaning_choice",
+      "target": "w_content#s2",
+      "context": "She was content with a simple life in the country.",
+      "options": [
+        {
+          "id": "a",
+          "text": "만족하는",
+          "isAnswer": true,
+          "from": "w_content#s2",
+          "rationale": "정답. be content with ~는 \"~에 만족하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "내용이 알찬",
+          "isAnswer": false,
+          "from": "w_content#s1",
+          "rationale": "아는 뜻 \"내용\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "익숙한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시골 생활이라는 문맥에서 짐작하기 쉽지만 content의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "자신감 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 confident(자신감 있는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "was content with에서 content는 형용사 \"만족하는\"이다. 아는 뜻 \"내용\"은 명사로 쓸 때다.",
+      "example": {
+        "en": "He seemed content to sit and read all afternoon.",
+        "ko": "그는 오후 내내 앉아서 책을 읽는 것에 만족하는 듯했다.",
+        "surface": "content"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0340_m2",
+      "type": "meaning_choice",
+      "target": "w_content#s1",
+      "context": "The content of the letter surprised everyone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "내용",
+          "isAnswer": true,
+          "from": "w_content#s1",
+          "rationale": "정답. 편지에 담긴 \"내용\"이다."
+        },
+        {
+          "id": "b",
+          "text": "만족",
+          "isAnswer": false,
+          "from": "w_content#s2",
+          "rationale": "형용사 \"만족하는\"에서 떠올린 함정이다. 편지의 무엇이 놀라웠는지를 말하는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "맥락",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 context(맥락)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "대회",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 contest(대회)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "the content of the letter는 \"편지의 내용\"이다. 형용사로 쓰면 \"만족하는\"이 된다.",
+      "example": {
+        "en": "Read the content of the contract carefully before you sign.",
+        "ko": "서명하기 전에 계약서 내용을 꼼꼼히 읽어라.",
+        "surface": "content"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0340_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0340_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

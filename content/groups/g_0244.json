@@ -1,0 +1,194 @@
+{
+  "id": "g_0244",
+  "title": "desirable / desirous",
+  "members": [
+    "w_desirable#s1",
+    "w_desirous#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "desire에 붙은 끝만 다르다. desirable은 남들이 바랄 만한 \"바람직한\", desirous는 사람이 무엇을 \"몹시 바라는\"이다.",
+  "comparison": [
+    {
+      "member": "w_desirable#s1",
+      "point": "바랄 만한, 바람직한 (대상에 쓴다)"
+    },
+    {
+      "member": "w_desirous#s1",
+      "point": "몹시 바라는 (사람에 쓴다, desirous of)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0244_m1",
+      "type": "meaning_choice",
+      "target": "w_desirous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "몹시 바라는",
+          "isAnswer": true,
+          "from": "w_desirous#s1",
+          "rationale": "정답. 사람이 무엇을 간절히 원하는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "바람직한",
+          "isAnswer": false,
+          "from": "w_desirable#s1",
+          "rationale": "끝이 -able인 desirable의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "절망적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 desperate의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "의심스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 -ous로 끝나는 dubious의 뜻이다."
+        }
+      ],
+      "explanation": "desirous는 사람이 무엇을 \"몹시 바라는\"이다. -able이 붙은 desirable은 \"바람직한\"이다.",
+      "example": {
+        "en": "The young actor was desirous of fame.",
+        "ko": "그 젊은 배우는 명성을 몹시 바랐다.",
+        "surface": "desirous"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0244_c1",
+      "type": "cloze_choice",
+      "target": "w_desirable#s1",
+      "stem": {
+        "en": "A quiet street near good schools is highly ____ for families.",
+        "ko": "좋은 학교 근처의 조용한 거리는 가족들에게 매우 바람직하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "desirable",
+          "isAnswer": true,
+          "from": "w_desirable#s1",
+          "rationale": "정답. 거리가 가족들이 바랄 만한 곳이다."
+        },
+        {
+          "id": "b",
+          "text": "desirous",
+          "isAnswer": false,
+          "from": "w_desirous#s1",
+          "rationale": "\"몹시 바라는\"이라 바라는 사람에게 쓴다. 거리는 바라는 주체가 아니다."
+        },
+        {
+          "id": "c",
+          "text": "deserving",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"받을 만한\"이라 for families와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "designated",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"지정된\"이라 highly와 어울리지 않는다."
+        }
+      ],
+      "explanation": "가족들이 바랄 만한 거리이므로 desirable이다. desirous는 사람이 \"몹시 바라는\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0244_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0244_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

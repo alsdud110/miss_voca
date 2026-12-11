@@ -1,0 +1,194 @@
+{
+  "id": "g_0177",
+  "title": "elementary / elemental",
+  "members": [
+    "w_elementary#s1",
+    "w_elemental#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 element에서 나왔고 끝만 다르다. elementary는 \"초보의, 기초 단계의\"(elementary school), elemental은 바람·물·불 같은 \"자연력의\"이다.",
+  "comparison": [
+    {
+      "member": "w_elementary#s1",
+      "point": "초보의, 기초 단계의(elementary school)"
+    },
+    {
+      "member": "w_elemental#s1",
+      "point": "자연의 힘과 관련된(elemental forces)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0177_c1",
+      "type": "cloze_choice",
+      "target": "w_elementary#s1",
+      "stem": {
+        "en": "My little brother is in the third grade of ____ school.",
+        "ko": "내 남동생은 초등학교 3학년이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "elementary",
+          "isAnswer": true,
+          "from": "w_elementary#s1",
+          "rationale": "정답. elementary school은 \"초등학교\"이다."
+        },
+        {
+          "id": "b",
+          "text": "elemental",
+          "isAnswer": false,
+          "from": "w_elemental#s1",
+          "rationale": "\"자연력의\"라서 school과 짝을 이루지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "elegant",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"우아한\"이라 학년을 나타내는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "eventual",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"최종적인\"이라 school과 어울리지 않는다."
+        }
+      ],
+      "explanation": "third grade(3학년)가 단서다. 초등학교는 elementary school이다. elemental은 \"자연력의\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0177_m1",
+      "type": "meaning_choice",
+      "target": "w_elemental#s1",
+      "context": "The storm showed the elemental power of wind and water.",
+      "options": [
+        {
+          "id": "a",
+          "text": "자연력의",
+          "isAnswer": true,
+          "from": "w_elemental#s1",
+          "rationale": "정답. 바람과 물 같은 자연의 힘과 관련된다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "초보의",
+          "isAnswer": false,
+          "from": "w_elementary#s1",
+          "rationale": "끝이 -ary인 elementary의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "우아한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 elegant(우아한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "탁월한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 eminent(탁월한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "여기서 elemental은 바람과 물 같은 \"자연력의\"라는 뜻이다. 끝이 -ary인 elementary는 \"초보의\"이다.",
+      "example": {
+        "en": "The sailors feared the elemental forces of the sea.",
+        "ko": "선원들은 바다의 거센 자연력을 두려워했다.",
+        "surface": "elemental"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0177_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0177_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

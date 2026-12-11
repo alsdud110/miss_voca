@@ -1,0 +1,575 @@
+{"words":["adapt","adopt","adept"],"cause":"spelling","foundIn":"own","note":"","status":"candidate"}
+{"words":["quite","quiet"],"cause":"spelling","foundIn":"own","note":"","status":"candidate"}
+{"words":["momentary","momentous"],"cause":"affix","foundIn":"own","note":"","status":"candidate"}
+{"words":["principal","principle"],"cause":"sound","foundIn":"own","note":"","status":"candidate"}
+{"words":["imply","infer"],"cause":"nuance","foundIn":"own","note":"","status":"candidate"}
+{"words":["invaluable","valueless"],"cause":"polarity","foundIn":"own","note":"","status":"candidate"}
+{"words":["cunning","cheating"],"cause":"konglish","foundIn":"own","note":"","status":"candidate"}
+{"words":["claim","complain"],"cause":"konglish","foundIn":"own","note":"","status":"candidate"}
+{"words":["address"],"cause":"polysemy","foundIn":"own","note":"","status":"candidate"}
+{"words":["hard","hardly"],"cause":"pos","foundIn":"own","note":"","status":"candidate"}
+{"words":["advice","advise"],"cause":"pos","foundIn":"own","note":"","status":"candidate"}
+{"groupId":"g_0012","words":["lose","loose"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0013","words":["loss","lose"],"cause":"pos","difficulty":"basic","note":"loss 손실·분실(명사), lose 잃다·지다(동사)","status":"drafted"}
+{"groupId":"g_0014","words":["loose","loosen"],"cause":"pos","difficulty":"intermediate","note":"loose 느슨한(형용사), loosen 느슨하게 하다(동사)","status":"drafted"}
+{"groupId":"g_0015","words":["fault","mistake"],"cause":"nuance","difficulty":"basic","note":"둘 다 '잘못'. mistake는 착오·실수(make a mistake), fault는 책임이나 결점(It's my fault)","status":"drafted"}
+{"groupId":"g_0016","words":["lose","miss"],"cause":"nuance","difficulty":"basic","note":"둘 다 '놓치다/잃다'. lose는 가진 것을 잃어버리다·지다, miss는 기회·교통편을 놓치다·그리워하다","status":"drafted"}
+{"groupId":"g_0017","words":["miss","mistake"],"cause":"konglish","difficulty":"basic","note":"'미스가 났다'(실수)는 mistake. miss는 놓치다·빗나감","status":"drafted"}
+{"groupId":"g_0018","words":["fit","suit","match"],"cause":"nuance","difficulty":"intermediate","note":"모두 '어울리다'. fit은 크기·치수가 맞다, suit는 사람에게 잘 어울리다, match는 물건끼리 서로 어울리다","status":"drafted"}
+{"groupId":"g_0019","words":["suit"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 정장 / 노리는 뜻: 어울리다, 소송","status":"drafted"}
+{"groupId":"g_0020","words":["council","counsel"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0021","words":["peruse","skim"],"cause":"polarity","difficulty":null,"note":"\"대충 훑어보다\"로 반대로 아는 경우가 많다. 사전마다 기술이 달라 검수 때 특히 확인","status":"skipped"}
+{"groupId":"g_0022","words":["most","mostly"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0023","words":["glass","grass"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: glass 유리·유리잔, grass 풀·잔디","status":"drafted"}
+{"groupId":"g_0024","words":["obsolete","absolute"],"cause":"spelling","difficulty":"intermediate","note":"철자가 닮았다: obsolete 구식의·쓸모없게 된, absolute 절대적인·완전한","status":"drafted"}
+{"groupId":"g_0025","words":["rare","rear"],"cause":"spelling","difficulty":"basic","note":"철자가 닮았다: rare 드문·덜 익힌, rear 뒤쪽(의)·기르다","status":"drafted"}
+{"groupId":"g_0026","words":["elegant","eloquent"],"cause":"spelling","difficulty":"intermediate","note":"철자가 비슷하다: elegant 우아한, eloquent 웅변의·설득력 있는","status":"drafted"}
+{"groupId":"g_0027","words":["altar","alter"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: altar 제단, alter 바꾸다","status":"drafted"}
+{"groupId":"g_0028","words":["forth","fourth"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: forth 앞으로·밖으로, fourth 네 번째(의)","status":"drafted"}
+{"groupId":"g_0029","words":["role","roll"],"cause":"sound","difficulty":"basic","note":"발음이 같다: role 역할, roll 구르다·두루마리","status":"drafted"}
+{"groupId":"g_0030","words":["symbol","cymbal"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: symbol 상징, cymbal 심벌즈(악기)","status":"drafted"}
+{"groupId":"g_0031","words":["definite","definitive"],"cause":"affix","difficulty":"advanced","note":"define 계열. definite 확실한·명확한, definitive 최종적인·결정판의","status":"drafted"}
+{"groupId":"g_0032","words":["politic","political"],"cause":"affix","difficulty":"advanced","note":"-ic/-ical 차이. politic 현명한·신중한, political 정치의·정치적인","status":"skipped"}
+{"groupId":"g_0033","words":["careless","carefree"],"cause":"affix","difficulty":"intermediate","note":"care + -less/-free. careless 부주의한, carefree 근심 걱정 없는","status":"drafted"}
+{"groupId":"g_0034","words":["emergence","emergency"],"cause":"affix","difficulty":"intermediate","note":"emerge 계열 명사 둘. emergence 출현·등장, emergency 비상(사태)","status":"drafted"}
+{"groupId":"g_0035","words":["success","succeed"],"cause":"pos","difficulty":"basic","note":"success 성공(명사), succeed 성공하다·뒤를 잇다(동사)","status":"drafted"}
+{"groupId":"g_0036","words":["shelf","shelve"],"cause":"pos","difficulty":"intermediate","note":"shelf 선반(명사), shelve 보류하다·선반에 얹다(동사)","status":"drafted"}
+{"groupId":"g_0037","words":["avoid","prevent"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '피하다/막다'. avoid는 내가 비켜 가다(avoid ~ing), prevent는 일이 일어나지 못하게 막다(prevent A from ~ing)","status":"drafted"}
+{"groupId":"g_0038","words":["audience","spectator"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '관객'. audience는 공연·방송을 보고 듣는 청중 집단, spectator는 경기·행사를 구경하는 개별 관중","status":"drafted"}
+{"groupId":"g_0039","words":["overlook","oversee"],"cause":"polarity","difficulty":"intermediate","note":"over+look을 '두루 살피다'로 짐작. 실제 주 의미는 '간과하다·못 보고 넘기다'(감독하다는 oversee). '내려다보다' 뜻도 있으니 오답 뜻 선정 주의","status":"drafted"}
+{"groupId":"g_0040","words":["jumper","jacket"],"cause":"konglish","difficulty":"basic","note":"'점퍼'는 jacket. 영국 영어 jumper는 스웨터","status":"skipped"}
+{"groupId":"g_0041","words":["jelly","gummy"],"cause":"konglish","difficulty":"basic","note":"말랑한 '젤리'(곰젤리)는 gummy. 미국 영어 jelly는 잼에 가깝다","status":"skipped"}
+{"groupId":"g_0042","words":["panties","underwear"],"cause":"konglish","difficulty":"basic","note":"남녀 공용 '팬티'는 underwear. panties는 여성용 속옷","status":"skipped"}
+{"groupId":"g_0043","words":["last"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 마지막의 / 노리는 뜻: 지속되다","status":"drafted"}
+{"groupId":"g_0044","words":["rest"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 휴식 / 노리는 뜻: 나머지","status":"drafted"}
+{"groupId":"g_0045","words":["conduct"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 행동 / 노리는 뜻: (조사를) 실시하다, 지휘하다","status":"drafted"}
+{"groupId":"g_0046","words":["spring"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 봄 / 노리는 뜻: 샘, 용수철","status":"drafted"}
+{"groupId":"g_0047","words":["state"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 주(州), 국가 / 노리는 뜻: 상태, 진술하다","status":"drafted"}
+{"groupId":"g_0048","words":["accept","except"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0049","words":["receive","receipt"],"cause":"pos","difficulty":"intermediate","note":"receive 받다(동사), receipt 영수증·수령(명사). p는 발음하지 않는다","status":"drafted"}
+{"groupId":"g_0050","words":["receipt","invoice"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 결제 관련 서류. receipt는 돈을 낸 뒤 받는 영수증, invoice는 돈을 내라고 보내는 청구서","status":"drafted"}
+{"groupId":"g_0051","words":["receive","accept"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '받다'. receive는 물리적으로 받다(받기만 함), accept는 동의해서 받아들이다·수락하다","status":"drafted"}
+{"groupId":"g_0052","words":["profit","prophet"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: profit 이익·수익, prophet 예언자","status":"drafted"}
+{"groupId":"g_0053","words":["benefit","profit"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '이익'. benefit은 혜택·이로움, profit은 장사로 번 금전적 수익","status":"drafted"}
+{"groupId":"g_0054","words":["already","yet","still"],"cause":"nuance","difficulty":"basic","note":"모두 '이미/아직'. already는 긍정문 '벌써', yet은 부정·의문문 '아직/벌써', still은 '여전히(계속)'","status":"drafted"}
+{"groupId":"g_0055","words":["still"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 아직 / 노리는 뜻: 고요한, 그럼에도","status":"drafted"}
+{"groupId":"g_0056","words":["cite","site","sight"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0057","words":["talent","actor"],"cause":"konglish","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0058","words":["short","shortly"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0059","words":["collect","correct"],"cause":"spelling","difficulty":"basic","note":"ll과 rr 차이: collect 모으다, correct 옳은·고치다","status":"drafted"}
+{"groupId":"g_0060","words":["contact","contract"],"cause":"spelling","difficulty":"basic","note":"r 한 글자 차이: contact 접촉·연락(하다), contract 계약(하다)·수축하다","status":"drafted"}
+{"groupId":"g_0061","words":["relay","rely"],"cause":"spelling","difficulty":"intermediate","note":"a 한 글자 차이: relay 전달하다·계주, rely 의지하다(on)","status":"drafted"}
+{"groupId":"g_0062","words":["gaze","graze"],"cause":"spelling","difficulty":"intermediate","note":"r 한 글자 차이: gaze 응시하다, graze 풀을 뜯다·스치다","status":"drafted"}
+{"groupId":"g_0063","words":["ascent","assent"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: ascent 상승·오르막, assent 동의(하다)","status":"drafted"}
+{"groupId":"g_0064","words":["foreword","forward"],"cause":"sound","difficulty":"intermediate","note":"발음이 거의 같다: foreword (책의) 서문, forward 앞으로","status":"drafted"}
+{"groupId":"g_0065","words":["sew","sow"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: sew 바느질하다, sow (씨를) 뿌리다","status":"drafted"}
+{"groupId":"g_0066","words":["wave","waive"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: wave 파도·흔들다, waive (권리를) 포기하다·면제하다","status":"drafted"}
+{"groupId":"g_0067","words":["exhausted","exhaustive"],"cause":"affix","difficulty":"intermediate","note":"exhaust + -ed/-ive. exhausted 기진맥진한, exhaustive 철저한·빠짐없는","status":"drafted"}
+{"groupId":"g_0068","words":["urban","urbane"],"cause":"affix","difficulty":"advanced","note":"끝의 -e 하나 차이. urban 도시의, urbane 세련되고 점잖은","status":"drafted"}
+{"groupId":"g_0069","words":["tasteful","tasty"],"cause":"affix","difficulty":"intermediate","note":"taste + -ful/-y. tasteful 고상한·멋있는(취향), tasty 맛있는","status":"drafted"}
+{"groupId":"g_0070","words":["wide","widely"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. wide 넓게·활짝(wide open), widely 널리(widely known)","status":"drafted"}
+{"groupId":"g_0071","words":["fall","fell"],"cause":"pos","difficulty":"intermediate","note":"fell은 fall(떨어지다)의 과거이면서 따로 fell(나무를 베어 넘어뜨리다, 타동사)이 있다","status":"drafted"}
+{"groupId":"g_0072","words":["able","enable"],"cause":"pos","difficulty":"intermediate","note":"able ~할 수 있는(형용사, be able to), enable ~을 할 수 있게 하다(동사)","status":"drafted"}
+{"groupId":"g_0073","words":["refuse","deny"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '거부하다'. refuse는 요청·제안을 거절하다(refuse to do), deny는 사실을 부인하다(deny that~)","status":"drafted"}
+{"groupId":"g_0074","words":["ingredient","material"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '재료'. ingredient는 요리·혼합물의 성분, material은 물건을 만드는 원료·소재","status":"skipped"}
+{"groupId":"g_0075","words":["withstand","support"],"cause":"polarity","difficulty":"intermediate","note":"with를 '함께'로 보고 '함께 서다·편들다'로 짐작. 실제는 '견디다·버티다(맞서다)'","status":"drafted"}
+{"groupId":"g_0076","words":["padding","down jacket"],"cause":"konglish","difficulty":"basic","note":"'패딩'(겨울 외투)은 down/puffer jacket. padding은 충전재","status":"drafted"}
+{"groupId":"g_0077","words":["interior","decor"],"cause":"konglish","difficulty":"intermediate","note":"'인테리어'(실내 장식)는 interior design/decor. interior는 내부","status":"drafted"}
+{"groupId":"g_0078","words":["back number","jersey number"],"cause":"konglish","difficulty":"advanced","note":"선수 '백넘버'는 jersey/uniform number. back number는 과월호","status":"drafted"}
+{"groupId":"g_0079","words":["even"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 심지어 / 노리는 뜻: 평평한, 짝수의","status":"drafted"}
+{"groupId":"g_0080","words":["express"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 표현하다 / 노리는 뜻: 급행의, 속달의","status":"drafted"}
+{"groupId":"g_0081","words":["appreciate"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 감사하다 / 노리는 뜻: 감상하다, 제대로 이해하다, 가치가 오르다","status":"drafted"}
+{"groupId":"g_0082","words":["reflect"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 반사하다 / 노리는 뜻: 숙고하다, 반영하다","status":"drafted"}
+{"groupId":"g_0083","words":["will"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: ~할 것이다 / 노리는 뜻: 의지, 유언장","status":"drafted"}
+{"groupId":"g_0084","words":["access","excess"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0085","words":["assess","access"],"cause":"spelling","difficulty":"intermediate","note":"ss와 cc 차이: assess 평가하다, access 접근(하다)","status":"drafted"}
+{"groupId":"g_0086","words":["excess","exceed"],"cause":"pos","difficulty":"intermediate","note":"excess 초과·과잉(명사), exceed 넘다·초과하다(동사)","status":"drafted"}
+{"groupId":"g_0087","words":["sweat","sweet"],"cause":"spelling","difficulty":"basic","note":"a와 e 한 글자 차이: sweat 땀(을 흘리다), sweet 달콤한","status":"drafted"}
+{"groupId":"g_0088","words":["suite","sweet"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: suite (호텔) 스위트룸·한 벌, sweet 달콤한","status":"drafted"}
+{"groupId":"g_0089","words":["sharp","sharply"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. sharp (시각) 정각에, sharply 급격히·날카롭게","status":"drafted"}
+{"groupId":"g_0090","words":["sharp","mechanical pencil"],"cause":"konglish","difficulty":"basic","note":"'샤프'는 mechanical pencil. sharp는 날카로운","status":"drafted"}
+{"groupId":"g_0091","words":["expand","expend"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0092","words":["elicit","illicit"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0093","words":["meeting","blind date"],"cause":"konglish","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0094","words":["close","closely"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0095","words":["recent","resent"],"cause":"spelling","difficulty":"intermediate","note":"c와 s 한 글자 차이: recent 최근의, resent 분개하다","status":"drafted"}
+{"groupId":"g_0096","words":["altitude","attitude"],"cause":"spelling","difficulty":"intermediate","note":"l과 t 한 글자 차이: altitude 고도·해발, attitude 태도","status":"drafted"}
+{"groupId":"g_0097","words":["sacred","scared"],"cause":"spelling","difficulty":"basic","note":"a와 c의 자리만 바뀐다: sacred 신성한, scared 겁먹은","status":"drafted"}
+{"groupId":"g_0098","words":["compel","compile"],"cause":"spelling","difficulty":"intermediate","note":"철자가 비슷하다: compel 강요하다, compile 편집하다·모으다","status":"drafted"}
+{"groupId":"g_0099","words":["medal","metal","meddle"],"cause":"sound","difficulty":"intermediate","note":"발음이 거의 같다: medal 메달, metal 금속, meddle 간섭하다","status":"drafted"}
+{"groupId":"g_0100","words":["gorilla","guerrilla"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: gorilla 고릴라, guerrilla 게릴라(비정규군)","status":"drafted"}
+{"groupId":"g_0101","words":["stake","steak"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: stake 말뚝·지분·이해관계, steak 스테이크","status":"drafted"}
+{"groupId":"g_0102","words":["literal","literate","literary"],"cause":"affix","difficulty":"intermediate","note":"-al/-ate/-ary만 다르다. literal 문자 그대로의, literate 글을 읽고 쓸 줄 아는, literary 문학의","status":"drafted"}
+{"groupId":"g_0103","words":["official","officious"],"cause":"affix","difficulty":"advanced","note":"office 계열. official 공식적인·공무원, officious 참견하기 좋아하는·거들먹거리는","status":"drafted"}
+{"groupId":"g_0104","words":["human","humane"],"cause":"affix","difficulty":"intermediate","note":"끝의 -e 하나 차이. human 인간의, humane 인도적인·자비로운","status":"drafted"}
+{"groupId":"g_0105","words":["consequent","consequential"],"cause":"affix","difficulty":"advanced","note":"consequence 계열. consequent 결과로 일어나는, consequential 중대한","status":"drafted"}
+{"groupId":"g_0106","words":["just","justly"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. just 방금·단지·공정한, justly 정당하게·당연히","status":"drafted"}
+{"groupId":"g_0107","words":["find","found"],"cause":"pos","difficulty":"intermediate","note":"found는 find(찾다)의 과거이면서 따로 found(설립하다)가 있다","status":"drafted"}
+{"groupId":"g_0108","words":["pursue","pursuit"],"cause":"pos","difficulty":"intermediate","note":"pursue 추구하다·쫓다(동사), pursuit 추구·추적(명사)","status":"drafted"}
+{"groupId":"g_0109","words":["arrive","reach"],"cause":"nuance","difficulty":"basic","note":"둘 다 '도착하다'. arrive는 자동사(arrive at/in), reach는 타동사(reach the station)","status":"skipped"}
+{"groupId":"g_0110","words":["forget","leave"],"cause":"nuance","difficulty":"basic","note":"'~를 두고 오다'를 forget으로 씀. 장소가 나오면 leave(left my bag on the bus), forget은 장소 없이(I forgot my bag)","status":"skipped"}
+{"groupId":"g_0111","words":["impoverish","enrich"],"cause":"polarity","difficulty":"intermediate","note":"im-을 부정으로 보고 '가난에서 벗어나게 하다'로 짐작. 실제는 '가난하게 만들다'(im-=~하게 하다)","status":"drafted"}
+{"groupId":"g_0112","words":["mart","supermarket"],"cause":"konglish","difficulty":"basic","note":"'마트'는 supermarket/grocery store. mart는 주로 상호에 쓰는 '시장'","status":"skipped"}
+{"groupId":"g_0113","words":["condition","shape"],"cause":"konglish","difficulty":"intermediate","note":"'컨디션 좋다'는 in good shape/feel well. condition은 주로 사물·건강 상태·조건","status":"skipped"}
+{"groupId":"g_0114","words":["heading","header"],"cause":"konglish","difficulty":"intermediate","note":"축구 '헤딩'은 header. heading은 제목·향하는 방향","status":"drafted"}
+{"groupId":"g_0115","words":["odd"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 이상한 / 노리는 뜻: 홀수의","status":"drafted"}
+{"groupId":"g_0116","words":["cast"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 배역 / 노리는 뜻: 깁스, 던지다","status":"drafted"}
+{"groupId":"g_0117","words":["apply"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 지원하다 / 노리는 뜻: 적용하다, (크림을) 바르다","status":"drafted"}
+{"groupId":"g_0118","words":["mine"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 나의 것 / 노리는 뜻: 광산, 지뢰","status":"drafted"}
+{"groupId":"g_0119","words":["current"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 현재의 / 노리는 뜻: 흐름(해류, 전류)","status":"drafted"}
+{"groupId":"g_0120","words":["rob","steal"],"cause":"nuance","difficulty":null,"note":"","status":"skipped"}
+{"groupId":"g_0121","words":["rob","rub"],"cause":"spelling","difficulty":"basic","note":"o와 u 한 글자 차이: rob 강탈하다, rub 문지르다","status":"drafted"}
+{"groupId":"g_0122","words":["steal","steel"],"cause":"sound","difficulty":"basic","note":"발음이 같다: steal 훔치다, steel 강철","status":"drafted"}
+{"groupId":"g_0123","words":["pleasant","peasant"],"cause":"spelling","difficulty":"intermediate","note":"l 한 글자 차이: pleasant 즐거운·쾌적한, peasant 소작농·농민","status":"drafted"}
+{"groupId":"g_0124","words":["pleasant","pleased"],"cause":"affix","difficulty":"basic","note":"please 계열. pleasant 즐거운·쾌적한(대상), pleased 기쁜·만족한(사람)","status":"drafted"}
+{"groupId":"g_0125","words":["live","lively"],"cause":"affix","difficulty":"intermediate","note":"-ly가 붙어도 형용사. live 살아 있는·생방송의, lively 활기찬","status":"drafted"}
+{"groupId":"g_0126","words":["life","live"],"cause":"pos","difficulty":"basic","note":"life 삶·생명(명사), live 살다(동사). f/v 차이뿐이다","status":"drafted"}
+{"groupId":"g_0127","words":["considerable","considerate"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0128","words":["allusion","illusion"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0129","words":["mania","enthusiast"],"cause":"konglish","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0130","words":["angel","angle"],"cause":"spelling","difficulty":"basic","note":"e와 l의 순서만 다르다: angel 천사, angle 각도·관점","status":"drafted"}
+{"groupId":"g_0131","words":["wander","wonder"],"cause":"spelling","difficulty":"basic","note":"a와 o 한 글자 차이: wander 거닐다·헤매다, wonder 궁금해하다·경이","status":"drafted"}
+{"groupId":"g_0132","words":["crowd","cloud"],"cause":"spelling","difficulty":"basic","note":"r과 l, w 차이로 철자가 닮았다: crowd 군중, cloud 구름","status":"drafted"}
+{"groupId":"g_0133","words":["shallow","swallow"],"cause":"spelling","difficulty":"intermediate","note":"h와 w 한 글자 차이: shallow 얕은, swallow 삼키다·제비","status":"drafted"}
+{"groupId":"g_0134","words":["bread","breed"],"cause":"spelling","difficulty":"basic","note":"ea와 ee 차이: bread 빵, breed 기르다·품종","status":"drafted"}
+{"groupId":"g_0135","words":["naval","navel"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: naval 해군의, navel 배꼽","status":"drafted"}
+{"groupId":"g_0136","words":["hoard","horde"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: hoard 비축(하다)·저장물, horde 무리·떼","status":"drafted"}
+{"groupId":"g_0137","words":["tail","tale"],"cause":"sound","difficulty":"basic","note":"발음이 같다: tail 꼬리, tale 이야기","status":"drafted"}
+{"groupId":"g_0138","words":["confident","confidential"],"cause":"affix","difficulty":"intermediate","note":"둘 다 confide에서 왔다. confident 자신 있는·확신하는, confidential 기밀의","status":"drafted"}
+{"groupId":"g_0139","words":["judicial","judicious"],"cause":"affix","difficulty":"advanced","note":"judge 계열. judicial 사법의·재판의, judicious 현명한·분별 있는","status":"drafted"}
+{"groupId":"g_0140","words":["awful","awesome"],"cause":"affix","difficulty":"basic","note":"둘 다 awe(경외)에서 왔다. awful 끔찍한, awesome 굉장한·멋진","status":"drafted"}
+{"groupId":"g_0141","words":["imperial","imperious"],"cause":"affix","difficulty":"advanced","note":"empire 계열. imperial 제국의·황제의, imperious 오만한·고압적인","status":"drafted"}
+{"groupId":"g_0142","words":["large","largely"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. large 큰, largely 주로·대체로","status":"drafted"}
+{"groupId":"g_0143","words":["alive","living"],"cause":"pos","difficulty":"intermediate","note":"둘 다 살아 있는. alive는 서술(be alive)로, living은 명사 앞(living things)에 쓴다","status":"drafted"}
+{"groupId":"g_0144","words":["complain","complaint"],"cause":"pos","difficulty":"intermediate","note":"complain 불평하다(동사), complaint 불평·민원(명사)","status":"drafted"}
+{"groupId":"g_0145","words":["hope","wish"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '바라다'. hope는 실현 가능한 일(hope that he comes), wish는 현실과 다른 소망(wish he were here, 가정법)","status":"skipped"}
+{"groupId":"g_0146","words":["invent","discover"],"cause":"nuance","difficulty":"basic","note":"둘 다 '처음 알아내다'. invent는 없던 것을 발명하다, discover는 있던 것을 발견하다","status":"drafted"}
+{"groupId":"g_0147","words":["imperil","safeguard"],"cause":"polarity","difficulty":"advanced","note":"im-을 부정으로 보고 '위험하지 않게 하다'로 짐작. 실제는 '위태롭게 하다'","status":"drafted"}
+{"groupId":"g_0148","words":["overeat","vomit"],"cause":"konglish","difficulty":"intermediate","note":"'오바이트'(토하다)는 vomit/throw up. overeat는 과식하다","status":"drafted"}
+{"groupId":"g_0149","words":["tension","energy"],"cause":"konglish","difficulty":"intermediate","note":"'텐션 높다'는 high energy/excited. tension은 긴장","status":"drafted"}
+{"groupId":"g_0150","words":["klaxon","horn"],"cause":"konglish","difficulty":"advanced","note":"자동차 '클랙슨'은 horn. klaxon은 경적 장치의 상표에서 온 말","status":"skipped"}
+{"groupId":"g_0151","words":["kind"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 친절한 / 노리는 뜻: 종류","status":"drafted"}
+{"groupId":"g_0152","words":["capital"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 수도 / 노리는 뜻: 자본, 대문자","status":"drafted"}
+{"groupId":"g_0153","words":["count"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 세다 / 노리는 뜻: 중요하다","status":"drafted"}
+{"groupId":"g_0154","words":["bank"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 은행 / 노리는 뜻: 둑, 강기슭","status":"drafted"}
+{"groupId":"g_0155","words":["draw"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 그리다 / 노리는 뜻: 끌다, 비기다, 뽑다","status":"drafted"}
+{"groupId":"g_0156","words":["villa","apartment"],"cause":"konglish","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0157","words":["apart","apartment"],"cause":"konglish","difficulty":"basic","note":"'아파트'는 apartment. apart는 '떨어져, 따로'라는 부사","status":"drafted"}
+{"groupId":"g_0158","words":["mansion","apartment"],"cause":"konglish","difficulty":"intermediate","note":"'맨션'(공동주택)은 apartment. mansion은 대저택","status":"drafted"}
+{"groupId":"g_0159","words":["coast","cost"],"cause":"spelling","difficulty":"basic","note":"a 한 글자 차이: coast 해안, cost 비용·(비용이) 들다","status":"drafted"}
+{"groupId":"g_0160","words":["cost","spend"],"cause":"nuance","difficulty":"basic","note":"둘 다 '(돈이) 들다'. cost는 물건이 주어(It cost $10), spend는 사람이 주어(I spent $10 on it)","status":"drafted"}
+{"groupId":"g_0161","words":["like","likely"],"cause":"affix","difficulty":"intermediate","note":"-ly가 붙어도 형용사. like ~와 같은·좋아하다, likely ~할 것 같은","status":"drafted"}
+{"groupId":"g_0162","words":["alike","like"],"cause":"pos","difficulty":"intermediate","note":"alike 비슷한(서술 형용사)·똑같이(부사), like ~처럼(전치사). alike는 명사 앞에 못 온다","status":"drafted"}
+{"groupId":"g_0163","words":["industrial","industrious"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0164","words":["borrow","lend"],"cause":"nuance","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0165","words":["cider","soda"],"cause":"konglish","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0166","words":["dairy","diary"],"cause":"spelling","difficulty":"basic","note":"i와 a의 자리만 바뀐다: dairy 유제품(의)·낙농, diary 일기","status":"drafted"}
+{"groupId":"g_0167","words":["apprise","appraise"],"cause":"spelling","difficulty":"advanced","note":"a 한 글자 차이: apprise 알리다(of), appraise 평가하다·감정하다","status":"drafted"}
+{"groupId":"g_0168","words":["crown","clown"],"cause":"spelling","difficulty":"basic","note":"r과 l 한 글자 차이: crown 왕관, clown 광대","status":"drafted"}
+{"groupId":"g_0169","words":["sheep","ship"],"cause":"spelling","difficulty":"basic","note":"ee와 i 차이: sheep 양, ship 배","status":"drafted"}
+{"groupId":"g_0170","words":["lunch","launch"],"cause":"spelling","difficulty":"basic","note":"a 한 글자 차이: lunch 점심, launch 출시하다·발사하다","status":"drafted"}
+{"groupId":"g_0171","words":["pedal","peddle"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: pedal 페달(을 밟다), peddle 행상하다·팔러 다니다","status":"drafted"}
+{"groupId":"g_0172","words":["idle","idol"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: idle 게으른·놀고 있는, idol 우상","status":"drafted"}
+{"groupId":"g_0173","words":["waist","waste"],"cause":"sound","difficulty":"basic","note":"발음이 같다: waist 허리, waste 낭비(하다)·쓰레기","status":"drafted"}
+{"groupId":"g_0174","words":["classic","classical"],"cause":"affix","difficulty":"intermediate","note":"-ic/-ical 차이. classic 전형적인·명작의, classical 고전주의의·(음악) 클래식의","status":"drafted"}
+{"groupId":"g_0175","words":["distinct","distinctive"],"cause":"affix","difficulty":"intermediate","note":"distinct 뚜렷한·별개의, distinctive 독특한(그것만의 특징을 지닌)","status":"drafted"}
+{"groupId":"g_0176","words":["fearful","fearsome"],"cause":"affix","difficulty":"intermediate","note":"fear + -ful/-some. fearful 두려워하는, fearsome 무시무시한(두려움을 주는)","status":"drafted"}
+{"groupId":"g_0177","words":["elementary","elemental"],"cause":"affix","difficulty":"advanced","note":"element 계열. elementary 초보의·기본적인, elemental 근본적인·자연력의","status":"drafted"}
+{"groupId":"g_0178","words":["scarce","scarcely"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. scarce 부족한·드문, scarcely 거의 ~않다","status":"drafted"}
+{"groupId":"g_0179","words":["emphasis","emphasize"],"cause":"pos","difficulty":"intermediate","note":"emphasis 강조(명사), emphasize 강조하다(동사)","status":"drafted"}
+{"groupId":"g_0180","words":["respond","response"],"cause":"pos","difficulty":"intermediate","note":"respond 응답하다(동사), response 응답·반응(명사)","status":"drafted"}
+{"groupId":"g_0181","words":["among","between"],"cause":"nuance","difficulty":"basic","note":"둘 다 '~사이에'. between은 둘(또는 개별 대상) 사이, among은 셋 이상 무리 속에서","status":"drafted"}
+{"groupId":"g_0182","words":["delay","postpone"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '늦추다'. postpone은 일정을 의도적으로 뒤로 미루다, delay는 늦어지게 하다(지연, 비의도 포함: The train was delayed)","status":"skipped"}
+{"groupId":"g_0183","words":["unexceptionable","unexceptional"],"cause":"polarity","difficulty":"advanced","note":"un-이 붙어 '평범한·예외적이지 않은'으로 짐작. 실제는 '나무랄 데 없는'(흠잡을 수 없는), 평범한은 unexceptional","status":"drafted"}
+{"groupId":"g_0184","words":["over","exaggerate"],"cause":"konglish","difficulty":"basic","note":"'오버하다'는 exaggerate/overreact. over는 전치사·부사","status":"drafted"}
+{"groupId":"g_0185","words":["front","reception"],"cause":"konglish","difficulty":"basic","note":"호텔 '프런트'는 front desk/reception. front는 앞","status":"drafted"}
+{"groupId":"g_0186","words":["fry","fried egg"],"cause":"konglish","difficulty":"basic","note":"'계란 프라이'는 fried egg. fry는 튀기다·볶다","status":"drafted"}
+{"groupId":"g_0187","words":["mean"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 의미하다 / 노리는 뜻: 비열한, 평균","status":"drafted"}
+{"groupId":"g_0188","words":["culture"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 문화 / 노리는 뜻: (세균) 배양","status":"drafted"}
+{"groupId":"g_0189","words":["credit"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 신용 / 노리는 뜻: 칭찬, 공로, 학점","status":"drafted"}
+{"groupId":"g_0190","words":["fast"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 빠른 / 노리는 뜻: 단식하다, 단단히 고정된","status":"drafted"}
+{"groupId":"g_0191","words":["bear"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0192","words":["bare","bear"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: bare 벌거벗은·드러낸, bear 곰·견디다","status":"drafted"}
+{"groupId":"g_0193","words":["bare","barely"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. bare 벌거벗은·텅 빈, barely 간신히·거의 ~않다","status":"drafted"}
+{"groupId":"g_0194","words":["vague","vogue"],"cause":"spelling","difficulty":"intermediate","note":"a와 o 한 글자 차이: vague 모호한, vogue 유행","status":"drafted"}
+{"groupId":"g_0195","words":["ambiguous","vague"],"cause":"nuance","difficulty":"advanced","note":"둘 다 '애매한'. ambiguous는 두 가지 이상으로 해석되는(중의적), vague는 내용이 흐릿하고 막연한","status":"drafted"}
+{"groupId":"g_0196","words":["belief","believe"],"cause":"pos","difficulty":"basic","note":"belief 믿음(명사), believe 믿다(동사). f/v 차이뿐이다","status":"drafted"}
+{"groupId":"g_0197","words":["believe","trust"],"cause":"nuance","difficulty":"basic","note":"둘 다 '믿다'. believe는 말·사실을 참이라 믿다, trust는 사람을 신뢰하다","status":"drafted"}
+{"groupId":"g_0198","words":["sensible","sensitive"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0199","words":["remember","remind"],"cause":"nuance","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0200","words":["fine"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0201","words":["casual","causal"],"cause":"spelling","difficulty":"intermediate","note":"u와 s의 자리만 바뀐다: casual 평상시의·격식 없는, causal 인과의·원인이 되는","status":"drafted"}
+{"groupId":"g_0202","words":["flaunt","flout"],"cause":"spelling","difficulty":"advanced","note":"철자가 비슷하다: flaunt 과시하다, flout (규칙을) 무시하다·어기다","status":"drafted"}
+{"groupId":"g_0203","words":["elect","erect"],"cause":"spelling","difficulty":"intermediate","note":"l과 r 한 글자 차이: elect 선출하다, erect 세우다·똑바로 선","status":"drafted"}
+{"groupId":"g_0204","words":["snake","snack"],"cause":"spelling","difficulty":"basic","note":"철자가 닮았다: snake 뱀, snack 간식","status":"drafted"}
+{"groupId":"g_0205","words":["boast","boost"],"cause":"spelling","difficulty":"intermediate","note":"a와 o 한 글자 차이: boast 자랑하다, boost 끌어올리다·증진","status":"drafted"}
+{"groupId":"g_0206","words":["sole","soul"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: sole 유일한·발바닥, soul 영혼","status":"drafted"}
+{"groupId":"g_0207","words":["incite","insight"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: incite 선동하다·부추기다, insight 통찰(력)","status":"drafted"}
+{"groupId":"g_0208","words":["weak","week"],"cause":"sound","difficulty":"basic","note":"발음이 같다: weak 약한, week 주(7일)","status":"drafted"}
+{"groupId":"g_0209","words":["electric","electronic"],"cause":"affix","difficulty":"basic","note":"electr- 어근이 같다. electric 전기로 움직이는·전기의, electronic 전자의(전자 회로를 쓰는)","status":"drafted"}
+{"groupId":"g_0210","words":["effective","efficient"],"cause":"affix","difficulty":"intermediate","note":"둘 다 effect 계열. effective 효과적인(결과를 내는), efficient 효율적인(낭비 없이)","status":"drafted"}
+{"groupId":"g_0211","words":["confused","confusing"],"cause":"affix","difficulty":"basic","note":"-ed/-ing 차이. confused 혼란스러워하는(사람), confusing 혼란스럽게 하는(대상)","status":"drafted"}
+{"groupId":"g_0212","words":["temporal","temporary"],"cause":"affix","difficulty":"advanced","note":"tempor-(시간) 어근. temporal 시간의·세속의, temporary 일시적인","status":"drafted"}
+{"groupId":"g_0213","words":["ready","readily"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. ready 준비된, readily 선뜻·쉽게","status":"drafted"}
+{"groupId":"g_0214","words":["analysis","analyze"],"cause":"pos","difficulty":"intermediate","note":"analysis 분석(명사), analyze 분석하다(동사). 영국식은 analyse","status":"drafted"}
+{"groupId":"g_0215","words":["deceive","deceit"],"cause":"pos","difficulty":"advanced","note":"deceive 속이다(동사), deceit 속임수·기만(명사)","status":"drafted"}
+{"groupId":"g_0216","words":["during","for"],"cause":"nuance","difficulty":"basic","note":"둘 다 '~동안'. during은 특정 기간 이름 앞(during the vacation), for는 기간 길이 앞(for three days)","status":"drafted"}
+{"groupId":"g_0217","words":["stranger","foreigner"],"cause":"nuance","difficulty":"basic","note":"둘 다 '낯선 사람'으로 오해. stranger는 모르는 사람·처음 온 사람, foreigner는 외국인","status":"drafted"}
+{"groupId":"g_0218","words":["fighting","cheer"],"cause":"konglish","difficulty":"basic","note":"'화이팅'(힘내)은 영어로 Go for it/You can do it. fighting은 '싸움'이다","status":"drafted"}
+{"groupId":"g_0219","words":["self","self-service"],"cause":"konglish","difficulty":"basic","note":"'셀프'(직접 가져다 먹기)는 self-service. self는 자아","status":"drafted"}
+{"groupId":"g_0220","words":["magic","marker"],"cause":"konglish","difficulty":"basic","note":"'매직(펜)'은 marker. magic은 마법","status":"drafted"}
+{"groupId":"g_0221","words":["salaryman","office worker"],"cause":"konglish","difficulty":"intermediate","note":"'샐러리맨'은 office worker. salaryman은 주로 일본 회사원을 가리킨다","status":"skipped"}
+{"groupId":"g_0222","words":["bill"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 계산서 / 노리는 뜻: 법안, 지폐","status":"drafted"}
+{"groupId":"g_0223","words":["degree"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 정도, (온도) 도 / 노리는 뜻: 학위","status":"drafted"}
+{"groupId":"g_0224","words":["due"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: ~때문에(due to) / 노리는 뜻: 만기인, ~할 예정인","status":"drafted"}
+{"groupId":"g_0225","words":["face"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 얼굴 / 노리는 뜻: 직면하다","status":"drafted"}
+{"groupId":"g_0226","words":["attain","attend"],"cause":"spelling","difficulty":"intermediate","note":"철자가 비슷하다: attain 달성하다·이르다, attend 참석하다·주의를 기울이다","status":"drafted"}
+{"groupId":"g_0227","words":["attend","participate"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '참석·참가하다'. attend는 타동사(attend the meeting), participate는 자동사로 in이 필요(participate in)","status":"drafted"}
+{"groupId":"g_0228","words":["attend"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 참석하다 / 노리는 뜻: 돌보다, 처리하다(attend to)","status":"drafted"}
+{"groupId":"g_0229","words":["vision","version"],"cause":"spelling","difficulty":"basic","note":"철자가 비슷하다: vision 시력·비전(전망), version 판·버전","status":"drafted"}
+{"groupId":"g_0230","words":["vision","prospect"],"cause":"konglish","difficulty":"intermediate","note":"'비전 있다'(전망이 좋다)는 have good prospects. vision은 시력·미래상","status":"drafted"}
+{"groupId":"g_0231","words":["sit","set"],"cause":"pos","difficulty":"intermediate","note":"sit 앉다(자동사), set 놓다·설정하다(타동사). set은 과거형도 set이라 헷갈린다","status":"drafted"}
+{"groupId":"g_0232","words":["set","combo"],"cause":"konglish","difficulty":"basic","note":"패스트푸드 '세트'는 combo/meal. set은 한 벌·놓다","status":"drafted"}
+{"groupId":"g_0233","words":["economic","economical"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0234","words":["rise","raise"],"cause":"nuance","difficulty":null,"note":"자동사/타동사 차이라 문법 문제가 되지 않게 주의(Q9)","status":"drafted"}
+{"groupId":"g_0235","words":["novel"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0236","words":["vocation","vacation"],"cause":"spelling","difficulty":"intermediate","note":"o와 a 한 글자 차이: vocation 천직·직업, vacation 휴가","status":"drafted"}
+{"groupId":"g_0237","words":["bald","bold"],"cause":"spelling","difficulty":"basic","note":"a와 o 한 글자 차이: bald 대머리의, bold 대담한·굵은","status":"drafted"}
+{"groupId":"g_0238","words":["flame","frame"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: flame 불꽃, frame 틀·액자","status":"drafted"}
+{"groupId":"g_0239","words":["stable","staple"],"cause":"spelling","difficulty":"intermediate","note":"b와 p 한 글자 차이: stable 안정된·마구간, staple 주식·주요 산물·스테이플러 침","status":"drafted"}
+{"groupId":"g_0240","words":["carve","curve"],"cause":"spelling","difficulty":"intermediate","note":"a와 u 한 글자 차이: carve 조각하다·새기다, curve 곡선·굽다","status":"drafted"}
+{"groupId":"g_0241","words":["vain","vein"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: vain 헛된·허영심 있는, vein 정맥·광맥","status":"drafted"}
+{"groupId":"g_0242","words":["lesson","lessen"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: lesson 수업·교훈, lessen 줄이다","status":"drafted"}
+{"groupId":"g_0243","words":["heal","heel"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: heal 치유하다, heel 발뒤꿈치·굽","status":"drafted"}
+{"groupId":"g_0244","words":["desirable","desirous"],"cause":"affix","difficulty":"advanced","note":"desire에 붙은 끝만 다르다. desirable 바람직한, desirous (~을) 몹시 바라는","status":"drafted"}
+{"groupId":"g_0245","words":["dependent","dependable"],"cause":"affix","difficulty":"intermediate","note":"depend + -ent/-able. dependent 의존하는, dependable 믿을 수 있는","status":"drafted"}
+{"groupId":"g_0246","words":["incredible","incredulous"],"cause":"affix","difficulty":"advanced","note":"cred- 어근. incredible 믿을 수 없는(놀라운), incredulous (사람이) 믿지 않는 듯한·의심하는","status":"drafted"}
+{"groupId":"g_0247","words":["spiritual","spirited"],"cause":"affix","difficulty":"intermediate","note":"spirit 계열. spiritual 정신적인·영적인, spirited 기운찬·활발한","status":"drafted"}
+{"groupId":"g_0248","words":["flat","flatly"],"cause":"affix","difficulty":"advanced","note":"-ly 유무. flat 평평한·(시간) 정확히, flatly 단호히·딱 잘라","status":"skipped"}
+{"groupId":"g_0249","words":["beside","besides"],"cause":"pos","difficulty":"intermediate","note":"beside ~옆에(전치사), besides ~외에도·게다가(전치사·부사)","status":"drafted"}
+{"groupId":"g_0250","words":["say","tell"],"cause":"nuance","difficulty":"basic","note":"둘 다 '말하다'. say는 말한 내용에 초점(say that~), tell은 듣는 사람을 목적어로(tell him that~, tell a story)","status":"drafted"}
+{"groupId":"g_0251","words":["by","until"],"cause":"nuance","difficulty":"basic","note":"둘 다 '~까지'. by는 마감 시점까지 완료(finish by 5), until은 그때까지 계속(wait until 5)","status":"drafted"}
+{"groupId":"g_0252","words":["ignore","neglect"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '무시하다'. ignore는 알면서 못 본 척하다, neglect는 돌봐야 할 것을 소홀히·방치하다","status":"drafted"}
+{"groupId":"g_0253","words":["sign","autograph"],"cause":"konglish","difficulty":"basic","note":"연예인 '사인'은 autograph. sign은 표지판·서명하다(동사)","status":"drafted"}
+{"groupId":"g_0254","words":["silver","elderly"],"cause":"konglish","difficulty":"intermediate","note":"'실버'(노인)는 the elderly/senior. silver는 은","status":"drafted"}
+{"groupId":"g_0255","words":["hood","hoodie"],"cause":"konglish","difficulty":"basic","note":"'후드(티)'는 hoodie. hood는 옷에 달린 모자","status":"drafted"}
+{"groupId":"g_0256","words":["piercing","earring"],"cause":"konglish","difficulty":"intermediate","note":"귀에 다는 '피어싱'은 earring/stud. piercing은 뚫은 구멍·뚫기","status":"skipped"}
+{"groupId":"g_0257","words":["change"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 바꾸다 / 노리는 뜻: 잔돈","status":"drafted"}
+{"groupId":"g_0258","words":["sentence"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 문장 / 노리는 뜻: 형벌, 선고하다","status":"drafted"}
+{"groupId":"g_0259","words":["feature"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 특징 / 노리는 뜻: (영화·기사에) 출연시키다, 특집으로 다루다","status":"skipped"}
+{"groupId":"g_0260","words":["coach"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 코치 / 노리는 뜻: 장거리 버스, (비행기) 일반석","status":"drafted"}
+{"groupId":"g_0261","words":["right","rite","write"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: right 오른쪽의·옳은·권리, rite 의식·의례, write 쓰다","status":"drafted"}
+{"groupId":"g_0262","words":["right","rightly"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. right 바로·정확히(right here), rightly 정당하게·당연히","status":"drafted"}
+{"groupId":"g_0263","words":["right"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 오른쪽, 옳은 / 노리는 뜻: 권리","status":"drafted"}
+{"groupId":"g_0264","words":["weather","whether"],"cause":"sound","difficulty":"basic","note":"발음이 같다: weather 날씨, whether ~인지 (아닌지)","status":"drafted"}
+{"groupId":"g_0265","words":["weather","climate"],"cause":"nuance","difficulty":"basic","note":"둘 다 '날씨/기후'. weather는 특정 시점의 날씨, climate는 한 지역의 장기적 기후","status":"drafted"}
+{"groupId":"g_0266","words":["relief","relieve"],"cause":"pos","difficulty":"intermediate","note":"relief 안도·완화·구호(명사), relieve 덜어 주다·안심시키다(동사)","status":"drafted"}
+{"groupId":"g_0267","words":["relief"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 안도 / 노리는 뜻: 구호(물자)","status":"drafted"}
+{"groupId":"g_0268","words":["respectful","respective","respectable"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0269","words":["alone","lonely"],"cause":"nuance","difficulty":null,"note":"외로움 유무 차이. 문장 단서가 필요하다","status":"drafted"}
+{"groupId":"g_0270","words":["book"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0271","words":["flesh","fresh"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: flesh 살·육체, fresh 신선한","status":"drafted"}
+{"groupId":"g_0272","words":["cooperation","corporation"],"cause":"spelling","difficulty":"intermediate","note":"철자가 비슷하다: cooperation 협력, corporation 기업·법인","status":"drafted"}
+{"groupId":"g_0273","words":["flight","fright"],"cause":"spelling","difficulty":"intermediate","note":"l과 r 한 글자 차이: flight 비행·항공편, fright 공포·놀람","status":"drafted"}
+{"groupId":"g_0274","words":["temper","tamper"],"cause":"spelling","difficulty":"intermediate","note":"e와 a 한 글자 차이: temper 성질·화, tamper (함부로) 손대다·조작하다(with)","status":"drafted"}
+{"groupId":"g_0275","words":["pillar","pillow"],"cause":"spelling","difficulty":"basic","note":"끝 철자만 다르다: pillar 기둥, pillow 베개","status":"drafted"}
+{"groupId":"g_0276","words":["bazaar","bizarre"],"cause":"sound","difficulty":"intermediate","note":"발음이 거의 같다: bazaar 시장·바자회, bizarre 기이한","status":"drafted"}
+{"groupId":"g_0277","words":["mail","male"],"cause":"sound","difficulty":"basic","note":"발음이 같다: mail 우편, male 남성(의)·수컷","status":"drafted"}
+{"groupId":"g_0278","words":["knight","night"],"cause":"sound","difficulty":"basic","note":"k가 묵음이라 발음이 같다: knight 기사, night 밤","status":"drafted"}
+{"groupId":"g_0279","words":["favorable","favorite"],"cause":"affix","difficulty":"intermediate","note":"favor에서 왔다. favorable 호의적인·유리한, favorite 가장 좋아하는","status":"drafted"}
+{"groupId":"g_0280","words":["reliable","reliant"],"cause":"affix","difficulty":"intermediate","note":"rely + -able/-ant. reliable 믿을 만한, reliant 의존하는(on)","status":"drafted"}
+{"groupId":"g_0281","words":["verbal","verbose"],"cause":"affix","difficulty":"advanced","note":"verb(말) 어근. verbal 말의·구두의, verbose 말이 장황한","status":"drafted"}
+{"groupId":"g_0282","words":["gracious","graceful"],"cause":"affix","difficulty":"intermediate","note":"grace 계열. gracious 정중하고 친절한, graceful 우아한(동작·모습)","status":"drafted"}
+{"groupId":"g_0283","words":["low","lowly"],"cause":"affix","difficulty":"advanced","note":"-ly가 붙어도 형용사. low 낮은·낮게, lowly 비천한·보잘것없는","status":"skipped"}
+{"groupId":"g_0284","words":["worth","worthy"],"cause":"pos","difficulty":"intermediate","note":"worth는 바로 목적어를 받고(worth seeing), worthy는 of가 필요하다(worthy of). 둘 다 ~할 가치가 있는","status":"drafted"}
+{"groupId":"g_0285","words":["see","watch","look"],"cause":"nuance","difficulty":"basic","note":"모두 '보다'. see는 눈에 들어오다, watch는 움직임을 지켜보다(TV·경기), look은 의도적으로 시선을 두다(look at)","status":"skipped"}
+{"groupId":"g_0286","words":["ago","before"],"cause":"nuance","difficulty":"basic","note":"둘 다 '전에'. ago는 지금 기준 '~전'(two years ago, 과거시제), before는 과거 어느 때 기준 이전·막연한 전에(완료시제)","status":"skipped"}
+{"groupId":"g_0287","words":["sink","drown"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '물에 빠지다'. sink는 물체가 가라앉다, drown은 사람·동물이 물에 빠져 죽다(익사)","status":"drafted"}
+{"groupId":"g_0288","words":["handle","wheel"],"cause":"konglish","difficulty":"basic","note":"자동차 '핸들'은 (steering) wheel. handle은 손잡이·다루다","status":"drafted"}
+{"groupId":"g_0289","words":["rinse","conditioner"],"cause":"konglish","difficulty":"basic","note":"'린스'(머릿결 제품)는 conditioner. rinse는 헹구다","status":"drafted"}
+{"groupId":"g_0290","words":["man-to-man","sweatshirt"],"cause":"konglish","difficulty":"intermediate","note":"'맨투맨'(티셔츠)은 sweatshirt. man-to-man은 일대일","status":"drafted"}
+{"groupId":"g_0291","words":["white","correction fluid"],"cause":"konglish","difficulty":"basic","note":"수정액 '화이트'는 correction fluid/tape. white는 흰색","status":"drafted"}
+{"groupId":"g_0292","words":["charge"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 요금 / 노리는 뜻: 책임, 고발하다","status":"drafted"}
+{"groupId":"g_0293","words":["firm"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 단단한, 확고한 / 노리는 뜻: 회사","status":"drafted"}
+{"groupId":"g_0294","words":["grant"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 허락하다 / 노리는 뜻: 보조금","status":"drafted"}
+{"groupId":"g_0295","words":["article"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 기사 / 노리는 뜻: 관사, 물품, (법) 조항","status":"drafted"}
+{"groupId":"g_0296","words":["die","dye"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: die 죽다, dye 염색하다·염료","status":"drafted"}
+{"groupId":"g_0297","words":["dead","deadly"],"cause":"affix","difficulty":"intermediate","note":"-ly가 붙어도 형용사. dead 죽은, deadly 치명적인","status":"drafted"}
+{"groupId":"g_0298","words":["die","dead","death"],"cause":"pos","difficulty":"basic","note":"die 죽다(동사), dead 죽은(형용사), death 죽음(명사)","status":"drafted"}
+{"groupId":"g_0299","words":["sell","cell"],"cause":"sound","difficulty":"basic","note":"발음이 같다: sell 팔다, cell 세포·작은 방","status":"drafted"}
+{"groupId":"g_0300","words":["cell"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 세포 / 노리는 뜻: 감방, 휴대전화","status":"drafted"}
+{"groupId":"g_0301","words":["wage","salary","fee"],"cause":"nuance","difficulty":"intermediate","note":"모두 '보수·돈'. wage는 시간·주급 임금, salary는 월급·연봉, fee는 전문 서비스·입장 등에 내는 요금","status":"drafted"}
+{"groupId":"g_0302","words":["guarantee","fee"],"cause":"konglish","difficulty":"advanced","note":"출연료 '개런티'는 (appearance) fee. guarantee는 보증","status":"drafted"}
+{"groupId":"g_0303","words":["successful","successive"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0304","words":["ensure","insure"],"cause":"nuance","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0305","words":["patient"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0306","words":["bland","blend"],"cause":"spelling","difficulty":"intermediate","note":"a와 e 한 글자 차이: bland 싱거운·밋밋한, blend 섞다·혼합","status":"drafted"}
+{"groupId":"g_0307","words":["crash","crush"],"cause":"spelling","difficulty":"basic","note":"a와 u 한 글자 차이: crash 충돌(하다)·추락하다, crush 으깨다·짓밟다","status":"drafted"}
+{"groupId":"g_0308","words":["inherent","inherit"],"cause":"spelling","difficulty":"intermediate","note":"철자가 비슷하다: inherent 고유한·내재하는, inherit 상속받다·물려받다","status":"drafted"}
+{"groupId":"g_0309","words":["worm","warm"],"cause":"spelling","difficulty":"basic","note":"o와 a 한 글자 차이: worm (땅속) 벌레, warm 따뜻한","status":"drafted"}
+{"groupId":"g_0310","words":["liberty","library"],"cause":"spelling","difficulty":"basic","note":"철자가 닮았다: liberty 자유, library 도서관","status":"drafted"}
+{"groupId":"g_0311","words":["berry","bury"],"cause":"sound","difficulty":"basic","note":"발음이 같다: berry 산딸기류 열매, bury 묻다","status":"drafted"}
+{"groupId":"g_0312","words":["meat","meet"],"cause":"sound","difficulty":"basic","note":"발음이 같다: meat 고기, meet 만나다","status":"drafted"}
+{"groupId":"g_0313","words":["boarder","border"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: boarder 하숙생·기숙생, border 국경·경계","status":"drafted"}
+{"groupId":"g_0314","words":["forgetful","forgettable"],"cause":"affix","difficulty":"intermediate","note":"forget + -ful/-able. forgetful 잘 잊어버리는, forgettable 쉽게 잊힐 만한(평범한)","status":"drafted"}
+{"groupId":"g_0315","words":["responsible","responsive"],"cause":"affix","difficulty":"intermediate","note":"respond 계열. responsible 책임 있는, responsive 즉각 반응하는","status":"drafted"}
+{"groupId":"g_0316","words":["compulsive","compulsory"],"cause":"affix","difficulty":"intermediate","note":"compel 계열. compulsive 강박적인·충동을 억제 못 하는, compulsory 의무적인·필수의","status":"drafted"}
+{"groupId":"g_0317","words":["virtual","virtuous"],"cause":"affix","difficulty":"intermediate","note":"virtue 계열. virtual 사실상의·가상의, virtuous 덕이 있는·도덕적인","status":"drafted"}
+{"groupId":"g_0318","words":["rough","roughly"],"cause":"affix","difficulty":"intermediate","note":"-ly 유무. rough 거친, roughly 대략·대충","status":"drafted"}
+{"groupId":"g_0319","words":["everyday","every day"],"cause":"pos","difficulty":"basic","note":"everyday 일상의(형용사, 붙여 씀), every day 매일(부사구, 띄어 씀)","status":"skipped"}
+{"groupId":"g_0320","words":["hear","listen"],"cause":"nuance","difficulty":"basic","note":"둘 다 '듣다'. hear는 소리가 들리다, listen은 귀 기울여 듣다(listen to)","status":"drafted"}
+{"groupId":"g_0321","words":["accident","incident"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '사고·사건'. accident는 우연히 일어난 사고(교통사고 등), incident는 주목할 만한 사건·분쟁","status":"skipped"}
+{"groupId":"g_0322","words":["melt","dissolve"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '녹다'. melt는 열로 고체가 액체가 되다, dissolve는 액체 속에 풀려 용해되다","status":"skipped"}
+{"groupId":"g_0323","words":["gagman","comedian"],"cause":"konglish","difficulty":"intermediate","note":"'개그맨'은 comedian. gagman은 개그 작가","status":"skipped"}
+{"groupId":"g_0324","words":["spec","qualification"],"cause":"konglish","difficulty":"intermediate","note":"취업 '스펙'은 qualifications. spec은 제품 사양","status":"drafted"}
+{"groupId":"g_0325","words":["polar","turtleneck"],"cause":"konglish","difficulty":"intermediate","note":"'폴라(티)'는 turtleneck. polar는 극지의","status":"drafted"}
+{"groupId":"g_0326","words":["one-shot","bottoms up"],"cause":"konglish","difficulty":"intermediate","note":"'원샷'은 Bottoms up!/chug. one-shot은 1회성의","status":"drafted"}
+{"groupId":"g_0327","words":["deal"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 거래 / 노리는 뜻: 다루다(deal with)","status":"drafted"}
+{"groupId":"g_0328","words":["plant"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 식물 / 노리는 뜻: 공장, 심다","status":"drafted"}
+{"groupId":"g_0329","words":["manage"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 관리하다 / 노리는 뜻: 간신히 해내다","status":"drafted"}
+{"groupId":"g_0330","words":["character"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 성격 / 노리는 뜻: 등장인물, 문자","status":"drafted"}
+{"groupId":"g_0331","words":["fair","fare"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: fair 공정한·박람회, fare (교통) 요금","status":"drafted"}
+{"groupId":"g_0332","words":["fare","toll"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '요금'. fare는 교통 승차 요금, toll은 도로·다리 통행료","status":"drafted"}
+{"groupId":"g_0333","words":["fair"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 공정한 / 노리는 뜻: 박람회, (양이) 꽤 많은","status":"drafted"}
+{"groupId":"g_0334","words":["wait","weight"],"cause":"sound","difficulty":"basic","note":"발음이 같다: wait 기다리다, weight 무게","status":"drafted"}
+{"groupId":"g_0335","words":["expect","wait"],"cause":"nuance","difficulty":"basic","note":"둘 다 '기다리다'로 번역됨. expect는 일어날 것이라 예상하다(타동사), wait는 시간을 보내며 기다리다(wait for)","status":"drafted"}
+{"groupId":"g_0336","words":["sound","noise"],"cause":"nuance","difficulty":"basic","note":"둘 다 '소리'. sound는 소리 일반, noise는 시끄럽고 듣기 싫은 소음","status":"skipped"}
+{"groupId":"g_0337","words":["sound"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 소리 / 노리는 뜻: 건전한, 타당한","status":"drafted"}
+{"groupId":"g_0338","words":["imaginary","imaginative","imaginable"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0339","words":["persuade","convince"],"cause":"nuance","difficulty":null,"note":"두 단어 차이에 대한 견해가 갈린다. 정답이 하나로 갈리는지 검수 때 확인","status":"skipped"}
+{"groupId":"g_0340","words":["content"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0341","words":["deprive","derive"],"cause":"spelling","difficulty":"intermediate","note":"p 한 글자 차이: deprive 빼앗다(of), derive 끌어내다·유래하다(from)","status":"drafted"}
+{"groupId":"g_0342","words":["soap","soup"],"cause":"spelling","difficulty":"basic","note":"a와 u 한 글자 차이: soap 비누, soup 수프","status":"drafted"}
+{"groupId":"g_0343","words":["liver","river"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: liver 간(장기), river 강","status":"drafted"}
+{"groupId":"g_0344","words":["word","world"],"cause":"spelling","difficulty":"basic","note":"l 한 글자 차이: word 단어·말, world 세계","status":"drafted"}
+{"groupId":"g_0345","words":["weary","wary"],"cause":"spelling","difficulty":"advanced","note":"e 한 글자 차이: weary 지친·싫증 난, wary 경계하는·조심하는","status":"drafted"}
+{"groupId":"g_0346","words":["censor","sensor"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: censor 검열하다·검열관, sensor 감지기","status":"drafted"}
+{"groupId":"g_0347","words":["miner","minor"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: miner 광부, minor 사소한·미성년자","status":"drafted"}
+{"groupId":"g_0348","words":["loan","lone"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: loan 대출·빌려주다, lone 혼자의·단 하나의","status":"drafted"}
+{"groupId":"g_0349","words":["intelligent","intelligible"],"cause":"affix","difficulty":"advanced","note":"같은 어근 intellig-. intelligent 똑똑한, intelligible 이해할 수 있는(알아들을 수 있는)","status":"drafted"}
+{"groupId":"g_0350","words":["honorable","honorary"],"cause":"affix","difficulty":"intermediate","note":"honor + -able/-ary. honorable 존경할 만한·명예로운, honorary 명예(직)의(보수 없는 명목상)","status":"drafted"}
+{"groupId":"g_0351","words":["defensive","defensible"],"cause":"affix","difficulty":"advanced","note":"defend 계열. defensive 방어적인, defensible 방어(옹호)할 수 있는","status":"drafted"}
+{"groupId":"g_0352","words":["partial","particular"],"cause":"affix","difficulty":"intermediate","note":"part 계열. partial 부분적인·편파적인, particular 특정한·까다로운","status":"drafted"}
+{"groupId":"g_0353","words":["lie","lay"],"cause":"pos","difficulty":"intermediate","note":"lie(눕다, 자동사)의 과거가 lay라 lay(놓다·낳다, 타동사)와 형태가 겹친다","status":"drafted"}
+{"groupId":"g_0354","words":["envelop","envelope"],"cause":"pos","difficulty":"intermediate","note":"envelop 감싸다(동사), envelope 봉투(명사). 끝의 -e와 강세가 다르다","status":"drafted"}
+{"groupId":"g_0355","words":["bring","take"],"cause":"nuance","difficulty":"basic","note":"둘 다 '가져가다/오다'. bring은 말하는 쪽으로 가져오다, take는 다른 곳으로 가져가다","status":"drafted"}
+{"groupId":"g_0356","words":["offer","provide"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '제공하다'. offer는 받을지 선택하게 내밀다(offer him a job), provide는 필요한 것을 공급하다(provide A with B)","status":"drafted"}
+{"groupId":"g_0357","words":["too","either"],"cause":"nuance","difficulty":"basic","note":"둘 다 '~도'. too는 긍정문(I like it, too), either는 부정문(I don't like it, either)","status":"skipped"}
+{"groupId":"g_0358","words":["health","gym"],"cause":"konglish","difficulty":"basic","note":"'헬스'(운동하러 감)는 gym/working out. health는 건강","status":"drafted"}
+{"groupId":"g_0359","words":["sense","tact"],"cause":"konglish","difficulty":"intermediate","note":"'센스 있다'는 tactful/thoughtful. sense는 감각·의미","status":"drafted"}
+{"groupId":"g_0360","words":["muffler","scarf"],"cause":"konglish","difficulty":"intermediate","note":"목도리 '머플러'는 보통 scarf. 미국 영어 muffler는 자동차 소음기","status":"drafted"}
+{"groupId":"g_0361","words":["machine","sewing machine"],"cause":"konglish","difficulty":"intermediate","note":"'미싱'은 sewing machine. machine은 기계 일반","status":"skipped"}
+{"groupId":"g_0362","words":["figure"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 숫자 / 노리는 뜻: 인물, 몸매","status":"drafted"}
+{"groupId":"g_0363","words":["tip"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 팁(봉사료) / 노리는 뜻: 끝, 조언","status":"drafted"}
+{"groupId":"g_0364","words":["measure"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 측정하다 / 노리는 뜻: 조치, 대책","status":"drafted"}
+{"groupId":"g_0365","words":["discipline"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 규율, 훈육 / 노리는 뜻: 학문 분야","status":"drafted"}
+{"groupId":"g_0366","words":["ashamed","shameful"],"cause":"affix","difficulty":"intermediate","note":"shame 계열. ashamed (사람이) 부끄러워하는, shameful (일이) 수치스러운","status":"drafted"}
+{"groupId":"g_0367","words":["embarrassed","embarrassing"],"cause":"affix","difficulty":"basic","note":"-ed/-ing 차이. embarrassed 당황한(사람), embarrassing 당황스럽게 하는(상황)","status":"drafted"}
+{"groupId":"g_0368","words":["ashamed","embarrassed"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '부끄러운'. ashamed는 잘못에 대한 수치심, embarrassed는 남 앞에서 민망·당황한","status":"skipped"}
+{"groupId":"g_0369","words":["board","bored"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: board 판자·위원회·탑승하다, bored 지루해하는","status":"drafted"}
+{"groupId":"g_0370","words":["board"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 판자, 게시판 / 노리는 뜻: 이사회, 탑승하다","status":"drafted"}
+{"groupId":"g_0371","words":["wear","dress"],"cause":"nuance","difficulty":"basic","note":"둘 다 '입다'. wear는 입고 있는 상태(wear a coat), dress는 옷을 입히다/차려입다(dress the baby, get dressed)","status":"drafted"}
+{"groupId":"g_0372","words":["one-piece","dress"],"cause":"konglish","difficulty":"basic","note":"'원피스'(옷)는 dress. 영어 one-piece는 주로 원피스 수영복","status":"drafted"}
+{"groupId":"g_0373","words":["historic","historical"],"cause":"affix","difficulty":null,"note":"","status":"skipped"}
+{"groupId":"g_0374","words":["inflammable","nonflammable"],"cause":"polarity","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0375","words":["story"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0376","words":["conform","confirm"],"cause":"spelling","difficulty":"intermediate","note":"o와 i 한 글자 차이: conform 따르다·순응하다, confirm 확인하다","status":"drafted"}
+{"groupId":"g_0377","words":["tough","touch"],"cause":"spelling","difficulty":"basic","note":"gh와 ch 차이: tough 힘든·질긴, touch 만지다·접촉","status":"drafted"}
+{"groupId":"g_0378","words":["lock","rock"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: lock 자물쇠·잠그다, rock 바위·흔들다","status":"drafted"}
+{"groupId":"g_0379","words":["bloom","broom"],"cause":"spelling","difficulty":"intermediate","note":"l과 r 한 글자 차이: bloom 꽃(이 피다), broom 빗자루","status":"drafted"}
+{"groupId":"g_0380","words":["persevere","preserve"],"cause":"spelling","difficulty":"advanced","note":"철자가 닮았다: persevere 인내하다·견뎌 내다, preserve 보존하다","status":"drafted"}
+{"groupId":"g_0381","words":["cereal","serial"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: cereal 곡물·시리얼, serial 연속의·연재물","status":"drafted"}
+{"groupId":"g_0382","words":["morning","mourning"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: morning 아침, mourning 애도·상(喪)","status":"drafted"}
+{"groupId":"g_0383","words":["muscle","mussel"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: muscle 근육, mussel 홍합","status":"drafted"}
+{"groupId":"g_0384","words":["luxurious","luxuriant"],"cause":"affix","difficulty":"advanced","note":"luxury 계열. luxurious 사치스러운·호화로운, luxuriant (식물·머리카락이) 무성한","status":"skipped"}
+{"groupId":"g_0385","words":["observance","observation"],"cause":"affix","difficulty":"advanced","note":"observe의 두 명사. observance (법·관습의) 준수·기념, observation 관찰","status":"skipped"}
+{"groupId":"g_0386","words":["intense","intensive"],"cause":"affix","difficulty":"intermediate","note":"intense 강렬한·극심한, intensive 집중적인(intensive care 집중 치료)","status":"drafted"}
+{"groupId":"g_0387","words":["eventual","eventful"],"cause":"affix","difficulty":"intermediate","note":"event 계열. eventual 최종적인·결국의, eventful 사건이 많은·다사다난한","status":"drafted"}
+{"groupId":"g_0388","words":["breath","breathe"],"cause":"pos","difficulty":"basic","note":"breath 숨(명사), breathe 숨 쉬다(동사). 철자·발음이 비슷하다","status":"drafted"}
+{"groupId":"g_0389","words":["extent","extend"],"cause":"pos","difficulty":"intermediate","note":"extent 정도·범위(명사), extend 늘리다·연장하다(동사)","status":"drafted"}
+{"groupId":"g_0390","words":["win","beat"],"cause":"nuance","difficulty":"basic","note":"둘 다 '이기다'. win은 경기·상을 이기다/따다(win the game), beat는 상대를 이기다(beat the team)","status":"drafted"}
+{"groupId":"g_0391","words":["replace","substitute"],"cause":"nuance","difficulty":"advanced","note":"둘 다 '대체하다'. replace A with B는 A를 B로 바꾸다, substitute B for A는 A 대신 B를 쓰다(목적어 순서가 반대)","status":"skipped"}
+{"groupId":"g_0392","words":["doubt","suspect"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '의심하다'. doubt는 '아닐 것'이라 의심(doubt that he did it), suspect는 '그럴 것'이라 의심(suspect that he did it)","status":"drafted"}
+{"groupId":"g_0393","words":["pension","guesthouse"],"cause":"konglish","difficulty":"intermediate","note":"'펜션'(숙박)은 guesthouse. 영어 pension은 주로 연금","status":"skipped"}
+{"groupId":"g_0394","words":["event","promotion"],"cause":"konglish","difficulty":"intermediate","note":"'이벤트'(경품·할인 행사)는 promotion/giveaway. event는 사건·행사","status":"drafted"}
+{"groupId":"g_0395","words":["slipper","flip-flop"],"cause":"konglish","difficulty":"basic","note":"바깥에서 신는 '슬리퍼'는 flip-flops/slides. slipper는 실내화","status":"drafted"}
+{"groupId":"g_0396","words":["cutline","cutoff"],"cause":"konglish","difficulty":"advanced","note":"합격 '커트라인'은 cutoff (score). cutline은 사진 설명문","status":"skipped"}
+{"groupId":"g_0397","words":["issue"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 문제 / 노리는 뜻: 발행하다, (잡지) 호","status":"drafted"}
+{"groupId":"g_0398","words":["class"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 수업, 반 / 노리는 뜻: 계층, 등급","status":"drafted"}
+{"groupId":"g_0399","words":["move"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 움직이다 / 노리는 뜻: 감동시키다","status":"drafted"}
+{"groupId":"g_0400","words":["execute"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 실행하다 / 노리는 뜻: 처형하다","status":"drafted"}
+{"groupId":"g_0401","words":["through","thorough"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0402","words":["across","through"],"cause":"nuance","difficulty":"basic","note":"둘 다 '가로질러'. across는 표면을 이쪽에서 저쪽으로, through는 공간 안을 관통해서(through the tunnel)","status":"drafted"}
+{"groupId":"g_0403","words":["notebook","laptop"],"cause":"konglish","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0404","words":["note","notebook"],"cause":"konglish","difficulty":"basic","note":"공책 '노트'는 notebook. note는 메모·쪽지","status":"drafted"}
+{"groupId":"g_0405","words":["stair","stare"],"cause":"sound","difficulty":"basic","note":"발음이 같다: stair 계단, stare 빤히 쳐다보다","status":"drafted"}
+{"groupId":"g_0406","words":["stare","glance"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '보다'. stare는 오래 빤히 쳐다보다, glance는 잠깐 흘끗 보다","status":"drafted"}
+{"groupId":"g_0407","words":["treat","cure"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '치료하다'. treat는 치료 행위를 하다, cure는 병을 완전히 낫게 하다(완치)","status":"drafted"}
+{"groupId":"g_0408","words":["treat"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 대하다 / 노리는 뜻: 대접하다, 치료하다","status":"drafted"}
+{"groupId":"g_0409","words":["priceless","worthless"],"cause":"polarity","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0410","words":["minute"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0411","words":["abroad","aboard"],"cause":"spelling","difficulty":"basic","note":"ro와 oa의 순서가 다르다: abroad 해외에, aboard (배·비행기에) 탑승한","status":"drafted"}
+{"groupId":"g_0412","words":["though","thought"],"cause":"spelling","difficulty":"basic","note":"t 한 글자 차이: though ~이지만, thought 생각","status":"drafted"}
+{"groupId":"g_0413","words":["law","raw"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: law 법, raw 날것의·가공하지 않은","status":"drafted"}
+{"groupId":"g_0414","words":["imitate","intimate"],"cause":"spelling","difficulty":"intermediate","note":"철자가 닮았다: imitate 모방하다, intimate 친밀한","status":"drafted"}
+{"groupId":"g_0415","words":["ankle","uncle"],"cause":"spelling","difficulty":"basic","note":"철자와 소리가 닮았다: ankle 발목, uncle 삼촌·외삼촌","status":"drafted"}
+{"groupId":"g_0416","words":["coarse","course"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: coarse 거친·조잡한, course 과정·강좌·진로","status":"drafted"}
+{"groupId":"g_0417","words":["peace","piece"],"cause":"sound","difficulty":"basic","note":"발음이 같다: peace 평화, piece 조각·한 개","status":"drafted"}
+{"groupId":"g_0418","words":["pair","pear"],"cause":"sound","difficulty":"basic","note":"발음이 같다: pair 한 쌍, pear 배(과일)","status":"drafted"}
+{"groupId":"g_0419","words":["memorable","memorial"],"cause":"affix","difficulty":"intermediate","note":"memory 계열. memorable 기억할 만한, memorial 기념의·기념비","status":"drafted"}
+{"groupId":"g_0420","words":["variable","various"],"cause":"affix","difficulty":"intermediate","note":"vary 계열. variable 변하기 쉬운·변수, various 여러 가지의","status":"drafted"}
+{"groupId":"g_0421","words":["informative","informed"],"cause":"affix","difficulty":"intermediate","note":"inform + -ative/-ed. informative 유익한(정보를 주는), informed 잘 아는·정보에 근거한","status":"drafted"}
+{"groupId":"g_0422","words":["laudable","laudatory"],"cause":"affix","difficulty":"advanced","note":"laud(칭찬하다) 계열. laudable 칭찬할 만한, laudatory 칭찬하는(글·말)","status":"drafted"}
+{"groupId":"g_0423","words":["cloth","clothes","clothe"],"cause":"pos","difficulty":"basic","note":"cloth 천(명사), clothes 옷(복수 명사), clothe 옷을 입히다(동사)","status":"drafted"}
+{"groupId":"g_0424","words":["intent","intend"],"cause":"pos","difficulty":"intermediate","note":"intent 의도(명사)·열중한(형용사), intend 의도하다(동사)","status":"drafted"}
+{"groupId":"g_0425","words":["guest","customer","passenger"],"cause":"nuance","difficulty":"basic","note":"모두 '손님'. guest는 초대·숙박 손님, customer는 가게 고객, passenger는 탈것의 승객","status":"drafted"}
+{"groupId":"g_0426","words":["inform","announce"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '알리다'. inform은 사람을 목적어로(inform him of~), announce는 내용을 공개적으로 발표하다(announce the result)","status":"drafted"}
+{"groupId":"g_0427","words":["earn","gain"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '얻다'. earn은 일해서 돈·자격을 벌다, gain은 점차 늘어 얻다(gain weight, gain experience)","status":"drafted"}
+{"groupId":"g_0428","words":["condo","resort"],"cause":"konglish","difficulty":"intermediate","note":"'콘도'(휴양 숙박)는 resort. condo는 분양형 공동주택","status":"skipped"}
+{"groupId":"g_0429","words":["skin","toner"],"cause":"konglish","difficulty":"basic","note":"화장품 '스킨'은 toner. skin은 피부","status":"drafted"}
+{"groupId":"g_0430","words":["coating","laminate"],"cause":"konglish","difficulty":"intermediate","note":"종이 '코팅하다'는 laminate. coating은 표면 막","status":"skipped"}
+{"groupId":"g_0431","words":["present"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 선물 / 노리는 뜻: 참석한, 현재의","status":"drafted"}
+{"groupId":"g_0432","words":["matter"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 문제, 일 / 노리는 뜻: 중요하다","status":"drafted"}
+{"groupId":"g_0433","words":["grave"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 무덤 / 노리는 뜻: 심각한","status":"drafted"}
+{"groupId":"g_0434","words":["order"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 주문 / 노리는 뜻: 명령, 질서, 순서","status":"drafted"}
+{"groupId":"g_0435","words":["cover"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 덮다 / 노리는 뜻: 취재하다, (비용을) 충당하다, 다루다","status":"drafted"}
+{"groupId":"g_0436","words":["conscious","conscience"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0437","words":["conscious","conscientious"],"cause":"affix","difficulty":"advanced","note":"sci-(알다) 어근. conscious 의식하는·알고 있는, conscientious 양심적인·성실한","status":"drafted"}
+{"groupId":"g_0438","words":["high","highly"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0439","words":["tall","high"],"cause":"nuance","difficulty":"basic","note":"둘 다 '높은'. tall은 사람·건물처럼 세로로 긴, high는 산·위치·수치가 높은","status":"drafted"}
+{"groupId":"g_0440","words":["negligent","negligible"],"cause":"affix","difficulty":"advanced","note":"neglect 계열. negligent 태만한·부주의한, negligible 무시해도 될 만큼 사소한","status":"drafted"}
+{"groupId":"g_0441","words":["inestimable","negligible"],"cause":"polarity","difficulty":"advanced","note":"in-을 부정으로 보고 '평가할 가치가 없는'으로 짐작. 실제는 '헤아릴 수 없이 귀중한'","status":"drafted"}
+{"groupId":"g_0442","words":["stand","lamp"],"cause":"konglish","difficulty":"basic","note":"'스탠드'(조명)는 (desk) lamp. stand는 받침대·서다","status":"drafted"}
+{"groupId":"g_0443","words":["stand"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 서다 / 노리는 뜻: 참다(can't stand)","status":"drafted"}
+{"groupId":"g_0444","words":["disinterested","uninterested"],"cause":"polarity","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0445","words":["run"],"cause":"polysemy","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0446","words":["faction","fiction"],"cause":"spelling","difficulty":"intermediate","note":"a와 i 한 글자 차이: faction 파벌·당파, fiction 소설·허구","status":"drafted"}
+{"groupId":"g_0447","words":["thread","threat"],"cause":"spelling","difficulty":"intermediate","note":"d와 t 한 글자 차이: thread 실·(이야기의) 맥락, threat 위협","status":"drafted"}
+{"groupId":"g_0448","words":["meditate","mediate"],"cause":"spelling","difficulty":"advanced","note":"ta가 끼었을 뿐 철자가 닮았다: meditate 명상하다·숙고하다, mediate 중재하다","status":"drafted"}
+{"groupId":"g_0449","words":["ethic","ethnic"],"cause":"spelling","difficulty":"intermediate","note":"n 한 글자 차이: ethic 윤리·도덕률, ethnic 민족의","status":"drafted"}
+{"groupId":"g_0450","words":["gloom","groom"],"cause":"spelling","difficulty":"intermediate","note":"l과 r 한 글자 차이: gloom 어둠·우울, groom 신랑·손질하다","status":"drafted"}
+{"groupId":"g_0451","words":["colonel","kernel"],"cause":"sound","difficulty":"advanced","note":"철자와 달리 발음이 같다: colonel 대령, kernel 알맹이·핵심","status":"drafted"}
+{"groupId":"g_0452","words":["peak","peek","pique"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: peak 정상·절정, peek 엿보다, pique 불쾌감·(호기심을) 자극하다","status":"drafted"}
+{"groupId":"g_0453","words":["real","reel"],"cause":"sound","difficulty":"intermediate","note":"발음이 같거나 매우 비슷하다: real 진짜의, reel 릴·감개(에 감다)","status":"skipped"}
+{"groupId":"g_0454","words":["regretful","regrettable"],"cause":"affix","difficulty":"intermediate","note":"regret + -ful/-able. regretful (사람이) 후회하는, regrettable (일이) 유감스러운","status":"drafted"}
+{"groupId":"g_0455","words":["comparable","comparative"],"cause":"affix","difficulty":"intermediate","note":"compare + -able/-ative. comparable 비슷한·필적하는, comparative 비교의·상대적인","status":"drafted"}
+{"groupId":"g_0456","words":["educated","educational"],"cause":"affix","difficulty":"intermediate","note":"educate 계열. educated 교육받은·교양 있는, educational 교육의·교육적인","status":"drafted"}
+{"groupId":"g_0457","words":["audible","auditory"],"cause":"affix","difficulty":"intermediate","note":"aud-(듣다) 어근. audible 들리는, auditory 청각의","status":"drafted"}
+{"groupId":"g_0458","words":["bath","bathe"],"cause":"pos","difficulty":"basic","note":"bath 목욕·욕조(명사), bathe 목욕하다·씻기다(동사)","status":"drafted"}
+{"groupId":"g_0459","words":["grief","grieve"],"cause":"pos","difficulty":"intermediate","note":"grief 깊은 슬픔(명사), grieve 몹시 슬퍼하다(동사)","status":"drafted"}
+{"groupId":"g_0460","words":["trip","travel"],"cause":"nuance","difficulty":"basic","note":"둘 다 '여행'. trip은 셀 수 있는 한 번의 여행(take a trip), travel은 여행 일반(주로 불가산·동사)","status":"drafted"}
+{"groupId":"g_0461","words":["appointment","promise","reservation"],"cause":"nuance","difficulty":"basic","note":"모두 '약속/예약'. appointment는 시간 정한 만남 약속(병원 등), promise는 하겠다는 다짐, reservation은 좌석·방 예약","status":"drafted"}
+{"groupId":"g_0462","words":["impassioned","dispassionate"],"cause":"polarity","difficulty":"advanced","note":"im-을 부정으로 보고 '열정 없는'으로 짐작. 실제는 '열정적인'(im-은 강조), 반대말은 dispassionate","status":"drafted"}
+{"groupId":"g_0463","words":["hip","buttocks"],"cause":"konglish","difficulty":"intermediate","note":"'힙'(엉덩이)은 buttocks/butt. hip은 엉덩이 옆 골반 부분","status":"skipped"}
+{"groupId":"g_0464","words":["vinyl","plastic"],"cause":"konglish","difficulty":"basic","note":"'비닐(봉지)'은 plastic (bag). vinyl은 비닐 수지·LP 레코드","status":"drafted"}
+{"groupId":"g_0465","words":["print","handout"],"cause":"konglish","difficulty":"basic","note":"수업 '프린트'(유인물)는 handout. print는 인쇄하다","status":"drafted"}
+{"groupId":"g_0466","words":["subject"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 과목, 주제 / 노리는 뜻: ~의 대상이 되는(be subject to), 피실험자","status":"drafted"}
+{"groupId":"g_0467","words":["term"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 용어 / 노리는 뜻: 기간, 조건(terms), 관계(on good terms)","status":"drafted"}
+{"groupId":"g_0468","words":["hold"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 잡다 / 노리는 뜻: (행사를) 개최하다","status":"drafted"}
+{"groupId":"g_0469","words":["pupil"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 학생 / 노리는 뜻: 눈동자","status":"drafted"}
+{"groupId":"g_0470","words":["mind"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 마음 / 노리는 뜻: 꺼리다","status":"drafted"}
+{"groupId":"g_0471","words":["costume","custom"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0472","words":["habit","custom"],"cause":"nuance","difficulty":"basic","note":"둘 다 '습관/관습'. habit은 개인의 버릇, custom은 사회·집단의 관습","status":"drafted"}
+{"groupId":"g_0473","words":["comprise","compromise"],"cause":"spelling","difficulty":"intermediate","note":"mo가 끼었을 뿐 철자가 닮았다: comprise 구성하다·포함하다, compromise 타협(하다)","status":"drafted"}
+{"groupId":"g_0474","words":["comprise","consist"],"cause":"nuance","difficulty":"advanced","note":"둘 다 '~로 이루어지다'. consist는 자동사(consist of), comprise는 타동사로 of 없이(comprises three parts)","status":"skipped"}
+{"groupId":"g_0475","words":["interested","interesting"],"cause":"affix","difficulty":"basic","note":"-ed/-ing 차이. interested 관심 있는(느끼는 쪽), interesting 흥미로운(느끼게 하는 쪽)","status":"drafted"}
+{"groupId":"g_0476","words":["interesting","funny"],"cause":"nuance","difficulty":"basic","note":"둘 다 '재미있는'. interesting은 흥미로운·관심을 끄는, funny는 웃기는","status":"drafted"}
+{"groupId":"g_0477","words":["desert","dessert"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0478","words":["comprehensive","comprehensible"],"cause":"affix","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0479","words":["terrific","terrible"],"cause":"polarity","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0480","words":["late","lately"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0481","words":["hanger","hunger"],"cause":"spelling","difficulty":"basic","note":"a와 u 한 글자 차이: hanger 옷걸이, hunger 굶주림·배고픔","status":"drafted"}
+{"groupId":"g_0482","words":["fragrant","flagrant"],"cause":"spelling","difficulty":"advanced","note":"r과 l 한 글자 차이: fragrant 향기로운, flagrant 노골적인·명백한(잘못)","status":"drafted"}
+{"groupId":"g_0483","words":["nature","mature"],"cause":"spelling","difficulty":"basic","note":"n과 m 한 글자 차이: nature 자연·본성, mature 성숙한·성숙하다","status":"drafted"}
+{"groupId":"g_0484","words":["bride","bribe"],"cause":"spelling","difficulty":"intermediate","note":"d와 b 한 글자 차이: bride 신부, bribe 뇌물(을 주다)","status":"drafted"}
+{"groupId":"g_0485","words":["whole","hole"],"cause":"sound","difficulty":"basic","note":"발음이 같다: whole 전체의, hole 구멍","status":"drafted"}
+{"groupId":"g_0486","words":["dual","duel"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: dual 이중의, duel 결투","status":"drafted"}
+{"groupId":"g_0487","words":["plain","plane"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: plain 평범한·명백한·평원, plane 비행기·평면","status":"drafted"}
+{"groupId":"g_0488","words":["sail","sale"],"cause":"sound","difficulty":"basic","note":"발음이 같다: sail 항해하다·돛, sale 판매·할인 판매","status":"drafted"}
+{"groupId":"g_0489","words":["social","sociable"],"cause":"affix","difficulty":"intermediate","note":"soci- 어근. social 사회의·사회적인, sociable 사교적인(사람과 잘 어울리는)","status":"drafted"}
+{"groupId":"g_0490","words":["tolerable","tolerant"],"cause":"affix","difficulty":"intermediate","note":"tolerate 계열. tolerable 참을 만한·그런대로 괜찮은, tolerant 관대한(남을 너그럽게 받아들이는)","status":"drafted"}
+{"groupId":"g_0491","words":["personal","personable"],"cause":"affix","difficulty":"advanced","note":"person 계열. personal 개인의, personable 호감 가는(인상이 좋은)","status":"drafted"}
+{"groupId":"g_0492","words":["visible","visual"],"cause":"affix","difficulty":"intermediate","note":"vis-(보다) 어근. visible 눈에 보이는, visual 시각의","status":"drafted"}
+{"groupId":"g_0493","words":["choice","choose"],"cause":"pos","difficulty":"basic","note":"choice 선택(명사), choose 고르다(동사)","status":"drafted"}
+{"groupId":"g_0494","words":["prophecy","prophesy"],"cause":"pos","difficulty":"advanced","note":"prophecy 예언(명사), prophesy 예언하다(동사). c/s 차이뿐이다","status":"drafted"}
+{"groupId":"g_0495","words":["job","work"],"cause":"nuance","difficulty":"basic","note":"둘 다 '일·직업'. job은 셀 수 있는 일자리(a job), work는 불가산 '일·업무'(a work 불가)","status":"skipped"}
+{"groupId":"g_0496","words":["expensive","valuable"],"cause":"nuance","difficulty":"basic","note":"둘 다 '값진'으로 흐려짐. expensive는 가격이 비싼, valuable은 가치가 큰·귀중한","status":"drafted"}
+{"groupId":"g_0497","words":["enervate","energize"],"cause":"polarity","difficulty":"advanced","note":"energy를 떠올려 '활력을 주다'로 짐작. 실제는 '기력을 빼앗다·약화시키다'","status":"drafted"}
+{"groupId":"g_0498","words":["glamour","curvy"],"cause":"konglish","difficulty":"intermediate","note":"'글래머'(몸매 좋은)는 curvy. glamour는 화려한 매력","status":"drafted"}
+{"groupId":"g_0499","words":["homepage","website"],"cause":"konglish","difficulty":"basic","note":"'홈페이지'(사이트 전체)는 website. homepage는 사이트의 첫 화면","status":"drafted"}
+{"groupId":"g_0500","words":["report","paper"],"cause":"konglish","difficulty":"intermediate","note":"대학 '리포트'(과제)는 paper/essay. report는 보고(서)","status":"skipped"}
+{"groupId":"g_0501","words":["object"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 물체 / 노리는 뜻: 반대하다","status":"drafted"}
+{"groupId":"g_0502","words":["company"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 회사 / 노리는 뜻: 함께 있음, 동행","status":"drafted"}
+{"groupId":"g_0503","words":["observe"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 관찰하다 / 노리는 뜻: (법·규칙을) 준수하다, 말하다","status":"drafted"}
+{"groupId":"g_0504","words":["temple"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 절, 신전 / 노리는 뜻: 관자놀이","status":"drafted"}
+{"groupId":"g_0505","words":["long"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 긴 / 노리는 뜻: 갈망하다(long for)","status":"drafted"}
+{"groupId":"g_0506","words":["infamous","famous"],"cause":"polarity","difficulty":null,"note":"","status":"skipped"}
+{"groupId":"g_0507","words":["famous","notorious"],"cause":"nuance","difficulty":"intermediate","note":"둘 다 '유명한'. famous는 좋은 뜻의 유명, notorious는 나쁜 일로 유명한(악명 높은)","status":"skipped"}
+{"groupId":"g_0508","words":["trail","trial"],"cause":"spelling","difficulty":"intermediate","note":"a와 i의 자리만 바뀐다: trail 오솔길·자취, trial 재판·시험(시도)","status":"drafted"}
+{"groupId":"g_0509","words":["trial"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 시도, 시험 / 노리는 뜻: 재판","status":"drafted"}
+{"groupId":"g_0510","words":["ordinary","orderly"],"cause":"affix","difficulty":"intermediate","note":"order 계열. ordinary 평범한, orderly 질서 정연한","status":"drafted"}
+{"groupId":"g_0511","words":["peerless","ordinary"],"cause":"polarity","difficulty":"advanced","note":"-less를 부정으로 보고 '보잘것없는'으로 짐작. 실제는 '대등한 자가 없는·비할 데 없는'","status":"drafted"}
+{"groupId":"g_0512","words":["later","latter"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0513","words":["stationary","stationery"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0514","words":["inhabitable","uninhabitable"],"cause":"polarity","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0515","words":["near","nearly"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0516","words":["hostel","hostile"],"cause":"spelling","difficulty":"intermediate","note":"철자와 소리가 비슷하다: hostel 숙소·호스텔, hostile 적대적인","status":"drafted"}
+{"groupId":"g_0517","words":["marital","martial"],"cause":"spelling","difficulty":"intermediate","note":"i와 a의 자리만 바뀐다: marital 결혼의·부부의, martial 전쟁의·무술의","status":"drafted"}
+{"groupId":"g_0518","words":["plaque","plague"],"cause":"spelling","difficulty":"intermediate","note":"q와 g 한 글자 차이: plaque 명판·치석, plague 전염병·괴롭히다","status":"drafted"}
+{"groupId":"g_0519","words":["cattle","castle"],"cause":"spelling","difficulty":"basic","note":"t와 s 한 글자 차이: cattle 소(떼), castle 성","status":"drafted"}
+{"groupId":"g_0520","words":["pray","prey"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: pray 기도하다, prey 먹이·사냥감","status":"drafted"}
+{"groupId":"g_0521","words":["flair","flare"],"cause":"sound","difficulty":"advanced","note":"발음이 같다: flair 재능·감각, flare 확 타오르다·조명탄","status":"drafted"}
+{"groupId":"g_0522","words":["pore","pour"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: pore 모공·(over) 자세히 보다, pour 붓다·쏟아지다","status":"drafted"}
+{"groupId":"g_0523","words":["yoke","yolk"],"cause":"sound","difficulty":"advanced","note":"l이 묵음이라 발음이 같다: yoke 멍에·속박, yolk 노른자","status":"drafted"}
+{"groupId":"g_0524","words":["childish","childlike"],"cause":"affix","difficulty":"intermediate","note":"child + -ish/-like. childish 유치한(부정적), childlike 아이 같은·순진한(긍정적)","status":"drafted"}
+{"groupId":"g_0525","words":["understandable","understanding"],"cause":"affix","difficulty":"intermediate","note":"understand + -able/-ing. understandable 이해할 만한, understanding 이해심 있는","status":"drafted"}
+{"groupId":"g_0526","words":["objective","objectionable"],"cause":"affix","difficulty":"advanced","note":"object 계열. objective 객관적인·목표, objectionable 불쾌한·못마땅한","status":"drafted"}
+{"groupId":"g_0527","words":["corporal","corporate"],"cause":"affix","difficulty":"advanced","note":"corp-(몸) 어근. corporal 신체의(corporal punishment 체벌), corporate 기업의","status":"drafted"}
+{"groupId":"g_0528","words":["proof","prove"],"cause":"pos","difficulty":"intermediate","note":"proof 증거·증명(명사), prove 증명하다·~임이 드러나다(동사)","status":"drafted"}
+{"groupId":"g_0529","words":["loath","loathe"],"cause":"pos","difficulty":"advanced","note":"loath ~하기 싫어하는(형용사, loath to do), loathe 몹시 싫어하다(동사)","status":"skipped"}
+{"groupId":"g_0530","words":["injure","wound","damage"],"cause":"nuance","difficulty":"intermediate","note":"모두 '다치게 하다/손상'. injure는 사고로 사람이 다침, wound는 무기로 상처를 입힘, damage는 사물의 손상","status":"skipped"}
+{"groupId":"g_0531","words":["comfortable","convenient"],"cause":"nuance","difficulty":"basic","note":"둘 다 '편한'. comfortable은 몸·마음이 편안한(의자·옷), convenient는 쓰기·시간상 편리한(사람 주어 불가)","status":"drafted"}
+{"groupId":"g_0532","words":["matchless","mediocre"],"cause":"polarity","difficulty":"advanced","note":"-less를 '없다'로 보고 '상대가 안 되는·형편없는'으로 짐작. 실제는 '견줄 상대가 없는(최고의)'","status":"drafted"}
+{"groupId":"g_0533","words":["running","undershirt"],"cause":"konglish","difficulty":"basic","note":"'런닝(셔츠)'는 undershirt/tank top. running은 달리기","status":"drafted"}
+{"groupId":"g_0534","words":["kickboard","scooter"],"cause":"konglish","difficulty":"intermediate","note":"'킥보드'(타는 것)는 (kick) scooter. kickboard는 수영용 판","status":"drafted"}
+{"groupId":"g_0535","words":["bond","glue"],"cause":"konglish","difficulty":"basic","note":"'본드'(접착제)는 glue. bond는 유대·채권","status":"drafted"}
+{"groupId":"g_0536","words":["save"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 구하다, 저장하다 / 노리는 뜻: 절약하다, 아끼다","status":"drafted"}
+{"groupId":"g_0537","words":["party"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 파티 / 노리는 뜻: 당사자, 정당","status":"drafted"}
+{"groupId":"g_0538","words":["yield"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: (결과를) 산출하다 / 노리는 뜻: 양보하다, 굴복하다","status":"drafted"}
+{"groupId":"g_0539","words":["race"],"cause":"polysemy","difficulty":"basic","note":"아는 뜻: 경주 / 노리는 뜻: 인종","status":"drafted"}
+{"groupId":"g_0540","words":["settle"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 정착하다 / 노리는 뜻: (분쟁을) 해결하다","status":"drafted"}
+{"groupId":"g_0541","words":["outlet","discount store"],"cause":"konglish","difficulty":null,"note":"","status":"skipped"}
+{"groupId":"g_0542","words":["consent","outlet"],"cause":"konglish","difficulty":null,"note":"\"콘센트\"(전기)와 영어 consent(동의)가 다르다. 전기 콘센트는 outlet/socket","status":"drafted"}
+{"groupId":"g_0543","words":["decent","descent","dissent"],"cause":"spelling","difficulty":"intermediate","note":"철자가 닮은 세 단어: decent 괜찮은·품위 있는, descent 하강·혈통, dissent 반대 의견","status":"drafted"}
+{"groupId":"g_0544","words":["descent","descend"],"cause":"pos","difficulty":"intermediate","note":"descent 하강·혈통(명사), descend 내려가다(동사)","status":"drafted"}
+{"groupId":"g_0545","words":["free","freely"],"cause":"affix","difficulty":"basic","note":"-ly 유무로 뜻이 갈린다. free 무료로·자유로운, freely 자유롭게·아낌없이","status":"drafted"}
+{"groupId":"g_0546","words":["service","free"],"cause":"konglish","difficulty":"basic","note":"'서비스'(공짜로 주는 것)는 free/on the house. service는 봉사·용역","status":"drafted"}
+{"groupId":"g_0547","words":["precede","proceed"],"cause":"spelling","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0548","words":["complement","compliment"],"cause":"sound","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0549","words":["restive","restful"],"cause":"polarity","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0550","words":["affect","effect"],"cause":"pos","difficulty":null,"note":"","status":"drafted"}
+{"groupId":"g_0551","words":["loyal","royal"],"cause":"spelling","difficulty":"basic","note":"l과 r 한 글자 차이: loyal 충성스러운, royal 왕의·왕실의","status":"drafted"}
+{"groupId":"g_0552","words":["moral","mortal"],"cause":"spelling","difficulty":"intermediate","note":"t 한 글자 차이: moral 도덕적인·교훈, mortal 죽을 운명의·치명적인","status":"drafted"}
+{"groupId":"g_0553","words":["protest","protect"],"cause":"spelling","difficulty":"basic","note":"s와 c 한 글자 차이: protest 항의(하다), protect 보호하다","status":"drafted"}
+{"groupId":"g_0554","words":["commerce","commence"],"cause":"spelling","difficulty":"advanced","note":"r과 n 한 글자 차이: commerce 상업·무역, commence 시작하다","status":"drafted"}
+{"groupId":"g_0555","words":["brake","break"],"cause":"sound","difficulty":"basic","note":"발음이 같다: brake 브레이크·제동하다, break 깨다·휴식","status":"drafted"}
+{"groupId":"g_0556","words":["flour","flower"],"cause":"sound","difficulty":"basic","note":"발음이 같다: flour 밀가루, flower 꽃","status":"drafted"}
+{"groupId":"g_0557","words":["rain","reign","rein"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: rain 비, reign 통치(하다)·재위 기간, rein 고삐·통제","status":"drafted"}
+{"groupId":"g_0558","words":["cue","queue"],"cause":"sound","difficulty":"intermediate","note":"발음이 같다: cue 신호·단서, queue (기다리는) 줄","status":"drafted"}
+{"groupId":"g_0559","words":["contemptible","contemptuous"],"cause":"affix","difficulty":"advanced","note":"contempt + -ible/-uous. contemptible 경멸할 만한, contemptuous 경멸하는(태도)","status":"drafted"}
+{"groupId":"g_0560","words":["envious","enviable"],"cause":"affix","difficulty":"intermediate","note":"envy + -ous/-able. envious 부러워하는(사람), enviable 부러운·탐나는(대상)","status":"drafted"}
+{"groupId":"g_0561","words":["arguable","argumentative"],"cause":"affix","difficulty":"intermediate","note":"argue 계열. arguable 논란의 여지가 있는·주장할 수 있는, argumentative 논쟁을 좋아하는","status":"drafted"}
+{"groupId":"g_0562","words":["asleep","sleepy"],"cause":"affix","difficulty":"basic","note":"sleep 계열. asleep 잠든, sleepy 졸린","status":"drafted"}
+{"groupId":"g_0563","words":["device","devise"],"cause":"pos","difficulty":"intermediate","note":"device 장치(명사), devise 고안하다(동사). c/s 차이뿐이다","status":"drafted"}
+{"groupId":"g_0564","words":["half","halve"],"cause":"pos","difficulty":"intermediate","note":"half 절반(명사), halve 반으로 줄이다(동사)","status":"drafted"}
+{"groupId":"g_0565","words":["shade","shadow"],"cause":"nuance","difficulty":"basic","note":"둘 다 '그늘/그림자'. shade는 햇빛이 가려진 그늘 영역, shadow는 형체가 드리운 그림자","status":"drafted"}
+{"groupId":"g_0566","words":["answer","reply"],"cause":"nuance","difficulty":"basic","note":"둘 다 '대답하다'. answer는 타동사(answer the letter), reply는 자동사로 to가 필요(reply to the letter)","status":"drafted"}
+{"groupId":"g_0567","words":["indispensable","dispensable"],"cause":"polarity","difficulty":"intermediate","note":"dis-가 들어 있어 '불필요한'으로 짐작. 실제는 '없어서는 안 될·필수적인', 반대말은 dispensable","status":"drafted"}
+{"groupId":"g_0568","words":["training","tracksuit"],"cause":"konglish","difficulty":"basic","note":"'추리닝'은 tracksuit/sweatsuit. training은 훈련","status":"drafted"}
+{"groupId":"g_0569","words":["hot dog","corn dog"],"cause":"konglish","difficulty":"basic","note":"막대에 꽂아 튀긴 '핫도그'는 corn dog. hot dog은 빵에 소시지를 끼운 것","status":"drafted"}
+{"groupId":"g_0570","words":["mileage","point"],"cause":"konglish","difficulty":"intermediate","note":"적립 '마일리지'는 (reward) points. mileage는 주행 거리·항공 마일","status":"drafted"}
+{"groupId":"g_0571","words":["spare"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 여분의 / 노리는 뜻: (시간을) 내다, 면하게 하다","status":"drafted"}
+{"groupId":"g_0572","words":["interest"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 관심 / 노리는 뜻: 이자, 이익","status":"drafted"}
+{"groupId":"g_0573","words":["command"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 명령 / 노리는 뜻: (언어) 구사력(a good command of)","status":"drafted"}
+{"groupId":"g_0574","words":["season"],"cause":"polysemy","difficulty":"intermediate","note":"아는 뜻: 계절 / 노리는 뜻: 양념하다","status":"drafted"}
+{"groupId":"g_0575","words":["vessel"],"cause":"polysemy","difficulty":"advanced","note":"아는 뜻: 그릇 / 노리는 뜻: 선박, 혈관","status":"drafted"}

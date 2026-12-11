@@ -1,0 +1,196 @@
+{
+  "id": "g_0480",
+  "title": "late / lately",
+  "members": [
+    "w_late#s1",
+    "w_lately#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "affix"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "-ly를 붙이면 \"늦게\"가 될 것 같지만 late가 이미 부사 \"늦게\"다. lately는 \"최근에\"로 뜻이 달라진다.",
+  "comparison": [
+    {
+      "member": "w_late#s1",
+      "point": "부사: 늦게"
+    },
+    {
+      "member": "w_lately#s1",
+      "point": "부사: 최근에, 요즘 들어"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0480_m1",
+      "type": "meaning_choice",
+      "target": "w_lately#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "최근에",
+          "isAnswer": true,
+          "from": "w_lately#s1",
+          "rationale": "정답. 요즘 들어라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "늦게",
+          "isAnswer": false,
+          "from": "w_late#s1",
+          "rationale": "-ly 없는 late의 뜻이다. -ly를 붙여 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "나중에",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 later(나중에)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "마지막으로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 lastly(마지막으로)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "lately는 \"최근에, 요즘 들어\"이다. \"늦게\"는 -ly 없는 late다.",
+      "example": {
+        "en": "I have been very busy lately.",
+        "ko": "나는 최근에 무척 바빴다.",
+        "surface": "lately"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0480_c1",
+      "type": "cloze_choice",
+      "target": "w_late#s1",
+      "stem": {
+        "en": "The bus broke down, so I arrived ____ for school.",
+        "ko": "버스가 고장 나서 나는 학교에 늦게 도착했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "late",
+          "isAnswer": true,
+          "from": "w_late#s1",
+          "rationale": "정답. 부사 late가 \"늦게\"이다."
+        },
+        {
+          "id": "b",
+          "text": "lately",
+          "isAnswer": false,
+          "from": "w_lately#s1",
+          "rationale": "\"최근에\"라서 버스가 고장 났다는 원인과 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lastly",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마지막으로\"는 순서를 나열할 때 쓰는 말이라 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "early",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"일찍\"이라서 버스가 고장 났다는 원인과 맞지 않는다."
+        }
+      ],
+      "explanation": "버스가 고장 났다(broke down)는 원인이 단서다. \"늦게\"는 late이고, lately는 \"최근에\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0480_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0480_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

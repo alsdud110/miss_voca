@@ -1,0 +1,200 @@
+{
+  "id": "g_0222",
+  "title": "bill (법안·지폐)",
+  "members": [
+    "w_bill#s1",
+    "w_bill#s2",
+    "w_bill#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "bill을 식당의 \"계산서\"로만 알기 쉽다. 의회 문맥에서는 \"법안\", 돈을 낼 때는 \"지폐\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_bill#s1",
+      "point": "계산서, 청구서"
+    },
+    {
+      "member": "w_bill#s2",
+      "point": "법안"
+    },
+    {
+      "member": "w_bill#s3",
+      "point": "지폐 (주로 미국 영어)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0222_m1",
+      "type": "meaning_choice",
+      "target": "w_bill#s2",
+      "context": "The new bill was passed by the National Assembly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "법안",
+          "isAnswer": true,
+          "from": "w_bill#s2",
+          "rationale": "정답. 국회에서 통과시키는 법률안이다."
+        },
+        {
+          "id": "b",
+          "text": "계산서",
+          "isAnswer": false,
+          "from": "w_bill#s1",
+          "rationale": "아는 뜻에서 온 함정이다. 국회가 계산서를 통과시키지는 않는다."
+        },
+        {
+          "id": "c",
+          "text": "지폐",
+          "isAnswer": false,
+          "from": "w_bill#s3",
+          "rationale": "bill의 다른 뜻이지만 국회가 통과시키는 대상이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "계약서",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "문서라는 점에서 떠올리기 쉬운 오답이다. bill에는 이런 뜻이 없다."
+        }
+      ],
+      "explanation": "passed by the National Assembly(국회를 통과했다)가 단서다. 국회를 통과하는 bill은 \"법안\"이다.",
+      "example": {
+        "en": "Lawmakers are arguing over a bill to raise the minimum wage.",
+        "ko": "의원들이 최저 임금을 올리는 법안을 두고 논쟁하고 있다.",
+        "surface": "bill"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0222_m2",
+      "type": "meaning_choice",
+      "target": "w_bill#s3",
+      "context": "She paid for the coffee with a five-dollar bill.",
+      "options": [
+        {
+          "id": "a",
+          "text": "지폐",
+          "isAnswer": true,
+          "from": "w_bill#s3",
+          "rationale": "정답. 5달러짜리 종이돈이다."
+        },
+        {
+          "id": "b",
+          "text": "계산서",
+          "isAnswer": false,
+          "from": "w_bill#s1",
+          "rationale": "아는 뜻에서 온 함정이다. five-dollar bill로 값을 치렀다면 계산서가 아니라 돈이다."
+        },
+        {
+          "id": "c",
+          "text": "법안",
+          "isAnswer": false,
+          "from": "w_bill#s2",
+          "rationale": "bill의 다른 뜻이지만 커피값을 치르는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "동전",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈을 낸다는 문맥에서 떠올리기 쉬운 coin의 뜻이다."
+        }
+      ],
+      "explanation": "with a five-dollar bill(5달러짜리 ~로)이 단서다. 값을 치르는 수단이라 \"지폐\"이다. 영국에서는 지폐를 주로 note라고 한다.",
+      "example": {
+        "en": "I found a ten-dollar bill in my old jeans.",
+        "ko": "낡은 청바지에서 10달러짜리 지폐를 찾았다.",
+        "surface": "bill"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0222_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0222_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

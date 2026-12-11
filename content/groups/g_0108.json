@@ -1,0 +1,194 @@
+{
+  "id": "g_0108",
+  "title": "pursue / pursuit",
+  "members": [
+    "w_pursue#s1",
+    "w_pursuit#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "철자가 비슷하고 뜻도 같은 계열이다. pursue는 동사 \"추구하다\", pursuit는 명사 \"추구\"다.",
+  "comparison": [
+    {
+      "member": "w_pursue#s1",
+      "point": "동사: 추구하다 (-sue)"
+    },
+    {
+      "member": "w_pursuit#s1",
+      "point": "명사: 추구 (-suit)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0108_c1",
+      "type": "cloze_choice",
+      "target": "w_pursuit#s1",
+      "stem": {
+        "en": "Many people moved west in ____ of gold.",
+        "ko": "많은 사람이 금을 찾아 서쪽으로 이주했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pursuit",
+          "isAnswer": true,
+          "from": "w_pursuit#s1",
+          "rationale": "정답. in pursuit of는 \"~을 좇아\"이고 in 뒤는 명사 자리다."
+        },
+        {
+          "id": "b",
+          "text": "pursue",
+          "isAnswer": false,
+          "from": "w_pursue#s1",
+          "rationale": "동사 \"추구하다\"라서 in ____ of의 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "purpose",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"목적\"이라서 in purpose of라는 표현은 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "purchase",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"구매\"라서 금을 찾아 이주했다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "in ____ of 사이는 명사 자리이고, \"~을 좇아\"는 in pursuit of다. 동사 \"추구하다\"는 pursue다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0108_m1",
+      "type": "meaning_choice",
+      "target": "w_pursue#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "추구하다",
+          "isAnswer": true,
+          "from": "w_pursue#s1",
+          "rationale": "정답. 목표나 꿈을 이루려고 계속 노력한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "추구",
+          "isAnswer": false,
+          "from": "w_pursuit#s1",
+          "rationale": "명사 pursuit의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "설득하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 persuade(설득하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구매하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 purchase(구매하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "pursue는 동사 \"추구하다\"이다. 명사 \"추구\"는 끝이 -suit인 pursuit다.",
+      "example": {
+        "en": "She moved to Seoul to pursue a career in music.",
+        "ko": "그녀는 음악의 길을 추구하려고 서울로 옮겼다.",
+        "surface": "pursue"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0108_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0108_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "g_0559",
+  "title": "contemptible / contemptuous",
+  "members": [
+    "w_contemptible#s1",
+    "w_contemptuous#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 contempt(경멸)에서 나왔다. -ible이 붙은 contemptible은 대상이 \"경멸할 만한\", -uous가 붙은 contemptuous는 사람이 \"경멸하는\"이다.",
+  "comparison": [
+    {
+      "member": "w_contemptible#s1",
+      "point": "대상이 경멸받을 만한 (-ible)"
+    },
+    {
+      "member": "w_contemptuous#s1",
+      "point": "사람·태도가 남을 경멸하는 (-uous)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0559_m1",
+      "type": "meaning_choice",
+      "target": "w_contemptible#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "경멸할 만한",
+          "isAnswer": true,
+          "from": "w_contemptible#s1",
+          "rationale": "정답. 경멸받아 마땅하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "경멸하는",
+          "isAnswer": false,
+          "from": "w_contemptuous#s1",
+          "rationale": "contemptuous의 뜻이다. 어근이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "동시대의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "contemporary와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사색적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "contemplative와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "contemptible은 \"경멸할 만한\"이다. -ible이 \"~할 만한\"을 나타낸다. 남을 \"경멸하는\" 쪽은 contemptuous다.",
+      "example": {
+        "en": "Lying to a sick friend was a contemptible thing to do.",
+        "ko": "아픈 친구에게 거짓말한 것은 경멸할 만한 짓이었다.",
+        "surface": "contemptible"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0559_m2",
+      "type": "meaning_choice",
+      "target": "w_contemptuous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "경멸하는",
+          "isAnswer": true,
+          "from": "w_contemptuous#s1",
+          "rationale": "정답. 남을 깔보는 태도를 보인다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "경멸할 만한",
+          "isAnswer": false,
+          "from": "w_contemptible#s1",
+          "rationale": "contemptible의 뜻이다. 어근이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "논쟁적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "contentious와 앞 철자, 끝 -ous가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "연속적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "continuous와 끝 -uous가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "contemptuous는 사람이나 태도가 \"경멸하는\"이다. 경멸받을 대상에 쓰는 말은 contemptible \"경멸할 만한\"이다.",
+      "example": {
+        "en": "She gave him a contemptuous look and walked away.",
+        "ko": "그녀는 그에게 경멸하는 눈빛을 보내고 가 버렸다.",
+        "surface": "contemptuous"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0559_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0559_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

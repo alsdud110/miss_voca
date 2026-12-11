@@ -1,0 +1,200 @@
+{
+  "id": "g_0067",
+  "title": "exhausted / exhaustive",
+  "members": [
+    "w_exhausted#s1",
+    "w_exhaustive#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 exhaust(다 써 버리다)에서 나왔다. -ed가 붙은 exhausted는 힘을 다 써서 '기진맥진한', -ive가 붙은 exhaustive는 빠짐없이 다 다루는 '철저한'이다.",
+  "comparison": [
+    {
+      "member": "w_exhausted#s1",
+      "point": "몹시 지친"
+    },
+    {
+      "member": "w_exhaustive#s1",
+      "point": "빠짐없이 철저한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0067_m1",
+      "type": "meaning_choice",
+      "target": "w_exhaustive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "철저한",
+          "isAnswer": true,
+          "from": "w_exhaustive#s1",
+          "rationale": "정답. 하나도 빠뜨리지 않고 다 다룬다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "기진맥진한",
+          "isAnswer": false,
+          "from": "w_exhausted#s1",
+          "rationale": "-ed가 붙은 exhausted의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "과도한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ex-로 시작하고 -ive로 끝나는 excessive(과도한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "배타적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ex-로 시작하고 -ive로 끝나는 exclusive(배타적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "exhaustive는 빠짐없이 다 다루는 '철저한'이다. -ed가 붙은 exhausted는 '기진맥진한'이다.",
+      "example": {
+        "en": "The police made an exhaustive search of the house.",
+        "ko": "경찰은 그 집을 철저하게 수색했다.",
+        "surface": "exhaustive"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0067_c1",
+      "type": "cloze_choice",
+      "target": "w_exhausted#s1",
+      "stem": {
+        "en": "After running ten kilometers, I was completely ____.",
+        "ko": "10킬로미터를 달리고 나니 나는 완전히 기진맥진했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "exhausted",
+          "isAnswer": true,
+          "from": "w_exhausted#s1",
+          "rationale": "정답. 힘을 다 써서 몹시 지친 상태다."
+        },
+        {
+          "id": "b",
+          "text": "exhaustive",
+          "isAnswer": false,
+          "from": "w_exhaustive#s1",
+          "rationale": "'철저한'이라서 달리고 난 뒤의 몸 상태를 나타내지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "exhausting",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'진을 빼는'이라서 넣으면 내가 남을 지치게 하는 사람이었다는 뜻이 되어, 달리고 난 뒤의 몸 상태와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "excessive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'과도한'이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "10킬로미터를 달린 뒤의 몸 상태가 단서다. '기진맥진한'은 exhausted이고, -ive가 붙은 exhaustive는 '철저한'이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0067_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0067_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: exhausting은 사람도 꾸밀 수 있어 '일을 꾸민다'는 단정이 부정확, 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: exhausting 해설 수정(사람에게도 쓰는 말이라 '일을 꾸민다'는 단정 삭제)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

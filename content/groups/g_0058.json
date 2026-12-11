@@ -1,0 +1,194 @@
+{
+  "id": "g_0058",
+  "title": "short / shortly",
+  "members": [
+    "w_short#s1",
+    "w_shortly#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly를 붙이면 '짧게'가 될 것 같지만 shortly는 주로 '곧'이라는 뜻으로 쓴다. '짧게 하다'는 keep it short처럼 short로 나타낸다.",
+  "comparison": [
+    {
+      "member": "w_short#s1",
+      "point": "형용사: 짧은 (keep it short: 짧게 하다)"
+    },
+    {
+      "member": "w_shortly#s1",
+      "point": "부사: 곧, 머지않아"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0058_m1",
+      "type": "meaning_choice",
+      "target": "w_shortly#s1",
+      "context": "The train will arrive shortly.",
+      "options": [
+        {
+          "id": "a",
+          "text": "곧",
+          "isAnswer": true,
+          "from": "w_shortly#s1",
+          "rationale": "정답. 머지않아 도착한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "짧게",
+          "isAnswer": false,
+          "from": "w_short#s1",
+          "rationale": "short(짧은)에 -ly를 붙여 짐작한 함정이다. shortly가 '간략하게'로 쓰일 때도 있지만 도착한다는 말과는 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "늦게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "형태가 닮은 late(늦게)·lately에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "천천히",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "기차가 들어온다는 문맥에서 떠올리기 쉽지만 shortly의 뜻이 아니다."
+        }
+      ],
+      "explanation": "shortly는 주로 '곧, 머지않아'라는 뜻으로 쓴다. '짧은'은 short이고, -ly를 붙였다고 '짧게'가 되는 것이 아니다.",
+      "example": {
+        "en": "The plane will land shortly.",
+        "ko": "비행기가 곧 착륙한다.",
+        "surface": "shortly"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0058_c1",
+      "type": "cloze_choice",
+      "target": "w_short#s1",
+      "stem": {
+        "en": "Keep your answer ____; you only have one minute.",
+        "ko": "1분밖에 없으니 대답을 짧게 해라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "short",
+          "isAnswer": true,
+          "from": "w_short#s1",
+          "rationale": "정답. keep A short는 'A를 짧게 하다'다."
+        },
+        {
+          "id": "b",
+          "text": "shortly",
+          "isAnswer": false,
+          "from": "w_shortly#s1",
+          "rationale": "'곧'이라서 대답을 짧게 하라는 뜻이 되지 않는다. 우리말 '짧게'를 따라 고르기 쉬운 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "shorten",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "동사 '줄이다'라서 이 문장에서는 어색하다."
+        },
+        {
+          "id": "d",
+          "text": "shortage",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "명사 '부족'이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "1분밖에 없다는 것이 단서이고, keep 뒤에 형용사를 써서 '짧게 하다'를 나타낸다. shortly는 '곧'이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0058_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0058_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

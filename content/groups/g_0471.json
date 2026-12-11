@@ -1,0 +1,194 @@
+{
+  "id": "g_0471",
+  "title": "costume / custom",
+  "members": [
+    "w_costume#s1",
+    "w_custom#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "cost-와 cust-로 시작하는 철자가 닮았다. costume은 입는 \"의상\"이고, custom은 사회가 지켜 온 \"관습\"이다.",
+  "comparison": [
+    {
+      "member": "w_costume#s1",
+      "point": "입는 옷: 의상"
+    },
+    {
+      "member": "w_custom#s1",
+      "point": "사회가 지켜 온 방식: 관습"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0471_m1",
+      "type": "meaning_choice",
+      "target": "w_costume#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "의상",
+          "isAnswer": true,
+          "from": "w_costume#s1",
+          "rationale": "정답. 연극이나 행사에서 입는 옷이다."
+        },
+        {
+          "id": "b",
+          "text": "관습",
+          "isAnswer": false,
+          "from": "w_custom#s1",
+          "rationale": "철자가 닮은 custom의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "고객",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "custom에서 나온 customer(고객)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비용",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분 cost(비용)에서 짐작하기 쉬운 오답이다. costume에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "costume은 연극·행사에서 입는 \"의상\"이다. 철자가 닮은 custom은 사회의 \"관습\"이다.",
+      "example": {
+        "en": "The actors wore colorful costumes in the school play.",
+        "ko": "배우들은 학교 연극에서 화려한 의상을 입었다.",
+        "surface": "costumes"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0471_c1",
+      "type": "cloze_choice",
+      "target": "w_custom#s1",
+      "stem": {
+        "en": "In this town, it is a ____ to take off your shoes before entering a home.",
+        "ko": "이 마을에서는 집에 들어가기 전에 신발을 벗는 것이 관습이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "custom",
+          "isAnswer": true,
+          "from": "w_custom#s1",
+          "rationale": "정답. 마을 사람들이 함께 지키는 방식이 \"관습\"이다."
+        },
+        {
+          "id": "b",
+          "text": "costume",
+          "isAnswer": false,
+          "from": "w_costume#s1",
+          "rationale": "\"의상\"이라서 신발을 벗는 행동을 가리킬 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "customer",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"고객\"이라서 문장의 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "consumer",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"소비자\"라서 문장의 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "In this town과 신발을 벗는 행동이 단서다. 마을이 함께 지키는 방식은 custom이고, costume은 \"의상\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0471_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0471_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

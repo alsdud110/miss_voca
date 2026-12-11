@@ -1,0 +1,200 @@
+{
+  "id": "g_0082",
+  "title": "reflect (숙고하다·반영하다)",
+  "members": [
+    "w_reflect#s1",
+    "w_reflect#s2",
+    "w_reflect#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "reflect를 거울이 빛을 '반사하다'로만 알기 쉽다. 사람이 reflect on 하면 '곰곰이 생각하다', 사물이 주어면 '반영하다'라는 뜻으로 자주 쓴다.",
+  "comparison": [
+    {
+      "member": "w_reflect#s1",
+      "point": "반사하다 (빛·소리)"
+    },
+    {
+      "member": "w_reflect#s2",
+      "point": "숙고하다 (reflect on)"
+    },
+    {
+      "member": "w_reflect#s3",
+      "point": "반영하다 (상태·생각을 드러내다)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0082_m1",
+      "type": "meaning_choice",
+      "target": "w_reflect#s2",
+      "context": "Take some time to reflect on what went wrong.",
+      "options": [
+        {
+          "id": "a",
+          "text": "숙고하다",
+          "isAnswer": true,
+          "from": "w_reflect#s2",
+          "rationale": "정답. 일어난 일을 곰곰이 생각해 본다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "반사하다",
+          "isAnswer": false,
+          "from": "w_reflect#s1",
+          "rationale": "아는 뜻 '반사하다'에서 떠올린 함정이다. 빛이나 거울이 나오는 문맥이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "반영하다",
+          "isAnswer": false,
+          "from": "w_reflect#s3",
+          "rationale": "reflect의 다른 뜻이지만 사물이 주어일 때 쓰고 on과 함께 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "반응하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "re-로 시작하는 react(반응하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "사람이 reflect on 뒤에 일을 두면 '곰곰이 생각하다, 숙고하다'다. '반사하다'는 빛이나 거울이 나오는 문맥에서 쓴다.",
+      "example": {
+        "en": "She reflected on her years at school.",
+        "ko": "그녀는 학교에서 보낸 시간을 곰곰이 생각해 보았다.",
+        "surface": "reflected"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0082_m2",
+      "type": "meaning_choice",
+      "target": "w_reflect#s3",
+      "context": "The new prices reflect the higher cost of fuel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "반영하다",
+          "isAnswer": true,
+          "from": "w_reflect#s3",
+          "rationale": "정답. 가격에 연료비 상승이 드러난다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "반사하다",
+          "isAnswer": false,
+          "from": "w_reflect#s1",
+          "rationale": "아는 뜻 '반사하다'에서 떠올린 함정이다. 빛이나 거울이 나오는 문맥이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "숙고하다",
+          "isAnswer": false,
+          "from": "w_reflect#s2",
+          "rationale": "reflect의 다른 뜻이지만 사람이 주어이고 보통 on과 함께 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "반박하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ref-로 시작하는 refute(반박하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "주어가 prices(가격)이고 연료비 상승을 드러낸다는 문맥이다. 이때 reflect는 '반영하다'다.",
+      "example": {
+        "en": "Her choice of music reflects her mood.",
+        "ko": "그녀가 고르는 음악에는 기분이 반영된다.",
+        "surface": "reflects"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0082_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0082_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

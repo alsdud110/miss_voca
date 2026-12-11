@@ -1,0 +1,194 @@
+{
+  "id": "g_0163",
+  "title": "industrial / industrious",
+  "members": [
+    "w_industrial#s1",
+    "w_industrious#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 industry에서 나왔고 끝만 다르다. industry의 \"산업\" 쪽은 industrial(산업의), \"근면\" 쪽은 industrious(근면한)로 갈렸다.",
+  "comparison": [
+    {
+      "member": "w_industrial#s1",
+      "point": "산업·공장과 관련된"
+    },
+    {
+      "member": "w_industrious#s1",
+      "point": "사람이 부지런히 일하는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0163_m1",
+      "type": "meaning_choice",
+      "target": "w_industrious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "근면한",
+          "isAnswer": true,
+          "from": "w_industrious#s1",
+          "rationale": "정답. 사람이 부지런히 일한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "산업의",
+          "isAnswer": false,
+          "from": "w_industrial#s1",
+          "rationale": "끝이 다른 industrial의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "기발한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "모양이 닮은 ingenious(기발한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "저명한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 illustrious(저명한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "industrious는 \"근면한\"이다. 끝이 -ial인 industrial은 \"산업의\"이다.",
+      "example": {
+        "en": "The industrious farmer worked in the fields from sunrise to sunset.",
+        "ko": "그 근면한 농부는 해 뜰 때부터 해 질 때까지 밭에서 일했다.",
+        "surface": "industrious"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0163_c1",
+      "type": "cloze_choice",
+      "target": "w_industrial#s1",
+      "stem": {
+        "en": "____ waste from the factory polluted the river.",
+        "ko": "공장에서 나온 산업 폐기물이 강을 오염시켰다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Industrial",
+          "isAnswer": true,
+          "from": "w_industrial#s1",
+          "rationale": "정답. industrial waste는 \"산업 폐기물\"이다."
+        },
+        {
+          "id": "b",
+          "text": "Industrious",
+          "isAnswer": false,
+          "from": "w_industrious#s1",
+          "rationale": "\"근면한\"이라 사람에게 쓰고 폐기물을 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "Ingenious",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"기발한\"이라 폐기물과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "Illustrious",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"저명한\"이라 폐기물과 어울리지 않는다."
+        }
+      ],
+      "explanation": "from the factory(공장에서 나온)가 단서다. 공장·산업과 관련된 것은 industrial이고, industrious는 사람이 \"근면한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0163_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0163_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

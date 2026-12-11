@@ -1,0 +1,234 @@
+{
+  "id": "g_0010",
+  "title": "cunning / cheating",
+  "members": [
+    "w_cunning#s1",
+    "w_cheating#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서 \"커닝\"은 시험 부정행위를 뜻하지만, 영어 cunning은 \"교활한\"이라는 형용사다. 부정행위는 cheating이다.",
+  "comparison": [
+    {
+      "member": "w_cunning#s1",
+      "point": "형용사: 꾀가 많고 교활한"
+    },
+    {
+      "member": "w_cheating#s1",
+      "point": "명사: 시험 등에서의 부정행위"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0010_m1",
+      "type": "meaning_choice",
+      "target": "w_cunning#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "교활한",
+          "isAnswer": true,
+          "from": "w_cunning#s1",
+          "rationale": "정답. 꾀를 써서 남을 속이는 데 능하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "부정행위",
+          "isAnswer": false,
+          "from": "w_cheating#s1",
+          "rationale": "한국어 \"커닝\"의 뜻이다. 영어로는 cheating이다."
+        },
+        {
+          "id": "c",
+          "text": "놀라운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 stunning(놀라운)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "베끼는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국어 \"커닝\"(남의 답을 베낌)에서 떠올린 함정이다."
+        }
+      ],
+      "explanation": "영어 cunning은 \"교활한\"이다. 한국어 \"커닝\"(시험 부정행위)은 영어로 cheating이다.",
+      "example": {
+        "en": "The fox in the story is cunning.",
+        "ko": "이야기 속 여우는 교활하다.",
+        "surface": "cunning"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0010_c1",
+      "type": "cloze_choice",
+      "target": "w_cheating#s1",
+      "stem": {
+        "en": "He was caught ____ on the math test.",
+        "ko": "그는 수학 시험에서 부정행위를 하다가 걸렸다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cheating",
+          "isAnswer": true,
+          "from": "w_cheating#s1",
+          "rationale": "정답. 시험 부정행위는 cheating이다."
+        },
+        {
+          "id": "b",
+          "text": "cunning",
+          "isAnswer": false,
+          "from": "w_cunning#s1",
+          "rationale": "\"교활한(교활함)\"이라는 뜻이라 시험에서 부정행위를 한다는 뜻이 되지 않는다. 한국어 \"커닝\"에 끌린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "cheering",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"응원하는\"이라서 시험과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "charging",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"충전하는, 청구하는\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "caught ~ing on the test(시험에서 ~하다 걸리다)가 단서다. 시험 부정행위는 cheating이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "시범 10그룹"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0010_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "표기 커닝, 약한 오답 \"수줍은·성실한\" → \"놀라운\"(stunning)·\"베끼는\""
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0010_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "gpt",
+          "kind": "external_blind",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "블라인드 풀이. 결과는 content/review/gpt_1_blind_result.json"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "summary": "공개 검수 X1~X9. 요약은 content/review/gpt_2_open_result_요약.md"
+        },
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 2,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "최초 생성(시범 10그룹)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "오답 해설 단정 완화, 표기 커닝"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "g_0053",
+  "title": "benefit / profit",
+  "members": [
+    "w_benefit#s1",
+    "w_profit#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 한국어로 '이익'이라 옮기기 쉽다. benefit은 무언가에서 얻는 좋은 점·혜택이고, profit은 장사나 거래로 번 돈이다.",
+  "comparison": [
+    {
+      "member": "w_benefit#s1",
+      "point": "좋은 점, 혜택"
+    },
+    {
+      "member": "w_profit#s1",
+      "point": "장사나 거래로 번 돈"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0053_m1",
+      "type": "meaning_choice",
+      "target": "w_benefit#s1",
+      "context": "Free parking is one benefit of working here.",
+      "options": [
+        {
+          "id": "a",
+          "text": "혜택",
+          "isAnswer": true,
+          "from": "w_benefit#s1",
+          "rationale": "정답. 무언가에서 얻는 좋은 점이다."
+        },
+        {
+          "id": "b",
+          "text": "수익",
+          "isAnswer": false,
+          "from": "w_profit#s1",
+          "rationale": "profit의 뜻이다. 장사로 번 돈은 benefit이 아니라 profit이다."
+        },
+        {
+          "id": "c",
+          "text": "이자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈과 관련된 interest(이자)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비용",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈과 관련된 cost(비용)에서 떠올리기 쉬운 오답이다. benefit은 오히려 비용과 맞세워 쓴다."
+        }
+      ],
+      "explanation": "무료 주차처럼 무언가에서 얻는 좋은 점이 benefit, 즉 혜택이다. 장사로 번 돈인 '수익'은 profit이다.",
+      "example": {
+        "en": "One benefit of living here is the clean air.",
+        "ko": "이곳에 사는 혜택 중 하나는 깨끗한 공기다.",
+        "surface": "benefit"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0053_c1",
+      "type": "cloze_choice",
+      "target": "w_profit#s1",
+      "stem": {
+        "en": "The company sold the building for a ____ of two million dollars.",
+        "ko": "그 회사는 건물을 팔아 200만 달러의 수익을 남겼다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "profit",
+          "isAnswer": true,
+          "from": "w_profit#s1",
+          "rationale": "정답. 판 값에서 산 값을 빼고 남은 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "benefit",
+          "isAnswer": false,
+          "from": "w_benefit#s1",
+          "rationale": "'혜택, 좋은 점'이라 금액과 함께 거래로 남긴 돈을 나타내지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "prophet",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'예언자'라서 문맥에 맞지 않는다. 발음은 profit과 같다."
+        },
+        {
+          "id": "d",
+          "text": "prospect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'전망'이라서 금액과 어울리지 않는다."
+        }
+      ],
+      "explanation": "건물을 팔아 금액을 남겼다는 것이 단서다. 거래로 남긴 돈은 profit이고, benefit은 돈이 아닌 좋은 점 전반을 말한다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0053_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3(한국어 겹침): benefit은 사전에서 \"advantage or profit gained\"로 풀고 한국어로도 \"이익\"이라 문맥 없이는 수익과 갈리지 않는다 → 문맥 문장 추가"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 없이 혜택/수익이 겹쳐 문맥 문장(무료 주차 혜택) 추가"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0053_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

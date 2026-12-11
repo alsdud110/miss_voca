@@ -1,0 +1,195 @@
+{
+  "id": "g_0241",
+  "title": "vain / vein",
+  "members": [
+    "w_vain#s1",
+    "w_vein#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. vain은 \"헛된\"(in vain 헛되이), vein은 피가 흐르는 \"정맥\"이다.",
+  "comparison": [
+    {
+      "member": "w_vain#s1",
+      "point": "형용사: 헛된 (ai)"
+    },
+    {
+      "member": "w_vein#s1",
+      "point": "명사: 정맥 (ei)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0241_m1",
+      "type": "meaning_choice",
+      "target": "w_vain#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "헛된",
+          "isAnswer": true,
+          "from": "w_vain#s1",
+          "rationale": "정답. 노력이 아무 결과를 내지 못한 것이다."
+        },
+        {
+          "id": "b",
+          "text": "혈관의",
+          "isAnswer": false,
+          "from": "w_vein#s1",
+          "rationale": "발음이 같은 vein(정맥)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "모호한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 vague의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "유효한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 valid의 뜻이다."
+        }
+      ],
+      "explanation": "vain은 \"헛된\"이고 in vain은 \"헛되이\"이다. 발음이 같은 vein은 \"정맥\"이다.",
+      "example": {
+        "en": "All our efforts to save the old tree were in vain.",
+        "ko": "그 오래된 나무를 살리려던 우리의 노력은 모두 헛되었다.",
+        "surface": "vain"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0241_m2",
+      "type": "meaning_choice",
+      "target": "w_vein#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "정맥",
+          "isAnswer": true,
+          "from": "w_vein#s1",
+          "rationale": "정답. 피가 심장으로 돌아가는 혈관이다."
+        },
+        {
+          "id": "b",
+          "text": "허영",
+          "isAnswer": false,
+          "from": "w_vain#s1",
+          "rationale": "발음이 같은 vain(헛된, 허영심 있는)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "덩굴",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 vine의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "풍향계",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 vane의 뜻이다."
+        }
+      ],
+      "explanation": "vein은 피가 흐르는 \"정맥\"이다. 발음이 같은 vain은 \"헛된\"이다.",
+      "example": {
+        "en": "The nurse found a vein in my arm and took some blood.",
+        "ko": "간호사는 내 팔에서 정맥을 찾아 피를 조금 뽑았다.",
+        "surface": "vein"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0241_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0241_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

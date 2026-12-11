@@ -1,0 +1,200 @@
+{
+  "id": "g_0119",
+  "title": "current (해류·전류)",
+  "members": [
+    "w_current#s1",
+    "w_current#s2",
+    "w_current#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "current를 \"현재의\"로만 알기 쉽다. 명사로는 물이나 전기의 흐름, 즉 \"해류\"나 \"전류\"를 뜻한다.",
+  "comparison": [
+    {
+      "member": "w_current#s1",
+      "point": "형용사: 현재의"
+    },
+    {
+      "member": "w_current#s2",
+      "point": "명사: 바다의 흐름, 해류"
+    },
+    {
+      "member": "w_current#s3",
+      "point": "명사: 전기의 흐름, 전류"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0119_m1",
+      "type": "meaning_choice",
+      "target": "w_current#s2",
+      "context": "The strong ocean current carried the boat far from the shore.",
+      "options": [
+        {
+          "id": "a",
+          "text": "해류",
+          "isAnswer": true,
+          "from": "w_current#s2",
+          "rationale": "정답. 바다에서 일정한 방향으로 흐르는 물이다."
+        },
+        {
+          "id": "b",
+          "text": "현재",
+          "isAnswer": false,
+          "from": "w_current#s1",
+          "rationale": "아는 뜻 \"현재의\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "전류",
+          "isAnswer": false,
+          "from": "w_current#s3",
+          "rationale": "current의 다른 뜻이지만 바다와 배라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "파도",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "바다라는 문맥에서 떠올리기 쉽지만 wave의 뜻이다."
+        }
+      ],
+      "explanation": "ocean current는 바닷물의 흐름인 \"해류\"이다. 형용사 current는 \"현재의\"이다.",
+      "example": {
+        "en": "The current pulled the swimmer out to sea.",
+        "ko": "해류에 휩쓸려 수영하던 사람이 먼바다로 끌려갔다.",
+        "surface": "current"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0119_m2",
+      "type": "meaning_choice",
+      "target": "w_current#s3",
+      "context": "Turn off the switch so that no current flows through the wire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "전류",
+          "isAnswer": true,
+          "from": "w_current#s3",
+          "rationale": "정답. 전선을 따라 흐르는 전기다."
+        },
+        {
+          "id": "b",
+          "text": "현재",
+          "isAnswer": false,
+          "from": "w_current#s1",
+          "rationale": "아는 뜻 \"현재의\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "해류",
+          "isAnswer": false,
+          "from": "w_current#s2",
+          "rationale": "current의 다른 뜻이지만 전선과 스위치라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "전선",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "문맥에 나온 wire의 뜻이다. current는 그 안을 흐르는 것이다."
+        }
+      ],
+      "explanation": "스위치와 전선(wire)을 따라 흐르는 current는 \"전류\"이다. 바다에서라면 \"해류\"이다.",
+      "example": {
+        "en": "A small current runs through the device.",
+        "ko": "그 기기에는 약한 전류가 흐른다.",
+        "surface": "current"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0119_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0119_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

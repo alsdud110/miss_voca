@@ -1,0 +1,194 @@
+{
+  "id": "g_0062",
+  "title": "gaze / graze",
+  "members": [
+    "w_gaze#s1",
+    "w_graze#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "r 한 글자 차이다. gaze는 '가만히 바라보다'이고, graze는 가축이 '풀을 뜯다'이며 '살짝 스치다'라는 뜻도 있다.",
+  "comparison": [
+    {
+      "member": "w_gaze#s1",
+      "point": "동사: 응시하다 (gaze at)"
+    },
+    {
+      "member": "w_graze#s1",
+      "point": "동사: 풀을 뜯다, 스치다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0062_m1",
+      "type": "meaning_choice",
+      "target": "w_graze#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "풀을 뜯다",
+          "isAnswer": true,
+          "from": "w_graze#s1",
+          "rationale": "정답. 소나 양이 풀을 먹는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "응시하다",
+          "isAnswer": false,
+          "from": "w_gaze#s1",
+          "rationale": "r이 빠진 gaze의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "풀을 베다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "풀과 관련돼 헷갈리기 쉽지만 graze는 가축이 풀을 먹는 것이다. 풀을 베는 것은 mow다."
+        },
+        {
+          "id": "d",
+          "text": "타오르다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 blaze(활활 타오르다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "graze는 소나 양이 '풀을 뜯다'다. r이 없는 gaze는 '응시하다'다.",
+      "example": {
+        "en": "Cows were grazing quietly in the field.",
+        "ko": "소들이 들판에서 조용히 풀을 뜯고 있었다.",
+        "surface": "grazing"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0062_c1",
+      "type": "cloze_choice",
+      "target": "w_gaze#s1",
+      "stem": {
+        "en": "She sat by the window and ____ at the stars for hours.",
+        "ko": "그녀는 창가에 앉아 몇 시간 동안 별을 가만히 바라보았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "gazed",
+          "isAnswer": true,
+          "from": "w_gaze#s1",
+          "rationale": "정답. gaze at은 '~을 가만히 바라보다'다."
+        },
+        {
+          "id": "b",
+          "text": "grazed",
+          "isAnswer": false,
+          "from": "w_graze#s1",
+          "rationale": "'풀을 뜯었다, 스쳤다'라서 별을 본다는 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "glazed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'유약을 발랐다, (눈이) 흐려졌다'라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "gasped",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "'헉 하고 숨을 쉬었다'라서 몇 시간 동안 이어지는 행동으로 맞지 않는다."
+        }
+      ],
+      "explanation": "별을 몇 시간 동안 바라보았다는 문맥이 단서다. gaze at은 '~을 가만히 바라보다'이고, r이 들어간 graze는 '풀을 뜯다'다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 02"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0062_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0062_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 02"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

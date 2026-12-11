@@ -1,0 +1,200 @@
+{
+  "id": "g_0043",
+  "title": "last (지속되다·지난)",
+  "members": [
+    "w_last#s1",
+    "w_last#s2",
+    "w_last#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"마지막의\"로만 알기 쉽다. 동사 last는 \"지속되다\"이고, last week처럼 the 없이 시간 앞에 오면 \"지난\"이다.",
+  "comparison": [
+    {
+      "member": "w_last#s1",
+      "point": "형용사: 마지막의 (the last day)"
+    },
+    {
+      "member": "w_last#s2",
+      "point": "동사: 지속되다"
+    },
+    {
+      "member": "w_last#s3",
+      "point": "형용사: 지난 (last week, the 없이)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0043_m1",
+      "type": "meaning_choice",
+      "target": "w_last#s2",
+      "context": "The meeting lasted three hours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "지속되다",
+          "isAnswer": true,
+          "from": "w_last#s2",
+          "rationale": "정답. 회의가 세 시간 동안 계속됐다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "마지막이 되다",
+          "isAnswer": false,
+          "from": "w_last#s1",
+          "rationale": "아는 뜻 \"마지막의\"에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "늦어지다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 late(늦은)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "끝나다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마지막\"이라는 뜻에서 짐작하기 쉬운 오답이다. last는 끝나는 것이 아니라 이어지는 것이다."
+        }
+      ],
+      "explanation": "동사 자리의 last 뒤에 시간(three hours)이 오면 \"지속되다\"이다. 아는 뜻 \"마지막의\"는 형용사일 때다.",
+      "example": {
+        "en": "These batteries last much longer than the cheap ones.",
+        "ko": "이 건전지는 싼 것보다 훨씬 오래 지속된다.",
+        "surface": "last"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0043_m2",
+      "type": "meaning_choice",
+      "target": "w_last#s3",
+      "context": "I met him last Friday at the library.",
+      "options": [
+        {
+          "id": "a",
+          "text": "지난",
+          "isAnswer": true,
+          "from": "w_last#s3",
+          "rationale": "정답. the 없이 요일·주·해 앞에 오면 \"지난\"이다."
+        },
+        {
+          "id": "b",
+          "text": "마지막의",
+          "isAnswer": false,
+          "from": "w_last#s1",
+          "rationale": "아는 뜻에서 온 함정이다. \"그달의 마지막 금요일\"은 the last Friday of the month라고 한다."
+        },
+        {
+          "id": "c",
+          "text": "지속되는",
+          "isAnswer": false,
+          "from": "w_last#s2",
+          "rationale": "last의 다른 뜻(지속되다)이지만 금요일을 꾸미는 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "늦은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 late(늦은)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "the 없이 last Friday라고 하면 \"지난 금요일\"이다. \"마지막의\"로 쓸 때는 대개 the last ~ of ...처럼 the가 붙는다.",
+      "example": {
+        "en": "Last year, I visited Jeju for the first time.",
+        "ko": "지난해에 나는 처음으로 제주에 갔다.",
+        "surface": "Last"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0043_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0043_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

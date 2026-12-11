@@ -1,0 +1,194 @@
+{
+  "id": "g_0565",
+  "title": "shade / shadow",
+  "members": [
+    "w_shade#s1",
+    "w_shadow#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로 둘 다 \"그늘, 그림자\"가 떠오른다. shade는 햇빛이 가려진 시원한 곳, shadow는 물체가 드리운 어두운 모양이다.",
+  "comparison": [
+    {
+      "member": "w_shade#s1",
+      "point": "햇빛이 가려진 곳, 그늘"
+    },
+    {
+      "member": "w_shadow#s1",
+      "point": "물체 모양대로 생기는 그림자"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0565_c1",
+      "type": "cloze_choice",
+      "target": "w_shadow#s1",
+      "stem": {
+        "en": "In the evening sun, my ____ stretched across the road.",
+        "ko": "저녁 햇빛에 내 그림자가 길을 가로질러 길게 늘어졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "shadow",
+          "isAnswer": true,
+          "from": "w_shadow#s1",
+          "rationale": "정답. 내 몸 모양대로 길게 늘어지는 것은 그림자다."
+        },
+        {
+          "id": "b",
+          "text": "shade",
+          "isAnswer": false,
+          "from": "w_shade#s1",
+          "rationale": "햇빛이 가려진 \"그늘\"이라 내 몸이 만드는 모양을 가리키지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "shallow",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"얕은\"이라 my 뒤에서 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "window",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 \"창문\"이라 길을 가로질러 늘어질 수 없다."
+        }
+      ],
+      "explanation": "내 몸이 만든 모양이 길게 늘어진 것이니 shadow \"그림자\"다. shade는 햇빛이 가려진 \"그늘\"이라는 공간이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0565_m1",
+      "type": "meaning_choice",
+      "target": "w_shade#s1",
+      "context": "The sun is too strong, so let's find some shade.",
+      "options": [
+        {
+          "id": "a",
+          "text": "그늘",
+          "isAnswer": true,
+          "from": "w_shade#s1",
+          "rationale": "정답. 햇볕을 피할 수 있는 곳을 찾자는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "그림자",
+          "isAnswer": false,
+          "from": "w_shadow#s1",
+          "rationale": "shadow의 뜻이다. 물체가 드리운 모양을 말하며 햇볕을 피하는 곳은 shade다."
+        },
+        {
+          "id": "c",
+          "text": "모양",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "shape와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "헛간",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "shed와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "햇볕을 피해 쉴 곳을 찾는 것이니 shade \"그늘\"이다. shadow는 물체 모양대로 생기는 \"그림자\"다.",
+      "example": {
+        "en": "We rested in the shade of an old tree.",
+        "ko": "우리는 오래된 나무 그늘에서 쉬었다.",
+        "surface": "shade"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0565_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0565_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

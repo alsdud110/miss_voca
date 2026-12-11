@@ -1,0 +1,194 @@
+{
+  "id": "g_0489",
+  "title": "social / sociable",
+  "members": [
+    "w_social#s1",
+    "w_sociable#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "같은 soci-에서 끝만 다르다. social은 \"사회의\", sociable은 사람과 잘 어울리는 \"사교적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_social#s1",
+      "point": "-al: 사회의, 사회와 관련된"
+    },
+    {
+      "member": "w_sociable#s1",
+      "point": "-able: 사람과 잘 어울리는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0489_m1",
+      "type": "meaning_choice",
+      "target": "w_sociable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "사교적인",
+          "isAnswer": true,
+          "from": "w_sociable#s1",
+          "rationale": "정답. 사람들과 잘 어울리기를 좋아한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "사회의",
+          "isAnswer": false,
+          "from": "w_social#s1",
+          "rationale": "끝이 -al인 social의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "사회주의의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 socialist(사회주의의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사회학의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sociological(사회학의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sociable은 사람과 잘 어울리는 \"사교적인\"이다. 끝이 -al인 social은 \"사회의\"이다.",
+      "example": {
+        "en": "He is very sociable and makes friends easily.",
+        "ko": "그는 매우 사교적이라서 친구를 쉽게 사귄다.",
+        "surface": "sociable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0489_c1",
+      "type": "cloze_choice",
+      "target": "w_social#s1",
+      "stem": {
+        "en": "Poverty is a serious ____ problem that the government must solve.",
+        "ko": "빈곤은 정부가 해결해야 할 심각한 사회 문제다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "social",
+          "isAnswer": true,
+          "from": "w_social#s1",
+          "rationale": "정답. 사회 전체와 관련된 문제라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "sociable",
+          "isAnswer": false,
+          "from": "w_sociable#s1",
+          "rationale": "\"사교적인\"은 사람의 성격에 쓰는 말이라 문제(problem)를 꾸밀 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "special",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"특별한\"이라서 정부가 해결해야 할 문제의 성격을 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "solar",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"태양의\"라서 빈곤과 관계가 없다."
+        }
+      ],
+      "explanation": "빈곤과 정부가 단서다. 사회와 관련된 문제는 social이고, sociable은 사람의 성격 \"사교적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0489_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0489_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

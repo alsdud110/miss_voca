@@ -1,0 +1,195 @@
+{
+  "id": "g_0414",
+  "title": "imitate / intimate",
+  "members": [
+    "w_imitate#s1",
+    "w_intimate#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "i-m-i-t-a-t-e와 i-n-t-i-m-a-t-e는 들어간 글자가 거의 같고 순서만 다르다. imitate는 \"모방하다\", intimate는 \"친밀한\"이다.",
+  "comparison": [
+    {
+      "member": "w_imitate#s1",
+      "point": "동사: 모방하다"
+    },
+    {
+      "member": "w_intimate#s1",
+      "point": "형용사: 친밀한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0414_m1",
+      "type": "meaning_choice",
+      "target": "w_intimate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "친밀한",
+          "isAnswer": true,
+          "from": "w_intimate#s1",
+          "rationale": "정답. 아주 가깝고 친한 관계를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "모방하는",
+          "isAnswer": false,
+          "from": "w_imitate#s1",
+          "rationale": "철자가 닮은 imitate(모방하다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "위협적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 intimidating(겁을 주는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "임박한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 imminent의 뜻이다."
+        }
+      ],
+      "explanation": "intimate는 아주 가까운 \"친밀한\"이다. 글자 순서가 다른 imitate는 \"모방하다\"이다.",
+      "example": {
+        "en": "Only a few intimate friends came to the wedding.",
+        "ko": "친밀한 친구 몇 명만 결혼식에 왔다.",
+        "surface": "intimate"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0414_m2",
+      "type": "meaning_choice",
+      "target": "w_imitate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "모방하다",
+          "isAnswer": true,
+          "from": "w_imitate#s1",
+          "rationale": "정답. 남의 행동이나 소리를 따라 하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "친해지다",
+          "isAnswer": false,
+          "from": "w_intimate#s1",
+          "rationale": "철자가 닮은 intimate(친밀한)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "시작하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 initiate의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "제한하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "imitate 안의 -mit-에서 limit을 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "imitate는 남을 따라 하는 \"모방하다\"이다. 철자가 닮은 intimate는 \"친밀한\"이다.",
+      "example": {
+        "en": "Young children often imitate their parents.",
+        "ko": "어린아이들은 흔히 부모를 모방한다.",
+        "surface": "imitate"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0414_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0414_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

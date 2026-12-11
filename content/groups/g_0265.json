@@ -1,0 +1,194 @@
+{
+  "id": "g_0265",
+  "title": "weather / climate",
+  "members": [
+    "w_weather#s1",
+    "w_climate#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 하늘과 기온의 상태를 말한다. weather는 특정한 날·시간의 날씨이고, climate는 한 지역에서 오랫동안 나타나는 기후이다.",
+  "comparison": [
+    {
+      "member": "w_weather#s1",
+      "point": "오늘, 이번 주처럼 짧은 기간의 날씨"
+    },
+    {
+      "member": "w_climate#s1",
+      "point": "한 지역의 수십 년에 걸친 평균적인 기후"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0265_m1",
+      "type": "meaning_choice",
+      "target": "w_climate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기후",
+          "isAnswer": true,
+          "from": "w_climate#s1",
+          "rationale": "정답. 한 지역에서 오랜 기간 나타나는 기상 특성이다."
+        },
+        {
+          "id": "b",
+          "text": "날씨",
+          "isAnswer": false,
+          "from": "w_weather#s1",
+          "rationale": "weather의 뜻이다. 그날그날의 상태를 말한다."
+        },
+        {
+          "id": "c",
+          "text": "기온",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "기후와 함께 쓰는 말이지만 temperature의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "계절",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "기후와 관련된 말이지만 season의 뜻이다."
+        }
+      ],
+      "explanation": "climate는 한 지역의 오랜 \"기후\"이다. 오늘 비가 오는지 같은 그날의 상태는 weather(날씨)이다.",
+      "example": {
+        "en": "Bananas grow well in a hot, wet climate.",
+        "ko": "바나나는 덥고 습한 기후에서 잘 자란다.",
+        "surface": "climate"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0265_c1",
+      "type": "cloze_choice",
+      "target": "w_weather#s1",
+      "stem": {
+        "en": "Take an umbrella. The ____ will be rainy this afternoon.",
+        "ko": "우산을 챙겨라. 오늘 오후에 비가 올 날씨다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "weather",
+          "isAnswer": true,
+          "from": "w_weather#s1",
+          "rationale": "정답. this afternoon처럼 특정한 때의 상태는 weather다."
+        },
+        {
+          "id": "b",
+          "text": "climate",
+          "isAnswer": false,
+          "from": "w_climate#s1",
+          "rationale": "오랜 기간의 기후라서 \"오늘 오후\"라는 짧은 시간과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "whether",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 접속사 \"~인지\"라서 주어 자리에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "season",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"계절\"이라 오늘 오후 한때의 상태와 맞지 않는다."
+        }
+      ],
+      "explanation": "this afternoon(오늘 오후)이 단서다. 특정한 때의 날씨는 weather이고, climate는 오랜 기간의 기후라서 맞지 않는다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0265_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0265_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

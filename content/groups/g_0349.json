@@ -1,0 +1,194 @@
+{
+  "id": "g_0349",
+  "title": "intelligent / intelligible",
+  "members": [
+    "w_intelligent#s1",
+    "w_intelligible#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "같은 어근에서 나왔고 끝만 다르다. intelligent는 사람·동물이 \"똑똑한\", intelligible은 말·글이 \"이해할 수 있는\"이다.",
+  "comparison": [
+    {
+      "member": "w_intelligent#s1",
+      "point": "-ent: 사람·동물이 똑똑한"
+    },
+    {
+      "member": "w_intelligible#s1",
+      "point": "-ible: 말·글이 알아들을 수 있는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0349_m1",
+      "type": "meaning_choice",
+      "target": "w_intelligible#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "이해할 수 있는",
+          "isAnswer": true,
+          "from": "w_intelligible#s1",
+          "rationale": "정답. 말이나 글이 알아들을 만하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "똑똑한",
+          "isAnswer": false,
+          "from": "w_intelligent#s1",
+          "rationale": "끝이 다른 intelligent의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "자격이 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 같은 eligible(자격이 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "근면한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 diligent(근면한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "intelligible은 말이나 글이 \"이해할 수 있는\"이다. 사람이 똑똑하다는 것은 intelligent다.",
+      "example": {
+        "en": "The message was short but perfectly intelligible.",
+        "ko": "그 메시지는 짧았지만 충분히 이해할 수 있었다.",
+        "surface": "intelligible"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0349_c1",
+      "type": "cloze_choice",
+      "target": "w_intelligent#s1",
+      "stem": {
+        "en": "The ____ dog learned to open the door by itself.",
+        "ko": "그 똑똑한 개는 혼자서 문 여는 법을 익혔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "intelligent",
+          "isAnswer": true,
+          "from": "w_intelligent#s1",
+          "rationale": "정답. 스스로 문 여는 법을 익힌 개는 똑똑한 개다."
+        },
+        {
+          "id": "b",
+          "text": "intelligible",
+          "isAnswer": false,
+          "from": "w_intelligible#s1",
+          "rationale": "\"이해할 수 있는\"이라서 개를 꾸미는 말로 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "eligible",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"자격이 있는\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "negligent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부주의한, 태만한\"이라서 스스로 배웠다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "learned to open the door by itself(혼자 문 여는 법을 익혔다)가 단서다. 똑똑하다는 뜻은 intelligent이고, intelligible은 \"이해할 수 있는\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0349_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0349_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

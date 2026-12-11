@@ -1,0 +1,197 @@
+{
+  "id": "g_0169",
+  "title": "sheep / ship",
+  "members": [
+    "w_sheep#s1",
+    "w_ship#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "sound"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "모음만 다르고 한국어로는 둘 다 \"십/쉽\"처럼 들린다. 길게 읽는 sheep(ee)은 \"양\", 짧게 읽는 ship(i)은 \"배\"다.",
+  "comparison": [
+    {
+      "member": "w_sheep#s1",
+      "point": "털을 얻는 동물 양(긴 [i:])"
+    },
+    {
+      "member": "w_ship#s1",
+      "point": "바다를 다니는 큰 배(짧은 [ɪ])"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0169_m1",
+      "type": "meaning_choice",
+      "target": "w_sheep#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "양",
+          "isAnswer": true,
+          "from": "w_sheep#s1",
+          "rationale": "정답. 털을 얻으려고 기르는 동물이다."
+        },
+        {
+          "id": "b",
+          "text": "배",
+          "isAnswer": false,
+          "from": "w_ship#s1",
+          "rationale": "모음만 다른 ship의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "잠",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sleep(잠)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "양치기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "sheep과 관련된 shepherd(양치기)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sheep은 \"양\"이다. 모음이 짧은 ship은 \"배\"다.",
+      "example": {
+        "en": "A farmer was walking his sheep across the green hill.",
+        "ko": "한 농부가 푸른 언덕 너머로 양을 몰고 가고 있었다.",
+        "surface": "sheep"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0169_m2",
+      "type": "meaning_choice",
+      "target": "w_ship#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "배",
+          "isAnswer": true,
+          "from": "w_ship#s1",
+          "rationale": "정답. 바다를 다니는 큰 배다."
+        },
+        {
+          "id": "b",
+          "text": "양",
+          "isAnswer": false,
+          "from": "w_sheep#s1",
+          "rationale": "모음이 긴 sheep의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "가게",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 shop(가게)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "엉덩이",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 hip(엉덩이)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ship은 \"배\"다. 모음을 길게 읽는 sheep은 \"양\"이다.",
+      "example": {
+        "en": "The ship sailed across the ocean for two weeks.",
+        "ko": "그 배는 2주 동안 바다를 건넜다.",
+        "surface": "ship"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0169_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0169_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

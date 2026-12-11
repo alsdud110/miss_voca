@@ -1,0 +1,197 @@
+{
+  "id": "g_0547",
+  "title": "precede / proceed",
+  "members": [
+    "w_precede#s1",
+    "w_proceed#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "affix"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "발음과 철자가 닮았고 끝도 -cede/-ceed로 비슷하다. pre-(앞에)가 붙은 precede는 \"앞서다\", pro-(앞으로)가 붙은 proceed는 \"진행하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_precede#s1",
+      "point": "순서상 먼저 오다, 앞서다 (pre-)"
+    },
+    {
+      "member": "w_proceed#s1",
+      "point": "계속 나아가다, 진행하다 (pro-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0547_m1",
+      "type": "meaning_choice",
+      "target": "w_precede#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "앞서다",
+          "isAnswer": true,
+          "from": "w_precede#s1",
+          "rationale": "정답. 시간이나 순서상 먼저 온다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "진행하다",
+          "isAnswer": false,
+          "from": "w_proceed#s1",
+          "rationale": "proceed의 뜻이다. 철자와 발음이 닮아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "성공하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "succeed와 끝 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "양보하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "concede와 -cede가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "precede는 \"앞서다\"다. pre-가 \"앞에\"를 나타낸다. 철자가 닮은 proceed는 \"진행하다\"다.",
+      "example": {
+        "en": "A short speech preceded the dinner.",
+        "ko": "저녁 식사에 앞서 짧은 연설이 있었다.",
+        "surface": "preceded"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0547_m2",
+      "type": "meaning_choice",
+      "target": "w_proceed#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "진행하다",
+          "isAnswer": true,
+          "from": "w_proceed#s1",
+          "rationale": "정답. 하던 일을 계속해 나아간다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "앞서다",
+          "isAnswer": false,
+          "from": "w_precede#s1",
+          "rationale": "precede의 뜻이다. 철자와 발음이 닮아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "생산하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "produce와 pro-가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "처리하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "process와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "proceed는 \"진행하다, 계속 나아가다\"다. 끝이 -ceed인 점도 다르다. 철자가 닮은 precede는 \"앞서다\"다.",
+      "example": {
+        "en": "After a short break, the meeting proceeded as planned.",
+        "ko": "잠깐 쉰 뒤 회의는 계획대로 진행되었다.",
+        "surface": "proceeded"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0547_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0547_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

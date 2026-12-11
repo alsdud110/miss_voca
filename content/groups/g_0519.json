@@ -1,0 +1,194 @@
+{
+  "id": "g_0519",
+  "title": "cattle / castle",
+  "members": [
+    "w_cattle#s1",
+    "w_castle#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "t와 s 한 글자만 다르다. cattle은 \"소 떼\", castle은 \"성\"이다.",
+  "comparison": [
+    {
+      "member": "w_cattle#s1",
+      "point": "소 떼 (t)"
+    },
+    {
+      "member": "w_castle#s1",
+      "point": "성 (s)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0519_m1",
+      "type": "meaning_choice",
+      "target": "w_cattle#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "소 떼",
+          "isAnswer": true,
+          "from": "w_cattle#s1",
+          "rationale": "정답. 농장에서 기르는 소를 함께 이르는 말이다."
+        },
+        {
+          "id": "b",
+          "text": "성",
+          "isAnswer": false,
+          "from": "w_castle#s1",
+          "rationale": "s가 들어간 castle의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "주전자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 kettle에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "전투",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 battle에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "cattle은 기르는 \"소 떼\"다. t 대신 s가 들어간 castle은 \"성\"이다.",
+      "example": {
+        "en": "The farmer feeds his cattle twice a day.",
+        "ko": "농부는 하루에 두 번 소 떼에게 먹이를 준다.",
+        "surface": "cattle"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0519_c1",
+      "type": "cloze_choice",
+      "target": "w_castle#s1",
+      "stem": {
+        "en": "The king and queen lived in a huge stone ____ on the hill.",
+        "ko": "왕과 왕비는 언덕 위 돌로 지은 거대한 성에 살았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "castle",
+          "isAnswer": true,
+          "from": "w_castle#s1",
+          "rationale": "정답. 왕과 왕비가 사는 돌로 지은 \"성\"이다."
+        },
+        {
+          "id": "b",
+          "text": "cattle",
+          "isAnswer": false,
+          "from": "w_cattle#s1",
+          "rationale": "\"소 떼\"라서 사람이 사는 곳이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "kettle",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"주전자\"라서 사람이 살 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "battle",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"전투\"라서 사는 곳이 될 수 없다."
+        }
+      ],
+      "explanation": "king and queen과 lived in이 단서다. 왕이 사는 곳은 castle(성)이다. 한 글자 다른 cattle은 \"소 떼\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0519_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0519_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

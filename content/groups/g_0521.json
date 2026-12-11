@@ -1,0 +1,194 @@
+{
+  "id": "g_0521",
+  "title": "flair / flare",
+  "members": [
+    "w_flair#s1",
+    "w_flare#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "발음이 같다. flair는 타고난 \"재능·감각\", flare는 불길이나 감정이 \"확 타오르다\"이다.",
+  "comparison": [
+    {
+      "member": "w_flair#s1",
+      "point": "명사: 재능, 감각 (-air)"
+    },
+    {
+      "member": "w_flare#s1",
+      "point": "동사: 확 타오르다 (-are)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0521_m1",
+      "type": "meaning_choice",
+      "target": "w_flair#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "재능",
+          "isAnswer": true,
+          "from": "w_flair#s1",
+          "rationale": "정답. 무언가를 잘하는 타고난 감각이다."
+        },
+        {
+          "id": "b",
+          "text": "불길",
+          "isAnswer": false,
+          "from": "w_flare#s1",
+          "rationale": "발음이 같은 flare(확 타오르다)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "조명탄",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "flare의 명사 뜻이다. flair와는 관계가 없다."
+        },
+        {
+          "id": "d",
+          "text": "공정함",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fair(공정한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "flair는 a flair for ~(~에 재능이 있음)처럼 쓰는 \"재능\"이다. 발음이 같은 flare는 불길이 \"확 타오르다\"이다.",
+      "example": {
+        "en": "She has a real flair for languages and speaks four of them.",
+        "ko": "그녀는 외국어에 정말 재능이 있어서 네 개 언어를 한다.",
+        "surface": "flair"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0521_c1",
+      "type": "cloze_choice",
+      "target": "w_flare#s1",
+      "stem": {
+        "en": "Fires can ____ up quickly in dry, windy weather.",
+        "ko": "건조하고 바람 부는 날씨에는 불이 금세 확 타오를 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "flare",
+          "isAnswer": true,
+          "from": "w_flare#s1",
+          "rationale": "정답. flare up은 불길이 \"확 타오르다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "flair",
+          "isAnswer": false,
+          "from": "w_flair#s1",
+          "rationale": "\"재능\"이라 불이 하는 일을 말하는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "flake",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"벗겨지다\"라서 불과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "flock",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"떼 지어 모이다\"라서 불과 어울리지 않는다."
+        }
+      ],
+      "explanation": "Fires와 dry, windy weather가 단서다. 불이 \"확 타오르다\"는 flare (up)이다. 발음이 같은 flair는 \"재능\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0521_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0521_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

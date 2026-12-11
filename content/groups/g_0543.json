@@ -1,0 +1,207 @@
+{
+  "id": "g_0543",
+  "title": "decent / descent / dissent",
+  "members": [
+    "w_decent#s1",
+    "w_descent#s1",
+    "w_descent#s2",
+    "w_dissent#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "sound"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "세 단어 모두 -ent로 끝나고 철자가 한두 글자만 다르다. decent는 형용사 \"괜찮은\", descent는 명사 \"하강·혈통\", dissent는 명사 \"반대 의견\"이다.",
+  "comparison": [
+    {
+      "member": "w_decent#s1",
+      "point": "형용사: 괜찮은, 품위 있는 (de-cent)"
+    },
+    {
+      "member": "w_descent#s1",
+      "point": "명사: 하강 (de-scent)"
+    },
+    {
+      "member": "w_descent#s2",
+      "point": "명사: 혈통 (of Korean descent)"
+    },
+    {
+      "member": "w_dissent#s1",
+      "point": "명사: 반대 의견 (dis-sent)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0543_m1",
+      "type": "meaning_choice",
+      "target": "w_decent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "괜찮은",
+          "isAnswer": true,
+          "from": "w_decent#s1",
+          "rationale": "정답. 수준이나 품질이 쓸 만하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "내려가는",
+          "isAnswer": false,
+          "from": "w_descent#s1",
+          "rationale": "descent(하강)와 철자가 닮아 생긴 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "반대하는",
+          "isAnswer": false,
+          "from": "w_dissent#s1",
+          "rationale": "dissent(반대 의견)와 발음이 닮아 생긴 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "최근의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "recent와 끝 철자가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "decent는 \"괜찮은, 쓸 만한\"이다. 철자가 닮은 descent는 \"하강\", dissent는 \"반대 의견\"이라는 명사다.",
+      "example": {
+        "en": "He found a decent job near his home.",
+        "ko": "그는 집 근처에서 괜찮은 일자리를 구했다.",
+        "surface": "decent"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0543_m2",
+      "type": "meaning_choice",
+      "target": "w_dissent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "반대 의견",
+          "isAnswer": true,
+          "from": "w_dissent#s1",
+          "rationale": "정답. 다수의 생각에 맞서는 의견이다."
+        },
+        {
+          "id": "b",
+          "text": "하강",
+          "isAnswer": false,
+          "from": "w_descent#s1",
+          "rationale": "descent와 발음이 닮아 생긴 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "혈통",
+          "isAnswer": false,
+          "from": "w_descent#s2",
+          "rationale": "descent의 다른 뜻이다. 철자가 닮아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "동의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "consent와 -sent가 같아 떠올리기 쉬운 오답이다. 뜻은 오히려 반대다."
+        }
+      ],
+      "explanation": "dissent는 \"반대 의견\"이다. dis-가 \"반대\"를 떠올리게 한다. 발음이 닮은 descent는 \"하강·혈통\"이다.",
+      "example": {
+        "en": "There was little dissent when the plan was announced.",
+        "ko": "계획이 발표됐을 때 반대 의견은 거의 없었다.",
+        "surface": "dissent"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0543_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0543_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

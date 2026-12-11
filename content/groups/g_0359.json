@@ -1,0 +1,211 @@
+{
+  "id": "g_0359",
+  "title": "sense / tact",
+  "members": [
+    "w_sense#s1",
+    "w_sense#s2",
+    "w_tact#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국에서 \"센스 있다\"는 눈치 있고 배려 있게 행동한다는 뜻이지만, 영어로 이 뜻은 tact(tactful)에 가깝다. sense는 \"감각\", \"의미\" 등이다.",
+  "comparison": [
+    {
+      "member": "w_sense#s1",
+      "point": "감각 (a sense of humor, a sense of smell)"
+    },
+    {
+      "member": "w_sense#s2",
+      "point": "의미 (make sense: 말이 되다)"
+    },
+    {
+      "member": "w_tact#s1",
+      "point": "남의 기분을 상하지 않게 처신하는 눈치 (한국어 \"센스\"에 가까움)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0359_m1",
+      "type": "meaning_choice",
+      "target": "w_tact#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "눈치",
+          "isAnswer": true,
+          "from": "w_tact#s1",
+          "rationale": "정답. 남의 기분을 상하지 않게 말하고 처신하는 능력이다."
+        },
+        {
+          "id": "b",
+          "text": "느낌",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "sense가 a sense of danger(위험하다는 느낌)처럼 \"느낌\"으로 쓰이는 데서 온 함정이다. tact의 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "의미",
+          "isAnswer": false,
+          "from": "w_sense#s2",
+          "rationale": "sense의 다른 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "전략",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 tactic(전략)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "tact는 남의 기분을 살펴 처신하는 \"눈치\"로, 한국어 \"센스 있다\"에 가깝다. 영어 sense는 \"감각, 의미, 느낌\" 등이다.",
+      "example": {
+        "en": "She told him the bad news with great tact.",
+        "ko": "그녀는 눈치 있게 그에게 나쁜 소식을 전했다.",
+        "surface": "tact"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0359_c1",
+      "type": "cloze_choice",
+      "target": "w_sense#s2",
+      "stem": {
+        "en": "This sentence doesn't make any ____ to me.",
+        "ko": "이 문장은 도무지 말이 안 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sense",
+          "isAnswer": true,
+          "from": "w_sense#s2",
+          "rationale": "정답. make sense는 \"말이 되다, 이해가 되다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "tact",
+          "isAnswer": false,
+          "from": "w_tact#s1",
+          "rationale": "\"눈치\"라서 make와 함께 문장의 뜻을 말하지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "scene",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"장면\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "scent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"향기\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "make ... sense는 \"말이 되다\"이다. 여기서 sense는 \"의미\"이고, 한국식 \"센스(눈치)\"는 tact에 가깝다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 10"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0359_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: tact에 \"sensitive mental or aesthetic perception\"(감각) 뜻이 사전에 있어 오답 \"감각\"과 겹침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 \"감각\"을 \"느낌\"으로 교체: tact 자체에 미적·정신적 감각이라는 뜻이 있어 복수 정답 위험"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0359_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 번역 \"나에게 전혀 말이 안 된다\" 번역투"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 빈칸 문장 번역을 자연스럽게 고침(번역투 \"나에게\" 제거)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

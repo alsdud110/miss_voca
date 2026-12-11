@@ -1,0 +1,194 @@
+{
+  "id": "g_0103",
+  "title": "official / officious",
+  "members": [
+    "w_official#s1",
+    "w_officious#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 office와 관련된 모양이고 끝만 다르다. official은 \"공식적인\", officious는 부탁하지 않은 일에 나서는 \"참견하기 좋아하는\"이다.",
+  "comparison": [
+    {
+      "member": "w_official#s1",
+      "point": "-al: 공식적인"
+    },
+    {
+      "member": "w_officious#s1",
+      "point": "-ous: 참견하기 좋아하는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0103_m1",
+      "type": "meaning_choice",
+      "target": "w_officious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "참견하기 좋아하는",
+          "isAnswer": true,
+          "from": "w_officious#s1",
+          "rationale": "정답. 부탁하지 않은 일에 나서서 이래라저래라 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "공식적인",
+          "isAnswer": false,
+          "from": "w_official#s1",
+          "rationale": "끝만 다른 official의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "사무적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "office(사무실)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "효율적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 efficient(효율적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "officious는 \"참견하기 좋아하는\"이라는 부정적인 말이다. 끝만 다른 official은 \"공식적인\"이다.",
+      "example": {
+        "en": "An officious guard kept telling us where to stand.",
+        "ko": "참견하기 좋아하는 경비원이 우리에게 어디 서라고 계속 말했다.",
+        "surface": "officious"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0103_c1",
+      "type": "cloze_choice",
+      "target": "w_official#s1",
+      "stem": {
+        "en": "The ____ results of the election will be announced tomorrow.",
+        "ko": "선거의 공식 결과는 내일 발표된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "official",
+          "isAnswer": true,
+          "from": "w_official#s1",
+          "rationale": "정답. 정식으로 발표되는 결과는 official results다."
+        },
+        {
+          "id": "b",
+          "text": "officious",
+          "isAnswer": false,
+          "from": "w_officious#s1",
+          "rationale": "\"참견하기 좋아하는\"이라서 결과를 꾸미는 말로 맞지 않는다. 끝만 다른 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "beneficial",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"이로운\"이라서 발표될 결과를 꾸미는 말로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "artificial",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"인공의\"라서 선거 결과와 맞지 않는다."
+        }
+      ],
+      "explanation": "will be announced(발표될 것이다)가 단서다. 정식 결과는 official이고, officious는 \"참견하기 좋아하는\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0103_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0103_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

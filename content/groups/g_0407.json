@@ -1,0 +1,194 @@
+{
+  "id": "g_0407",
+  "title": "treat / cure",
+  "members": [
+    "w_treat#s3",
+    "w_cure#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 \"치료하다\"로 외우기 쉽다. treat는 병이나 상처에 치료 행위를 하는 것이고, cure는 병을 완전히 낫게 하는 것(완치)이다. 치료해도 완치되지 않을 수 있다.",
+  "comparison": [
+    {
+      "member": "w_treat#s3",
+      "point": "치료 행위를 한다(결과와 상관없이)"
+    },
+    {
+      "member": "w_cure#s1",
+      "point": "병을 완전히 낫게 한다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0407_c1",
+      "type": "cloze_choice",
+      "target": "w_cure#s1",
+      "stem": {
+        "en": "After a year of treatment, she was finally ____ of the disease.",
+        "ko": "1년간 치료를 받은 끝에 그녀는 마침내 병이 완치되었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cured",
+          "isAnswer": true,
+          "from": "w_cure#s1",
+          "rationale": "정답. finally와 함께 병에서 완전히 벗어났다는 뜻이다. cure A of B는 \"A의 B를 낫게 하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "treated",
+          "isAnswer": false,
+          "from": "w_treat#s3",
+          "rationale": "치료 행위를 했다는 뜻이라 1년 치료 끝에 \"마침내\"라는 결과와 맞지 않고, treat는 of 병과 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "cared",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 care의 과거분사로 \"돌보다\"라서 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "secured",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cure가 들어 있어 헷갈리지만 \"확보하다\"라서 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "치료(treatment)를 1년 받은 뒤 \"마침내\" 병에서 벗어난 결과를 말하므로 cure다. treat는 치료 행위를 하는 것이고 완치까지는 뜻하지 않는다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0407_m1",
+      "type": "meaning_choice",
+      "target": "w_treat#s3",
+      "context": "The doctors treated her for months, but no medicine could cure her.",
+      "options": [
+        {
+          "id": "a",
+          "text": "치료하다",
+          "isAnswer": true,
+          "from": "w_treat#s3",
+          "rationale": "정답. 몇 달 동안 치료 행위를 했다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "완치하다",
+          "isAnswer": false,
+          "from": "w_cure#s1",
+          "rationale": "뜻이 닮은 cure의 뜻이다. 문장 뒷부분에서 완치는 되지 않았다고 말한다."
+        },
+        {
+          "id": "c",
+          "text": "진찰하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "의사라는 문맥에서 떠올리기 쉬운 examine의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "처방하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "medicine이라는 말에서 떠올리기 쉬운 prescribe의 뜻이다."
+        }
+      ],
+      "explanation": "몇 달 동안 치료했지만 낫게 하지는 못했다는 문장이다. treat는 치료 행위를 하는 것이고, 완치는 cure다.",
+      "example": {
+        "en": "The nurse treated the burn on my arm with cold water.",
+        "ko": "간호사는 내 팔의 화상을 찬물로 치료했다.",
+        "surface": "treated"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0407_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0407_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

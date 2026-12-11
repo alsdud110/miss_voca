@@ -1,0 +1,194 @@
+{
+  "id": "g_0273",
+  "title": "flight / fright",
+  "members": [
+    "w_flight#s1",
+    "w_fright#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "l과 r 한 글자만 다르고 발음도 구분이 어렵다. flight는 \"비행, 항공편\", fright는 \"공포\"이다.",
+  "comparison": [
+    {
+      "member": "w_flight#s1",
+      "point": "비행, 항공편 (fly에서 나옴, l)"
+    },
+    {
+      "member": "w_fright#s1",
+      "point": "공포, 깜짝 놀람 (r)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0273_m1",
+      "type": "meaning_choice",
+      "target": "w_fright#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "공포",
+          "isAnswer": true,
+          "from": "w_fright#s1",
+          "rationale": "정답. 갑자기 겁을 먹는 것을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "비행",
+          "isAnswer": false,
+          "from": "w_flight#s1",
+          "rationale": "l로 쓰는 flight의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "화물",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 freight(화물)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "싸움",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fight(싸움)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "fright는 \"공포\"이다(frighten 겁먹게 하다). l로 쓰는 flight는 \"비행, 항공편\"이다.",
+      "example": {
+        "en": "She screamed in fright when the lights went out.",
+        "ko": "불이 꺼지자 그녀는 공포에 질려 비명을 질렀다.",
+        "surface": "fright"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0273_c1",
+      "type": "cloze_choice",
+      "target": "w_flight#s1",
+      "stem": {
+        "en": "Our ____ to Jeju leaves at 9 a.m., so we must be at the airport early.",
+        "ko": "제주행 우리 비행기는 오전 9시에 떠나서 공항에 일찍 가야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "flight",
+          "isAnswer": true,
+          "from": "w_flight#s1",
+          "rationale": "정답. 공항에서 떠나는 \"항공편\"이다."
+        },
+        {
+          "id": "b",
+          "text": "fright",
+          "isAnswer": false,
+          "from": "w_fright#s1",
+          "rationale": "\"공포\"라서 제주로 떠난다는 말이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "fight",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"싸움\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "slight",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"약간의\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "airport와 leaves at 9 a.m.이 단서다. 정해진 시각에 떠나는 항공편은 flight이고, fright는 \"공포\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0273_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0273_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

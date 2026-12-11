@@ -1,0 +1,202 @@
+{
+  "id": "g_0459",
+  "title": "grief / grieve",
+  "members": [
+    "w_grief#s1",
+    "w_grieve#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "f와 ve만 다르다. grief는 명사 \"깊은 슬픔\", grieve는 동사 \"몹시 슬퍼하다\"이다. belief와 believe도 같은 짝이다.",
+  "comparison": [
+    {
+      "member": "w_grief#s1",
+      "point": "명사: 깊은 슬픔 (끝이 -f)"
+    },
+    {
+      "member": "w_grieve#s1",
+      "point": "동사: 몹시 슬퍼하다 (끝이 -ve)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0459_c1",
+      "type": "cloze_choice",
+      "target": "w_grieve#s1",
+      "stem": {
+        "en": "Many people still ____ for the victims of the fire.",
+        "ko": "많은 사람이 아직도 화재 희생자들을 생각하며 깊이 슬퍼한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "grieve",
+          "isAnswer": true,
+          "from": "w_grieve#s1",
+          "rationale": "정답. 주어 Many people 뒤 동사 자리이고 grieve for ~는 \"~을 잃고 몹시 슬퍼하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "grief",
+          "isAnswer": false,
+          "from": "w_grief#s1",
+          "rationale": "명사 \"깊은 슬픔\"이라서 주어 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "greet",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"맞이하다\"라서 희생자를 위해 한다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "relieve",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"덜어 주다\"라서 for the victims와 이어지지 않는다."
+        }
+      ],
+      "explanation": "주어 뒤 동사 자리이고 화재 희생자들(victims)이 단서다. 동사 \"몹시 슬퍼하다\"는 grieve다. grief는 명사 \"깊은 슬픔\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0459_m1",
+      "type": "meaning_choice",
+      "target": "w_grief#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "깊은 슬픔",
+          "isAnswer": true,
+          "from": "w_grief#s1",
+          "rationale": "정답. 소중한 것을 잃었을 때의 큰 슬픔이다."
+        },
+        {
+          "id": "b",
+          "text": "몹시 슬퍼하다",
+          "isAnswer": false,
+          "from": "w_grieve#s1",
+          "rationale": "동사 grieve의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "도둑",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 -ief로 같은 thief(도둑)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "믿음",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 -ief로 같은 belief(믿음)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "grief는 명사 \"깊은 슬픔\"이다. 끝이 -ve인 grieve는 동사 \"몹시 슬퍼하다\"이다.",
+      "example": {
+        "en": "She could not hide her grief at the funeral.",
+        "ko": "그녀는 장례식에서 깊은 슬픔을 감추지 못했다.",
+        "surface": "grief"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0459_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: 번역 \"희생자들을 위해 몹시 슬퍼한다\" 번역투"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 번역 번역투 수정(\"~을 위해 몹시 슬퍼한다\")"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0459_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

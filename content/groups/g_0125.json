@@ -1,0 +1,195 @@
+{
+  "id": "g_0125",
+  "title": "live / lively",
+  "members": [
+    "w_live#s2",
+    "w_lively#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "-ly가 붙어도 lively는 부사가 아니라 형용사다. 형용사 live는 \"생중계의\", lively는 \"활기찬\"이다.",
+  "comparison": [
+    {
+      "member": "w_live#s2",
+      "point": "형용사: 방송·공연이 실시간인"
+    },
+    {
+      "member": "w_lively#s1",
+      "point": "형용사: 기운이 넘치는, 활기찬"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0125_m1",
+      "type": "meaning_choice",
+      "target": "w_lively#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "활기찬",
+          "isAnswer": true,
+          "from": "w_lively#s1",
+          "rationale": "정답. 사람이나 분위기에 기운이 넘친다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "생중계의",
+          "isAnswer": false,
+          "from": "w_live#s2",
+          "rationale": "-ly가 없는 형용사 live의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "사랑스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 거의 같은 lovely의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "외로운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-ly로 끝나고 모양이 닮은 lonely의 뜻이다."
+        }
+      ],
+      "explanation": "lively는 \"활기찬\"이다. -ly가 없는 형용사 live는 \"생중계의\"라는 뜻이다.",
+      "example": {
+        "en": "The market was lively, full of people and music.",
+        "ko": "시장은 사람들과 음악으로 가득해 활기찼다.",
+        "surface": "lively"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0125_m2",
+      "type": "meaning_choice",
+      "target": "w_live#s2",
+      "context": "The station showed a live broadcast of the final.",
+      "options": [
+        {
+          "id": "a",
+          "text": "활기찬",
+          "isAnswer": false,
+          "from": "w_lively#s1",
+          "rationale": "-ly가 붙은 lively의 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "생중계의",
+          "isAnswer": true,
+          "from": "w_live#s2",
+          "rationale": "정답. 방송이 실시간으로 나간다는 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "살아 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "live에 이런 뜻도 있지만 broadcast를 꾸밀 때는 아니다."
+        },
+        {
+          "id": "d",
+          "text": "사랑스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "lively와 철자가 거의 같은 lovely의 뜻이다."
+        }
+      ],
+      "explanation": "broadcast(방송)를 꾸미는 live는 \"생중계의\"이다. \"활기찬\"은 -ly가 붙은 lively이다.",
+      "example": {
+        "en": "Thousands watched the live stream of the concert.",
+        "ko": "수천 명이 그 공연의 생중계 영상을 봤다.",
+        "surface": "live"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0125_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0125_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

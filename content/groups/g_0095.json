@@ -1,0 +1,194 @@
+{
+  "id": "g_0095",
+  "title": "recent / resent",
+  "members": [
+    "w_recent#s1",
+    "w_resent#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "c와 s 한 글자만 다르다. recent는 \"최근의\"라는 형용사, resent는 \"분개하다\"라는 동사다.",
+  "comparison": [
+    {
+      "member": "w_recent#s1",
+      "point": "형용사: 최근의 (-cent)"
+    },
+    {
+      "member": "w_resent#s1",
+      "point": "동사: 분개하다 (-sent)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0095_m1",
+      "type": "meaning_choice",
+      "target": "w_recent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "최근의",
+          "isAnswer": true,
+          "from": "w_recent#s1",
+          "rationale": "정답. 얼마 전에 일어났거나 생긴 것을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "분개한",
+          "isAnswer": false,
+          "from": "w_resent#s1",
+          "rationale": "한 글자 다른 resent(분개하다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "적절한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 decent(적절한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "순수한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 innocent(순수한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "recent는 \"최근의\"이다. c가 s로 바뀐 resent는 \"분개하다\"라는 동사다.",
+      "example": {
+        "en": "Prices have gone up in recent months.",
+        "ko": "최근 몇 달 동안 물가가 올랐다.",
+        "surface": "recent"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0095_c1",
+      "type": "cloze_choice",
+      "target": "w_resent#s1",
+      "stem": {
+        "en": "Many workers ____ the new rule that cut their lunch break.",
+        "ko": "많은 직원이 점심시간을 줄인 새 규칙에 분개한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "resent",
+          "isAnswer": true,
+          "from": "w_resent#s1",
+          "rationale": "정답. 불공평하다고 느껴 화를 내는 것이 resent다."
+        },
+        {
+          "id": "b",
+          "text": "recent",
+          "isAnswer": false,
+          "from": "w_recent#s1",
+          "rationale": "\"최근의\"라는 형용사라서 주어 뒤 동사 자리에 뜻이 맞지 않는다. 한 글자 다른 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "repent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"뉘우치다\"라서 남이 만든 규칙을 목적어로 받는 문장과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "relent",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"누그러지다\"라서 목적어를 받지 않고 문장의 뜻도 통하지 않는다."
+        }
+      ],
+      "explanation": "점심시간을 줄였다는 내용이 단서다. 그런 규칙에 화를 내는 것은 resent이고, recent는 \"최근의\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0095_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0095_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

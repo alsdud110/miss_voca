@@ -1,0 +1,194 @@
+{
+  "id": "g_0036",
+  "title": "shelf / shelve",
+  "members": [
+    "w_shelf#s1",
+    "w_shelve#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "f가 v로 바뀌면 동사가 된다. shelf는 명사 \"선반\", shelve는 계획을 선반에 올려 두듯 \"보류하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_shelf#s1",
+      "point": "명사: 선반"
+    },
+    {
+      "member": "w_shelve#s1",
+      "point": "동사: 보류하다, 선반에 얹다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0036_m1",
+      "type": "meaning_choice",
+      "target": "w_shelve#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "보류하다",
+          "isAnswer": true,
+          "from": "w_shelve#s1",
+          "rationale": "정답. 계획·결정을 미뤄 두는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "선반",
+          "isAnswer": false,
+          "from": "w_shelf#s1",
+          "rationale": "명사 shelf의 뜻이다. shelve는 동사다."
+        },
+        {
+          "id": "c",
+          "text": "해결하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 solve(해결하다)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "껍질을 벗기다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 shell(껍질)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "shelve는 동사 \"보류하다\"이다. 명사 \"선반\"은 f로 끝나는 shelf다.",
+      "example": {
+        "en": "The city shelved the plan because of the high cost.",
+        "ko": "시는 비용이 많이 들어 그 계획을 보류했다.",
+        "surface": "shelved"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0036_c1",
+      "type": "cloze_choice",
+      "target": "w_shelf#s1",
+      "stem": {
+        "en": "Please put the books back on the top ____.",
+        "ko": "책을 맨 위 선반에 다시 꽂아 주세요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "shelf",
+          "isAnswer": true,
+          "from": "w_shelf#s1",
+          "rationale": "정답. the top 뒤 명사 자리이고 \"선반\"이다."
+        },
+        {
+          "id": "b",
+          "text": "shelve",
+          "isAnswer": false,
+          "from": "w_shelve#s1",
+          "rationale": "동사 \"보류하다\"라서 the top 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "shell",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"껍데기\"라서 책을 놓는 곳이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "self",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"자기 자신\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "책을 올려 두는 곳이 단서다. 명사 \"선반\"은 shelf이고, shelve는 \"보류하다\"라는 동사다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0036_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0036_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

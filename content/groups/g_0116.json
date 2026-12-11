@@ -1,0 +1,206 @@
+{
+  "id": "g_0116",
+  "title": "cast (깁스·던지다)",
+  "members": [
+    "w_cast#s1",
+    "w_cast#s2",
+    "w_cast#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "cast를 영화의 \"출연진\"으로만 알기 쉽다. 부러진 뼈를 고정하는 \"깁스\", 그물이나 낚싯줄을 \"던지다\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_cast#s1",
+      "point": "명사: 출연진"
+    },
+    {
+      "member": "w_cast#s2",
+      "point": "명사: 깁스"
+    },
+    {
+      "member": "w_cast#s3",
+      "point": "동사: 던지다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0116_m1",
+      "type": "meaning_choice",
+      "target": "w_cast#s2",
+      "context": "She broke her arm and had to wear a cast for six weeks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "깁스",
+          "isAnswer": true,
+          "from": "w_cast#s2",
+          "rationale": "정답. 부러진 뼈를 고정하려고 감는 단단한 붕대다."
+        },
+        {
+          "id": "b",
+          "text": "출연진",
+          "isAnswer": false,
+          "from": "w_cast#s1",
+          "rationale": "아는 뜻 \"출연진\"에서 떠올린 함정이다. 팔이 부러졌다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "팔걸이 붕대",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "팔을 다친 문맥에서 떠올리기 쉽지만 sling의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "반창고",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "다친 문맥에서 떠올리기 쉽지만 반창고는 plaster나 adhesive bandage라고 한다."
+        }
+      ],
+      "explanation": "팔이 부러져 6주 동안 한 것은 cast(깁스)이다. 영화의 \"출연진\"도 cast지만 이 문맥과 맞지 않는다.",
+      "example": {
+        "en": "The doctor put a cast on my broken leg.",
+        "ko": "의사가 부러진 내 다리에 깁스를 해 주었다.",
+        "surface": "cast"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0116_m2",
+      "type": "meaning_choice",
+      "target": "w_cast#s3",
+      "context": "The fisherman cast his net into the sea.",
+      "options": [
+        {
+          "id": "a",
+          "text": "던지다",
+          "isAnswer": true,
+          "from": "w_cast#s3",
+          "rationale": "정답. 그물이나 낚싯줄을 멀리 던진다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "배역을 맡기다",
+          "isAnswer": false,
+          "from": "w_cast#s1",
+          "rationale": "아는 뜻 \"출연진\"과 관련된 동사 뜻이다. 그물을 목적어로 하면 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "끌어올리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "그물과 바다라는 문맥에서 떠올리기 쉽지만 haul의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "수선하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "그물이라는 문맥에서 떠올리기 쉽지만 mend의 뜻이다."
+        }
+      ],
+      "explanation": "그물을 바다로 cast하는 것은 \"던지다\"이다. 배우에게 배역을 맡긴다는 뜻은 목적어가 사람일 때다.",
+      "example": {
+        "en": "He cast a stone into the lake.",
+        "ko": "그는 호수에 돌을 던졌다.",
+        "surface": "cast"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 03"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0116_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X4: \"반창고는 bandage의 뜻\"은 부정확(bandage는 붕대)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 오답 \"반창고\" 해설 수정: 반창고는 bandage(붕대)가 아니라 plaster·adhesive bandage"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0116_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 03"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

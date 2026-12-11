@@ -1,0 +1,202 @@
+{
+  "id": "g_0157",
+  "title": "apart / apartment",
+  "members": [
+    "w_apart#s1",
+    "w_apartment#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "\"아파트\"를 줄여 apart라고 하기 쉽다. 영어 apart는 \"떨어져\"라는 부사이고, 아파트는 apartment라고 해야 한다.",
+  "comparison": [
+    {
+      "member": "w_apart#s1",
+      "point": "부사: 서로 떨어져"
+    },
+    {
+      "member": "w_apartment#s1",
+      "point": "명사: 아파트(건물 안의 한 세대 집)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0157_m1",
+      "type": "meaning_choice",
+      "target": "w_apart#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "떨어져",
+          "isAnswer": true,
+          "from": "w_apart#s1",
+          "rationale": "정답. 거리나 시간을 두고 서로 떨어져 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "아파트",
+          "isAnswer": false,
+          "from": "w_apartment#s1",
+          "rationale": "\"아파트\"를 줄여 apart라고 하는 데서 온 함정이다. 아파트는 apartment다."
+        },
+        {
+          "id": "c",
+          "text": "부분적으로",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "apart 속의 part(부분)에서 떠올리기 쉬운 오답이다. \"부분적으로\"는 partly다."
+        },
+        {
+          "id": "d",
+          "text": "출발하여",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 depart(출발하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "apart는 \"떨어져\"라는 부사다. 한국어 \"아파트\"는 apartment이고 apart로 줄여 쓰지 않는다.",
+      "example": {
+        "en": "The twins have never been apart for a single day.",
+        "ko": "그 쌍둥이는 단 하루도 떨어져 지낸 적이 없다.",
+        "surface": "apart"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0157_c1",
+      "type": "cloze_choice",
+      "target": "w_apart#s1",
+      "stem": {
+        "en": "Plant the trees at least two meters ____ so each one has room to grow.",
+        "ko": "나무마다 자랄 공간이 있도록 적어도 2미터씩 떨어뜨려 심어라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "apart",
+          "isAnswer": true,
+          "from": "w_apart#s1",
+          "rationale": "정답. two meters apart는 \"2미터 떨어져\"이다."
+        },
+        {
+          "id": "b",
+          "text": "apartment",
+          "isAnswer": false,
+          "from": "w_apartment#s1",
+          "rationale": "명사 \"아파트\"라서 나무 사이의 거리를 나타낼 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "along",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~을 따라\"라서 두 나무 사이의 간격을 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "aside",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"한쪽으로\"라서 two meters와 함께 나무 사이의 간격을 나타내지 못한다."
+        }
+      ],
+      "explanation": "two meters 뒤에서 거리를 두고 떨어져 있음을 나타내는 말이 필요하다. 그래서 apart이고, apartment는 \"아파트\"라는 명사다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0157_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X6: 예문 \"My grandparents live far apart from us\"가 부자연스러움"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 예문 교체: \"live far apart from us\"는 부자연스러움(far away from us가 자연스럽고 live apart는 주로 별거) → 쌍둥이 예문"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0157_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

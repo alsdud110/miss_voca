@@ -1,0 +1,193 @@
+{
+  "id": "g_0460",
+  "title": "trip / travel",
+  "members": [
+    "w_trip#s1",
+    "w_travel#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로 둘 다 \"여행\"이다. trip은 한 번 다녀오는 여행이라 a trip처럼 셀 수 있고, travel은 여행 일반을 가리켜 주로 셀 수 없다.",
+  "comparison": [
+    {
+      "member": "w_trip#s1",
+      "point": "한 번 다녀오는 여행 (a trip, take a trip)"
+    },
+    {
+      "member": "w_travel#s1",
+      "point": "여행이라는 활동 일반 (air travel, 주로 셀 수 없음)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0460_c1",
+      "type": "cloze_choice",
+      "target": "w_trip#s1",
+      "stem": {
+        "en": "We took a three-day ____ to Busan last month.",
+        "ko": "우리는 지난달 부산으로 2박 3일 여행을 다녀왔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "trip",
+          "isAnswer": true,
+          "from": "w_trip#s1",
+          "rationale": "정답. 한 번 다녀오는 여행이라 a three-day trip처럼 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "travel",
+          "isAnswer": false,
+          "from": "w_travel#s1",
+          "rationale": "여행 일반을 가리키는 말이라 a three-day travel처럼 a를 붙여 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "trial",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"재판, 시험\"이라서 부산에 다녀왔다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "track",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"선로, 자국\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "a three-day(3일짜리)와 took가 단서다. 한 번 다녀온 여행은 셀 수 있는 trip이다. travel은 여행 일반을 말할 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0460_c2",
+      "type": "cloze_choice",
+      "target": "w_travel#s1",
+      "stem": {
+        "en": "Air ____ has become much cheaper in recent years.",
+        "ko": "최근 몇 년 사이 비행기 여행이 훨씬 싸졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "travel",
+          "isAnswer": true,
+          "from": "w_travel#s1",
+          "rationale": "정답. air travel은 비행기로 다니는 여행 일반을 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "trip",
+          "isAnswer": false,
+          "from": "w_trip#s1",
+          "rationale": "셀 수 있는 한 번의 여행이라 관사 없이 Air trip으로 여행 일반을 나타내지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "traffic",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"교통량\"이라서 값이 싸진다는 말과 어울리지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "trial",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"재판, 시험\"이라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "특정한 한 번이 아니라 비행기 여행 전반이 싸졌다는 말이다. 여행 일반은 travel이다. trip은 한 번 다녀오는 여행이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0460_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0460_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

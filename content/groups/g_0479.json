@@ -1,0 +1,200 @@
+{
+  "id": "g_0479",
+  "title": "terrific / terrible",
+  "members": [
+    "w_terrific#s1",
+    "w_terrible#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "terrible과 앞부분이 같아 나쁜 뜻으로 짐작하기 쉽다. 그런데 terrific은 \"아주 좋은, 훌륭한\"이라는 칭찬이다.",
+  "comparison": [
+    {
+      "member": "w_terrific#s1",
+      "point": "아주 좋은, 훌륭한 (칭찬)"
+    },
+    {
+      "member": "w_terrible#s1",
+      "point": "아주 나쁜, 끔찍한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0479_m1",
+      "type": "meaning_choice",
+      "target": "w_terrific#s1",
+      "context": "Everyone said the new teacher was terrific, so I was glad to be in her class.",
+      "options": [
+        {
+          "id": "a",
+          "text": "훌륭한",
+          "isAnswer": true,
+          "from": "w_terrific#s1",
+          "rationale": "정답. 아주 좋다는 칭찬의 말이다."
+        },
+        {
+          "id": "b",
+          "text": "끔찍한",
+          "isAnswer": false,
+          "from": "w_terrible#s1",
+          "rationale": "앞부분이 같은 terrible의 뜻이다. 그 반이 되어 기뻤다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "겁먹은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 terrified(겁먹은)에서 떠올리기 쉬운 오답이다. 그 반이 되어 기뻤다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "구체적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 specific(구체적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "새 선생님 반이 되어 기뻤다는 것이 단서다. terrific은 \"훌륭한, 아주 좋은\"이라는 칭찬이다. 앞부분이 같은 terrible은 반대로 \"끔찍한\"이다.",
+      "example": {
+        "en": "You did a terrific job on the project.",
+        "ko": "너는 그 프로젝트를 훌륭하게 해냈다.",
+        "surface": "terrific"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0479_c1",
+      "type": "cloze_choice",
+      "target": "w_terrific#s1",
+      "stem": {
+        "en": "The food was ____, so we will definitely come back to this restaurant.",
+        "ko": "음식이 훌륭해서 우리는 이 식당에 꼭 다시 올 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "terrific",
+          "isAnswer": true,
+          "from": "w_terrific#s1",
+          "rationale": "정답. 음식이 아주 좋아서 다시 오겠다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "terrible",
+          "isAnswer": false,
+          "from": "w_terrible#s1",
+          "rationale": "\"끔찍한\"이라서 꼭 다시 오겠다는 뒤 내용과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "horrible",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"끔찍한\"이라서 terrible과 같은 이유로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "terrified",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"겁먹은\"은 사람에게 쓰는 말이라 음식의 상태를 나타낼 수 없다."
+        }
+      ],
+      "explanation": "come back(다시 오겠다)이 단서다. 음식이 좋았다는 뜻이므로 terrific이고, terrible은 반대로 \"끔찍한\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 14"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0479_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3: Dictionary.com terrific 3 \"causing terror; terrifying\", Collins \"very frightening\"(무표시) → 끔찍한 정답 후보. 문맥 추가"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 추가: terrific에 \"무시무시한(causing terror)\" 뜻이 사전에 무표시로 있어 \"끔찍한\"이 복수 정답 위험"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0479_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 14"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

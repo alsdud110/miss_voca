@@ -1,0 +1,195 @@
+{
+  "id": "g_0509",
+  "title": "trial (재판·시험)",
+  "members": [
+    "w_trial#s1",
+    "w_trial#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "trial을 \"시도·시험\"으로만 알기 쉽다. 법정에서는 죄를 가리는 \"재판\"이라는 뜻으로 많이 쓴다.",
+  "comparison": [
+    {
+      "member": "w_trial#s1",
+      "point": "재판 (법정, 판사, 배심원)"
+    },
+    {
+      "member": "w_trial#s2",
+      "point": "시험 (효과·성능을 알아봄)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0509_m1",
+      "type": "meaning_choice",
+      "target": "w_trial#s1",
+      "context": "The trial lasted two weeks, and the judge listened to ten witnesses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "재판",
+          "isAnswer": true,
+          "from": "w_trial#s1",
+          "rationale": "정답. 판사가 증인들의 말을 듣는 법정 절차다."
+        },
+        {
+          "id": "b",
+          "text": "시험",
+          "isAnswer": false,
+          "from": "w_trial#s2",
+          "rationale": "trial의 다른 뜻이지만 판사와 증인이 나오는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "오솔길",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 trail에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "증언",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "증인(witnesses)이라는 말에서 떠올리기 쉽지만 증언은 testimony다."
+        }
+      ],
+      "explanation": "judge와 witnesses가 나오므로 trial은 \"재판\"이다. 아는 뜻 \"시험\"은 효과나 성능을 알아볼 때 쓴다.",
+      "example": {
+        "en": "The trial ended when the jury found him not guilty.",
+        "ko": "배심원단이 그에게 무죄 평결을 내리면서 재판이 끝났다.",
+        "surface": "trial"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0509_m2",
+      "type": "meaning_choice",
+      "target": "w_trial#s2",
+      "context": "Scientists ran a trial to see whether the new medicine really works.",
+      "options": [
+        {
+          "id": "a",
+          "text": "시험",
+          "isAnswer": true,
+          "from": "w_trial#s2",
+          "rationale": "정답. 약이 정말 듣는지 알아보는 시험이다."
+        },
+        {
+          "id": "b",
+          "text": "재판",
+          "isAnswer": false,
+          "from": "w_trial#s1",
+          "rationale": "trial의 다른 뜻이지만 과학자가 약의 효과를 알아보는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "흔적",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 trail(자취)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "처방",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "약이라는 문맥에서 떠올리기 쉽지만 trial의 뜻이 아니다."
+        }
+      ],
+      "explanation": "약이 듣는지 알아보려고 한 것이므로 trial은 \"시험\"이다. 판사나 배심원이 나오면 \"재판\"이다.",
+      "example": {
+        "en": "The two-week trial showed that the new medicine was safe.",
+        "ko": "2주간의 시험에서 새 약이 안전하다는 것이 드러났다.",
+        "surface": "trial"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0509_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0509_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

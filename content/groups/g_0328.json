@@ -1,0 +1,206 @@
+{
+  "id": "g_0328",
+  "title": "plant (식물·공장·심다)",
+  "members": [
+    "w_plant#s1",
+    "w_plant#s2",
+    "w_plant#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"식물\"로만 알기 쉽다. plant는 물건을 만드는 \"공장\"이라는 명사로도, 씨나 모종을 \"심다\"라는 동사로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_plant#s1",
+      "point": "명사: 식물"
+    },
+    {
+      "member": "w_plant#s2",
+      "point": "명사: 공장, 발전소"
+    },
+    {
+      "member": "w_plant#s3",
+      "point": "동사: 심다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0328_m1",
+      "type": "meaning_choice",
+      "target": "w_plant#s2",
+      "context": "The car company is building a new plant near the river.",
+      "options": [
+        {
+          "id": "a",
+          "text": "공장",
+          "isAnswer": true,
+          "from": "w_plant#s2",
+          "rationale": "정답. 자동차 회사가 짓는 생산 시설이다."
+        },
+        {
+          "id": "b",
+          "text": "식물",
+          "isAnswer": false,
+          "from": "w_plant#s1",
+          "rationale": "아는 뜻 \"식물\"에서 떠올린 함정이다. 식물은 짓는(build) 것이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "행성",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 planet(행성)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "계획",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 plan(계획)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "자동차 회사가 짓는다(building)는 문맥에서 plant는 \"공장\"이다. 아는 뜻 \"식물\"은 이 문장에 맞지 않는다.",
+      "example": {
+        "en": "The power plant supplies electricity to the whole city.",
+        "ko": "그 발전소는 도시 전체에 전기를 공급한다.",
+        "surface": "plant"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0328_m2",
+      "type": "meaning_choice",
+      "target": "w_plant#s3",
+      "context": "Every spring, we plant seeds in small pots by the window.",
+      "options": [
+        {
+          "id": "a",
+          "text": "심다",
+          "isAnswer": true,
+          "from": "w_plant#s3",
+          "rationale": "정답. 씨나 모종을 땅에 묻어 자라게 하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "공장을 짓다",
+          "isAnswer": false,
+          "from": "w_plant#s2",
+          "rationale": "plant의 다른 뜻 \"공장\"에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "계획하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 plan(계획하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "수확하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "harvest(수확하다)의 뜻이다. 씨앗(seeds)을 화분(pots)에 넣는 일과 맞지 않는다."
+        }
+      ],
+      "explanation": "씨앗(seeds)을 화분(pots)에 넣는 일이므로 plant는 동사 \"심다\"이다. 아는 뜻 \"식물\"은 명사로 쓸 때다.",
+      "example": {
+        "en": "My father planted an apple tree in our yard.",
+        "ko": "아버지는 마당에 사과나무를 심으셨다.",
+        "surface": "planted"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0328_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0328_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X3/C4: 오답 \"수확하다\"를 넣어도 \"봄마다 토마토를 수확한다\"로 읽혀 문맥 단서가 약함(수확 시기 지식에 기댐)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 문맥 교체: 원문은 \"수확하다\"로도 읽혀 씨앗을 화분에 심는 문장으로 바꾸고 해설 정리"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

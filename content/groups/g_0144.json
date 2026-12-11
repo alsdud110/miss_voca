@@ -1,0 +1,201 @@
+{
+  "id": "g_0144",
+  "title": "complain / complaint",
+  "members": [
+    "w_complain#s1",
+    "w_complaint#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "t 한 글자 차이로 품사가 바뀐다. complain은 동사 \"불평하다\", complaint는 명사 \"불평, 민원\"이다.",
+  "comparison": [
+    {
+      "member": "w_complain#s1",
+      "point": "동사: 불평하다 (complain about)"
+    },
+    {
+      "member": "w_complaint#s1",
+      "point": "명사: 불평, 민원 (-t)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0144_c1",
+      "type": "cloze_choice",
+      "target": "w_complaint#s1",
+      "stem": {
+        "en": "The hotel received a ____ about the noisy room.",
+        "ko": "호텔에 시끄러운 방에 대한 불만이 접수되었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "complain",
+          "isAnswer": false,
+          "from": "w_complain#s1",
+          "rationale": "동사 \"불평하다\"라서 a 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "complement",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보완물\"이라 시끄러운 방에 대해 받는 것이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "complaint",
+          "isAnswer": true,
+          "from": "w_complaint#s1",
+          "rationale": "정답. a 뒤 명사 자리이고 \"불평, 민원\"이다."
+        },
+        {
+          "id": "d",
+          "text": "compliance",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"준수\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "received a ____(~을 받았다)와 noisy room이 단서다. 명사 \"불평\"은 complaint이고 complain은 동사다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0144_c2",
+      "type": "cloze_choice",
+      "target": "w_complain#s1",
+      "stem": {
+        "en": "Customers often ____ about the long wait at this bank.",
+        "ko": "손님들은 이 은행의 긴 대기 시간에 대해 자주 불평한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "complaint",
+          "isAnswer": false,
+          "from": "w_complaint#s1",
+          "rationale": "명사 \"불평\"이라 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "b",
+          "text": "compliment",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"칭찬하다\"라서 긴 대기 시간과 어울리지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "comply",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"따르다\"라서 about the long wait와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "complain",
+          "isAnswer": true,
+          "from": "w_complain#s1",
+          "rationale": "정답. 주어 Customers 뒤 동사 자리이고 complain about은 \"~에 대해 불평하다\"이다."
+        }
+      ],
+      "explanation": "주어 뒤 동사 자리이고 about the long wait가 불만의 대상이다. 동사 \"불평하다\"는 complain, 명사는 complaint이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0144_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "fixed",
+          "notes": "X7: \"불만 접수를 받았다\"가 부자연스러움"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "자체 검수 반영: 번역 수정: \"불만 접수를 받았다\" → \"불만이 접수되었다\""
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0144_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

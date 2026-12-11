@@ -1,0 +1,196 @@
+{
+  "id": "g_0023",
+  "title": "glass / grass",
+  "members": [
+    "w_glass#s1",
+    "w_grass#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "sound"
+  ],
+  "difficulty": "basic",
+  "confusionReason": "l과 r 한 글자만 다르고, 한국어 화자는 두 소리를 구별하기 어렵다. glass는 \"유리\", grass는 \"풀\"이다.",
+  "comparison": [
+    {
+      "member": "w_glass#s1",
+      "point": "l: 유리, 유리잔"
+    },
+    {
+      "member": "w_grass#s1",
+      "point": "r: 풀, 잔디"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0023_m1",
+      "type": "meaning_choice",
+      "target": "w_glass#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "유리",
+          "isAnswer": true,
+          "from": "w_glass#s1",
+          "rationale": "정답. 창문이나 컵을 만드는 유리다."
+        },
+        {
+          "id": "b",
+          "text": "풀",
+          "isAnswer": false,
+          "from": "w_grass#s1",
+          "rationale": "r 한 글자 다른 grass의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "가스",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 gas(가스)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "광택",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 gloss(광택)와 섞어 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "glass는 l로 쓰고 \"유리\"이다. r로 쓰는 grass는 \"풀\"이다.",
+      "example": {
+        "en": "The window is made of thick glass.",
+        "ko": "그 창문은 두꺼운 유리로 되어 있다.",
+        "surface": "glass"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0023_c1",
+      "type": "cloze_choice",
+      "target": "w_grass#s1",
+      "stem": {
+        "en": "The cows were eating ____ in the field all afternoon.",
+        "ko": "소들은 오후 내내 들판에서 풀을 뜯고 있었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "grass",
+          "isAnswer": true,
+          "from": "w_grass#s1",
+          "rationale": "정답. 소가 들판에서 먹는 것은 풀이다."
+        },
+        {
+          "id": "b",
+          "text": "glass",
+          "isAnswer": false,
+          "from": "w_glass#s1",
+          "rationale": "\"유리\"라서 소가 먹는다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "grace",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"우아함\"이라 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "gloss",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"광택\"이라 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "소가 들판에서 먹는다는 것이 단서다. \"풀\"은 r로 쓰는 grass이고, glass는 \"유리\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 01"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0023_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0023_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 01"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

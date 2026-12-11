@@ -1,0 +1,200 @@
+{
+  "id": "g_0397",
+  "title": "issue (발행하다·호)",
+  "members": [
+    "w_issue#s1",
+    "w_issue#s2",
+    "w_issue#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "issue를 \"문제\"로만 알기 쉽다. 동사로 우표·지폐 등을 \"발행하다\", 명사로 잡지·신문의 \"호\"로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_issue#s1",
+      "point": "명사: 문제, 사안"
+    },
+    {
+      "member": "w_issue#s2",
+      "point": "동사: 발행하다 (issue a stamp)"
+    },
+    {
+      "member": "w_issue#s3",
+      "point": "명사: 잡지의 호 (the latest issue)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0397_m1",
+      "type": "meaning_choice",
+      "target": "w_issue#s2",
+      "context": "The post office will issue a new stamp for the Olympics.",
+      "options": [
+        {
+          "id": "a",
+          "text": "발행하다",
+          "isAnswer": true,
+          "from": "w_issue#s2",
+          "rationale": "정답. 우체국이 새 우표를 내놓는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "문제 삼다",
+          "isAnswer": false,
+          "from": "w_issue#s1",
+          "rationale": "아는 뜻 \"문제\"에서 떠올린 함정이다. issue는 이 뜻의 동사로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "회수하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "우표라는 문맥에서 떠올리기 쉽지만 issue의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "주문하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "우체국이라는 문맥에서 떠올리기 쉽지만 issue의 뜻이 아니다."
+        }
+      ],
+      "explanation": "우체국이 새 우표를 issue하는 것은 \"발행하다\"이다. 아는 뜻 \"문제\"는 명사로 쓸 때의 뜻이다.",
+      "example": {
+        "en": "The bank issued new coins to mark the anniversary.",
+        "ko": "은행은 기념일을 맞아 새 동전을 발행했다.",
+        "surface": "issued"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0397_m2",
+      "type": "meaning_choice",
+      "target": "w_issue#s3",
+      "context": "Did you read the latest issue of the science magazine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "호",
+          "isAnswer": true,
+          "from": "w_issue#s3",
+          "rationale": "정답. 잡지가 정기적으로 내는 한 회분이다."
+        },
+        {
+          "id": "b",
+          "text": "문제",
+          "isAnswer": false,
+          "from": "w_issue#s1",
+          "rationale": "아는 뜻 \"문제\"에서 떠올린 함정이다. 잡지의 최신 \"문제\"를 읽는다는 말은 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "표지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "잡지라는 문맥에서 떠올리기 쉽지만 표지는 cover다."
+        },
+        {
+          "id": "d",
+          "text": "기사",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "잡지라는 문맥에서 떠올리기 쉽지만 기사는 article이다."
+        }
+      ],
+      "explanation": "the latest issue of the magazine은 잡지의 \"최신 호\"다. 아는 뜻 \"문제\"로 읽으면 뜻이 통하지 않는다.",
+      "example": {
+        "en": "This month's issue has a special article on space travel.",
+        "ko": "이번 달 호에는 우주여행에 관한 특집 기사가 실려 있다.",
+        "surface": "issue"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 11"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0397_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0397_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 11"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,196 @@
+[
+ {
+  "id": "q_0574_m1",
+  "rev": 1,
+  "group": "season (양념하다)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "season",
+  "context": "Season the soup with salt and pepper.",
+  "answer": "양념하다",
+  "options": [
+   {
+    "text": "양념하다",
+    "isAnswer": true,
+    "from": "season (양념하다)",
+    "rationale": "정답. 소금과 후추로 수프에 간을 하라는 문맥이다."
+   },
+   {
+    "text": "계절이 되다",
+    "isAnswer": false,
+    "from": "season (계절)",
+    "rationale": "아는 뜻 \"계절\"에서 온 함정이다. 수프와 소금이 나오는 문장과 맞지 않는다."
+   },
+   {
+    "text": "데우다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "수프 문맥에서 떠올리기 쉽지만 소금과 후추로 데울 수는 없다."
+   },
+   {
+    "text": "젓다",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "요리 문맥에서 떠올리기 쉽지만 season의 뜻이 아니다."
+   }
+  ],
+  "explanation": "동사 season은 \"양념하다\"다. 명사 seasoning은 \"양념\"이다. 아는 뜻 \"계절\"과는 다르다.",
+  "confusionReason": "\"계절\"로만 알기 쉽다. 동사 season은 소금이나 후추로 음식을 \"양념하다\"이다.",
+  "comparison": [
+   "season: 명사: 계절",
+   "season: 동사: 소금 등으로 양념하다"
+  ],
+  "example": {
+   "en": "She seasoned the chicken before putting it in the oven.",
+   "ko": "그녀는 닭고기를 오븐에 넣기 전에 양념했다."
+  }
+ },
+ {
+  "id": "q_0574_m2",
+  "rev": 1,
+  "group": "season (양념하다)",
+  "cause": "polysemy",
+  "difficulty": "intermediate",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "season",
+  "context": "Autumn is my favorite season of the year.",
+  "answer": "계절",
+  "options": [
+   {
+    "text": "계절",
+    "isAnswer": true,
+    "from": "season (계절)",
+    "rationale": "정답. 가을이 일 년 중 가장 좋아하는 계절이라는 문맥이다."
+   },
+   {
+    "text": "양념",
+    "isAnswer": false,
+    "from": "season (양념하다)",
+    "rationale": "동사 season(양념하다)에서 온 함정이다. 가을과 이어지지 않는다."
+   },
+   {
+    "text": "이유",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "reason과 끝 철자 -eason이 같아 떠올리기 쉬운 오답이다."
+   },
+   {
+    "text": "소금",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "요리 뜻 \"양념하다\"에서 이어 떠올리기 쉬운 오답이다."
+   }
+  ],
+  "explanation": "가을을 가리키니 season은 \"계절\"이다. 요리 문맥의 동사 season은 \"양념하다\"다.",
+  "confusionReason": "\"계절\"로만 알기 쉽다. 동사 season은 소금이나 후추로 음식을 \"양념하다\"이다.",
+  "comparison": [
+   "season: 명사: 계절",
+   "season: 동사: 소금 등으로 양념하다"
+  ],
+  "example": {
+   "en": "Spring is the best season for planting flowers.",
+   "ko": "봄은 꽃을 심기에 가장 좋은 계절이다."
+  }
+ },
+ {
+  "id": "q_0575_m1",
+  "rev": 1,
+  "group": "vessel (선박·혈관)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "vessel",
+  "context": "The cargo vessel sailed into the harbor at dawn.",
+  "answer": "선박",
+  "options": [
+   {
+    "text": "선박",
+    "isAnswer": true,
+    "from": "vessel (선박)",
+    "rationale": "정답. 화물을 싣고 항구로 들어온 배다."
+   },
+   {
+    "text": "그릇",
+    "isAnswer": false,
+    "from": "vessel (그릇)",
+    "rationale": "아는 뜻 \"그릇\"에서 온 함정이다. 그릇은 항구로 들어오지 않는다."
+   },
+   {
+    "text": "혈관",
+    "isAnswer": false,
+    "from": "vessel (혈관)",
+    "rationale": "vessel의 다른 뜻이지만 blood와 함께 쓸 때의 뜻이다."
+   },
+   {
+    "text": "창고",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "cargo(화물)에서 떠올리기 쉽지만 vessel의 뜻이 아니다."
+   }
+  ],
+  "explanation": "항구로 들어오는(sailed into the harbor) vessel은 \"선박\"이다. 아는 뜻 \"그릇\"과 같은 단어다.",
+  "confusionReason": "\"그릇\"으로만 알기 쉽다. vessel은 큰 배, 곧 \"선박\"으로 자주 쓰고, blood vessel은 \"혈관\"이다.",
+  "comparison": [
+   "vessel: 액체를 담는 그릇",
+   "vessel: 큰 배, 선박",
+   "vessel: 혈관 (blood vessel)"
+  ],
+  "example": {
+   "en": "Fishing vessels were tied up along the dock.",
+   "ko": "부두를 따라 어선들이 묶여 있었다."
+  }
+ },
+ {
+  "id": "q_0575_m2",
+  "rev": 1,
+  "group": "vessel (선박·혈관)",
+  "cause": "polysemy",
+  "difficulty": "advanced",
+  "type": "meaning_choice",
+  "instruction": "context 문장에서 쓰인 word의 뜻으로 가장 알맞은 것은?",
+  "word": "vessel",
+  "context": "Smoking can damage the blood vessels around the heart.",
+  "answer": "혈관",
+  "options": [
+   {
+    "text": "혈관",
+    "isAnswer": true,
+    "from": "vessel (혈관)",
+    "rationale": "정답. blood vessel은 피가 흐르는 관이다."
+   },
+   {
+    "text": "선박",
+    "isAnswer": false,
+    "from": "vessel (선박)",
+    "rationale": "vessel의 다른 뜻이지만 심장 주변 문맥과 맞지 않는다."
+   },
+   {
+    "text": "그릇",
+    "isAnswer": false,
+    "from": "vessel (그릇)",
+    "rationale": "아는 뜻 \"그릇\"에서 온 함정이다. blood와 함께 쓰면 \"혈관\"이다."
+   },
+   {
+    "text": "신경",
+    "isAnswer": false,
+    "from": null,
+    "rationale": "몸 문맥에서 떠올리기 쉽지만 신경은 nerve다."
+   }
+  ],
+  "explanation": "blood vessel은 \"혈관\"이다. 피를 담아 나르는 관이라 \"그릇\"이라는 뜻과 이어서 기억할 수 있다.",
+  "confusionReason": "\"그릇\"으로만 알기 쉽다. vessel은 큰 배, 곧 \"선박\"으로 자주 쓰고, blood vessel은 \"혈관\"이다.",
+  "comparison": [
+   "vessel: 액체를 담는 그릇",
+   "vessel: 큰 배, 선박",
+   "vessel: 혈관 (blood vessel)"
+  ],
+  "example": {
+   "en": "Tiny blood vessels carry blood to the skin.",
+   "ko": "아주 작은 혈관들이 피부로 피를 나른다."
+  }
+ }
+]

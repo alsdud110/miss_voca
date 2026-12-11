@@ -1,0 +1,196 @@
+{
+  "id": "g_0136",
+  "title": "hoard / horde",
+  "members": [
+    "w_hoard#s1",
+    "w_horde#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "발음이 같고 철자도 닮았다. hoard는 몰래 \"비축하다\", horde는 사람이나 동물의 \"큰 무리\"이다.",
+  "comparison": [
+    {
+      "member": "w_hoard#s1",
+      "point": "동사: 몰래 많이 모아 두다 (hoa-)"
+    },
+    {
+      "member": "w_horde#s1",
+      "point": "명사: 사람·동물의 떼 (hor-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0136_m1",
+      "type": "meaning_choice",
+      "target": "w_horde#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "비축물",
+          "isAnswer": false,
+          "from": "w_hoard#s1",
+          "rationale": "발음이 같은 hoard의 명사 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "판자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-oard로 끝나는 board의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "큰 무리",
+          "isAnswer": true,
+          "from": "w_horde#s1",
+          "rationale": "정답. 한꺼번에 몰려다니는 사람이나 동물의 떼다."
+        },
+        {
+          "id": "d",
+          "text": "공포",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "hor-로 시작하는 horror의 뜻이다."
+        }
+      ],
+      "explanation": "horde는 몰려다니는 \"큰 무리\"이다. 발음이 같은 hoard는 \"비축하다, 비축물\"이다.",
+      "example": {
+        "en": "A horde of tourists poured into the small museum.",
+        "ko": "관광객 무리가 작은 박물관으로 몰려들었다.",
+        "surface": "horde"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0136_c1",
+      "type": "cloze_choice",
+      "target": "w_hoard#s1",
+      "stem": {
+        "en": "During the shortage, some people began to ____ rice and water.",
+        "ko": "물자가 부족해지자 일부 사람들이 쌀과 물을 사재기하기 시작했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "horde",
+          "isAnswer": false,
+          "from": "w_horde#s1",
+          "rationale": "\"큰 무리\"라서 쌀과 물을 목적어로 받을 수 없다."
+        },
+        {
+          "id": "b",
+          "text": "board",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(탈것에) 타다\"라서 쌀과 물을 목적어로 하면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "herd",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(가축을) 몰다\"라서 쌀과 물에 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hoard",
+          "isAnswer": true,
+          "from": "w_hoard#s1",
+          "rationale": "정답. 부족할까 봐 물건을 잔뜩 모아 두는 것이다."
+        }
+      ],
+      "explanation": "During the shortage(부족한 동안)가 단서다. 몰래 많이 모아 두는 것은 hoard이고, 발음이 같은 horde는 \"큰 무리\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 04"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0136_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0136_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 04"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

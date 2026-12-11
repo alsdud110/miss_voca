@@ -1,0 +1,194 @@
+{
+  "id": "g_0170",
+  "title": "lunch / launch",
+  "members": [
+    "w_lunch#s1",
+    "w_launch#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "a 한 글자만 다르다. lunch는 \"점심\", launch는 새 상품을 \"출시하다\"(로켓을 \"발사하다\")이다.",
+  "comparison": [
+    {
+      "member": "w_lunch#s1",
+      "point": "명사: 점심"
+    },
+    {
+      "member": "w_launch#s1",
+      "point": "동사: 출시하다, 발사하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0170_m1",
+      "type": "meaning_choice",
+      "target": "w_launch#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "출시하다",
+          "isAnswer": true,
+          "from": "w_launch#s1",
+          "rationale": "정답. 새 상품이나 서비스를 세상에 내놓는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "점심을 먹다",
+          "isAnswer": false,
+          "from": "w_lunch#s1",
+          "rationale": "a가 빠진 lunch(점심)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "웃다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 laugh(웃다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "세탁하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 launder(세탁하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "launch는 새 상품을 \"출시하다\"이다. a가 없는 lunch는 \"점심\"이다.",
+      "example": {
+        "en": "The company will launch its new phone next month.",
+        "ko": "그 회사는 다음 달 새 휴대폰을 출시할 것이다.",
+        "surface": "launch"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0170_c1",
+      "type": "cloze_choice",
+      "target": "w_lunch#s1",
+      "stem": {
+        "en": "We had ____ at a small restaurant near the office at noon.",
+        "ko": "우리는 정오에 사무실 근처 작은 식당에서 점심을 먹었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "lunch",
+          "isAnswer": true,
+          "from": "w_lunch#s1",
+          "rationale": "정답. had lunch는 \"점심을 먹었다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "launch",
+          "isAnswer": false,
+          "from": "w_launch#s1",
+          "rationale": "\"출시, 발사\"라 식당에서 먹었다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "laundry",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빨래\"라 식당에서 먹었다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "lounge",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"휴게실\"이라 had와 함께 먹었다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "at a small restaurant ... at noon(정오에 식당에서)이 단서다. 먹는 것은 lunch이고, launch는 \"출시하다\"이다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0170_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0170_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

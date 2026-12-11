@@ -1,0 +1,194 @@
+{
+  "id": "g_0508",
+  "title": "trail / trial",
+  "members": [
+    "w_trail#s1",
+    "w_trial#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "a와 i의 자리만 바뀌어 철자가 거의 같다. trail은 \"오솔길·자취\", trial은 \"재판·시험\"이다.",
+  "comparison": [
+    {
+      "member": "w_trail#s1",
+      "point": "오솔길, 지나간 자취 (tr-a-il)"
+    },
+    {
+      "member": "w_trial#s1",
+      "point": "재판, 시험 (tr-i-al)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0508_m1",
+      "type": "meaning_choice",
+      "target": "w_trail#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "오솔길",
+          "isAnswer": true,
+          "from": "w_trail#s1",
+          "rationale": "정답. 숲이나 산속에 난 좁은 길이다."
+        },
+        {
+          "id": "b",
+          "text": "재판",
+          "isAnswer": false,
+          "from": "w_trial#s1",
+          "rationale": "a와 i의 자리가 바뀐 trial의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "기차",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한 글자 다른 train에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "시도",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "trial and error(시행착오)의 trial에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "trail은 숲이나 산에 난 \"오솔길\"이다. a와 i가 자리를 바꾼 trial은 \"재판·시험\"이다.",
+      "example": {
+        "en": "We walked along a narrow trail through the forest.",
+        "ko": "우리는 숲속으로 난 좁은 오솔길을 따라 걸었다.",
+        "surface": "trail"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0508_c1",
+      "type": "cloze_choice",
+      "target": "w_trial#s1",
+      "stem": {
+        "en": "The ____ lasted three weeks before the jury made its decision.",
+        "ko": "재판은 배심원단이 결정을 내리기까지 3주 동안 이어졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "trial",
+          "isAnswer": true,
+          "from": "w_trial#s1",
+          "rationale": "정답. 배심원단(jury)이 결정을 내리는 것은 재판이다."
+        },
+        {
+          "id": "b",
+          "text": "trail",
+          "isAnswer": false,
+          "from": "w_trail#s1",
+          "rationale": "\"오솔길\"이라 배심원단이 결정을 내리는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "trait",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"특성\"이라 3주 동안 이어진다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "treaty",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"조약\"이라 배심원단과 관계가 없다."
+        }
+      ],
+      "explanation": "jury(배심원단)가 단서다. 법정에서 죄를 가리는 \"재판\"은 trial이다. 철자가 닮은 trail은 \"오솔길\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 15"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0508_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0508_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 15"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

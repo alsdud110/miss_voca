@@ -1,0 +1,200 @@
+{
+  "id": "g_0410",
+  "title": "minute (아주 작은·회의록)",
+  "members": [
+    "w_minute#s1",
+    "w_minute#s2",
+    "w_minute#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "minute을 시간 단위 \"분\"으로만 알기 쉽다. 형용사 minute(발음 마이뉴트)은 \"아주 작은\"이고, 복수형 minutes는 \"회의록\"으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_minute#s1",
+      "point": "명사: (시간) 분"
+    },
+    {
+      "member": "w_minute#s2",
+      "point": "형용사: 아주 작은 (발음이 다르다)"
+    },
+    {
+      "member": "w_minute#s3",
+      "point": "명사(복수형): 회의록"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0410_m1",
+      "type": "meaning_choice",
+      "target": "w_minute#s2",
+      "context": "Under the microscope, we could see minute cracks in the glass.",
+      "options": [
+        {
+          "id": "a",
+          "text": "아주 작은",
+          "isAnswer": true,
+          "from": "w_minute#s2",
+          "rationale": "정답. 현미경으로 봐야 보이는 작은 금이다."
+        },
+        {
+          "id": "b",
+          "text": "1분 동안의",
+          "isAnswer": false,
+          "from": "w_minute#s1",
+          "rationale": "아는 뜻 \"분\"에서 떠올린 함정이다. 여기서는 cracks를 꾸미는 형용사다."
+        },
+        {
+          "id": "c",
+          "text": "최소한의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 minimum의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "순간적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시간 단위라는 아는 뜻에서 떠올리기 쉬운 momentary의 뜻이다."
+        }
+      ],
+      "explanation": "현미경으로 봐야 보이는 금이니 minute은 \"아주 작은\"이다. 이 뜻일 때는 \"마이뉴트\"로 발음이 다르다.",
+      "example": {
+        "en": "The recipe calls for a minute amount of salt.",
+        "ko": "그 요리법에는 아주 적은 양의 소금이 들어간다.",
+        "surface": "minute"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0410_m2",
+      "type": "meaning_choice",
+      "target": "w_minute#s3",
+      "context": "Please read the minutes of the last meeting before Friday.",
+      "options": [
+        {
+          "id": "a",
+          "text": "회의록",
+          "isAnswer": true,
+          "from": "w_minute#s3",
+          "rationale": "정답. 회의에서 오간 내용을 적은 기록이다."
+        },
+        {
+          "id": "b",
+          "text": "몇 분",
+          "isAnswer": false,
+          "from": "w_minute#s1",
+          "rationale": "아는 뜻 \"분\"에서 떠올린 함정이다. 회의의 몇 분을 읽을 수는 없다."
+        },
+        {
+          "id": "c",
+          "text": "의제",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "회의라는 문맥에서 떠올리기 쉬운 agenda의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "세부 사항",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "형용사 minute(아주 작은)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "the minutes of the meeting은 회의 내용을 적은 \"회의록\"이다. 시간 단위 \"분\"과는 다른 뜻이다.",
+      "example": {
+        "en": "She took the minutes at the club meeting.",
+        "ko": "그녀는 동아리 회의에서 회의록을 작성했다.",
+        "surface": "minutes"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 12"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0410_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0410_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 12"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

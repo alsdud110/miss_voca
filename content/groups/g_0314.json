@@ -1,0 +1,194 @@
+{
+  "id": "g_0314",
+  "title": "forgetful / forgettable",
+  "members": [
+    "w_forgetful#s1",
+    "w_forgettable#s1"
+  ],
+  "primaryCause": "affix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 forget에서 나왔고 끝만 다르다. forgetful은 사람이 \"잘 잊어버리는\" 것이고, forgettable은 대상이 평범해서 \"잊히기 쉬운\" 것이다.",
+  "comparison": [
+    {
+      "member": "w_forgetful#s1",
+      "point": "사람이 잘 잊어버린다"
+    },
+    {
+      "member": "w_forgettable#s1",
+      "point": "대상이 금방 잊힌다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0314_m1",
+      "type": "meaning_choice",
+      "target": "w_forgettable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "잊히기 쉬운",
+          "isAnswer": true,
+          "from": "w_forgettable#s1",
+          "rationale": "정답. 평범해서 기억에 남지 않는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "잘 잊어버리는",
+          "isAnswer": false,
+          "from": "w_forgetful#s1",
+          "rationale": "끝만 다른 forgetful의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "용서할 수 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 forgivable(용서할 수 있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "잊을 수 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "un-이 붙은 unforgettable의 뜻이다. 뜻을 반대로 잡은 함정이다."
+        }
+      ],
+      "explanation": "forgettable은 영화나 음식처럼 대상이 \"잊히기 쉬운\" 것이다. 사람이 \"잘 잊어버리는\" 것은 forgetful이다.",
+      "example": {
+        "en": "The movie was so forgettable that I can't even recall its title.",
+        "ko": "그 영화는 너무 쉽게 잊혀서 제목조차 생각나지 않는다.",
+        "surface": "forgettable"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0314_c1",
+      "type": "cloze_choice",
+      "target": "w_forgetful#s1",
+      "stem": {
+        "en": "My grandmother is getting ____ and often loses her keys.",
+        "ko": "할머니는 점점 잘 잊어버리셔서 열쇠를 자주 잃어버리신다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "forgetful",
+          "isAnswer": true,
+          "from": "w_forgetful#s1",
+          "rationale": "정답. 사람이 \"잘 잊어버리는\" 상태다."
+        },
+        {
+          "id": "b",
+          "text": "forgettable",
+          "isAnswer": false,
+          "from": "w_forgettable#s1",
+          "rationale": "대상이 \"잊히기 쉬운\"이라서 열쇠를 잃어버리는 사람을 설명하지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "forgivable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"용서할 수 있는\"이라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "forceful",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"강력한\"이라서 열쇠를 자주 잃어버린다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "열쇠를 자주 잃어버린다(often loses her keys)는 내용이 단서다. 사람이 잘 잊는 것은 forgetful이고, forgettable은 대상이 \"잊히기 쉬운\" 것이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0314_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0314_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

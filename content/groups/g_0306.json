@@ -1,0 +1,194 @@
+{
+  "id": "g_0306",
+  "title": "bland / blend",
+  "members": [
+    "w_bland#s1",
+    "w_blend#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "a와 e 한 글자만 다르다. bland는 맛이나 내용이 \"싱거운, 밋밋한\" 것이고, blend는 여러 가지를 \"섞다\"이다.",
+  "comparison": [
+    {
+      "member": "w_bland#s1",
+      "point": "형용사: 맛이 싱거운, 밋밋한"
+    },
+    {
+      "member": "w_blend#s1",
+      "point": "동사: 섞다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0306_m1",
+      "type": "meaning_choice",
+      "target": "w_bland#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "싱거운",
+          "isAnswer": true,
+          "from": "w_bland#s1",
+          "rationale": "정답. 맛이 약하거나 밋밋하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "섞인",
+          "isAnswer": false,
+          "from": "w_blend#s1",
+          "rationale": "한 글자 다른 blend(섞다)에서 떠올린 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "금발의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 blond(금발의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "눈먼",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 blind(눈먼)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "bland는 맛이 \"싱거운\", 내용이 밋밋한 것이다. e로 쓰는 blend는 \"섞다\"이다.",
+      "example": {
+        "en": "The soup was too bland, so I added some salt.",
+        "ko": "수프가 너무 싱거워서 소금을 조금 넣었다.",
+        "surface": "bland"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0306_c1",
+      "type": "cloze_choice",
+      "target": "w_blend#s1",
+      "stem": {
+        "en": "First, ____ the butter and sugar together until smooth.",
+        "ko": "먼저 버터와 설탕을 부드러워질 때까지 함께 섞는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "blend",
+          "isAnswer": true,
+          "from": "w_blend#s1",
+          "rationale": "정답. 두 재료를 함께 \"섞다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "bland",
+          "isAnswer": false,
+          "from": "w_bland#s1",
+          "rationale": "\"싱거운\"이라는 형용사라 문장 맨 앞 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "blind",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"눈멀게 하다\"라서 버터와 설탕을 목적어로 하면 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "blond",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"금발의\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "together(함께)와 until smooth(부드러워질 때까지)가 단서다. 재료를 섞는 것은 blend이고, bland는 \"싱거운\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0306_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0306_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

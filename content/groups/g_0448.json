@@ -1,0 +1,195 @@
+{
+  "id": "g_0448",
+  "title": "meditate / mediate",
+  "members": [
+    "w_meditate#s1",
+    "w_mediate#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "meditate에서 ta만 빼면 mediate가 된다. meditate는 \"명상하다\", mediate는 다툼 사이에 들어가 \"중재하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_meditate#s1",
+      "point": "조용히 마음을 가라앉히고 명상한다 (medi-ta-te)"
+    },
+    {
+      "member": "w_mediate#s1",
+      "point": "다투는 양쪽 사이에서 중재한다 (medi-ate)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0448_m1",
+      "type": "meaning_choice",
+      "target": "w_mediate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "중재하다",
+          "isAnswer": true,
+          "from": "w_mediate#s1",
+          "rationale": "정답. 다투는 양쪽 사이에 들어가 합의를 돕는다."
+        },
+        {
+          "id": "b",
+          "text": "명상하다",
+          "isAnswer": false,
+          "from": "w_meditate#s1",
+          "rationale": "철자가 닮은 meditate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "투약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 medicate(약을 투여하다)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "숙고하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "meditate의 다른 뜻(meditate on, 깊이 생각하다)이다. mediate에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "mediate는 다투는 양쪽 사이에서 \"중재하다\"이다. ta가 더 들어간 meditate는 \"명상하다\"이다.",
+      "example": {
+        "en": "The teacher tried to mediate between the two angry students.",
+        "ko": "선생님은 화가 난 두 학생 사이를 중재하려고 했다.",
+        "surface": "mediate"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0448_m2",
+      "type": "meaning_choice",
+      "target": "w_meditate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "명상하다",
+          "isAnswer": true,
+          "from": "w_meditate#s1",
+          "rationale": "정답. 마음을 가라앉히고 조용히 생각에 잠긴다."
+        },
+        {
+          "id": "b",
+          "text": "중재하다",
+          "isAnswer": false,
+          "from": "w_mediate#s1",
+          "rationale": "철자가 닮은 mediate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "투약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 medicate(약을 투여하다)와 섞어 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "협상하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "mediate(중재하다)와 뜻이 가까운 negotiate(협상하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "meditate는 \"명상하다\"이다. ta가 빠진 mediate는 다툼을 \"중재하다\"이다.",
+      "example": {
+        "en": "I meditate for ten minutes every morning.",
+        "ko": "나는 매일 아침 10분씩 명상한다.",
+        "surface": "meditate"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 13"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0448_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0448_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 13"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

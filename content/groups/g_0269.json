@@ -1,0 +1,194 @@
+{
+  "id": "g_0269",
+  "title": "alone / lonely",
+  "members": [
+    "w_alone#s1",
+    "w_lonely#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 \"혼자\"와 관련돼 같은 뜻으로 알기 쉽다. alone은 곁에 아무도 없다는 상태만 말하고, lonely는 그래서 외롭고 쓸쓸한 감정을 말한다.",
+  "comparison": [
+    {
+      "member": "w_alone#s1",
+      "point": "혼자인 상태 (감정은 담지 않는다)"
+    },
+    {
+      "member": "w_lonely#s1",
+      "point": "혼자라서 외로운 감정"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0269_m1",
+      "type": "meaning_choice",
+      "target": "w_lonely#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "외로운",
+          "isAnswer": true,
+          "from": "w_lonely#s1",
+          "rationale": "정답. 혼자라서 쓸쓸한 감정을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "혼자서",
+          "isAnswer": false,
+          "from": "w_alone#s1",
+          "rationale": "alone의 뜻이다. lonely는 상태가 아니라 외로운 감정을 말한다."
+        },
+        {
+          "id": "c",
+          "text": "사랑스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 lovely(사랑스러운)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "활기찬",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 lively(활기찬)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "lonely는 \"외로운\"이라는 감정이다. 아무도 없이 \"혼자\"인 상태 자체는 alone으로 말한다.",
+      "example": {
+        "en": "After moving to a new city, he felt lonely.",
+        "ko": "새 도시로 이사한 뒤 그는 외로웠다.",
+        "surface": "lonely"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0269_c1",
+      "type": "cloze_choice",
+      "target": "w_alone#s1",
+      "stem": {
+        "en": "I like to be ____ sometimes, and it never makes me sad.",
+        "ko": "나는 가끔 혼자 있는 게 좋고, 그래서 슬퍼진 적은 한 번도 없다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "alone",
+          "isAnswer": true,
+          "from": "w_alone#s1",
+          "rationale": "정답. 감정 없이 \"혼자인 상태\"를 말한다."
+        },
+        {
+          "id": "b",
+          "text": "lonely",
+          "isAnswer": false,
+          "from": "w_lonely#s1",
+          "rationale": "외롭고 쓸쓸한 감정을 담고 있어 \"전혀 슬프지 않다\"와 어긋난다."
+        },
+        {
+          "id": "c",
+          "text": "lonesome",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "lonely와 비슷한 \"외로운\"이라 \"슬프지 않다\"와 어긋난다."
+        },
+        {
+          "id": "d",
+          "text": "along",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"~을 따라\"라서 be 뒤에서 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "it never makes me sad(전혀 슬프지 않다)가 단서다. 감정 없이 혼자인 상태는 alone이다. lonely는 외로운 감정이 들어 있다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 08"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0269_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0269_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 08"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

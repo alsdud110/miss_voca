@@ -1,0 +1,194 @@
+{
+  "id": "g_0232",
+  "title": "set / combo (세트 메뉴)",
+  "members": [
+    "w_set#s2",
+    "w_combo#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "패스트푸드의 \"세트\"를 set으로 말하기 쉽지만 영어로는 combo나 meal이라고 한다. set은 함께 쓰는 물건 \"한 벌\"이다.",
+  "comparison": [
+    {
+      "member": "w_set#s2",
+      "point": "함께 쓰는 물건 한 벌"
+    },
+    {
+      "member": "w_combo#s1",
+      "point": "음식과 음료를 묶은 세트 메뉴"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0232_m1",
+      "type": "meaning_choice",
+      "target": "w_set#s2",
+      "context": "She bought a set of six coffee cups.",
+      "options": [
+        {
+          "id": "a",
+          "text": "한 벌",
+          "isAnswer": true,
+          "from": "w_set#s2",
+          "rationale": "정답. 함께 쓰는 물건의 묶음이다."
+        },
+        {
+          "id": "b",
+          "text": "세트 메뉴",
+          "isAnswer": false,
+          "from": "w_combo#s1",
+          "rationale": "한국식 \"세트\"에서 온 함정이다. 세트 메뉴는 combo다."
+        },
+        {
+          "id": "c",
+          "text": "한 쌍",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "두 개짜리 묶음인 pair의 뜻이다. 여기서는 여섯 개다."
+        },
+        {
+          "id": "d",
+          "text": "좌석",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 seat의 뜻이다."
+        }
+      ],
+      "explanation": "a set of는 함께 쓰는 물건 \"한 벌\"이다. 음식과 음료를 묶은 세트 메뉴는 combo라고 한다.",
+      "example": {
+        "en": "My parents gave us a set of plates as a wedding gift.",
+        "ko": "부모님은 결혼 선물로 우리에게 접시 한 벌을 주셨다.",
+        "surface": "set"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0232_c1",
+      "type": "cloze_choice",
+      "target": "w_combo#s1",
+      "stem": {
+        "en": "At the burger shop, I ordered a chicken ____ with fries and a drink.",
+        "ko": "햄버거 가게에서 감자튀김과 음료가 함께 나오는 치킨 세트 메뉴를 주문했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "combo",
+          "isAnswer": true,
+          "from": "w_combo#s1",
+          "rationale": "정답. 음식과 음료를 묶은 세트 메뉴다."
+        },
+        {
+          "id": "b",
+          "text": "set",
+          "isAnswer": false,
+          "from": "w_set#s2",
+          "rationale": "한국식 \"세트\"를 옮긴 함정이다. 영어 set은 물건 한 벌이다."
+        },
+        {
+          "id": "c",
+          "text": "course",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "차례로 나오는 코스 요리의 한 단계라서 햄버거 가게와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "menu",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"차림표\"라서 주문하는 음식이 될 수 없다."
+        }
+      ],
+      "explanation": "감자튀김과 음료를 묶은 메뉴는 combo다. 한국식으로 set이라고 하지 않는다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0232_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0232_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

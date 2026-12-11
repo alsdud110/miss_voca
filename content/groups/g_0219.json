@@ -1,0 +1,194 @@
+{
+  "id": "g_0219",
+  "title": "self / self-service (셀프)",
+  "members": [
+    "w_self#s1",
+    "w_self_service#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국에서 \"셀프\"는 손님이 직접 가져다 쓰는 방식이다. 영어로는 self-service라고 하고, self만 쓰면 \"자아, 자기 자신\"이다.",
+  "comparison": [
+    {
+      "member": "w_self#s1",
+      "point": "자아, 자기 자신"
+    },
+    {
+      "member": "w_self_service#s1",
+      "point": "손님이 직접 하는 방식 (한국식 \"셀프\")"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0219_m1",
+      "type": "meaning_choice",
+      "target": "w_self#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "자아",
+          "isAnswer": true,
+          "from": "w_self#s1",
+          "rationale": "정답. 자기 자신, 본래의 나다."
+        },
+        {
+          "id": "b",
+          "text": "직접 하기",
+          "isAnswer": false,
+          "from": "w_self_service#s1",
+          "rationale": "한국식 \"셀프\"에서 온 함정이다. 이 뜻은 self-service로 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "이기심",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "self가 들어간 selfish(이기적인)에서 떠올린 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "선반",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 shelf의 뜻이다."
+        }
+      ],
+      "explanation": "self는 \"자아, 자기 자신\"이다. 한국식 \"셀프\"(직접 가져다 쓰기)는 영어로 self-service라고 한다.",
+      "example": {
+        "en": "Writing a diary helps you understand your true self.",
+        "ko": "일기를 쓰면 진정한 자아를 이해하는 데 도움이 된다.",
+        "surface": "self"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0219_c1",
+      "type": "cloze_choice",
+      "target": "w_self_service#s1",
+      "stem": {
+        "en": "Water is ____ here, so please get it yourself.",
+        "ko": "여기서 물은 셀프이니 직접 가져다 드세요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "self-service",
+          "isAnswer": true,
+          "from": "w_self_service#s1",
+          "rationale": "정답. 손님이 직접 가져다 쓰는 방식이다."
+        },
+        {
+          "id": "b",
+          "text": "self",
+          "isAnswer": false,
+          "from": "w_self#s1",
+          "rationale": "\"자아\"라는 명사라 한국식 \"셀프\"의 뜻으로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "service",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국식 \"서비스\"(공짜)에서 온 함정이다. 영어 service에는 \"공짜\"라는 뜻이 없다."
+        },
+        {
+          "id": "d",
+          "text": "selfish",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이기적인\"이라 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "get it yourself(직접 가져가라)가 단서다. 한국식 \"셀프\"는 영어로 self-service다. self만 쓰면 \"자아\"가 된다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 06"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0219_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0219_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 06"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

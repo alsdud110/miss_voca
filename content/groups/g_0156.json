@@ -1,0 +1,194 @@
+{
+  "id": "g_0156",
+  "title": "villa / apartment",
+  "members": [
+    "w_villa#s1",
+    "w_apartment#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국에서 \"빌라\"는 저층 공동주택을 가리키지만, 영어 villa는 교외나 휴양지에 있는 큰 단독 주택, 곧 별장이다. 건물 안의 한 세대 집은 apartment라고 한다.",
+  "comparison": [
+    {
+      "member": "w_villa#s1",
+      "point": "휴양지·교외의 큰 단독 주택(별장)"
+    },
+    {
+      "member": "w_apartment#s1",
+      "point": "건물 안에 있는 한 세대 집(아파트)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0156_m1",
+      "type": "meaning_choice",
+      "target": "w_villa#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "별장",
+          "isAnswer": true,
+          "from": "w_villa#s1",
+          "rationale": "정답. 휴양지나 교외에 있는 넓은 단독 주택을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "아파트",
+          "isAnswer": false,
+          "from": "w_apartment#s1",
+          "rationale": "건물 안의 한 세대 집은 apartment다. villa는 단독 주택이다."
+        },
+        {
+          "id": "c",
+          "text": "다세대 주택",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한국어 \"빌라\"에서 떠올린 함정이다. 영어 villa는 여러 세대가 사는 저층 건물을 뜻하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "마을",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 village(마을)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "villa는 휴양지나 교외의 큰 단독 주택, 곧 별장이다. 한국식 \"빌라\"처럼 여러 세대가 사는 건물은 영어로 보통 apartment라고 한다.",
+      "example": {
+        "en": "They rented a villa with a pool near the beach for the summer.",
+        "ko": "그들은 여름 동안 해변 근처에 수영장이 딸린 별장을 빌렸다.",
+        "surface": "villa"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0156_c1",
+      "type": "cloze_choice",
+      "target": "w_apartment#s1",
+      "stem": {
+        "en": "My family rents a small ____ on the third floor of a big building.",
+        "ko": "우리 가족은 큰 건물 3층에 있는 작은 아파트를 빌려 산다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "apartment",
+          "isAnswer": true,
+          "from": "w_apartment#s1",
+          "rationale": "정답. 건물 안의 한 세대 집이다."
+        },
+        {
+          "id": "b",
+          "text": "villa",
+          "isAnswer": false,
+          "from": "w_villa#s1",
+          "rationale": "단독 주택인 별장이라 큰 건물의 3층에 있을 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "mansion",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"대저택\"이라 건물의 한 층에 있는 작은 집과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "cottage",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"시골의 작은 집\"이라 큰 건물 3층과 맞지 않는다."
+        }
+      ],
+      "explanation": "on the third floor of a big building(큰 건물의 3층)이 단서다. 건물 안의 한 세대 집은 apartment이고, villa는 따로 선 별장이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 05"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0156_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0156_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 05"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

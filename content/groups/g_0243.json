@@ -1,0 +1,194 @@
+{
+  "id": "g_0243",
+  "title": "heal / heel",
+  "members": [
+    "w_heal#s1",
+    "w_heel#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "발음이 같다. heal은 상처가 \"낫다, 치유하다\", heel은 \"발뒤꿈치\"이다.",
+  "comparison": [
+    {
+      "member": "w_heal#s1",
+      "point": "동사: 치유하다 (ea)"
+    },
+    {
+      "member": "w_heel#s1",
+      "point": "명사: 발뒤꿈치 (ee)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0243_m1",
+      "type": "meaning_choice",
+      "target": "w_heel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "발뒤꿈치",
+          "isAnswer": true,
+          "from": "w_heel#s1",
+          "rationale": "정답. 발의 뒤쪽 둥근 부분이다."
+        },
+        {
+          "id": "b",
+          "text": "치유",
+          "isAnswer": false,
+          "from": "w_heal#s1",
+          "rationale": "발음이 같은 heal(치유하다)에서 온 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "언덕",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 hill의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "뱀장어",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 eel의 뜻이다."
+        }
+      ],
+      "explanation": "heel은 \"발뒤꿈치\"이다. 발음이 같은 heal은 \"치유하다\"이다.",
+      "example": {
+        "en": "These new shoes rub against my heel.",
+        "ko": "새 신발이 발뒤꿈치에 쓸린다.",
+        "surface": "heel"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0243_c1",
+      "type": "cloze_choice",
+      "target": "w_heal#s1",
+      "stem": {
+        "en": "It took six weeks for my broken arm to ____ completely.",
+        "ko": "부러진 팔이 완전히 낫는 데 6주가 걸렸다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "heal",
+          "isAnswer": true,
+          "from": "w_heal#s1",
+          "rationale": "정답. 부러진 팔이 낫는다."
+        },
+        {
+          "id": "b",
+          "text": "heel",
+          "isAnswer": false,
+          "from": "w_heel#s1",
+          "rationale": "발음이 같은 명사 \"발뒤꿈치\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "heat",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"데우다\"라서 팔이 낫는 것과 관계없다."
+        },
+        {
+          "id": "d",
+          "text": "peel",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"껍질을 벗기다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "부러진 팔이 \"낫는\" 것이므로 heal이다. 발음이 같은 heel은 \"발뒤꿈치\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 07"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0243_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0243_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 07"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "g_0549",
+  "title": "restive / restful",
+  "members": [
+    "w_restive#s1",
+    "w_restful#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [
+    "affix"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "restive에 rest(휴식)가 들어 있어 \"편안한\"으로 짐작하기 쉽다. 실제로는 반대에 가까운 \"안절부절못하는\"이고, \"편안한\"은 restful이다.",
+  "comparison": [
+    {
+      "member": "w_restive#s1",
+      "point": "가만히 있지 못하고 들썩이는"
+    },
+    {
+      "member": "w_restful#s1",
+      "point": "쉬는 느낌을 주는, 편안한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0549_m1",
+      "type": "meaning_choice",
+      "target": "w_restive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "안절부절못하는",
+          "isAnswer": true,
+          "from": "w_restive#s1",
+          "rationale": "정답. 기다림이나 통제에 지쳐 가만히 있지 못하는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "편안한",
+          "isAnswer": false,
+          "from": "w_restful#s1",
+          "rationale": "rest(휴식)에서 짐작한 함정이다. 이 뜻은 restful이다."
+        },
+        {
+          "id": "c",
+          "text": "남아 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "rest의 다른 뜻 \"나머지\"에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "회복시키는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "restore(회복시키다)와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "restive는 \"안절부절못하는, 들썩이는\"이다. rest가 들어 있어도 휴식과는 반대 느낌이다. \"편안한\"은 restful이다.",
+      "example": {
+        "en": "The crowd grew restive as the delay dragged on.",
+        "ko": "지연이 길어지자 군중은 점점 안절부절못했다.",
+        "surface": "restive"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0549_m2",
+      "type": "meaning_choice",
+      "target": "w_restful#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "편안한",
+          "isAnswer": true,
+          "from": "w_restful#s1",
+          "rationale": "정답. 쉬는 느낌을 주는 조용하고 편안한 상태다."
+        },
+        {
+          "id": "b",
+          "text": "안절부절못하는",
+          "isAnswer": false,
+          "from": "w_restive#s1",
+          "rationale": "restive의 뜻이다. 둘 다 rest로 시작해 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "남아 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "rest의 다른 뜻 \"나머지\"에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "공손한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "respectful과 res-, -ful이 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "restful은 \"편안한\"이다. 같은 rest로 시작하는 restive는 반대로 \"안절부절못하는\"이다.",
+      "example": {
+        "en": "We spent a restful weekend at a quiet cabin.",
+        "ko": "우리는 조용한 오두막에서 편안한 주말을 보냈다.",
+        "surface": "restful"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0549_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0549_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

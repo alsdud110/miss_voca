@@ -1,0 +1,202 @@
+{
+  "id": "g_0557",
+  "title": "rain / reign / rein",
+  "members": [
+    "w_rain#s1",
+    "w_reign#s1",
+    "w_rein#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "세 단어는 발음이 같다. rain은 \"비\", reign은 왕의 \"재위 기간·통치\", rein은 말의 \"고삐\"다.",
+  "comparison": [
+    {
+      "member": "w_rain#s1",
+      "point": "비 (ai)"
+    },
+    {
+      "member": "w_reign#s1",
+      "point": "왕이 다스리는 재위 기간 (g가 묵음)"
+    },
+    {
+      "member": "w_rein#s1",
+      "point": "말을 모는 고삐 (ei)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0557_m1",
+      "type": "meaning_choice",
+      "target": "w_reign#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "재위 기간",
+          "isAnswer": true,
+          "from": "w_reign#s1",
+          "rationale": "정답. 왕이나 여왕이 나라를 다스리는 기간이다."
+        },
+        {
+          "id": "b",
+          "text": "고삐",
+          "isAnswer": false,
+          "from": "w_rein#s1",
+          "rationale": "rein의 뜻이다. 발음이 같고 g 하나만 다르다."
+        },
+        {
+          "id": "c",
+          "text": "비",
+          "isAnswer": false,
+          "from": "w_rain#s1",
+          "rationale": "rain의 뜻이다. 발음이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "지역",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "region과 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "reign은 \"재위 기간, 통치\"다. g는 소리가 나지 않아 rain, rein과 발음이 같다. rein은 \"고삐\"다.",
+      "example": {
+        "en": "The country grew rich during the queen's long reign.",
+        "ko": "그 나라는 여왕의 긴 재위 기간 동안 부유해졌다.",
+        "surface": "reign"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0557_m2",
+      "type": "meaning_choice",
+      "target": "w_rein#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "고삐",
+          "isAnswer": true,
+          "from": "w_rein#s1",
+          "rationale": "정답. 말을 모는 데 쓰는 가죽 끈이다."
+        },
+        {
+          "id": "b",
+          "text": "재위 기간",
+          "isAnswer": false,
+          "from": "w_reign#s1",
+          "rationale": "reign의 뜻이다. 발음이 같고 g 하나만 다르다."
+        },
+        {
+          "id": "c",
+          "text": "비",
+          "isAnswer": false,
+          "from": "w_rain#s1",
+          "rationale": "rain의 뜻이다. 발음이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "순록",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "reindeer의 앞부분이 rein이라 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "rein은 \"고삐\"다. 발음이 같은 reign은 \"재위 기간\", rain은 \"비\"다.",
+      "example": {
+        "en": "She pulled on the reins to slow the horse.",
+        "ko": "그녀는 말의 속도를 줄이려고 고삐를 당겼다.",
+        "surface": "reins"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 16"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0557_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0557_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 16"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

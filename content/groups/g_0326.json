@@ -1,0 +1,194 @@
+{
+  "id": "g_0326",
+  "title": "one-shot / bottoms up",
+  "members": [
+    "w_one_shot#s1",
+    "w_bottoms_up#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "술자리에서 잔을 비우자는 말을 한국에서 \"원샷\"이라고 해서 one-shot을 그 뜻으로 알기 쉽다. 영어 one-shot은 \"단 한 번의\"이고, 잔을 비우자는 말은 Bottoms up!이다.",
+  "comparison": [
+    {
+      "member": "w_one_shot#s1",
+      "point": "형용사: 한 번으로 끝나는"
+    },
+    {
+      "member": "w_bottoms_up#s1",
+      "point": "술자리에서 \"잔을 비우자\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0326_m1",
+      "type": "meaning_choice",
+      "target": "w_one_shot#s1",
+      "context": "The festival was a one-shot event and will not be held again.",
+      "options": [
+        {
+          "id": "a",
+          "text": "단 한 번의",
+          "isAnswer": true,
+          "from": "w_one_shot#s1",
+          "rationale": "정답. 한 번으로 끝나고 되풀이하지 않는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "단숨에 들이켜는",
+          "isAnswer": false,
+          "from": "w_bottoms_up#s1",
+          "rationale": "한국식 \"원샷\"에서 떠올린 함정이다. 그 말은 Bottoms up!이다."
+        },
+        {
+          "id": "c",
+          "text": "모든 것을 건",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "한 번에 승부를 거는 느낌에서 떠올리기 쉽지만 one-shot의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "명중률 높은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "shot(발사)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "다시 열리지 않는다(will not be held again)는 뒷말이 단서다. one-shot은 \"단 한 번의\"이고, 잔을 비우자는 \"원샷\"은 Bottoms up!이다.",
+      "example": {
+        "en": "The store gave us a one-shot discount for opening day only.",
+        "ko": "그 가게는 개업일에만 단 한 번 할인을 해 주었다.",
+        "surface": "one-shot"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0326_c1",
+      "type": "cloze_choice",
+      "target": "w_bottoms_up#s1",
+      "stem": {
+        "en": "He raised his glass, shouted \"____!\" and drank it all in one go.",
+        "ko": "그는 잔을 들고 \"잔을 비우자!\"라고 외친 뒤 단숨에 다 마셨다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Bottoms up",
+          "isAnswer": true,
+          "from": "w_bottoms_up#s1",
+          "rationale": "정답. 잔의 바닥(bottom)이 위로 가도록 다 마시자는 말이다."
+        },
+        {
+          "id": "b",
+          "text": "One-shot",
+          "isAnswer": false,
+          "from": "w_one_shot#s1",
+          "rationale": "영어 one-shot은 \"단 한 번의\"라서 술자리에서 외치는 말로 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "Hands up",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"손 들어\"라서 잔을 비우는 상황과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "Thumbs up",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"좋아, 최고\"를 뜻하는 몸짓이라 잔을 비우자는 말이 아니다."
+        }
+      ],
+      "explanation": "drank it all in one go(단숨에 다 마셨다)가 단서다. 잔을 비우자는 말은 Bottoms up!이고, one-shot은 \"단 한 번의\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "대량 생성 배치 09"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0326_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0326_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v1",
+        "at": "2026-12-11"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-11"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "self_review",
+          "rev": 1,
+          "at": "2026-12-11",
+          "blind": "일치",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "대량 생성 배치 09"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}
