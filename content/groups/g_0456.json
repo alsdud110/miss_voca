@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 educate(교육하다)에서 나왔고 끝만 다르다. educated는 사람이 \"교육받은\", educational은 책·프로그램이 \"교육적인\"이다.",
+  "confusionReason": "둘 다 educate(교육하다)에서 나왔고 끝만 다르다. educated는 주로 사람이 \"교육받은\"(educated guess처럼 \"지식에 근거한\"으로도 쓴다), educational은 책·프로그램이 \"교육적인\"이다.",
   "comparison": [
     {
       "member": "w_educated#s1",
@@ -41,7 +41,7 @@
           "text": "educated",
           "isAnswer": false,
           "from": "w_educated#s1",
-          "rationale": "\"교육받은\"이라서 사람에게 쓴다. TV 프로그램이 교육을 받을 수는 없다."
+          "rationale": "\"교육받은\" 또는 \"지식에 근거한\"이라서 프로그램이 배울 거리를 준다는 뜻이 되지 않는다."
         },
         {
           "id": "c",
@@ -61,7 +61,7 @@
       "explanation": "\"아이들이 많이 배운다\"가 단서다. 프로그램이 배울 거리를 주므로 educational이다. educated는 사람이 \"교육받은\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -106,7 +106,7 @@
         "surface": "Educated"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: educated는 educated guess처럼 판단에도 씀. W: edible은 TV 프로그램과 무관",
+          "response": "일부 반영: X5 반영(혼동 이유·오답 해설에 추가 용법 명시). W는 오답 단어의 뜻을 알아야 지워지는 구성이라 출제 의도대로임. 품사·대명사·숫자 같은 문장 속 단서만으로 지워지지 않음"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: edible은 TV 프로그램의 성격을 나타내는 형용사로 즉시 배제된다.",
+          "response": "미반영: edible은 같은 형용사라 뜻을 알아야 지울 수 있다"
         }
       ],
       "revisions": [
@@ -149,6 +166,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: educated 추가 용법 반영"
         }
       ],
       "approval": null,
@@ -163,7 +186,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +200,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: educated는 사람 외에 추측·판단도 꾸밈",
+          "response": "반영: 혼동 이유를 \"주로 사람\" + educated guess 용법으로 수정"
         }
       ],
       "revisions": [
@@ -185,6 +216,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 혼동 이유에 educated 추가 용법 명시"
         }
       ],
       "approval": null,

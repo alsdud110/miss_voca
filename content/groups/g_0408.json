@@ -110,14 +110,14 @@
           "rationale": "treat의 다른 뜻이지만 사람에게 음식 등을 사 줄 때 쓴다."
         }
       ],
-      "explanation": "목적어가 나무이고 with oil이 붙었다. 물질을 약품 등으로 가공할 때 treat는 \"처리하다\"이다.",
+      "explanation": "처리되는 대상이 나무이고 with oil이 붙었다. 물질을 약품 등으로 가공할 때 treat는 \"처리하다\"이다.",
       "example": {
         "en": "The water is treated before it reaches our homes.",
         "ko": "물은 우리 집에 닿기 전에 먼저 처리된다.",
         "surface": "treated"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -174,7 +174,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -188,6 +188,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: 수동태라 나무는 목적어가 아니라 주어",
+          "response": "반영: 해설의 \"목적어가 나무\"를 \"처리되는 대상이 나무\"로 수정"
         }
       ],
       "revisions": [
@@ -196,6 +204,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 해설의 문법 용어 오류 수정"
         }
       ],
       "approval": null,

@@ -8,7 +8,7 @@
   "primaryCause": "sound",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "yolk의 l이 소리 나지 않아 두 단어의 발음이 같다. yoke는 \"멍에\", yolk는 달걀 \"노른자\"다.",
+  "confusionReason": "yolk의 l은 보통 소리 나지 않아 두 단어의 발음이 대개 같다. yoke는 \"멍에\", yolk는 달걀 \"노른자\"다.",
   "comparison": [
     {
       "member": "w_yoke#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_yolk#s1",
-      "point": "노른자 (l 묵음)"
+      "point": "노른자 (l은 보통 묵음)"
     }
   ],
   "questions": [
@@ -55,21 +55,21 @@
           "rationale": "철자가 닮은 joke에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "yolk는 달걀 \"노른자\"이고 l은 소리 나지 않는다. 발음이 같은 yoke는 \"멍에\"다.",
+      "explanation": "yolk는 달걀 \"노른자\"이고 l은 보통 소리 나지 않는다. 발음이 같은 yoke는 \"멍에\"다.",
       "example": {
         "en": "I only eat the yolk of a boiled egg.",
         "ko": "나는 삶은 달걀의 노른자만 먹는다.",
         "surface": "yolk"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
       "id": "q_0523_m2",
       "type": "meaning_choice",
       "target": "w_yoke#s1",
-      "context": null,
+      "context": "The two oxen pulled the plow together under a heavy wooden yoke.",
       "options": [
         {
           "id": "a",
@@ -83,7 +83,7 @@
           "text": "노른자",
           "isAnswer": false,
           "from": "w_yolk#s1",
-          "rationale": "발음이 같은 yolk의 뜻이다."
+          "rationale": "발음이 같은 yolk의 뜻이다. 소가 쟁기를 끄는 문맥과 맞지 않는다."
         },
         {
           "id": "c",
@@ -100,14 +100,14 @@
           "rationale": "노른자(yolk)와 섞어 달걀 쪽으로 짐작한 오답이다."
         }
       ],
-      "explanation": "yoke는 소의 목에 얹는 \"멍에\"이고, 비유로 \"속박\"도 된다. 발음이 같은 yolk는 \"노른자\"다.",
+      "explanation": "소 두 마리가 함께 쟁기를 끄는 문맥이니 yoke는 \"멍에\"다. 비유로 \"속박\"도 된다. 발음이 같은 yolk는 \"노른자\"다.",
       "example": {
         "en": "The farmer put a wooden yoke on the two cows.",
         "ko": "농부는 소 두 마리에 나무 멍에를 씌웠다.",
         "surface": "yoke"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5 yolk의 l을 발음하는 변이 발음 있음",
+          "response": "반영: \"l은 보통 소리 나지 않는다\"로 한정(그룹·해설)"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: \"l은 보통 소리 나지 않는다\"로 한정(그룹·해설)"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3 yoke가 yolk의 드문 대체 철자로 사전에 실림 / X5 발음",
+          "response": "반영: 소가 쟁기를 끄는 문맥(context)을 넣어 \"멍에\"로 한정, 발음 설명 한정"
         }
       ],
       "revisions": [
@@ -186,6 +208,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 소가 쟁기를 끄는 문맥(context)을 넣어 \"멍에\"로 한정, 발음 설명 한정"
         }
       ],
       "approval": null,

@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 \"얻다\"로 외우기 쉽다. earn은 일하거나 노력한 대가로 돈 등을 버는 것이고, gain은 체중·경험·속도처럼 점점 늘어 얻게 되는 것이다.",
+  "confusionReason": "둘 다 \"얻다\"로 외우기 쉽다. earn은 일하거나 노력한 대가로 돈 등을 버는 것이고, gain은 체중·경험·속도가 늘거나 접근권·통제력처럼 무언가를 얻게 되는 것으로 더 넓게 쓴다.",
   "comparison": [
     {
       "member": "w_earn#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_gain#s1",
-      "point": "점점 늘어 얻는다 (gain weight)"
+      "point": "늘어나거나 얻게 된다 (gain weight, gain access)"
     }
   ],
   "questions": [
@@ -61,7 +61,7 @@
       "explanation": "운동을 그만둬 체중이 는 것은 gain이다. earn은 일하거나 노력한 대가로 버는 것이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -106,7 +106,7 @@
         "surface": "earns"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: gain은 gain access처럼 즉시 얻는 경우에도 씀. W: learned·yearned는 체중 문맥과 무관",
+          "response": "일부 반영: X5 반영(혼동 이유·비교에서 \"점점\"을 빼고 넓은 획득으로 설명). W는 오답 단어의 뜻을 알아야 지워지는 구성이라 출제 의도대로임. 품사·대명사·숫자 같은 문장 속 단서만으로 지워지지 않음"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 혼동 이유·비교의 gain 설명 수정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: gain은 점차 증가에만 쓰지 않음(gain control, gain access)",
+          "response": "반영: 그룹 혼동 이유와 비교를 넓은 획득·증가로 수정"
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 혼동 이유·비교의 gain 설명 수정"
         }
       ],
       "approval": null,

@@ -12,7 +12,7 @@
     "sound"
   ],
   "difficulty": "intermediate",
-  "confusionReason": "세 단어 모두 -ent로 끝나고 철자가 한두 글자만 다르다. decent는 형용사 \"괜찮은\", descent는 명사 \"하강·혈통\", dissent는 명사 \"반대 의견\"이다.",
+  "confusionReason": "세 단어 모두 -ent로 끝나고 철자가 한두 글자만 다르다. decent는 형용사 \"괜찮은\", descent는 명사 \"하강·혈통\", dissent는 \"반대 의견\"(동사로는 \"반대하다\")이다.",
   "comparison": [
     {
       "member": "w_decent#s1",
@@ -28,7 +28,7 @@
     },
     {
       "member": "w_dissent#s1",
-      "point": "명사: 반대 의견 (dis-sent)"
+      "point": "반대 의견, 반대하다 (dis-sent)"
     }
   ],
   "questions": [
@@ -47,17 +47,17 @@
         },
         {
           "id": "b",
-          "text": "내려가는",
+          "text": "하강",
           "isAnswer": false,
           "from": "w_descent#s1",
-          "rationale": "descent(하강)와 철자가 닮아 생긴 함정이다."
+          "rationale": "철자가 닮은 descent의 뜻이다."
         },
         {
           "id": "c",
-          "text": "반대하는",
+          "text": "반대 의견",
           "isAnswer": false,
           "from": "w_dissent#s1",
-          "rationale": "dissent(반대 의견)와 발음이 닮아 생긴 함정이다."
+          "rationale": "발음이 닮은 dissent의 뜻이다."
         },
         {
           "id": "d",
@@ -67,14 +67,14 @@
           "rationale": "recent와 끝 철자가 같아 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "decent는 \"괜찮은, 쓸 만한\"이다. 철자가 닮은 descent는 \"하강\", dissent는 \"반대 의견\"이라는 명사다.",
+      "explanation": "decent는 \"괜찮은, 쓸 만한\"이다. 철자가 닮은 descent는 \"하강\", dissent는 \"반대 의견\"(동사로는 \"반대하다\")이다.",
       "example": {
         "en": "He found a decent job near his home.",
         "ko": "그는 집 근처에서 괜찮은 일자리를 구했다.",
         "surface": "decent"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -140,7 +140,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -154,6 +154,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X1 명사 descent를 \"내려가는\"으로 제시 / X4 dissent 동사 용법",
+          "response": "반영: 선택지를 혼동 상대의 실제 뜻(\"하강\", \"반대 의견\")으로 고치고 dissent 동사 용법 명시"
         }
       ],
       "revisions": [
@@ -162,6 +170,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 선택지를 혼동 상대의 실제 뜻(\"하강\", \"반대 의견\")으로 고치고 dissent 동사 용법 명시"
         }
       ],
       "approval": null,

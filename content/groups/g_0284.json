@@ -8,7 +8,7 @@
   "primaryCause": "pos",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 \"가치가 있는\"이라 같은 말로 알기 쉽다. worth는 전치사처럼 바로 명사나 -ing를 받고(worth seeing), worthy는 of가 필요하다(worthy of praise).",
+  "confusionReason": "둘 다 \"가치가 있는\"이라 같은 말로 알기 쉽다. worth는 바로 명사나 -ing를 받고(worth seeing), worthy는 주로 of와 함께 쓰거나(worthy of praise) to부정사를 받는다.",
   "comparison": [
     {
       "member": "w_worth#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_worthy#s1",
-      "point": "worthy of + 명사 (worthy of praise)"
+      "point": "worthy of + 명사 (worthy of praise), worthy to ~"
     }
   ],
   "questions": [
@@ -41,7 +41,7 @@
           "text": "worthy",
           "isAnswer": false,
           "from": "w_worthy#s1",
-          "rationale": "worthy는 of와 함께 쓴다(worthy of a visit). 바로 -ing를 받지 않는다."
+          "rationale": "worthy는 of나 to부정사와 함께 쓴다(worthy of a visit). 바로 -ing를 받지 않는다."
         },
         {
           "id": "c",
@@ -58,10 +58,10 @@
           "rationale": "\"받을 만한\"이지만 deserving of ~로 쓰고 바로 -ing를 받지 않는다."
         }
       ],
-      "explanation": "빈칸 바로 뒤에 visiting(-ing)이 온다. -ing를 바로 받는 것은 worth이고, worthy는 of가 있어야 한다.",
+      "explanation": "빈칸 바로 뒤에 visiting(-ing)이 온다. -ing를 바로 받는 것은 worth이고, worthy는 of나 to부정사와 함께 쓴다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -85,7 +85,7 @@
           "text": "worth",
           "isAnswer": false,
           "from": "w_worth#s1",
-          "rationale": "worth는 of 없이 바로 명사를 받는다(worth praising). worth of로 쓰지 않는다."
+          "rationale": "형용사처럼 쓰는 worth는 of 없이 바로 명사나 -ing를 받는다(worth praising). be worth of praise라고 쓰지 않는다."
         },
         {
           "id": "c",
@@ -102,10 +102,10 @@
           "rationale": "\"~할 수 있는\"이라 행동이 칭찬을 할 수 있다는 엉뚱한 뜻이 된다."
         }
       ],
-      "explanation": "빈칸 뒤에 of가 있다. of와 함께 \"~을 받을 만한\"을 만드는 것은 worthy이고, worth는 of 없이 쓴다.",
+      "explanation": "빈칸 뒤에 of가 있다. of와 함께 \"~을 받을 만한\"을 만드는 것은 worthy이고, 형용사처럼 쓰는 worth는 of 없이 쓴다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: worthy는 to부정사와도 쓴다. W: worth만 동명사를 받아 구조만으로 정답이 나온다.",
+          "response": "일부 반영: worthy 설명에 to부정사를 추가. 구조 차이(worth+-ing / worthy of)가 이 pos 그룹의 출제 의도라 W는 미반영."
         }
       ],
       "revisions": [
@@ -148,6 +156,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: worthy 설명에 to부정사 결합 추가"
         }
       ],
       "approval": null,
@@ -162,7 +176,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -176,6 +190,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: a week's worth of처럼 명사 worth는 of와 쓴다. X5: worthy도 단독·to부정사로 쓴다. W: valuable·capable이 약하다.",
+          "response": "일부 반영: worth 해설을 형용사 용법으로 한정. valuable·capable은 같은 형용사 자리에 들어가 뜻을 알아야 지워지므로 유지."
         }
       ],
       "revisions": [
@@ -184,6 +206,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: worth 해설을 형용사 용법(be worth)으로 한정"
         }
       ],
       "approval": null,

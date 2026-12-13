@@ -43,7 +43,7 @@
           "text": "지원하다",
           "isAnswer": false,
           "from": "w_apply#s1",
-          "rationale": "아는 뜻 \"지원하다\"에서 떠올린 함정이다. 지원은 apply for로 쓴다."
+          "rationale": "아는 뜻 \"지원하다\"에서 떠올린 함정이다. 지원은 apply for(직책·장학금)나 apply to(기관)로 쓰고, 규칙을 목적어로 받지 않는다."
         },
         {
           "id": "c",
@@ -60,14 +60,14 @@
           "rationale": "규칙이라는 문맥에서 떠올리기 쉽지만 propose의 뜻이다."
         }
       ],
-      "explanation": "규칙(rule)을 목적어로 한 apply는 \"적용하다\"이다. \"지원하다\"는 apply for로 쓴다.",
+      "explanation": "규칙(rule)을 목적어로 한 apply는 \"적용하다\"이다. \"지원하다\"는 apply for a job, apply to a university처럼 쓴다.",
       "example": {
         "en": "The new law applies to all drivers.",
         "ko": "새 법은 모든 운전자에게 적용된다.",
         "surface": "applies"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -133,7 +133,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -147,6 +147,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: 지원하다=apply for만 있는 것처럼 설명, apply to도 있음",
+          "response": "반영: apply for/apply to를 함께 설명"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 b 해설·해설에 apply to 용법 추가"
         }
       ],
       "approval": null,

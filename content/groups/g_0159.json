@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: coat·cast가 쉽게 제거됨",
+          "response": "미반영: 오답 단어의 뜻을 알아야 지울 수 있는 오답이라 출제 의도대로다(품사·문형 단서로 지워지지 않음)."
         }
       ],
       "revisions": [

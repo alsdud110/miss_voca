@@ -10,7 +10,7 @@
     "spelling"
   ],
   "difficulty": "intermediate",
-  "confusionReason": "c와 s 한 글자만 다르다. -ce로 끝나는 device는 명사 \"장치\", -se로 끝나는 devise는 동사 \"고안하다\"이다.",
+  "confusionReason": "c와 s 한 글자만 다르다. -ce로 끝나는 device는 명사 \"장치\", -se로 끝나는 devise는 주로 동사 \"고안하다\"이다.",
   "comparison": [
     {
       "member": "w_device#s1",
@@ -28,7 +28,7 @@
       "target": "w_devise#s1",
       "stem": {
         "en": "The team must ____ a plan to cut costs.",
-        "ko": "그 팀은 비용을 줄일 계획을 고안해야 한다."
+        "ko": "그 팀은 비용을 절감할 방안을 고안해야 한다."
       },
       "options": [
         {
@@ -63,7 +63,7 @@
       "explanation": "계획을 \"고안하다\"라는 동사가 필요하다. 동사는 -se로 끝나는 devise다. -ce로 끝나는 device는 명사 \"장치\"다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -87,7 +87,7 @@
           "text": "devise",
           "isAnswer": false,
           "from": "w_devise#s1",
-          "rationale": "동사 \"고안하다\"라 This small 뒤 명사 자리와 맞지 않는다."
+          "rationale": "주로 동사 \"고안하다\"로 쓰고, 명사로는 법률 용어 \"유증\"이라 번역하는 기기를 가리킬 수 없다."
         },
         {
           "id": "c",
@@ -107,7 +107,7 @@
       "explanation": "This small 뒤에 번역하는 기기를 가리키는 명사가 와야 한다. 명사 \"장치\"는 -ce로 끝나는 device다. devise는 동사 \"고안하다\"다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: deviate가 \"목적어를 바로 받지 않는다\"는 단정. 사전에 타동사 용법이 있다"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X7 번역 어색",
+          "response": "반영: 번역을 \"비용을 절감할 방안을 고안해야 한다\"로 고침"
         }
       ],
       "revisions": [
@@ -156,6 +164,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: deviate 오답 해설의 문법 단정을 뜻 중심으로 고침"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 번역을 \"비용을 절감할 방안을 고안해야 한다\"로 고침"
         }
       ],
       "approval": null,
@@ -170,7 +184,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -184,6 +198,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: divide를 동사라 명사 자리와 맞지 않는다고 단정. divide는 명사(격차)도 있다"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X4/X5 devise에도 법률 명사 용법(유증)",
+          "response": "반영: devise를 \"주로 동사\"로 한정하고 명사 뜻으로도 맞지 않는 이유를 씀"
         }
       ],
       "revisions": [
@@ -198,6 +220,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: divide 오답 해설의 품사 단정을 뜻 중심으로 고침"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: devise를 \"주로 동사\"로 한정하고 명사 뜻으로도 맞지 않는 이유를 씀"
         }
       ],
       "approval": null,

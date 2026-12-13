@@ -103,11 +103,11 @@
       "explanation": "contemptuous는 사람이나 태도가 \"경멸하는\"이다. 경멸받을 대상에 쓰는 말은 contemptible \"경멸할 만한\"이다.",
       "example": {
         "en": "She gave him a contemptuous look and walked away.",
-        "ko": "그녀는 그에게 경멸하는 눈빛을 보내고 가 버렸다.",
+        "ko": "그녀는 그를 경멸하는 눈빛으로 바라보고는 자리를 떴다.",
         "surface": "contemptuous"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -164,7 +164,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +178,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7 직역투 번역",
+          "response": "반영: 예문 번역 수정"
         }
       ],
       "revisions": [
@@ -186,6 +194,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 예문 번역 수정"
         }
       ],
       "approval": null,

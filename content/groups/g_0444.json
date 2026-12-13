@@ -8,7 +8,7 @@
   "primaryCause": "polarity",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "dis-를 부정으로 보고 \"관심 없는\"으로 짐작하기 쉽다. 표준적인 뜻은 이해관계가 없어 \"공정한\"이다. \"관심 없는\"은 uninterested다.",
+  "confusionReason": "dis-를 부정으로 보고 \"관심 없는\"으로 짐작하기 쉽다. disinterested를 \"관심 없는\"으로 쓰는 경우도 있고, 반대로 uninterested를 \"공정한\"으로 쓴 예도 있어 논란이 있다. 표준적으로 disinterested는 이해관계가 없어 \"공정한\", uninterested는 \"관심 없는\"이다.",
   "comparison": [
     {
       "member": "w_disinterested#s1",
@@ -61,53 +61,8 @@
       "explanation": "\"어느 쪽 편도 들어서는 안 된다\"가 단서다. 이해관계 없이 공정하다는 뜻이므로 disinterested다. uninterested는 \"관심 없는\"이다.",
       "example": null,
       "difficulty": "advanced",
-      "rev": 1,
-      "status": "struct_passed"
-    },
-    {
-      "id": "q_0444_m1",
-      "type": "meaning_choice",
-      "target": "w_uninterested#s1",
-      "context": "The kids were uninterested in the museum tour and kept asking to go home.",
-      "options": [
-        {
-          "id": "a",
-          "text": "관심 없는",
-          "isAnswer": true,
-          "from": "w_uninterested#s1",
-          "rationale": "정답. 흥미나 관심이 없다는 뜻이다."
-        },
-        {
-          "id": "b",
-          "text": "공정한",
-          "isAnswer": false,
-          "from": "w_disinterested#s1",
-          "rationale": "접두사만 다른 disinterested의 뜻이다. 박물관 관람에 공정하다는 말은 뜻이 통하지 않는다."
-        },
-        {
-          "id": "c",
-          "text": "이기적인",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "interest(이익)에서 self-interested(이기적인)를 떠올리기 쉬운 오답이다."
-        },
-        {
-          "id": "d",
-          "text": "실망한",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "un-/dis-가 붙은 감정 형용사 disappointed(실망한)와 섞어 떠올리기 쉬운 오답이다."
-        }
-      ],
-      "explanation": "아이들이 관람 내내 집에 가자고 졸랐다. uninterested는 \"관심 없는\"이다. 접두사만 다른 disinterested는 이해관계가 없어 \"공정한\"이다.",
-      "example": {
-        "en": "He looked uninterested during the whole meeting.",
-        "ko": "그는 회의 내내 관심 없어 보였다.",
-        "surface": "uninterested"
-      },
-      "difficulty": "advanced",
       "rev": 2,
-      "status": "struct_passed"
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -119,42 +74,6 @@
   "status": "struct_passed",
   "history": {
     "q_0444_c1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
-        {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
-          "at": "2026-12-11",
-          "by": "claude",
-          "summary": "대량 생성 배치 13"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
-    "q_0444_m1": {
       "generation": {
         "by": "claude",
         "model": "claude-opus-5-5",
@@ -175,8 +94,25 @@
           "rev": 1,
           "at": "2026-12-11",
           "blind": "일치",
-          "verdict": "fixed",
-          "notes": "X3: Dictionary.com uninterested 2 \"not personally concerned\"(무표시) → 공정한이 정답 후보. 문맥 문장 추가"
+          "verdict": "pass",
+          "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: Merriam-Webster에 disinterested의 \"관심 없는\" 뜻도 있고 Usage Guide에 논란 설명",
+          "response": "반영: 혼동 이유에 \"관심 없는\" 용법과 그 논란을 명시. 정답(공정한)은 판사 문맥으로 그대로 성립"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3: American Heritage Dictionary의 uninterested 용법 주석에는 어느 쪽도 편들지 않는 공정한 의미로 쓰이는 논란 용법이 명시된다. 판사는 uninterested and must not favor either side도 해당 의미로 성립한다. https://ahdictionary.com/word/search.html?q=uninterested / X4: uninterested를 관심 없음으로만 제한했다. / X5: 반대 방향의 논란 용법도 존재한다.",
+          "response": "탈락: uninterested를 \"이해관계 없는(공정한)\"으로 쓰는 용법이 사전 용법 주석에 실려 있어 판사 문맥에 들어갈 수 있다. 같은 문항 두 번째 X3이고, 그룹 멤버라 오답에서 뺄 수 없어 문맥 보강으로 해결되지 않는다"
         }
       ],
       "revisions": [
@@ -190,7 +126,13 @@
           "rev": 2,
           "at": "2026-12-11",
           "by": "claude",
-          "summary": "자체 검수 반영: 문맥 추가: uninterested에 \"개인적 이해관계가 없는\"(사전 미표시 뜻) 쓰임이 있어 오답 \"공정한\"이 문맥 없이 정답 후보가 될 수 있음"
+          "summary": "GPT 2차 검수 반영: 혼동 이유에 disinterested의 논란 용법 명시"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 3차 재검수로 탈락: uninterested의 \"공정한\" 논란 용법 때문에 복수 정답(두 번째 X3)"
         }
       ],
       "approval": null,

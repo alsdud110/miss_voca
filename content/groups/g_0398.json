@@ -36,14 +36,14 @@
           "text": "계층",
           "isAnswer": true,
           "from": "w_class#s2",
-          "rationale": "정답. working class는 일해서 생계를 꾸리는 \"노동자 계층\"이다."
+          "rationale": "정답. working class는 \"노동자 계층\"이라는 사회 계층이다."
         },
         {
           "id": "b",
           "text": "수업",
           "isAnswer": false,
           "from": "w_class#s1",
-          "rationale": "아는 뜻 \"수업\"에서 떠올린 함정이다. 세금이 수업에 타격을 준다는 말은 되지 않는다."
+          "rationale": "아는 뜻 \"수업\"에서 떠올린 함정이다. the working class는 수업이 아니라 사회 계층을 가리키는 고정 표현이다."
         },
         {
           "id": "c",
@@ -60,14 +60,14 @@
           "rationale": "working에서 떠올리기 쉽지만 class의 뜻이 아니다."
         }
       ],
-      "explanation": "세금의 타격을 받는 the working class는 \"노동자 계층\"이다. 아는 뜻 \"수업, 반\"과는 다른 쓰임이다.",
+      "explanation": "세금의 타격을 받는 the working class는 \"노동자 계층\"이라는 사회 계층이다. 아는 뜻 \"수업, 반\"과는 다른 쓰임이다.",
       "example": {
         "en": "Many people in the middle class own their homes.",
-        "ko": "중산 계층의 많은 사람이 자기 집을 가지고 있다.",
+        "ko": "중산층의 많은 사람이 자기 집을 가지고 있다.",
         "surface": "class"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -133,7 +133,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -147,6 +147,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X2/X4/X7: working class 정의, 오답 해설 근거, 중산 계층 번역",
+          "response": "반영: working class를 \"노동자 계층\"이라는 사회 계층으로 설명하고 2번 해설·예문 번역(중산층) 수정"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: working class를 \"노동자 계층\"이라는 사회 계층으로 설명하고 2번 해설·예문 번역(중산층) 수정"
         }
       ],
       "approval": null,

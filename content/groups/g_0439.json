@@ -25,7 +25,7 @@
       "type": "cloze_choice",
       "target": "w_tall#s1",
       "stem": {
-        "en": "My brother is only twelve, but he is already 175 centimeters ____.",
+        "en": "My little brother is only twelve, but he is already 175 centimeters ____.",
         "ko": "내 남동생은 겨우 열두 살인데 벌써 키가 175센티미터다."
       },
       "options": [
@@ -61,7 +61,7 @@
       "explanation": "사람의 키를 센티미터로 말하고 있다. 사람 키는 tall이다. high는 가격·수치·위치가 높을 때 쓴다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7: My brother는 형·오빠·남동생 모두 가능",
+          "response": "반영: 영어 문장을 My little brother로 바꿔 \"남동생\" 번역과 맞춤"
         }
       ],
       "revisions": [
@@ -148,6 +156,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 빈칸 문장을 My little brother로 수정"
         }
       ],
       "approval": null,
@@ -176,6 +190,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: tall·heavy·deep은 가격에 쓰지 않아 쉽게 제거",
+          "response": "미반영: 오답 단어의 뜻을 알아야 지워지는 구성이라 출제 의도대로임. 품사·대명사·숫자 같은 문장 속 단서만으로 지워지지 않음"
         }
       ],
       "revisions": [

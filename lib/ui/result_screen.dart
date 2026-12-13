@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../ads/ads.dart';
 import '../data/content.dart';
 import '../theme/tokens.dart';
 import 'paper.dart';
@@ -81,17 +82,25 @@ class ResultScreen extends StatelessWidget {
                 ),
               ),
           ],
-          // TODO(PART 6): 결과 화면 배너 광고, 결과 이미지 공유. 풀이·해설 도중에는 광고를 내지 않는다.
-          // TODO(PART 4): 틀린 문제를 오답노트에 저장하고 "오답노트로" 버튼을 단다.
+          // TODO: 결과 이미지 공유, "오답노트로" 버튼.
         ],
       ),
       bottomNavigationBar: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(Gap.m),
-          child: FilledButton(
-            onPressed: () => Navigator.of(context).pop(),
-            child: const Text('홈으로'),
-          ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Padding(
+              padding: const EdgeInsets.all(Gap.m),
+              child: SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: () => Navigator.of(context).pop(),
+                  child: const Text('홈으로'),
+                ),
+              ),
+            ),
+            const ResultBanner(),
+          ],
         ),
       ),
     );

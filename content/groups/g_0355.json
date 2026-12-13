@@ -8,15 +8,15 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 무언가를 가지고 움직이는 동작이다. bring은 말하는 사람 쪽으로 \"가져오다\", take는 다른 곳으로 \"가져가다\"이다.",
+  "confusionReason": "둘 다 무언가를 가지고 움직이는 동작이다. bring은 말하는 사람·듣는 사람 쪽이나 이야기의 기준이 되는 곳으로 \"가져오다\"이고, take는 그 기준에서 다른 곳으로 \"가져가다\"이다.",
   "comparison": [
     {
       "member": "w_bring#s1",
-      "point": "이쪽(말하는 사람 쪽)으로 가져오다"
+      "point": "기준이 되는 곳(말하는 사람·듣는 사람·목적지) 쪽으로 가져오다"
     },
     {
       "member": "w_take#s1",
-      "point": "저쪽(다른 곳)으로 가져가다"
+      "point": "기준에서 다른 곳으로 가져가다"
     }
   ],
   "questions": [
@@ -61,7 +61,7 @@
       "explanation": "me와 from the kitchen이 단서다. 부엌에서 나에게 가져오는 것이므로 bring이다. take는 다른 곳으로 가져가는 것이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -106,7 +106,7 @@
         "surface": "Take"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: bring 기준점 단정 / W: ring·sing 관련 낮음",
+          "response": "일부 반영: 혼동 이유·비교의 이동 기준을 말하는 사람·듣는 사람·목적지로 넓힘(ring·sing 오답은 뜻으로 지워지는 출제 의도라 유지)"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: sing과 ring은 물 한 잔을 부엌에서 가져오는 동작과 무관하며 바로 배제된다.",
+          "response": "미반영: ring·sing은 같은 동사라 뜻을 알아야 지울 수 있다"
         }
       ],
       "revisions": [
@@ -149,6 +166,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 혼동 이유·비교의 이동 기준을 말하는 사람·듣는 사람·목적지로 넓힘(ring·sing 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "approval": null,
@@ -163,7 +186,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +200,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: bring은 목적지로 가져가는 상황에도 쓰임",
+          "response": "반영: 혼동 이유·비교의 이동 기준을 문맥상 기준점으로 넓힘"
         }
       ],
       "revisions": [
@@ -185,6 +216,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 혼동 이유·비교의 이동 기준을 문맥상 기준점으로 넓힘"
         }
       ],
       "approval": null,

@@ -9,11 +9,11 @@
   "primaryCause": "polysemy",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "tip을 식당에서 주는 \"팁(봉사료)\"으로만 알기 쉽다. 가느다란 것의 \"끝\", 쓸모 있는 \"조언\"이라는 뜻으로도 쓴다.",
+  "confusionReason": "tip을 식당에서 주는 \"팁(사례금)\"으로만 알기 쉽다. 가느다란 것의 \"끝\", 쓸모 있는 \"조언\"이라는 뜻으로도 쓴다.",
   "comparison": [
     {
       "member": "w_tip#s1",
-      "point": "봉사료 (식당에서 주는 팁)"
+      "point": "식당 등에서 고마움의 뜻으로 주는 사례금 (팁)"
     },
     {
       "member": "w_tip#s2",
@@ -40,10 +40,10 @@
         },
         {
           "id": "b",
-          "text": "봉사료",
+          "text": "사례금",
           "isAnswer": false,
           "from": "w_tip#s1",
-          "rationale": "아는 뜻 \"팁(봉사료)\"에서 떠올린 함정이다."
+          "rationale": "아는 뜻 \"팁(사례금)\"에서 떠올린 함정이다."
         },
         {
           "id": "c",
@@ -60,14 +60,14 @@
           "rationale": "펜에서 짐작하기 쉽지만 cap이다. tip의 뜻이 아니다."
         }
       ],
-      "explanation": "the tip of my pen은 \"펜 끝\"이다. 아는 뜻 \"봉사료\"로는 펜이 부러졌다는 문장이 통하지 않는다.",
+      "explanation": "the tip of my pen은 \"펜 끝\"이다. 아는 뜻 \"팁(사례금)\"으로는 펜이 부러졌다는 문장이 통하지 않는다.",
       "example": {
         "en": "I burned the tip of my finger on the stove.",
         "ko": "나는 난로에 손가락 끝을 데었다.",
         "surface": "tip"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -85,10 +85,10 @@
         },
         {
           "id": "b",
-          "text": "봉사료",
+          "text": "사례금",
           "isAnswer": false,
           "from": "w_tip#s1",
-          "rationale": "아는 뜻 \"팁(봉사료)\"에서 떠올린 함정이다. 돈을 아끼는 방법이라는 문맥과 맞지 않는다."
+          "rationale": "아는 뜻 \"팁(사례금)\"에서 떠올린 함정이다. 돈을 아끼는 방법이라는 문맥과 맞지 않는다."
         },
         {
           "id": "c",
@@ -105,14 +105,14 @@
           "rationale": "saving money(돈 아끼기)에서 짐작하기 쉽지만 tip의 뜻이 아니다."
         }
       ],
-      "explanation": "a useful tip for ~ing는 \"~하는 데 쓸모 있는 조언\"이다. 아는 뜻 \"봉사료\"와 헷갈리지 않도록 for 뒤 내용을 본다.",
+      "explanation": "a useful tip for ~ing는 \"~하는 데 쓸모 있는 조언\"이다. 아는 뜻 \"팁(사례금)\"과 헷갈리지 않도록 for 뒤 내용을 본다.",
       "example": {
         "en": "My teacher gave me a tip for remembering new words.",
         "ko": "선생님이 새 단어를 외우는 데 도움이 되는 조언을 해 주셨다.",
         "surface": "tip"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -133,7 +133,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -147,6 +147,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7: 봉사료는 service charge와 혼동",
+          "response": "반영: tip의 식당 뜻을 \"봉사료\"→\"사례금(팁)\"으로 고쳐 service charge와 구분"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: tip의 식당 뜻을 \"봉사료\"→\"사례금(팁)\"으로 고쳐 service charge와 구분"
         }
       ],
       "approval": null,
@@ -169,7 +183,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -183,6 +197,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7: 봉사료는 service charge와 혼동",
+          "response": "반영: tip의 식당 뜻을 \"봉사료\"→\"사례금(팁)\"으로 고쳐 service charge와 구분"
         }
       ],
       "revisions": [
@@ -191,6 +213,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: tip의 식당 뜻을 \"봉사료\"→\"사례금(팁)\"으로 고쳐 service charge와 구분"
         }
       ],
       "approval": null,

@@ -25,10 +25,19 @@ lib/
   quiz/deck.dart             출제: 선택지 섞기, 오늘의 5문제(StableRng+stableHash), 조건별 무작위
   ui/paper.dart              시험지 머리말(ExamHeader), 이중 괘선, ①②③④
   ui/home_screen.dart        홈: 오늘의 5문제, 자유 퀴즈, 난이도별, 헷갈리는 이유별
-  ui/quiz_screen.dart        문제 화면 + 해설 시트(다음 버튼은 시트 하단 고정)
+  ui/quiz_screen.dart        문제 화면(답 고르면 채점 + 하단 바 해설 보기·다음, D25) + 해설 시트
   ui/result_screen.dart      점수, 틀린 문제
-assets/data/                 앱 번들 데이터 (manifest/words/groups/questions.json)
-test/                        content(번들 구조), deck(출제 규칙·골든·분포), app_flow(위젯 흐름)
+  ui/wrong_notes_screen.dart 오답노트 탭(그룹별·많이 틀린 순, 학습 완료·다시 풀기)
+  data/wrong_notes.dart      오답 기록(shared_preferences JSON, D28)
+  data/stats.dart            성적 합계·연속 학습일(shared_preferences, D29)
+  ui/report_screen.dart      성적표 탭
+  ui/error_report.dart       문제 오류 신고 메일(D30)
+  ads/ads.dart               광고(D33): 결과 배너 ResultBanner, 3번에 1번 전면 광고. release만 실제 ID
+  ui/share_screen.dart       문제 공유 이미지(9:16·1:1, share_plus, D32)
+  ui/speech.dart             발음 듣기(flutter_tts, D31) SpeakButton
+  ui/settings_screen.dart    설정 탭: 문의, 개인정보처리방침, 오픈소스 라이선스, 출처, 버전
+assets/data/                 앱 번들 데이터 (manifest/words/groups/questions.json). `dart run tool/export.dart`로 생성
+test/                        content(번들 구조), deck(출제 규칙·골든·분포), app_flow(위젯 흐름, test/fixtures/sample 예시 6문제로 돈다)
 ```
 
 ## 지켜야 할 규칙
@@ -36,14 +45,14 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - **오늘의 5문제는 모든 기기에서 같아야 한다.** `dart:math Random(seed)`나 `String.hashCode`를 쓰지 않는다. `StableRng`(mulberry32)·`stableHash`(FNV-1a)만 쓴다. `deck_test`의 골든 값이 깨지면 알고리즘이 바뀐 것이다.
 - 문제의 그룹 ID는 별도 필드 없이 문제 ID에서 얻는다(`q_0012_m1` → `g_0012`).
 - **문제·그룹·단어 ID는 한 번 배포되면 바꾸거나 재사용하지 않는다.**
-- 앱 번들에는 사람이 승인한(`approved`) 문제만 들어간다. 이력·검수 필드는 번들에 넣지 않는다.
+- 앱 번들에는 구조 검증을 통과한(`struct_passed`) 문제만 들어간다(D26, 사람 승인 단계 없음). `drafted`·`rejected`는 넣지 않는다. 이력·검수 필드는 번들에 넣지 않는다.
 - 한국어 뜻·해설·예문은 직접 쓴다. 상용 사전 문구를 옮기지 않는다(D13, D15).
 - 광고는 결과 화면에서만. 풀이·해설 도중 금지.
 - 패키지를 추가하면 이유를 MASTER_PLAN 의사결정 표에 남긴다.
 
 ## 현재 상태 (2026-12-11, 뼈대)
-- 동작: 홈 → 오늘의 5문제/자유 퀴즈/난이도별/이유별 → 문제 → 해설 시트 → 결과 → 홈. 오답노트·성적표·설정 탭은 자리만 있다.
-- **`assets/data`는 개발용 예시 데이터다**(5그룹·6문제, `manifest.sample: true`, 홈에 빨간 안내 표시). 검수를 거치지 않았다. PART 1의 내보내기 스크립트가 만든 승인본으로 교체해야 하며, 출시 번들에서 `sample`은 반드시 false다.
+- 동작: 홈 → 오늘의 5문제/자유 퀴즈/난이도별/이유별 → 문제 → 채점(해설 보기는 선택) → 결과 → 홈. 오답노트(D28)·성적표(D29)·설정 동작. 설정의 화면 모드(PART 2)·광고 제거(PART 6)는 아직 없다. 문의 메일 alsdudlove010@gmail.com, 개인정보처리방침 https://alsdud110.github.io/miss_voca/privacy/ (Pages 켜야 열림).
+- `assets/data`는 실제 콘텐츠다(2026-12-11 내보내기: 단어 909·그룹 521·문제 1013, dataVersion 0.1.0, `sample: false`). 콘텐츠를 고치면 `dart run tool/validate.dart --mark` → `dart run tool/export.dart` 순서로 다시 만든다. 예전 예시 6문제는 `test/fixtures/sample`로 옮겼다.
 - 상태 관리는 아직 setState. Riverpod 도입은 PART 3 착수 때 확정(문서 02 7절).
 - 앱 ID: `com.missvoca.app` (Android applicationId·namespace, iOS bundle id). 표시 이름 "미스보카".
 - 디자인(1차): 수능 시험지 방향. 글꼴 나눔명조·나눔손글씨 펜(D22). 빨간펜 채점(`ui/pen.dart`), OMR 답안 줄(`ui/paper.dart`).
@@ -51,12 +60,17 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - 텍스트 애니메이션은 `ui/text_anim.dart`(10종). 한 화면에 2개 안팎. 빈 화면은 `EmptyState`(정가운데).
 - 아이콘·다크 모드 없음(PART 2).
 
+## 스토어 자료
+- 개인정보처리방침: `docs/privacy/index.html`(한·영). GitHub Pages(main, /docs)로 `https://alsdud110.github.io/miss_voca/privacy/`에 게시. 다른 앱과 같은 방식
+- app-ads.txt는 계정 공용 `https://alsdud110.github.io/app-ads.txt`에 이미 있다
+- `docs/store/`: listing.md(스토어 문구·개인정보 항목 작성 안), screenshots/ios·android
+
 ## 다음에 할 일 (코드의 TODO(PART n) 참조)
-- PART 1: `tool/`에 Dart 검증 스크립트(V01~)·내보내기 스크립트, HTML 검수 도구
+- PART 1: 검증·내보내기 완료. HTML 검수 도구는 D26으로 선택 사항
 - PART 2: 색 대비 측정, 다크 모드, 빨간펜 채점 애니메이션, 아이콘
-- PART 3: TTS(flutter_tts), 문제 공유·오류 신고, Riverpod 여부
-- PART 4: SQLite 풀이 기록, 오답노트, 성적표
-- PART 6: AdMob, 광고 제거 인앱결제, 출처 고지, 개인정보처리방침
+- PART 3: 결과 이미지 공유, Riverpod 여부. 문제 공유(D32)·발음 듣기(D31)·오류 신고 완료(D30, 받는 주소 확정 필요)
+- PART 4: 오답노트·성적표 완료(shared_preferences, D28·D29). SQLite는 보류
+- PART 6: AdMob 완료(D33). 남은 것: 광고 제거 인앱결제·구매 복원, GitHub Pages 켜기
 
 ## 작업 방식
 - git commit/push는 조직 정책으로 막혀 있다. 사용자에게 `!` 명령을 안내한다.
@@ -65,12 +79,12 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 ## 콘텐츠 작업 (PART 1)
 - 원본: `content/words.json`, `content/groups/g_XXXX.json`(그룹+문제+이력), `content/candidates.jsonl`(후보 75개). 앱 번들(`assets/data`)과 분리돼 있다.
 - 구조 검증: `dart run tool/validate.dart` (V01~V16). `--mark`는 오류 없는 drafted 문제를 struct_passed로 올리고 이력에 남긴다. 규칙별 검출 테스트는 `test/validate_test.dart`.
-- **D23: Codex 교차 검수는 보류.** 흐름은 Claude 생성 → 구조 검증 → 사람 전수 검수 → 승인 → 내보내기.
+- **D23: Codex 교차 검수는 보류.** 흐름은 Claude 생성 → 구조 검증 → (외부 검수) → 내보내기. 사람 승인 단계는 D26으로 뺐다.
 - 현재(2026-12-11): 527그룹·1054문제 struct_passed(시범 22문제 + 대량 생성 16배치, gen-v1, 지침 content/GENERATION_BRIEF.md). Claude 자체 검수(round2) 반영 → 1048문제 struct_passed(105 수정, 6 탈락). 사람 검수 전. 결과 content/review/round2/claude/SUMMARY.md. 복수 정답 기준은 D24. 출처 확인(2단계, `history.sources`)과 사람 검수가 남았다. 다음 할 일은 HTML 검수 도구(D19)와 내보내기 스크립트.
-- Claude는 자기 문제를 승인하지 않는다. 사람이 수정을 지시할 때만 고치고 `rev`를 올린다.
+- GPT 2차 공개 검수(round3, 2026-12-11) 반영: 1048문제 점검, 418건 지적 → 반영 251·일부 59·미반영 106·탈락 2(q_0069_c1, q_0372_c1). 현재 1046 struct_passed, 9 rejected. W는 품사·대명사·숫자 단서로만 지워질 때만 반영. 처리표 content/review/round3/apply_*.md.
+- GPT 3차 재검수(round4, 수정본 336문항): 60건 지적 → 반영 20·일부 5·미반영 27·탈락 8(q_0078_c1, q_0269_c1, q_0444_c1, q_0464_c1, q_0472_c1, q_0476_c1, q_0510_c1, q_0524_c1). 처리표 content/review/round4/apply_*.md. 이후 대표 지시로 round4에서 고친 25문항은 파일에서 삭제(미배포라 가능, 이 ID들은 재사용 금지: q_0008_c1 q_0014_c1 q_0018_c1 q_0053_c1 q_0068_c1 q_0078_m1 q_0103_c1 q_0156_m1 q_0177_c1 q_0188_m1 q_0197_c1 q_0301_c1 q_0304_m1 q_0371_c1 q_0386_m1 q_0403_m1 q_0403_m2 q_0404_c1 q_0444_m1 q_0458_m1 q_0479_m1 q_0479_c1 q_0489_c1 q_0515_m1 q_0565_c1). 현재 1013 struct_passed, 17 rejected. 살아 있는 문항이 없는 그룹 6개(g_0078, g_0188, g_0304, g_0403, g_0444, g_0479)는 내보내기에서 빼야 한다.
 
 ## 다음 세션 인계 (2026-12-11)
-- 사용자가 `content/review/round3_gpt_2차검수.txt`(1048문제, 지시문 포함)를 GPT에 맡겼다. 결과(문제 있는 문항만 한 줄 JSON: `{"id","fail","notes","fix"}` + 마지막 줄 `{"checked","reported"}`)를 새 세션에 붙여 준다.
-- 처리 방법: `checked`가 1048보다 적으면 빠진 범위를 알린다. 지적을 문제별로 정리하고, 근거가 맞으면 고친다(rev+1, status drafted, `revisions`에 "GPT 2차 검수 반영", `reviews`에 `{"by":"gpt","kind":"external_open","rev":검수 rev,"at":날짜,"notes":...}`). 정답이 하나로 안 갈리면 탈락(rejected, 지우지 않음). 근거 없는 지적은 반영하지 않고 이유를 남긴다. 끝나면 `dart run tool/validate.dart --mark`, `flutter test`.
+- GPT 2차 검수 반영 완료. 새로 쓴 문장·교체 오답(약 310문항, round3 이력에 rev 증가)은 사람 검수 때 우선 확인.
 - 자체 검수 보고서: `content/review/round2/claude/` (SUMMARY.md, review_01~11.md). 생성·검수 지침: `content/GENERATION_BRIEF.md`, `content/REVIEW_BRIEF.md`.
-- 그 뒤 할 일: 사람 승인 방식 결정(샘플 검수 후 일괄 승인 등) → 내보내기 스크립트(승인 문제만 `assets/data`로).
+- 내보내기 완료(tool/export.dart). 다음은 PART 2~4.

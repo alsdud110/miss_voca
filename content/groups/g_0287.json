@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 \"물에 빠지다\"로 떠올리기 쉽다. sink는 물체가 물 밑으로 \"가라앉다\"이고, drown은 사람·동물이 물에 빠져 \"죽다(익사하다)\"이다.",
+  "confusionReason": "둘 다 \"물에 빠지다\"로 떠올리기 쉽다. sink는 물체가 물 밑으로 \"가라앉다\"이고, drown은 주로 사람·동물이 물에 빠져 \"죽다(익사하다)\"이다(물을 차오르게 해 무엇을 잠기게 한다는 뜻도 있다).",
   "comparison": [
     {
       "member": "w_sink#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_drown#s1",
-      "point": "사람·동물이 물에 빠져 죽다"
+      "point": "주로 사람·동물이 물에 빠져 죽다"
     }
   ],
   "questions": [
@@ -62,7 +62,7 @@
         "surface": "drowned"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -86,7 +86,7 @@
           "text": "drown",
           "isAnswer": false,
           "from": "w_drown#s1",
-          "rationale": "사람·동물이 물에 빠져 죽는 것이라 돌에는 쓰지 않는다."
+          "rationale": "사람·동물이 물에 빠져 죽거나 무엇을 물에 잠기게 하는 것이라, 돌이 바닥으로 내려가는 움직임을 나타내지 못한다."
         },
         {
           "id": "c",
@@ -103,10 +103,10 @@
           "rationale": "\"헤엄치다\"라서 돌에 쓰지 않는다."
         }
       ],
-      "explanation": "주어가 돌(물체)이고 to the bottom(바닥으로)이 단서다. 물체가 가라앉는 것은 sink이고 drown은 사람·동물의 익사다.",
+      "explanation": "주어가 돌(물체)이고 to the bottom(바닥으로)이 단서다. 물체가 가라앉는 움직임은 sink이고, drown은 주로 사람·동물의 익사다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: drown에는 마을이 홍수로 잠기는 '물에 잠기게 하다' 뜻도 있다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 설명에 drown의 '잠기게 하다' 뜻을 추가하고 '주로'로 한정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: drown을 사람·동물에만 쓴다는 설명은 틀리다. W: float·swim이 쉽게 지워진다.",
+          "response": "일부 반영: drown 해설 수정. float·swim은 같은 동사 자리에 들어가 뜻을 알아야 지워지므로 유지."
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: drown 오답 해설에 '잠기게 하다' 뜻을 반영"
         }
       ],
       "approval": null,

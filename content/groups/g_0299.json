@@ -90,10 +90,10 @@
         },
         {
           "id": "c",
-          "text": "sale",
+          "text": "seal",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"판매\"라는 명사라 to 뒤 동사 자리에 맞지 않는다."
+          "rationale": "철자가 닮은 \"봉하다\"라서 헌 차를 팔고 새 차를 산다는 흐름과 맞지 않는다."
         },
         {
           "id": "d",
@@ -106,7 +106,7 @@
       "explanation": "헌 차를 팔고(sell) 새 차를 산다(buy)는 대비가 단서다. 발음이 같은 cell은 \"세포\"다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: cell·sale은 동사 자리에 안 맞고 tell은 관련성이 낮다.",
+          "response": "일부 반영: 품사만으로 지워지던 sale을 동사 seal로 교체. cell은 혼동 상대(멤버)라 유지, tell은 뜻을 알아야 지워지므로 유지."
         }
       ],
       "revisions": [
@@ -185,6 +193,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 품사로만 지워지던 sale을 동사 seal로 교체"
         }
       ],
       "approval": null,

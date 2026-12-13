@@ -178,6 +178,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: 시장·제조사는 '매직' 혼동 검증에 기여하지 않는다.",
+          "response": "미반영: 뜻 고르기에서 철자가 닮은 market·maker의 뜻을 오답으로 쓰는 것은 지침의 기본 구성이다. 혼동 상대 magic에서 온 오답(마술 도구)도 있다."
         }
       ],
       "revisions": [

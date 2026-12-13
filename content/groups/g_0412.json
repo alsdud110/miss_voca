@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: thought·through·tough는 양보 접속사 자리에 못 들어가 쉽게 제거",
+          "response": "미반영: 오답이 접속사 자리에 맞지 않음을 알려면 각 단어의 품사·뜻을 알아야 하며, 그것이 묻는 지식이다. 문장 속 별도 단서로 지워지는 것이 아님"
         }
       ],
       "revisions": [

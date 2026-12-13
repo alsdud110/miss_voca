@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "같은 어근에 끝만 다르다. intense는 감정·열·빛 등이 \"강렬한\"이고, intensive는 짧은 기간에 노력을 몰아 쏟는 \"집중적인\"이다.",
+  "confusionReason": "같은 어근에 끝만 다르다. intense는 감정·열·빛 등이 \"강렬한\"이고, intensive는 노력이나 자원을 한곳에 몰아 쏟는 \"집중적인\"이다. 사전에 따라 두 뜻이 일부 겹치기도 해서 intensive course, intensive care 같은 결합으로 익히는 것이 좋다.",
   "comparison": [
     {
       "member": "w_intense#s1",
@@ -16,55 +16,10 @@
     },
     {
       "member": "w_intensive#s1",
-      "point": "짧은 기간에 몰아서 하는, 집중적인"
+      "point": "노력·자원을 몰아 쏟는, 집중적인 (intensive course, intensive care)"
     }
   ],
   "questions": [
-    {
-      "id": "q_0386_m1",
-      "type": "meaning_choice",
-      "target": "w_intensive#s1",
-      "context": null,
-      "options": [
-        {
-          "id": "a",
-          "text": "집중적인",
-          "isAnswer": true,
-          "from": "w_intensive#s1",
-          "rationale": "정답. 짧은 기간에 많은 노력을 몰아 쏟는다는 뜻이다."
-        },
-        {
-          "id": "b",
-          "text": "강렬한",
-          "isAnswer": false,
-          "from": "w_intense#s1",
-          "rationale": "끝만 다른 intense의 뜻이다. 감정이나 빛이 강렬하다고 할 때는 보통 intense를 쓴다."
-        },
-        {
-          "id": "c",
-          "text": "의도적인",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "철자가 닮은 intentional(의도적인)에서 떠올리기 쉬운 오답이다."
-        },
-        {
-          "id": "d",
-          "text": "긴장한",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "-tense가 들어 있는 tense(긴장한)에서 떠올리기 쉬운 오답이다."
-        }
-      ],
-      "explanation": "intensive는 짧은 기간에 노력을 몰아 쏟는 \"집중적인\"이다. 끝만 다른 intense는 감정이나 열이 \"강렬한\"이다.",
-      "example": {
-        "en": "She took an intensive English course for four weeks.",
-        "ko": "그녀는 4주 동안 집중적인 영어 과정을 들었다.",
-        "surface": "intensive"
-      },
-      "difficulty": "intermediate",
-      "rev": 2,
-      "status": "struct_passed"
-    },
     {
       "id": "q_0386_c1",
       "type": "cloze_choice",
@@ -93,7 +48,7 @@
           "text": "extensive",
           "isAnswer": false,
           "from": null,
-          "rationale": "끝이 같은 \"광범위한\"이다. 병원에서 2주를 보낸 곳을 나타내지 못한다."
+          "rationale": "끝이 같은 \"광범위한\"이다. 중환자를 돌보는 병동·치료를 가리키는 고정 표현은 intensive care이고, extensive care라고 하지 않는다."
         },
         {
           "id": "d",
@@ -103,10 +58,10 @@
           "rationale": "철자가 닮은 \"의도적인\"이라 문맥에 맞지 않는다."
         }
       ],
-      "explanation": "사고 뒤 병원에서 지낸 곳을 묻는다. 중환자를 돌보는 \"집중 치료\"는 intensive care다. intense는 감정이나 열이 \"강렬한\"이다.",
+      "explanation": "사고 뒤 병원에서 지낸 곳을 묻는다. 중환자를 돌보는 \"집중 치료\"는 고정 표현 intensive care다. 짧은 기간이 아니라 많은 인력과 장비를 몰아 쓴다는 점이 핵심이다. intense는 감정이나 열이 \"강렬한\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -118,7 +73,7 @@
   },
   "status": "struct_passed",
   "history": {
-    "q_0386_m1": {
+    "q_0386_c1": {
       "generation": {
         "by": "claude",
         "model": "claude-opus-5-5",
@@ -139,8 +94,16 @@
           "rev": 1,
           "at": "2026-12-11",
           "blind": "일치",
-          "verdict": "fixed",
-          "notes": "X4: intensive는 사전에 marked by intensity 풀이도 있어 \"쓰지 않는다\" 단정은 과함"
+          "verdict": "pass",
+          "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5: extensive care 설명 부적절, intensive care는 짧은 기간 아님",
+          "response": "반영: extensive 오답 해설을 고정 표현 근거로 고치고, intensive를 \"짧은 기간\"이 아닌 \"자원을 몰아 쏟는\"으로 설명"
         }
       ],
       "revisions": [
@@ -154,43 +117,7 @@
           "rev": 2,
           "at": "2026-12-11",
           "by": "claude",
-          "summary": "자체 검수 반영: 강렬한 오답 해설의 단정 완화"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
-    "q_0386_c1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
-        {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
-          "at": "2026-12-11",
-          "by": "claude",
-          "summary": "대량 생성 배치 11"
+          "summary": "GPT 2차 검수 반영: extensive 오답 해설을 고정 표현 근거로 고치고, intensive를 \"짧은 기간\"이 아닌 \"자원을 몰아 쏟는\"으로 설명"
         }
       ],
       "approval": null,

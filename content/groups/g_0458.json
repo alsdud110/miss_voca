@@ -10,7 +10,7 @@
     "spelling"
   ],
   "difficulty": "basic",
-  "confusionReason": "끝에 e 하나만 다르다. bath는 명사 \"목욕\", bathe는 동사 \"목욕하다\"이다. 발음도 bath[θ], bathe[ð]로 다르다.",
+  "confusionReason": "끝에 e 하나만 다르다. bath는 주로 명사 \"목욕\", bathe는 주로 동사 \"목욕하다\"이다(영국 영어에서는 bath를 동사로, bathe를 \"물놀이\"라는 명사로도 쓴다). 발음도 bath[θ], bathe[ð]로 다르다.",
   "comparison": [
     {
       "member": "w_bath#s1",
@@ -43,7 +43,7 @@
           "text": "bathe",
           "isAnswer": false,
           "from": "w_bathe#s1",
-          "rationale": "동사 \"목욕하다\"라서 take a hot 뒤 명사 자리에 맞지 않는다."
+          "rationale": "주로 동사 \"목욕하다\"로 쓴다. 영국 영어의 명사 bathe는 \"물놀이, 수영\"이라서 take a hot ____에 들어갈 \"목욕\"이 되지 않는다."
         },
         {
           "id": "c",
@@ -60,55 +60,10 @@
           "rationale": "\"길\"이라서 문맥에 맞지 않는다."
         }
       ],
-      "explanation": "take a hot 뒤 명사 자리이고 \"자기 전에 하는 일\"이다. 명사 \"목욕\"은 bath다. e가 붙은 bathe는 동사다.",
+      "explanation": "take a hot 뒤 명사 자리이고 \"자기 전에 하는 일\"이다. 명사 \"목욕\"은 bath다. e가 붙은 bathe는 주로 동사다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
-      "status": "struct_passed"
-    },
-    {
-      "id": "q_0458_m1",
-      "type": "meaning_choice",
-      "target": "w_bathe#s1",
-      "context": null,
-      "options": [
-        {
-          "id": "a",
-          "text": "목욕하다",
-          "isAnswer": true,
-          "from": "w_bathe#s1",
-          "rationale": "정답. 몸을 씻는 동작을 나타내는 동사다."
-        },
-        {
-          "id": "b",
-          "text": "목욕",
-          "isAnswer": false,
-          "from": "w_bath#s1",
-          "rationale": "e가 빠진 명사 bath의 뜻이다."
-        },
-        {
-          "id": "c",
-          "text": "숨 쉬다",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "끝이 -the로 같은 breathe(숨 쉬다)와 섞어 떠올리기 쉬운 오답이다."
-        },
-        {
-          "id": "d",
-          "text": "옷을 입히다",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "끝이 -the로 같은 clothe(옷을 입히다)와 섞어 떠올리기 쉬운 오답이다."
-        }
-      ],
-      "explanation": "bathe는 동사 \"목욕하다\"이다. e가 없는 bath는 명사 \"목욕\"이다.",
-      "example": {
-        "en": "He bathes every evening after work.",
-        "ko": "그는 매일 저녁 퇴근 후 목욕한다.",
-        "surface": "bathes"
-      },
-      "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -129,7 +84,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -143,6 +98,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: 영국 영어에서 bathe는 명사(물놀이), bath는 동사로도 씀. W: batch·path는 목욕과 무관",
+          "response": "일부 반영: X4·X5 반영(영국 영어 용법을 인정하고 해설 수정). W는 오답 단어의 뜻을 알아야 지워지는 구성이라 출제 의도대로임. 품사·대명사·숫자 같은 문장 속 단서만으로 지워지지 않음"
         }
       ],
       "revisions": [
@@ -151,42 +114,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
-    "q_0458_m1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
+        },
         {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
+          "rev": 2,
           "at": "2026-12-11",
           "by": "claude",
-          "summary": "대량 생성 배치 13"
+          "summary": "GPT 2차 검수 반영: bath/bathe 품사 설명에 영국 영어 용법 반영"
         }
       ],
       "approval": null,

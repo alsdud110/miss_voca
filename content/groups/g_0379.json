@@ -16,7 +16,7 @@
     },
     {
       "member": "w_broom#s1",
-      "point": "명사: 빗자루 (r)"
+      "point": "명사: 빗자루 (r) (동사로 \"비로 쓸다\"도 있다)"
     }
   ],
   "questions": [
@@ -86,7 +86,7 @@
           "text": "broom",
           "isAnswer": false,
           "from": "w_broom#s1",
-          "rationale": "한 글자 다른 \"빗자루\"라 나무가 하는 일이 되지 못한다."
+          "rationale": "한 글자 다른 \"빗자루\"이고 동사로 써도 \"비로 쓸다\"라서 나무가 하는 일이 되지 못한다."
         },
         {
           "id": "c",
@@ -106,7 +106,7 @@
       "explanation": "공원이 분홍빛이 된다는 뒤 내용이 단서다. 나무가 꽃을 피우는 것은 bloom이고, 한 글자 다른 broom은 \"빗자루\"다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: gloom 해설 \"명사라\"는 부정확(gloom은 동사로도 쓴다)"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X4: broom의 동사 용법 / W: broom·boom·gloom 관련 낮음",
+          "response": "일부 반영: broom의 동사 용법(비로 쓸다)을 2번 해설·비교에 밝힘(boom·gloom 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "revisions": [
@@ -191,6 +199,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: gloom 오답 해설의 품사 단정을 뜻 기준 설명으로 바꿈"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: broom의 동사 용법(비로 쓸다)을 2번 해설·비교에 밝힘(boom·gloom 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "approval": null,

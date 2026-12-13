@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 \"알리다\"로 외우기 쉽다. inform은 특정한 사람에게 알리는 것(inform A of B)이고, announce는 내용을 여러 사람 앞에 공개적으로 발표하는 것이다.",
+  "confusionReason": "둘 다 \"알리다\"로 외우기 쉽다. inform은 특정한 사람에게 사실을 알리는 것(inform A of B)이고, announce는 소식이나 결정을 주로 여러 사람에게 공개적으로 발표하는 것이다.",
   "comparison": [
     {
       "member": "w_inform#s1",
@@ -86,7 +86,7 @@
           "text": "inform",
           "isAnswer": false,
           "from": "w_inform#s1",
-          "rationale": "알릴 대상인 사람을 목적어로 쓰므로(inform A of B) 이름을 바로 목적어로 받지 않는다."
+          "rationale": "\"알리다\"의 inform은 알릴 사람을 목적어로 쓴다(inform A of B). 우승자 이름을 바로 목적어로 받아 발표한다는 뜻이 되지 않는다."
         },
         {
           "id": "c",
@@ -103,10 +103,10 @@
           "rationale": "\"짜증 나게 하다\"라서 뜻이 통하지 않는다."
         }
       ],
-      "explanation": "우승자 이름이라는 내용을 공개적으로 알리는 것은 announce다. inform은 사람을 목적어로 쓴다(inform the audience of the winner).",
+      "explanation": "우승자 이름이라는 내용을 여러 사람 앞에 알리는 것은 announce다. \"알리다\"의 inform은 사람을 목적어로 쓴다(inform the audience of the winner).",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -169,7 +169,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -183,6 +183,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: inform은 판단·이해(evidence informs our understanding)도 목적어로 받음. X5: announce가 반드시 공개 발표에만 쓰이지는 않음",
+          "response": "반영: 오답 해설을 \"알리다\"의 뜻일 때로 한정하고 혼동 이유를 \"주로\"로 완화"
         }
       ],
       "revisions": [
@@ -191,6 +199,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: inform 오답 해설 범위 한정, 혼동 이유 완화"
         }
       ],
       "approval": null,

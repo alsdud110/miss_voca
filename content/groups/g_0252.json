@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 \"무시하다\"로 외우기 쉽다. ignore는 알면서 못 본 척하는 것이고, neglect는 돌봐야 할 것을 소홀히 하여 내버려 두는 것이다.",
+  "confusionReason": "둘 다 \"무시하다\"로 외우기 쉽다. ignore는 알면서 일부러 못 본 척하는 것이고, neglect는 주로 돌봐야 할 것을 소홀히 하여 내버려 두는 것이다.",
   "comparison": [
     {
       "member": "w_ignore#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_neglect#s1",
-      "point": "돌봐야 할 것을 소홀히 하다"
+      "point": "주로 돌봐야 할 것을 소홀히 하다"
     }
   ],
   "questions": [
@@ -25,8 +25,8 @@
       "type": "cloze_choice",
       "target": "w_ignore#s1",
       "stem": {
-        "en": "She saw me waving but ____ me and kept walking.",
-        "ko": "그녀는 내가 손을 흔드는 것을 봤지만 못 본 척하고 계속 걸어갔다."
+        "en": "She saw me waving but ____ me, pretending she hadn't seen me.",
+        "ko": "그녀는 내가 손을 흔드는 것을 봤지만 못 본 척하며 나를 무시했다."
       },
       "options": [
         {
@@ -41,14 +41,14 @@
           "text": "neglected",
           "isAnswer": false,
           "from": "w_neglect#s1",
-          "rationale": "돌봐야 할 대상을 소홀히 할 때 쓴다. 손 흔드는 나를 보고도 못 본 척 지나간 이 문장과 맞지 않는다."
+          "rationale": "주로 돌봐야 할 대상을 소홀히 할 때 쓴다. 보고도 일부러 못 본 척한(pretending) 이 문장과 맞지 않는다."
         },
         {
           "id": "c",
           "text": "noticed",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"알아차렸다\"라서 saw ... but과 함께 쓰면 뜻이 통하지 않는다."
+          "rationale": "\"알아차렸다\"라서 못 본 척했다는 말과 어긋난다."
         },
         {
           "id": "d",
@@ -58,10 +58,10 @@
           "rationale": "철자가 닮은 \"불을 붙였다\"라서 문맥에 맞지 않는다."
         }
       ],
-      "explanation": "보고도 일부러 못 본 척한 것이므로 ignore다. neglect는 돌봐야 할 대상을 소홀히 할 때 쓴다.",
+      "explanation": "pretending she hadn't seen me(못 본 척하며)가 단서다. 일부러 못 본 척하는 것은 ignore다. neglect는 주로 돌봐야 할 대상을 소홀히 할 때 쓴다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -69,8 +69,8 @@
       "type": "cloze_choice",
       "target": "w_neglect#s1",
       "stem": {
-        "en": "They bought the ____ old house and spent a year repairing it.",
-        "ko": "그들은 방치된 낡은 집을 사서 1년 동안 수리했다."
+        "en": "No one had looked after the old house for years, so it was badly ____.",
+        "ko": "수년간 아무도 그 낡은 집을 돌보지 않아서 집은 심하게 방치돼 있었다."
       },
       "options": [
         {
@@ -78,34 +78,34 @@
           "text": "neglected",
           "isAnswer": true,
           "from": "w_neglect#s1",
-          "rationale": "정답. 돌보지 않아 망가진 집이다. 수리했다는 말이 단서다."
+          "rationale": "정답. 돌보지 않아 망가진 상태다. badly neglected는 \"심하게 방치된\"이다."
         },
         {
           "id": "b",
           "text": "ignored",
           "isAnswer": false,
           "from": "w_ignore#s1",
-          "rationale": "\"못 본 척한\"이라 사람이나 말에 쓰고, 돌보지 않아 낡은 집을 나타내지 못한다."
+          "rationale": "\"못 본 척한, 관심을 받지 못한\"이라 돌보지 않아 망가진 상태를 나타내지 못한다."
         },
         {
           "id": "c",
           "text": "ignited",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮은 \"불붙은\"이라 문맥에 맞지 않는다."
+          "rationale": "철자가 닮은 \"불붙은\"이라 돌보지 않은 집의 상태와 맞지 않는다."
         },
         {
           "id": "d",
           "text": "negotiated",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮은 \"협상된\"이라 집을 꾸미지 못한다."
+          "rationale": "철자가 닮은 \"협상된\"이라 집의 상태를 나타내지 못한다."
         }
       ],
-      "explanation": "돌보지 않아 수리가 필요한 집은 neglected다. ignore는 알면서 못 본 척하는 것이다.",
+      "explanation": "No one had looked after(아무도 돌보지 않았다)가 단서다. 돌보지 않아 망가진 상태는 neglected다. ignore는 알면서 못 본 척하는 것이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4 neglect 해설 단정"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3·X4: MW neglect에 '관심을 거의 기울이지 않다' 뜻이 있어 neglected도 성립.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -154,6 +162,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: neglected 해설 \"오래 소홀히 할 때\"는 단정적(neglect to ~ 등 일회성도 가능) → 문맥 기준으로 고침"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 일부러 못 본 척한다는 단서(pretending)를 문장에 넣고 neglect 설명을 '주로'로 한정"
         }
       ],
       "approval": null,
@@ -168,7 +182,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -182,6 +196,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3·X4: ignored old house도 '관심받지 못한 집'으로 해석 가능하고 ignore는 건물에도 쓴다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -190,6 +212,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 07"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 돌봄 부족과 badly를 넣어 관리 소홀을 분명히 한 문장으로 교체"
         }
       ],
       "approval": null,

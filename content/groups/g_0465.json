@@ -8,7 +8,7 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "한국 학교에서는 나눠 주는 종이를 \"프린트\"라고 부른다. 영어로 수업 유인물은 handout이고, print는 \"인쇄하다\"이다.",
+  "confusionReason": "한국 학교에서는 나눠 주는 종이를 \"프린트\"라고 부른다. 영어로 수업 유인물은 보통 handout이고, print는 주로 \"인쇄하다\"이다(명사로 인쇄물을 뜻하기도 한다).",
   "comparison": [
     {
       "member": "w_print#s1",
@@ -41,7 +41,7 @@
           "text": "print",
           "isAnswer": false,
           "from": "w_print#s1",
-          "rationale": "한국식 \"프린트\"에서 떠올린 함정이다. 명사 print는 판화·사진 인화본 등을 말하고, 수업 유인물은 handout이다."
+          "rationale": "한국식 \"프린트\"에서 떠올린 함정이다. 명사 print도 인쇄물·판화·사진 인화본을 뜻하지만, 수업에서 나눠 주는 유인물은 보통 handout이라고 한다."
         },
         {
           "id": "c",
@@ -61,7 +61,7 @@
       "explanation": "선생님이 학생마다 숙제 문제가 적힌 종이를 나눠 주었다. 이런 종이는 handout이다. 한국어 \"프린트\"를 그대로 print로 옮기면 안 된다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: 명사 print에 인쇄물 뜻이 있고 동사로만 쓰이는 것이 아님",
+          "response": "반영: 혼동 이유와 오답 해설에 명사 print(인쇄물)를 인정하고 일반 명칭 차이로 설명"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3: print는 인쇄된 복사물이라는 명사 뜻도 있어 숙제 문제가 인쇄된 종이를 학생에게 주었다는 문장이 성립한다. / X4: 본문에서 print의 명사 뜻을 인정하면서 해설에서 print로 옮기면 안 된다고 단정한다.",
+          "response": "미반영: 셀 수 있는 명사 a print는 판화·사진 인화본을 주로 가리키고, 수업에서 나눠 주는 문제지는 handout(또는 printout)이다. 해설에 이미 print의 명사 뜻을 인정했다"
         }
       ],
       "revisions": [
@@ -149,6 +166,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: print 명사 용법 반영"
         }
       ],
       "approval": null,

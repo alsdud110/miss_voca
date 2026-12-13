@@ -102,16 +102,16 @@
         },
         {
           "id": "d",
-          "text": "died",
+          "text": "deaf",
           "isAnswer": false,
           "from": null,
-          "rationale": "die의 과거형이라 are 뒤에 쓰지 않는다."
+          "rationale": "철자가 닮은 \"귀가 먹은\"이라 꽃의 상태를 나타내지 못한다."
         }
       ],
       "explanation": "are already 뒤에는 꽃의 상태를 나타내는 형용사가 온다. \"죽은\"은 dead이고, die는 동사, death는 명사다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -168,7 +168,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -182,6 +182,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: die·died는 보어 자리에 못 오고 death도 꽃 상태가 아니라 품사만으로 고를 수 있다. X9: 순수 문법 문제에 가깝다.",
+          "response": "일부 반영: 그룹 밖 단어라 문법만으로 지워지던 died를 형용사 deaf로 교체. die·death는 pos 그룹 멤버로 품사 구별이 이 그룹의 출제 의도라 유지(X9 미반영)."
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: deaf(귀가 먹은)은 꽃병 속 꽃의 상태로 즉시 배제된다.",
+          "response": "미반영: 오답이 뜻으로만 지워진다(품사·문형 단서 없음). 오답 단어의 뜻을 아는지 묻는 것이 출제 의도라 유지(deaf는 형용사라 같은 자리에 들어간다)"
         }
       ],
       "revisions": [
@@ -190,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 문법만으로 지워지던 died를 형용사 deaf로 교체"
         }
       ],
       "approval": null,

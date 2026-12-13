@@ -1,13 +1,19 @@
 import 'package:flutter/material.dart';
 
+import '../ads/ads.dart';
 import '../data/content.dart';
 import '../data/models.dart';
+import '../data/stats.dart';
+import '../data/wrong_notes.dart';
 import '../quiz/deck.dart';
 import '../theme/tokens.dart';
+import 'error_report.dart';
 import 'motion.dart';
 import 'paper.dart';
 import 'pen.dart';
 import 'result_screen.dart';
+import 'share_screen.dart';
+import 'speech.dart';
 import 'text_anim.dart';
 
 /// 한 문제의 풀이 결과. 기록에는 화면 번호가 아니라 선택지 ID를 남긴다.
@@ -19,15 +25,27 @@ class Answered {
   int get chosenIndex => dealt.options.indexWhere((o) => o.id == chosenId);
 }
 
+String instructionOf(Question q) => q.type == QuestionType.meaningChoice
+    ? '다음 단어의 뜻으로 가장 알맞은 것은?'
+    : '빈칸에 들어갈 가장 알맞은 단어는?';
+
 class QuizScreen extends StatefulWidget {
   const QuizScreen({
     super.key,
     required this.content,
     required this.title,
     required this.deck,
+    this.onFinished,
+    this.notes,
+    this.stats,
   });
   final Content content;
+  final WrongNotes? notes;
+  final Stats? stats;
   final String title;
+
+  /// 마지막 문제까지 풀었을 때(결과 화면으로 가기 직전) 한 번 부른다.
+  final VoidCallback? onFinished;
   final List<Dealt> deck;
 
   @override
@@ -35,21 +53,24 @@ class QuizScreen extends StatefulWidget {
 }
 
 class _QuizScreenState extends State<QuizScreen> {
-  /// 빨간펜이 다 그어진 뒤 해설이 올라온다.
-  static const _sheetDelay = Duration(milliseconds: 650);
-
   int _i = 0;
   final _answers = <Answered>[];
 
   Dealt get _cur => widget.deck[_i];
   Answered? get _graded => _answers.length > _i ? _answers[_i] : null;
 
-  Future<void> _choose(Option o) async {
+  void _choose(Option o) {
     if (_graded != null) return;
-    setState(() => _answers.add(Answered(_cur, o.id)));
-    // TODO(PART 4): 풀이 기록을 SQLite에 저장한다.
-    await Future<void>.delayed(_sheetDelay);
-    if (mounted) await _openSheet();
+    final a = Answered(_cur, o.id);
+    setState(() => _answers.add(a));
+    final q = _cur.question;
+    widget.notes?.record(q.id, correct: a.correct);
+    widget.stats?.record(
+      widget.content.groupOf(q).primaryCause,
+      q.difficulty,
+      correct: a.correct,
+    );
+    // 해설은 자동으로 띄우지 않는다. 하단 바의 "해설 보기"로 연다.
   }
 
   Future<void> _openSheet() async {
@@ -60,8 +81,11 @@ class _QuizScreenState extends State<QuizScreen> {
     if (next == true && mounted) _next();
   }
 
-  void _next() {
+  Future<void> _next() async {
     if (_i + 1 >= widget.deck.length) {
+      widget.onFinished?.call();
+      await Ads.onQuizFinished(); // 3번에 1번 결과 직전 전면 광고(D33)
+      if (!mounted) return;
       Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
           builder: (_) => ResultScreen(
@@ -160,13 +184,13 @@ class _QuizScreenState extends State<QuizScreen> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     TypewriterText(
-                      '${_i + 1}. ${q.type == QuestionType.meaningChoice ? '다음 단어의 뜻으로 가장 알맞은 것은?' : '빈칸에 들어갈 가장 알맞은 단어는?'}',
+                      '${_i + 1}. ${instructionOf(q)}',
                       key: ValueKey('prompt-${q.id}'),
                       style: AppText.body.copyWith(fontSize: 17),
                       perChar: const Duration(milliseconds: 28),
                     ),
                     const SizedBox(height: Gap.m),
-                    _Prompt(
+                    PromptBox(
                       key: ValueKey('box-${q.id}'),
                       content: widget.content,
                       question: q,
@@ -196,8 +220,9 @@ class _QuizScreenState extends State<QuizScreen> {
                     children: [
                       Expanded(
                         child: OutlinedButton(
+                          key: const Key('explain'),
                           onPressed: _openSheet,
-                          child: const Text('해설 다시 보기'),
+                          child: const Text('해설 보기'),
                         ),
                       ),
                       const SizedBox(width: Gap.s),
@@ -217,8 +242,9 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 }
 
-class _Prompt extends StatelessWidget {
-  const _Prompt({super.key, required this.content, required this.question});
+/// 문제 상자: 뜻 고르기는 단어(+문맥), 빈칸형은 빈칸 문장. 퀴즈와 공유 이미지에서 쓴다.
+class PromptBox extends StatelessWidget {
+  const PromptBox({super.key, required this.content, required this.question});
   final Content content;
   final Question question;
 
@@ -313,22 +339,82 @@ class _OptionRow extends StatelessWidget {
             vertical: Gap.m - Gap.xs,
             horizontal: Gap.m, // 빨간 동그라미(내용보다 16px 넓다)가 화면 안에 남는 최소 여백
           ),
-          child: Row(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Flexible(child: line),
-              if (wrongPick) ...[
-                const SizedBox(width: Gap.m),
-                const PopText(
-                  delay: Duration(milliseconds: 260),
-                  child: Text('← 함정!', style: AppText.penNote),
-                ),
-              ],
+              Row(
+                children: [
+                  Flexible(child: line),
+                  if (wrongPick) ...[
+                    const SizedBox(width: Gap.m),
+                    const PopText(
+                      delay: Duration(milliseconds: 260),
+                      child: Text('← 함정!', style: AppText.penNote),
+                    ),
+                  ],
+                ],
+              ),
+              // 왜 함정인지: 고른 선택지의 해설을 빨간펜으로 적는다.
+              if (wrongPick) _TrapNote(option.rationale),
             ],
           ),
         ),
       ),
     );
   }
+}
+
+/// 빗금 아래 빨간펜 메모. 자리가 서서히 벌어진 뒤 글씨가 나타나
+/// 아래 선택지가 한 번에 밀려 보이지 않게 한다.
+class _TrapNote extends StatefulWidget {
+  const _TrapNote(this.text);
+  final String text;
+
+  @override
+  State<_TrapNote> createState() => _TrapNoteState();
+}
+
+class _TrapNoteState extends State<_TrapNote>
+    with SingleTickerProviderStateMixin {
+  late final _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 520),
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    // 빗금(420ms)이 다 그어진 뒤 시작한다.
+    Future<void>.delayed(const Duration(milliseconds: 420), () {
+      if (mounted) _c.forward();
+    });
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => SizeTransition(
+    sizeFactor: CurvedAnimation(
+      parent: _c,
+      curve: const Interval(0, 0.6, curve: Curves.easeOutCubic),
+    ),
+    alignment: Alignment.topLeft,
+    child: FadeTransition(
+      opacity: CurvedAnimation(parent: _c, curve: const Interval(0.35, 1)),
+      child: Padding(
+        padding: const EdgeInsets.only(left: Gap.xl, top: Gap.xs),
+        child: Text(
+          widget.text,
+          key: const Key('trap-note'),
+          style: AppText.penNote.copyWith(fontSize: 20, height: 1.3),
+        ),
+      ),
+    ),
+  );
 }
 
 class _Explanation extends StatelessWidget {
@@ -382,26 +468,7 @@ class _Explanation extends StatelessWidget {
               Text(group.confusionReason, style: AppText.body),
               const SizedBox(height: Gap.m),
               const Divider(),
-              for (final c in group.comparison)
-                Container(
-                  padding: const EdgeInsets.symmetric(vertical: Gap.s),
-                  decoration: const BoxDecoration(
-                    border: Border(bottom: BorderSide(color: Palette.rule)),
-                  ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      SizedBox(
-                        width: 120,
-                        child: Text(
-                          content.wordOf(c.member)?.lemma ?? c.member,
-                          style: AppText.label.copyWith(fontSize: 16),
-                        ),
-                      ),
-                      Expanded(child: Text(c.point, style: AppText.body)),
-                    ],
-                  ),
-                ),
+              ComparisonRows(content: content, group: group),
               const SizedBox(height: Gap.l),
               Text(
                 '선택지 해설',
@@ -431,16 +498,57 @@ class _Explanation extends StatelessWidget {
                   style: AppText.label.copyWith(color: Palette.redPen),
                 ),
                 const SizedBox(height: Gap.xs),
-                Text(
-                  sentence.en.replaceAll('____', q.answer.text),
-                  style: AppText.body.copyWith(fontWeight: FontWeight.w800),
+                Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        sentence.en.replaceAll('____', q.answer.text),
+                        style: AppText.body.copyWith(
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ),
+                    SpeakButton(sentence.en.replaceAll('____', q.answer.text)),
+                  ],
                 ),
                 Text(
                   sentence.ko,
                   style: AppText.caption.copyWith(fontSize: 14),
                 ),
               ],
-              // TODO(PART 3): 발음 듣기(TTS), 문제 공유, 오류 신고.
+              const SizedBox(height: Gap.l),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                children: [
+                  TextButton(
+                    key: const Key('share-question'),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => ShareQuestionScreen(
+                          content: content,
+                          dealt: answered.dealt,
+                        ),
+                      ),
+                    ),
+                    child: Text(
+                      '문제 공유',
+                      style: AppText.caption.copyWith(
+                        decoration: TextDecoration.underline,
+                      ),
+                    ),
+                  ),
+                  TextButton(
+                    key: const Key('report-error'),
+                    onPressed: () => reportError(context, content, q),
+                    child: Text(
+                      '문제 오류 신고',
+                      style: AppText.caption.copyWith(
+                        decoration: TextDecoration.underline,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
@@ -455,4 +563,38 @@ class _Explanation extends StatelessWidget {
       ],
     );
   }
+}
+
+/// 혼동 단어 비교표: 단어 | 구분 포인트. 해설 시트와 오답노트에서 쓴다.
+class ComparisonRows extends StatelessWidget {
+  const ComparisonRows({super.key, required this.content, required this.group});
+  final Content content;
+  final Group group;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    children: [
+      for (final c in group.comparison)
+        Container(
+          padding: const EdgeInsets.symmetric(vertical: Gap.s),
+          decoration: const BoxDecoration(
+            border: Border(bottom: BorderSide(color: Palette.rule)),
+          ),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              SizedBox(
+                width: 120,
+                child: Text(
+                  content.wordOf(c.member)?.lemma ?? c.member,
+                  style: AppText.label.copyWith(fontSize: 16),
+                ),
+              ),
+              if (content.wordOf(c.member) case final w?) SpeakButton(w.lemma),
+              Expanded(child: Text(c.point, style: AppText.body)),
+            ],
+          ),
+        ),
+    ],
+  );
 }

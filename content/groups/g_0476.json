@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 한국어로 \"재미있는\"이라 섞인다. interesting은 관심을 끄는 것이고, funny는 웃음이 나는 것이다.",
+  "confusionReason": "둘 다 한국어로 \"재미있는\"이라 섞인다. interesting은 관심을 끄는 것이고, funny는 주로 웃음이 나는 것이다(funny에는 \"이상한\"이라는 뜻도 있다).",
   "comparison": [
     {
       "member": "w_interesting#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_funny#s1",
-      "point": "웃음이 나는, 웃기는"
+      "point": "웃음이 나는, 웃기는 (\"이상한\"이라는 뜻도 있다)"
     }
   ],
   "questions": [
@@ -106,8 +106,8 @@
       "explanation": "no jokes(농담이 없었다)와 took many notes(필기를 많이 했다)가 단서다. 웃기지 않아도 관심을 끄는 것은 interesting이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 2,
-      "status": "struct_passed"
+      "rev": 3,
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,23 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: \"no jokes와 맞지 않는다\"는 단정. 농담 없이 웃긴 강의도 가능, 실제 단서는 took many notes"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3·X4·X5: funny에는 \"이상한\" 뜻도 있어 농담이 없어도 성립 가능",
+          "response": "일부 반영: X5 반영(그룹 설명에 funny의 \"이상한\" 뜻 명시). X3은 미반영: \"농담이 없었지만(but) 아주 ~해서 필기를 많이 했다\"에서 \"이상해서 필기를 많이 했다\"는 자연스럽지 않고, but의 대비가 웃음과 관련되어 정답이 하나로 갈림"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 3,
+          "at": "2026-12-11",
+          "notes": "X3: funny의 이상한·기묘한 뜻으로 강의가 너무 이상해서 자세히 필기했다는 해석이 성립한다. 농담이 없다는 조건은 funny의 기묘한 뜻을 배제하지 못한다. / X4: funny를 웃기는 뜻으로만 검토하고 그룹 설명에 있는 이상한 뜻을 고려하지 않았다.",
+          "response": "탈락: funny의 \"이상한\" 뜻으로도 읽힌다. 지난 라운드 문맥 보강 뒤 다시 나온 X3이고 funny는 그룹 멤버다"
         }
       ],
       "revisions": [
@@ -191,6 +208,18 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: funny 오답 해설 단정 수정(농담 없이도 웃길 수 있음, 단서는 필기)"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 설명에 funny의 다른 뜻 명시"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 3차 재검수로 탈락: funny의 \"이상한\" 뜻으로도 읽힌다 → 복수 정답(두 번째 X3)"
         }
       ],
       "approval": null,

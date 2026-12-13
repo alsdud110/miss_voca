@@ -8,7 +8,7 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "한국에서 밖에서도 신는 \"슬리퍼\"를 영어 slipper라고 하기 쉽다. 영어 slipper는 주로 집 안에서 신는 \"실내화\"이고, 엄지와 검지 사이에 끈을 끼우는 샌들은 flip-flop이다.",
+  "confusionReason": "한국에서 밖에서도 신는 \"슬리퍼\"를 영어 slipper라고 하기 쉽다. 영어 slipper는 주로 집 안에서 신는 \"실내화\"이고, 엄지발가락과 둘째 발가락 사이에 끈을 끼우는 샌들은 보통 flip-flop이다. 다만 하와이 등 일부 지역에서는 이 샌들을 slippers라고 부르기도 한다.",
   "comparison": [
     {
       "member": "w_slipper#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_flip_flop#s1",
-      "point": "엄지발가락 사이에 끈을 끼우는 샌들"
+      "point": "엄지발가락과 둘째 발가락 사이에 끈을 끼우는 샌들 (쪼리)"
     }
   ],
   "questions": [
@@ -24,7 +24,7 @@
       "id": "q_0395_m1",
       "type": "meaning_choice",
       "target": "w_slipper#s1",
-      "context": null,
+      "context": "I keep a pair of warm slippers by my bed for cold mornings.",
       "options": [
         {
           "id": "a",
@@ -35,7 +35,7 @@
         },
         {
           "id": "b",
-          "text": "엄지 샌들",
+          "text": "쪼리",
           "isAnswer": false,
           "from": "w_flip_flop#s1",
           "rationale": "한국식 \"슬리퍼\"에서 떠올린 함정이다. 이 신발은 flip-flop이다."
@@ -55,14 +55,14 @@
           "rationale": "신발이라는 점에서 떠올리기 쉽지만 운동화는 sneaker다."
         }
       ],
-      "explanation": "영어 slipper는 집 안에서 신는 \"실내화\"다. 밖에서 신는 끈 샌들은 flip-flop이다.",
+      "explanation": "추운 아침에 신으려고 침대 옆에 두는 slippers는 집 안에서 신는 \"실내화\"다. 밖에서 신는 끈 샌들(쪼리)은 보통 flip-flop이라고 한다.",
       "example": {
         "en": "He put on his slippers as soon as he got home.",
         "ko": "그는 집에 오자마자 실내화를 신었다.",
         "surface": "slippers"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -73,10 +73,10 @@
       "options": [
         {
           "id": "a",
-          "text": "엄지 샌들",
+          "text": "쪼리",
           "isAnswer": true,
           "from": "w_flip_flop#s1",
-          "rationale": "정답. 엄지발가락 사이에 끈을 끼우는 가벼운 샌들이다."
+          "rationale": "정답. 엄지발가락과 둘째 발가락 사이에 끈을 끼우는 가벼운 샌들이다."
         },
         {
           "id": "b",
@@ -100,14 +100,14 @@
           "rationale": "철자가 닮은 flipper(물갈퀴)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "flip-flop은 엄지발가락 사이에 끈을 끼우는 \"엄지 샌들\"이다. 영어 slipper는 집 안에서 신는 \"실내화\"다.",
+      "explanation": "flip-flop은 엄지발가락과 둘째 발가락 사이에 끈을 끼우는 샌들, 곧 \"쪼리\"다. 영어 slipper는 주로 집 안에서 신는 \"실내화\"다.",
       "example": {
         "en": "Don't wear flip-flops when you go hiking.",
-        "ko": "등산할 때는 엄지 샌들을 신지 마라.",
+        "ko": "등산할 때는 쪼리를 신지 마라.",
         "surface": "flip-flops"
       },
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3/X5/X8: 하와이 영어에서 slippers=flip-flops",
+          "response": "반영: 집 안 문맥 문장을 넣고 하와이 등 지역 용법을 혼동 이유에 밝힘"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 집 안 문맥 문장을 넣고 하와이 등 지역 용법을 혼동 이유에 밝힘"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: flip-flop에 \"뒤로 짚고 돌기(backward handspring)\" 뜻이 사전에 있어 공중제비와 겹침. flop(실패작)에서 온 오답으로 교체"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5/X7/X8: 끈 위치 설명 부정확, 엄지 샌들 부자연스러움, 지역 용법",
+          "response": "반영: 정답을 \"엄지 샌들\"→\"쪼리\"로 바꾸고 끈 위치 설명(엄지발가락과 둘째 발가락 사이) 수정, 지역 용법 명시"
         }
       ],
       "revisions": [
@@ -192,6 +214,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 공중제비 오답을 실패작으로 교체"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 정답을 \"엄지 샌들\"→\"쪼리\"로 바꾸고 끈 위치 설명(엄지발가락과 둘째 발가락 사이) 수정, 지역 용법 명시"
         }
       ],
       "approval": null,

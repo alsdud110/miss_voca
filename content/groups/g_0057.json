@@ -8,11 +8,11 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "한국에서 '탤런트'는 TV 드라마 배우를 뜻한다. 영어 talent는 '재능' 또는 재능 있는 사람이고, 배우는 actor다.",
+  "confusionReason": "한국에서 \"탤런트\"는 TV 드라마 배우를 뜻한다. 영어 talent는 주로 \"재능\" 또는 재능 있는 사람이다. 방송·연예 업계에서 출연자를 talent라 부르기도 하지만, 배우 한 사람은 보통 actor라고 한다.",
   "comparison": [
     {
       "member": "w_talent#s1",
-      "point": "재능 (배우라는 뜻은 없다)"
+      "point": "재능 (업계에서 출연자를 통틀어 부르기도 한다)"
     },
     {
       "member": "w_actor#s1",
@@ -24,14 +24,14 @@
       "id": "q_0057_m1",
       "type": "meaning_choice",
       "target": "w_talent#s1",
-      "context": null,
+      "context": "She has a real talent for languages.",
       "options": [
         {
           "id": "a",
           "text": "재능",
           "isAnswer": true,
           "from": "w_talent#s1",
-          "rationale": "정답. 무언가를 잘하는 타고난 능력이다."
+          "rationale": "정답. 외국어를 잘하는 타고난 능력이라는 뜻이다."
         },
         {
           "id": "b",
@@ -57,12 +57,12 @@
       ],
       "explanation": "talent는 '재능'이다. 한국어 '탤런트'처럼 드라마 배우를 말할 때는 actor를 쓴다.",
       "example": {
-        "en": "She has a real talent for languages.",
-        "ko": "그녀는 외국어에 정말 재능이 있다.",
-        "surface": "talent"
+        "en": "Talent alone is not enough; you also need practice.",
+        "ko": "재능만으로는 부족하고 연습도 필요하다.",
+        "surface": "Talent"
       },
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -106,7 +106,7 @@
       "explanation": "for drawing(그림에 대한)과 다섯 살이라는 나이가 단서다. 타고난 '재능'은 talent이고, 배우는 actor다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: talent는 출연자 집단을 가리키기도 하는데 '배우는 actor다', 'talent에 이 뜻은 없다'로 단정해 완화"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3·X4·X5: talent가 방송·연예계에서 배우·출연자를 가리키는 실제 용법이 있어 문맥 없이 배우를 배제 불가",
+          "response": "반영: 재능 의미를 확정하는 문맥을 넣고, 그룹 설명에 업계 용법을 밝혔다"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 배우·가수 오답 해설의 단정 완화(talent가 출연자 집단을 가리키는 용법이 있음)"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 문맥 추가(재능 확정), 그룹 설명에 업계 용법 반영, 예문 교체"
         }
       ],
       "approval": null,
@@ -169,7 +183,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -183,6 +197,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5·W: 배우라는 뜻은 없다는 설명이 업계 용법과 충돌. tenant·patent 쉽게 제거",
+          "response": "일부 반영: X5는 그룹 설명을 고쳐 반영. W는 뜻이 문맥에 안 맞아 지워지는 오답은 오답 단어의 뜻을 아는지 묻는 출제 의도다. 품사·대명사·숫자 단서만으로 지워지는 경우가 아니다"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: tenant는 세입자라는 사람 명칭이므로 그림에 대한 능력 자리에 맞지 않는다.",
+          "response": "미반영: 오답이 뜻으로만 지워진다(품사·문형 단서 없음). 오답 단어의 뜻을 아는지 묻는 것이 출제 의도라 유지"
         }
       ],
       "revisions": [
@@ -191,6 +222,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 설명에 talent의 업계 용법 반영"
         }
       ],
       "approval": null,

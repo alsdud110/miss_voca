@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "0.0.0-sample",
+  "builtAt": "2026-12-11",
+  "sample": true,
+  "counts": { "words": 10, "groups": 5, "questions": 6 },
+  "sha256": {}
+}

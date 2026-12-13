@@ -8,11 +8,11 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "한국에서 \"이벤트\"는 할인·경품 행사를 가리키지만, 영어 event는 \"사건\"이나 \"행사\" 자체다. 가게의 할인·경품 행사는 promotion이라고 한다.",
+  "confusionReason": "한국에서 \"이벤트\"는 할인·경품 행사를 흔히 가리킨다. 영어 event는 \"사건\"이나 \"행사\" 자체이고, sales event처럼 판매 행사를 event라고 부를 수도 있다. 다만 가게가 할인·경품으로 상품을 알리는 활동을 가리키는 일반적인 말은 promotion이다.",
   "comparison": [
     {
       "member": "w_event#s1",
-      "point": "사건, 행사 (경품 행사라는 뜻은 없다)"
+      "point": "사건, 행사 (sales event처럼 판매 행사에도 쓴다)"
     },
     {
       "member": "w_promotion#s1",
@@ -45,7 +45,7 @@
           "text": "경품",
           "isAnswer": false,
           "from": null,
-          "rationale": "한국식 \"경품 이벤트\"에서 떠올린 함정이다. event에는 이 뜻이 없다."
+          "rationale": "한국식 \"경품 이벤트\"에서 떠올린 함정이다. event 자체에는 \"경품\"이라는 뜻이 없다."
         },
         {
           "id": "d",
@@ -62,7 +62,7 @@
         "surface": "event"
       },
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -107,7 +107,7 @@
         "surface": "promotion"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: 미국 상업 영어에서 sales event처럼 할인 행사를 event라 부르기도 해 문맥 없이는 판촉 활동이 완전히 배제되지 않음. 사건으로만 읽히는 문맥을 넣음"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5/X8: sales event 등 실제 용법, 콩글리시 분류 부정확",
+          "response": "일부 반영: 혼동 이유·비교에 sales event 등 행사 뜻을 인정하고 promotion은 판촉 활동이라는 차이로 설명(원인 코드는 한국식 쓰임 함정이라 konglish 유지)"
         }
       ],
       "revisions": [
@@ -156,6 +164,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 문맥 문장 추가"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 혼동 이유·비교에 sales event 등 행사 뜻을 인정하고 promotion은 판촉 활동이라는 차이로 설명(원인 코드는 한국식 쓰임 함정이라 konglish 유지)"
         }
       ],
       "approval": null,
@@ -170,7 +184,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -184,6 +198,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5/X8: event는 행사도 뜻함, sales event",
+          "response": "일부 반영: event를 \"사건\"만이 아니라 \"행사\"로도 설명하고 판매 행사 용법 인정(원인 코드 konglish 유지)"
         }
       ],
       "revisions": [
@@ -192,6 +214,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: event를 \"사건\"만이 아니라 \"행사\"로도 설명하고 판매 행사 용법 인정(원인 코드 konglish 유지)"
         }
       ],
       "approval": null,

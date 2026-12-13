@@ -9,7 +9,7 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "한국에서 \"센스 있다\"는 눈치 있고 배려 있게 행동한다는 뜻이지만, 영어로 이 뜻은 tact(tactful)에 가깝다. sense는 \"감각\", \"의미\" 등이다.",
+  "confusionReason": "한국어 \"센스 있다\"는 미적 감각, 재치, 눈치 등 여러 뜻으로 쓴다. 그중 상대의 기분을 살펴 배려 있게 처신한다는 뜻은 영어로 tact(tactful)에 가깝다. 영어 sense는 \"감각\", \"의미\"이고, good sense처럼 \"분별력\"을 뜻하기도 한다.",
   "comparison": [
     {
       "member": "w_sense#s1",
@@ -21,7 +21,7 @@
     },
     {
       "member": "w_tact#s1",
-      "point": "남의 기분을 상하지 않게 처신하는 눈치 (한국어 \"센스\"에 가까움)"
+      "point": "남의 기분을 상하지 않게 배려하며 처신하는 요령 (한국어 \"센스\"의 한 뜻에 가까움)"
     }
   ],
   "questions": [
@@ -33,10 +33,10 @@
       "options": [
         {
           "id": "a",
-          "text": "눈치",
+          "text": "배려 있는 처신",
           "isAnswer": true,
           "from": "w_tact#s1",
-          "rationale": "정답. 남의 기분을 상하지 않게 말하고 처신하는 능력이다."
+          "rationale": "정답. 남의 기분을 상하지 않게 살피며 말하고 행동하는 능력이다."
         },
         {
           "id": "b",
@@ -60,14 +60,14 @@
           "rationale": "철자가 닮은 tactic(전략)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "tact는 남의 기분을 살펴 처신하는 \"눈치\"로, 한국어 \"센스 있다\"에 가깝다. 영어 sense는 \"감각, 의미, 느낌\" 등이다.",
+      "explanation": "tact는 남의 기분을 살펴 \"배려 있게 처신하는\" 능력으로, 한국어 \"센스 있다\"의 한 뜻에 가깝다. 영어 sense는 \"감각, 의미, 느낌, 분별력\" 등이다.",
       "example": {
         "en": "She told him the bad news with great tact.",
-        "ko": "그녀는 눈치 있게 그에게 나쁜 소식을 전했다.",
+        "ko": "그녀는 그의 기분을 배려하며 나쁜 소식을 전했다.",
         "surface": "tact"
       },
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -111,7 +111,7 @@
       "explanation": "make ... sense는 \"말이 되다\"이다. 여기서 sense는 \"의미\"이고, 한국식 \"센스(눈치)\"는 tact에 가깝다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -132,7 +132,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -146,6 +146,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: tact에 \"sensitive mental or aesthetic perception\"(감각) 뜻이 사전에 있어 오답 \"감각\"과 겹침"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X2: tact는 배려하며 처신하는 능력 / X5: 센스의 다의성 / X7: 예문 번역",
+          "response": "반영: 정답을 \"눈치\"→\"배려 있는 처신\"으로 바꾸고 예문 번역·혼동 이유(센스의 여러 뜻) 수정"
         }
       ],
       "revisions": [
@@ -160,6 +168,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 오답 \"감각\"을 \"느낌\"으로 교체: tact 자체에 미적·정신적 감각이라는 뜻이 있어 복수 정답 위험"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 정답을 \"눈치\"→\"배려 있는 처신\"으로 바꾸고 예문 번역·혼동 이유(센스의 여러 뜻) 수정"
         }
       ],
       "approval": null,
@@ -174,7 +188,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -188,6 +202,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X7: 번역 \"나에게 전혀 말이 안 된다\" 번역투"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5: sense의 분별력 뜻 누락 / W: scene·scent 약함",
+          "response": "일부 반영: 혼동 이유에 한국어 \"센스\"의 여러 뜻과 영어 good sense(분별력)를 밝힘(scene·scent 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "revisions": [
@@ -202,6 +224,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 빈칸 문장 번역을 자연스럽게 고침(번역투 \"나에게\" 제거)"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 혼동 이유에 한국어 \"센스\"의 여러 뜻과 영어 good sense(분별력)를 밝힘(scene·scent 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "approval": null,

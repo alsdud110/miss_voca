@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: responsible for 결합만 알면 나머지 제거됨, respective는 명사 앞",
+          "response": "미반영: 네 선택지 모두 형용사로 are 뒤에 올 수 있다. be responsible for 결합을 아는지가 곧 단어 지식이라 출제 의도에 맞다"
         }
       ],
       "revisions": [

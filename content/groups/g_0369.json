@@ -90,23 +90,23 @@
         },
         {
           "id": "c",
-          "text": "broad",
+          "text": "beard",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"넓은\"이라는 형용사라 못으로 박을 물건이 되지 못한다."
+          "rationale": "철자가 닮은 \"턱수염\"이라서 창문에 못으로 박을 물건이 되지 못한다."
         },
         {
           "id": "d",
-          "text": "bold",
+          "text": "bead",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"대담한\"이라는 형용사라 문맥에 맞지 않는다."
+          "rationale": "철자가 닮은 \"구슬\"이라서 깨진 창문을 막을 수 없다."
         }
       ],
       "explanation": "wooden(나무로 된)과 nailed(못으로 박았다)가 단서다. 창문에 박는 것은 \"판자\" board다. 발음이 같은 bored는 \"지루해하는\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: bored·broad·bold가 모두 형용사라 명사 자리에서 쉽게 제거됨",
+          "response": "반영: 형용사라 a wooden 뒤 명사 자리에서 품사만으로 지워지는 broad·bold를 명사 beard(턱수염)·bead(구슬)로 교체"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: beard와 bead는 깨진 창문을 막는 나무판으로 해석할 수 없어 즉시 배제된다.",
+          "response": "미반영: beard·bead는 같은 명사라 뜻을 알아야 지울 수 있다(지난 라운드에 품사 단서 오답을 교체한 결과)"
         }
       ],
       "revisions": [
@@ -185,6 +202,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 형용사라 a wooden 뒤 명사 자리에서 품사만으로 지워지는 broad·bold를 명사 beard(턱수염)·bead(구슬)로 교체"
         }
       ],
       "approval": null,

@@ -30,8 +30,8 @@
       "type": "cloze_choice",
       "target": "w_guest#s1",
       "stem": {
-        "en": "We invited fifty ____ to our wedding.",
-        "ko": "우리는 결혼식에 손님 50명을 초대했다."
+        "en": "We invited fifty ____ to our wedding, mostly family and old friends.",
+        "ko": "우리는 결혼식에 손님 50명을 초대했는데 대부분 가족과 오랜 친구였다."
       },
       "options": [
         {
@@ -46,7 +46,7 @@
           "text": "customers",
           "isAnswer": false,
           "from": "w_customer#s1",
-          "rationale": "가게의 고객이라 결혼식에 초대하는 사람과 맞지 않는다."
+          "rationale": "가게의 고객이라서 가족과 오랜 친구로 이루어진 결혼식 손님을 가리키지 않는다."
         },
         {
           "id": "c",
@@ -63,10 +63,10 @@
           "rationale": "\"보행자\"라서 초대 대상과 맞지 않는다."
         }
       ],
-      "explanation": "invited와 wedding이 단서다. 초대받은 손님은 guest이고, 가게 손님은 customer, 탈것의 손님은 passenger다.",
+      "explanation": "invited와 wedding, 그리고 가족·친구가 단서다. 초대받은 손님은 guest이고, 가게 손님은 customer, 탈것의 손님은 passenger다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -132,7 +132,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -146,6 +146,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3: 사업주가 고객을 결혼식에 초대하는 것도 가능해 customers도 성립",
+          "response": "반영: 초대한 사람들이 대부분 가족·친구라는 단서를 추가해 customers를 배제"
         }
       ],
       "revisions": [
@@ -154,6 +162,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 빈칸 문장에 가족·친구 단서 추가"
         }
       ],
       "approval": null,

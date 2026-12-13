@@ -8,11 +8,11 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 한국어로 \"의심하다\"다. doubt that ~은 \"~이 아닐 것\"이라고 생각하는 것이고, suspect that ~은 \"~일 것\"이라고 생각하는 것이다.",
+  "confusionReason": "둘 다 한국어로 \"의심하다\"다. doubt that ~은 \"~일 것 같지 않다, 그럴지 의심스럽다\"는 쪽이고, suspect that ~은 \"~일 것 같다\"고 짐작하는 쪽이다.",
   "comparison": [
     {
       "member": "w_doubt#s1",
-      "point": "\"아닐 것 같다\"고 의심하다"
+      "point": "\"그럴 것 같지 않다\"고 의심하다"
     },
     {
       "member": "w_suspect#s1",
@@ -61,7 +61,7 @@
       "explanation": "but과 He hasn't even started가 단서다. 끝내지 못할 거라고 보는 것은 doubt다. suspect는 반대로 \"그럴 것 같다\"고 짐작한다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -85,7 +85,7 @@
           "text": "doubt",
           "isAnswer": false,
           "from": "w_doubt#s1",
-          "rationale": "\"상하지 않았을 것 같다\"가 되어 이상한 냄새가 난다는 앞 문장과 맞지 않는다."
+          "rationale": "\"상했을 것 같지 않다\"는 쪽이 되어 이상한 냄새가 난다는 앞 문장과 맞지 않는다."
         },
         {
           "id": "c",
@@ -102,10 +102,10 @@
           "rationale": "철자가 닮은 \"점검하다\"라 that절을 받아 판단을 나타내지 못한다."
         }
       ],
-      "explanation": "이상한 냄새(smells strange)가 단서다. 상했을 거라고 보는 것은 suspect다. doubt를 쓰면 \"상하지 않았을 것 같다\"가 된다.",
+      "explanation": "이상한 냄새(smells strange)가 단서다. 상했을 거라고 보는 것은 suspect다. doubt를 쓰면 \"상했을 것 같지 않다\"는 쪽이 된다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: suspect에 \"~의 진실성을 의심하다(distrust)\" 뜻이 있어 I suspect it도 \"못 믿겠다\"로 읽힐 수 있음. that절로 바꿔 doubt만 성립하게 함"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5: doubt는 틀렸다고 확신하는 뜻이 아님",
+          "response": "일부 반영: doubt 설명을 \"그럴 것 같지 않다, 의심스럽다\"로 완화"
         }
       ],
       "revisions": [
@@ -154,6 +162,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 빈칸 뒤를 it에서 he will로 바꿈"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: doubt 설명을 \"그럴 것 같지 않다, 의심스럽다\"로 완화"
         }
       ],
       "approval": null,
@@ -168,7 +182,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -182,6 +196,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: doubt는 반대로 확신하는 뜻이 아님",
+          "response": "반영: doubt 해설을 \"상하지 않았다\"→\"상했을 것 같지 않다\"로 완화"
         }
       ],
       "revisions": [
@@ -190,6 +212,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: doubt 해설을 \"상하지 않았다\"→\"상했을 것 같지 않다\"로 완화"
         }
       ],
       "approval": null,

@@ -9,7 +9,7 @@
   "primaryCause": "polysemy",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "\"그릇\"으로만 알기 쉽다. vessel은 큰 배, 곧 \"선박\"으로 자주 쓰고, blood vessel은 \"혈관\"이다.",
+  "confusionReason": "\"그릇\"으로만 알기 쉽다. vessel은 배, 곧 \"선박\"으로 자주 쓰고, 몸에 관한 문맥(blood vessel)에서는 \"혈관\"이다.",
   "comparison": [
     {
       "member": "w_vessel#s1",
@@ -17,11 +17,11 @@
     },
     {
       "member": "w_vessel#s2",
-      "point": "큰 배, 선박"
+      "point": "배, 선박"
     },
     {
       "member": "w_vessel#s3",
-      "point": "혈관 (blood vessel)"
+      "point": "혈관 (blood vessel, 의학 문맥)"
     }
   ],
   "questions": [
@@ -50,7 +50,7 @@
           "text": "혈관",
           "isAnswer": false,
           "from": "w_vessel#s3",
-          "rationale": "vessel의 다른 뜻이지만 blood와 함께 쓸 때의 뜻이다."
+          "rationale": "vessel의 다른 뜻이지만 주로 blood vessel이나 의학 문맥에서 쓰는 뜻이다."
         },
         {
           "id": "d",
@@ -67,7 +67,7 @@
         "surface": "vessels"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -133,7 +133,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -147,6 +147,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5 혈관 뜻은 blood 없이도, 선박은 큰 배로 한정 안 됨",
+          "response": "반영: \"주로 의학 문맥\", \"배, 선박\"으로 고침"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: \"주로 의학 문맥\", \"배, 선박\"으로 고침"
         }
       ],
       "approval": null,

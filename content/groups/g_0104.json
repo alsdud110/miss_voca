@@ -5,7 +5,7 @@
     "w_human#s1",
     "w_humane#s1"
   ],
-  "primaryCause": "affix",
+  "primaryCause": "spelling",
   "secondaryCauses": [],
   "difficulty": "intermediate",
   "confusionReason": "끝의 -e 하나가 다르다. human은 \"인간의\", humane은 사람이나 동물을 고통 없이 대하는 \"인도적인\"이다.",
@@ -62,7 +62,7 @@
         "surface": "humane"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -107,7 +107,7 @@
         "surface": "human"
       },
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X8: 어말 e 차이는 접사가 아니라 철자 유사",
+          "response": "반영: 원인 코드를 spelling으로 변경"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 원인 코드 affix → spelling"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: human에 '인정 있는(인간적인)' 쓰임이 있어 문맥 없이 '인도적인'과 겹칠 위험. 문맥 문장 추가"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X8: 어말 e 차이는 접사가 아니라 철자 유사",
+          "response": "반영: 원인 코드를 spelling으로 변경"
         }
       ],
       "revisions": [
@@ -192,6 +214,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 문맥 문장 추가(human에도 '인정 있는, 인간적인' 쓰임이 있어 '인도적인'과 겹칠 위험)"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 원인 코드 affix → spelling"
         }
       ],
       "approval": null,

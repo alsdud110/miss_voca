@@ -38,7 +38,7 @@
           "text": "사탕",
           "isAnswer": false,
           "from": "w_sweet#s1",
-          "rationale": "발음이 같은 sweet에서 떠올린 함정이다. 사탕은 영국 영어 sweets다."
+          "rationale": "발음이 같은 sweet에서 떠올린 함정이다. 영국 영어에서 sweet(흔히 복수 sweets)는 사탕이지만 suite의 뜻은 아니다."
         },
         {
           "id": "c",
@@ -62,7 +62,7 @@
         "surface": "suite"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -86,7 +86,7 @@
           "text": "sweet",
           "isAnswer": false,
           "from": "w_sweet#s1",
-          "rationale": "\"달콤한\"이라서 a large 뒤 명사 자리에 맞지 않는다. 발음이 같은 함정이다."
+          "rationale": "주로 \"달콤한\"이고 명사로 써도 \"사탕, 디저트\"라서 침실이 두 개인 객실이 되지 않는다. 발음이 같은 함정이다."
         },
         {
           "id": "c",
@@ -106,7 +106,7 @@
       "explanation": "with two bedrooms와 at the hotel이 단서다. 호텔 객실은 suite이고, 발음이 같은 sweet는 \"달콤한\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: 영국 영어 sweet는 단수 가산명사(사탕)로도 쓰임",
+          "response": "반영: 오답 해설을 고쳤다"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: sweet 오답 해설 수정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: sweet도 명사(사탕·디저트)로 쓰여 명사 자리에 못 온다는 설명 부정확",
+          "response": "반영: 오답 해설을 뜻 기준으로 고쳤다"
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: sweet 오답 해설 수정"
         }
       ],
       "approval": null,

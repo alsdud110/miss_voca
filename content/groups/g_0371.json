@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 한국어로 \"입다\"와 관련된다. wear는 옷을 몸에 \"입고 있다\"이고 목적어가 옷이다. 동사 dress는 사람에게 \"옷을 입히다\"이고 목적어가 사람이다.",
+  "confusionReason": "둘 다 한국어로 \"입다\"와 관련된다. wear는 옷을 몸에 \"입고 있다\"이고 목적어가 옷이다. 동사 dress는 주로 사람을 목적어로 받아 \"옷을 입히다\"이고, 목적어 없이 \"옷을 차려입다\"로도 쓴다.",
   "comparison": [
     {
       "member": "w_wear#s1",
@@ -62,51 +62,7 @@
         "surface": "wearing"
       },
       "difficulty": "basic",
-      "rev": 1,
-      "status": "struct_passed"
-    },
-    {
-      "id": "q_0371_c1",
-      "type": "cloze_choice",
-      "target": "w_dress#s2",
-      "stem": {
-        "en": "Every morning, he ____ his little son before taking him to school.",
-        "ko": "그는 매일 아침 어린 아들에게 옷을 입힌 뒤 학교에 데려다준다."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "dresses",
-          "isAnswer": true,
-          "from": "w_dress#s2",
-          "rationale": "정답. dress + 사람은 \"~에게 옷을 입히다\"이다."
-        },
-        {
-          "id": "b",
-          "text": "wears",
-          "isAnswer": false,
-          "from": "w_wear#s1",
-          "rationale": "\"입고 있다\"라서 목적어로 옷이 와야 한다. 아들을 입는다는 말이 되어 어색하다."
-        },
-        {
-          "id": "c",
-          "text": "suits",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "\"어울리다\"라서 아들에게 어울린다는 말이 되어 문맥에 맞지 않는다."
-        },
-        {
-          "id": "d",
-          "text": "fits",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "\"(크기가) 맞다\"라서 주어가 사람일 때 문맥에 맞지 않는다."
-        }
-      ],
-      "explanation": "목적어가 옷이 아니라 사람(his little son)이다. 사람에게 옷을 입히는 것은 dress다. wear는 목적어로 옷이 와서 \"입고 있다\"가 된다.",
-      "example": null,
-      "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +83,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +97,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: dress는 목적어 없이도 쓰임",
+          "response": "반영: 혼동 이유에 dress의 목적어 없는 용법(옷을 차려입다)을 밝힘"
         }
       ],
       "revisions": [
@@ -149,42 +113,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
-    "q_0371_c1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
+        },
         {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
+          "rev": 2,
           "at": "2026-12-11",
           "by": "claude",
-          "summary": "대량 생성 배치 11"
+          "summary": "GPT 2차 검수 반영: 혼동 이유에 dress의 목적어 없는 용법(옷을 차려입다)을 밝힘"
         }
       ],
       "approval": null,

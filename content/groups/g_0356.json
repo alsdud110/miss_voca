@@ -25,8 +25,8 @@
       "type": "cloze_choice",
       "target": "w_offer#s1",
       "stem": {
-        "en": "He ____ me a cup of tea, but I said no thanks.",
-        "ko": "그가 차 한 잔을 권했지만 나는 괜찮다고 했다."
+        "en": "He ____ me a cup of tea, but I said no thanks, so he didn't make any.",
+        "ko": "그가 차 한 잔을 권했지만 내가 괜찮다고 해서 그는 차를 끓이지 않았다."
       },
       "options": [
         {
@@ -41,7 +41,7 @@
           "text": "provided",
           "isAnswer": false,
           "from": "w_provide#s1",
-          "rationale": "실제로 마련해 주었다는 뜻이라 but I said no thanks(거절했다)와 이어지지 않는다."
+          "rationale": "실제로 마련해 주었다는 뜻인데, 차를 끓이지도 않았으니(he didn't make any) 맞지 않는다."
         },
         {
           "id": "c",
@@ -58,10 +58,10 @@
           "rationale": "철자가 닮은 \"증명했다\"라서 문맥에 맞지 않는다."
         }
       ],
-      "explanation": "but I said no thanks(괜찮다고 거절했다)가 단서다. 거절할 수 있게 내민 것이므로 offer다. provide는 실제로 마련해 주는 것이다.",
+      "explanation": "but I said no thanks와 차를 끓이지 않았다는 끝부분이 단서다. 받을지 고르게 내밀기만 한 것이므로 offer다. provide는 실제로 마련해 주는 것이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3: provided도 마련했지만 거절한 상황으로 성립",
+          "response": "반영: 차를 끓이지 않았다는 내용을 넣어 provided의 복수 정답 가능성을 막음"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 차를 끓이지 않았다는 내용을 넣어 provided의 복수 정답 가능성을 막음"
         }
       ],
       "approval": null,

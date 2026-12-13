@@ -38,7 +38,7 @@
           "text": "윤리적인",
           "isAnswer": false,
           "from": "w_ethic#s1",
-          "rationale": "n이 빠진 ethic(윤리)에서 떠올린 함정이다. \"윤리적인\"은 ethical이다."
+          "rationale": "n이 빠진 ethic(윤리)에서 떠올린 함정이다. \"윤리적인\"은 보통 ethical이라고 한다(ethic을 형용사로 쓰는 일은 드물다)."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "-th-로 철자가 닮은 athletic(운동의, 체육의)과 섞어 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "ethnic은 \"민족의\"이다. n이 빠진 ethic은 \"윤리\"이고, \"윤리적인\"은 ethical이다.",
+      "explanation": "ethnic은 \"민족의\"이다. n이 빠진 ethic은 주로 명사 \"윤리\"이고, \"윤리적인\"은 보통 ethical이다.",
       "example": {
         "en": "The city is home to many different ethnic groups.",
         "ko": "그 도시에는 여러 민족 집단이 살고 있다.",
         "surface": "ethnic"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: Merriam-Webster에 ethic의 드문 형용사 용법이 있음",
+          "response": "반영: 해설을 \"보통 ethical, ethic의 형용사 용법은 드묾\"으로 완화"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: ethic 품사 설명 단정 완화"
         }
       ],
       "approval": null,
