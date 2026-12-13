@@ -90,23 +90,23 @@
         },
         {
           "id": "c",
-          "text": "though",
+          "text": "thorough",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮았지만 \"그렇지만\"이라 문장 끝에서 산행이 어땠는지 나타내지 못한다."
+          "rationale": "철자가 닮은 \"철저한\"이라서 눈 속 산행이 어땠는지 나타내기에 맞지 않는다."
         },
         {
           "id": "d",
-          "text": "through",
+          "text": "thoughtful",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮았지만 \"~을 통해\"라 산행이 어땠는지 나타내지 못한다."
+          "rationale": "철자가 닮은 \"사려 깊은\"이라서 산행이 어땠는지 나타내지 못한다."
         }
       ],
       "explanation": "눈 속에서 산을 오른 일이 어땠는지 묻는다. \"힘든\"은 tough다. 철자가 닮은 touch는 \"만지다\"이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: touch·though·through가 품사상 형용사 자리에 맞지 않아 쉽게 제거됨",
+          "response": "반영: 형용사 자리에 못 오는 though·through를 형용사 thorough(철저한)·thoughtful(사려 깊은)로 교체"
         }
       ],
       "revisions": [
@@ -185,6 +193,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 형용사 자리에 못 오는 though·through를 형용사 thorough(철저한)·thoughtful(사려 깊은)로 교체"
         }
       ],
       "approval": null,

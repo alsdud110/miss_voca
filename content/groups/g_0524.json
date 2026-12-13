@@ -8,15 +8,15 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 child에서 나와 \"아이 같은\"으로 묶기 쉽다. childish는 어른답지 못해 \"유치한\"(부정적), childlike는 아이처럼 \"천진한\"(긍정적)이다.",
+  "confusionReason": "둘 다 child에서 나와 \"아이 같은\"으로 묶기 쉽다. childish는 어른답지 못해 \"유치한\"(주로 나무라는 말), childlike는 아이처럼 \"천진한\"(주로 좋게 보는 말)이다.",
   "comparison": [
     {
       "member": "w_childish#s1",
-      "point": "유치한 (나무라는 말)"
+      "point": "유치한 (주로 나무라는 말)"
     },
     {
       "member": "w_childlike#s1",
-      "point": "천진한 (좋게 보는 말)"
+      "point": "천진한 (주로 좋게 보는 말)"
     }
   ],
   "questions": [
@@ -24,7 +24,7 @@
       "id": "q_0524_m1",
       "type": "meaning_choice",
       "target": "w_childlike#s1",
-      "context": null,
+      "context": "She laughed with childlike joy when she saw the first snow.",
       "options": [
         {
           "id": "a",
@@ -38,7 +38,7 @@
           "text": "유치한",
           "isAnswer": false,
           "from": "w_childish#s1",
-          "rationale": "childish의 뜻이다. childlike는 나무라는 말이 아니다."
+          "rationale": "childish의 뜻이다. childlike는 주로 나무라는 말로 쓰지 않는다."
         },
         {
           "id": "c",
@@ -49,20 +49,20 @@
         },
         {
           "id": "d",
-          "text": "어린 시절의",
+          "text": "아이를 돌보는",
           "isAnswer": false,
           "from": null,
-          "rationale": "childhood(어린 시절)에서 짐작하기 쉬운 오답이다."
+          "rationale": "childcare(육아)에서 짐작하기 쉬운 오답이다."
         }
       ],
-      "explanation": "childlike는 아이처럼 순수하다는 좋은 뜻의 \"천진한\"이다. 같은 child에서 나온 childish는 \"유치한\"이라 나무랄 때 쓴다.",
+      "explanation": "첫눈을 보고 기뻐 웃는 모습이니 childlike는 아이처럼 순수한 \"천진한\"이다. 같은 child에서 나온 childish는 \"유치한\"이라 주로 나무랄 때 쓴다.",
       "example": {
         "en": "Even at eighty, he looked at the snow with childlike joy.",
         "ko": "여든이 되어서도 그는 천진한 기쁨으로 눈을 바라보았다.",
         "surface": "childlike"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -70,8 +70,8 @@
       "type": "cloze_choice",
       "target": "w_childish#s1",
       "stem": {
-        "en": "Throwing your phone because you lost a game is so ____.",
-        "ko": "게임에 졌다고 휴대폰을 던지다니 정말 유치하다."
+        "en": "Throwing your phone because you lost a game is so ____. Grow up!",
+        "ko": "게임에 졌다고 휴대폰을 던지다니 정말 유치하다. 철 좀 들어!"
       },
       "options": [
         {
@@ -86,7 +86,7 @@
           "text": "childlike",
           "isAnswer": false,
           "from": "w_childlike#s1",
-          "rationale": "\"천진한\"은 좋게 보는 말이라 화풀이를 나무라는 문맥과 어긋난다."
+          "rationale": "\"천진한\"은 주로 좋게 보는 말이라 Grow up!으로 나무라는 문맥과 어긋난다."
         },
         {
           "id": "c",
@@ -103,11 +103,11 @@
           "rationale": "\"멋진\"이라 휴대폰을 던지는 행동과 맞지 않는다."
         }
       ],
-      "explanation": "게임에 졌다고 휴대폰을 던지는 행동을 나무라는 문장이다. 이때는 childish(유치한)를 쓴다. childlike는 \"천진한\"이라는 좋은 뜻이다.",
+      "explanation": "Grow up!(철 좀 들어!)으로 나무라는 문장이다. 이때는 childish(유치한)를 쓴다. childlike는 주로 \"천진한\"이라는 좋은 뜻이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
-      "status": "struct_passed"
+      "rev": 2,
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3 childlike에 \"어린 시절에 걸맞은\" 뜻 / X5 항상 긍정은 아님",
+          "response": "반영: 순수함을 드러내는 문맥(context) 추가, \"어린 시절의\" 오답을 \"아이를 돌보는\"으로 교체, \"주로\" 한정"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 순수함을 드러내는 문맥(context) 추가, \"어린 시절의\" 오답을 \"아이를 돌보는\"으로 교체, \"주로\" 한정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3 childlike도 중립적으로 쓰여 성립 가능 / X5 긍정·부정은 경향",
+          "response": "반영: 문장에 Grow up!을 넣어 질책을 명시, \"주로\" 한정"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3: childlike는 아이와 같은 특성을 의미하며 부정적 행동에도 쓰인다. Australian Institute of Criminology 보고서에도 'childlike tantrums'라는 용례가 있다. 휴대폰을 던지는 행동을 childlike라고 나무랄 수 있다. https://www.aic.gov.au/sites/default/files/2020-05/200001-04.pdf",
+          "response": "탈락: childlike도 부정적 행동(childlike tantrums)에 쓰인다. 지난 라운드 문맥 보강 뒤 다시 나온 X3이다"
         }
       ],
       "revisions": [
@@ -185,6 +216,18 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 문장에 Grow up!을 넣어 질책을 명시, \"주로\" 한정"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 3차 재검수로 탈락: childlike도 부정적 행동(childlike tantrums)에 쓰인다 → 복수 정답(두 번째 X3)"
         }
       ],
       "approval": null,

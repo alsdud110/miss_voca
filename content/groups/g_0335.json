@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: except·export 관련 낮음, expect는 for를 쓰지 않음",
+          "response": "미반영: 모두 동사로 had to 뒤에 올 수 있다. expect가 for와 어울리지 않는다는 것을 아는지가 곧 이 그룹의 혼동 지점이다"
         }
       ],
       "revisions": [

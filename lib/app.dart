@@ -1,11 +1,16 @@
 import 'package:flutter/material.dart';
 
 import 'data/content.dart';
+import 'data/stats.dart';
+import 'data/wrong_notes.dart';
 import 'theme/tokens.dart';
 import 'ui/home_screen.dart';
 import 'ui/motion.dart';
 import 'ui/pen.dart';
+import 'ui/report_screen.dart';
+import 'ui/settings_screen.dart';
 import 'ui/text_anim.dart';
+import 'ui/wrong_notes_screen.dart';
 
 class MissVocaApp extends StatelessWidget {
   const MissVocaApp({super.key, this.loader = Content.load});
@@ -78,6 +83,8 @@ class HomeShell extends StatefulWidget {
 
 class _HomeShellState extends State<HomeShell> {
   int _tab = 0;
+  final _notes = WrongNotes()..load();
+  final _stats = Stats()..load();
 
   @override
   void initState() {
@@ -90,22 +97,19 @@ class _HomeShellState extends State<HomeShell> {
   }
 
   @override
+  void dispose() {
+    _notes.dispose();
+    _stats.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final pages = [
-      HomeScreen(content: widget.content),
-      const EmptyState(
-        title: '오답노트가 비어 있어요',
-        note: '틀린 문제가 생기면\n헷갈린 단어끼리 묶어서 모아 둘게요.',
-      ),
-      const EmptyState(
-        title: '아직 성적이 없어요',
-        note: '문제를 풀면 정답률과\n연속 학습일을 보여 드릴게요.',
-      ),
-      EmptyState(
-        title: '설정',
-        note:
-            '광고 제거, 화면 모드, 출처 고지는 준비 중이에요.\n데이터 버전 ${widget.content.manifest.dataVersion}',
-      ),
+      HomeScreen(content: widget.content, notes: _notes, stats: _stats),
+      WrongNotesScreen(content: widget.content, notes: _notes, stats: _stats),
+      ReportScreen(stats: _stats),
+      SettingsScreen(content: widget.content),
     ];
     return Scaffold(
       body: IndexedStack(index: _tab, children: pages),

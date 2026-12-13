@@ -8,7 +8,7 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "한국에서 선수의 '백넘버'는 등번호를 뜻한다. 영어 back number는 잡지의 '지난 호(과월호)'이고, 등번호는 jersey number나 uniform number라고 한다.",
+  "confusionReason": "한국에서 선수의 '백넘버'는 등번호를 뜻한다. 영어 back number는 주로 잡지의 '지난 호(과월호)'이고, 등번호는 보통 jersey number나 uniform number라고 한다(유니폼 규정 문서에서 등 쪽 번호를 back number라고 적는 경우는 있다).",
   "comparison": [
     {
       "member": "w_back_number#s1",
@@ -20,51 +20,6 @@
     }
   ],
   "questions": [
-    {
-      "id": "q_0078_m1",
-      "type": "meaning_choice",
-      "target": "w_back_number#s1",
-      "context": null,
-      "options": [
-        {
-          "id": "a",
-          "text": "과월호",
-          "isAnswer": true,
-          "from": "w_back_number#s1",
-          "rationale": "정답. 이미 지나간 달에 나온 잡지나 신문이다."
-        },
-        {
-          "id": "b",
-          "text": "등번호",
-          "isAnswer": false,
-          "from": "w_jersey_number#s1",
-          "rationale": "한국식 '백넘버'에서 떠올린 함정이다. 등번호는 jersey number다."
-        },
-        {
-          "id": "c",
-          "text": "끝자리 숫자",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "back(뒤)과 number(숫자)를 그대로 합쳐 짐작한 오답이다."
-        },
-        {
-          "id": "d",
-          "text": "후보 선수",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "back에서 backup(예비)을 떠올려 짐작한 오답이다."
-        }
-      ],
-      "explanation": "back number는 잡지나 신문의 '과월호'다. 선수의 등번호는 jersey number나 uniform number라고 한다.",
-      "example": {
-        "en": "I found a back number of the magazine at a used bookstore.",
-        "ko": "헌책방에서 그 잡지의 과월호를 찾았다.",
-        "surface": "back number"
-      },
-      "difficulty": "advanced",
-      "rev": 1,
-      "status": "struct_passed"
-    },
     {
       "id": "q_0078_c1",
       "type": "cloze_choice",
@@ -105,9 +60,9 @@
       ],
       "explanation": "팬들이 셔츠에 새기는 선수의 번호, 즉 등번호는 jersey number다. 한국에서 쓰는 '백넘버'는 영어에서 잡지의 '과월호'다.",
       "example": null,
-      "difficulty": "advanced",
-      "rev": 1,
-      "status": "struct_passed"
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -118,42 +73,6 @@
   },
   "status": "struct_passed",
   "history": {
-    "q_0078_m1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
-        {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
-          "at": "2026-12-11",
-          "by": "claude",
-          "summary": "대량 생성 배치 02"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
     "q_0078_c1": {
       "generation": {
         "by": "claude",
@@ -163,7 +82,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +96,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W·X8: phone·room number 쉽게 제거, jersey number는 일상 용어라 advanced 과도",
+          "response": "일부 반영: 난이도를 intermediate로 낮췄다. W는 뜻이 문맥에 안 맞아 지워지는 오답은 오답 단어의 뜻을 아는지 묻는 출제 의도다. 품사·대명사·숫자 단서만으로 지워지는 경우가 아니다"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3: 스포츠 유니폼 규정에서 back number(s)는 선수 유니폼 등 뒤에 있는 번호로 실제 사용된다. / X4: 선수 번호를 가리키지 않는다는 단정은 부정확하다.",
+          "response": "탈락: 유니폼 규정에서 back number를 등 쪽 번호로 쓰는 실제 용례가 있어, 선수 번호 빈칸에서 back number를 오답으로 확정할 수 없다. 2회 연속 지적이고 문맥 보강으로 해결되지 않는다"
         }
       ],
       "revisions": [
@@ -185,6 +121,18 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 문항 난이도 advanced→intermediate"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 3차 재검수로 탈락: 유니폼 규정에서 back number를 등 쪽 번호로 쓰는 실제 용례가 있어, 선수 번호 빈칸에서 back number를 오답으로 확정할 수 없다. 2회 연속 지적이고 문맥 보강으로 해결되지 않는다"
         }
       ],
       "approval": null,

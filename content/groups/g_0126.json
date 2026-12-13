@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: life는 품사로, lift는 문맥으로 쉽게 제거됨",
+          "response": "미반영: 품사 혼동(pos) 그룹이라 품사·형태로 가르는 것이 출제 의도다. lift는 뜻을 알아야 지운다."
         }
       ],
       "revisions": [
@@ -178,6 +186,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: leaf·lift가 쉽게 제거됨",
+          "response": "미반영: 오답 단어의 뜻을 알아야 지울 수 있는 오답이라 출제 의도대로다(품사·문형 단서로 지워지지 않음)."
         }
       ],
       "revisions": [

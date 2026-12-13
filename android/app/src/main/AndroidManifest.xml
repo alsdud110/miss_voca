@@ -3,6 +3,10 @@
         android:label="미스보카"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <!-- AdMob 앱 ID(D33) -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-7446781962805745~9034087068"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -40,6 +44,15 @@
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- 발음 듣기(flutter_tts, D21): Android 11+에서 TTS 엔진을 찾으려면 필요 -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <!-- 문의·오류 신고 메일(url_launcher, D30) -->
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="mailto"/>
         </intent>
     </queries>
 </manifest>

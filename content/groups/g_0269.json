@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 \"혼자\"와 관련돼 같은 뜻으로 알기 쉽다. alone은 곁에 아무도 없다는 상태만 말하고, lonely는 그래서 외롭고 쓸쓸한 감정을 말한다.",
+  "confusionReason": "둘 다 \"혼자\"와 관련돼 같은 뜻으로 알기 쉽다. alone은 곁에 아무도 없다는 상태를 말하고, lonely는 주로 그래서 외롭고 쓸쓸한 감정을 말한다(외딴 장소를 말할 때도 있다).",
   "comparison": [
     {
       "member": "w_alone#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_lonely#s1",
-      "point": "혼자라서 외로운 감정"
+      "point": "주로 혼자라서 외로운 감정"
     }
   ],
   "questions": [
@@ -24,7 +24,7 @@
       "id": "q_0269_m1",
       "type": "meaning_choice",
       "target": "w_lonely#s1",
-      "context": null,
+      "context": "She felt lonely and missed her family every night.",
       "options": [
         {
           "id": "a",
@@ -55,14 +55,14 @@
           "rationale": "철자가 닮은 lively(활기찬)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "lonely는 \"외로운\"이라는 감정이다. 아무도 없이 \"혼자\"인 상태 자체는 alone으로 말한다.",
+      "explanation": "missed her family(가족을 그리워했다)가 단서다. lonely는 \"외로운\"이라는 감정이다. 아무도 없이 \"혼자\"인 상태 자체는 alone으로 말한다.",
       "example": {
         "en": "After moving to a new city, he felt lonely.",
         "ko": "새 도시로 이사한 뒤 그는 외로웠다.",
         "surface": "lonely"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -86,14 +86,14 @@
           "text": "lonely",
           "isAnswer": false,
           "from": "w_lonely#s1",
-          "rationale": "외롭고 쓸쓸한 감정을 담고 있어 \"전혀 슬프지 않다\"와 어긋난다."
+          "rationale": "be lonely는 주로 외롭고 쓸쓸한 감정을 말해서 \"전혀 슬프지 않다\"와 어긋난다."
         },
         {
           "id": "c",
           "text": "lonesome",
           "isAnswer": false,
           "from": null,
-          "rationale": "lonely와 비슷한 \"외로운\"이라 \"슬프지 않다\"와 어긋난다."
+          "rationale": "lonely와 비슷하게 주로 \"외로운\" 감정을 말해서 \"슬프지 않다\"와 어긋난다."
         },
         {
           "id": "d",
@@ -106,8 +106,8 @@
       "explanation": "it never makes me sad(전혀 슬프지 않다)가 단서다. 감정 없이 혼자인 상태는 alone이다. lonely는 외로운 감정이 들어 있다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
-      "status": "struct_passed"
+      "rev": 2,
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: MW lonely에 '다른 사람 없이 혼자인' 뜻도 있어 감정만 나타낸다는 설명은 부정확.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 감정 문맥(context) 추가, 그룹 설명을 '주로'로 한정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3: lonely·lonesome도 '홀로 있는' 뜻이 있어 2·3번 배제가 어렵다. X4·X5: 감정 수반 단정.",
+          "response": "일부 반영: 해설을 '주로'로 한정. '홀로 있는' 뜻은 주로 a lonely road처럼 명사 앞에서 쓰이고, be lonely는 감정으로 읽혀 never makes me sad와 어긋나므로 정답은 하나로 갈린다고 판단해 문장은 유지."
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3: Merriam-Webster에서 lonely는 동행 없이 혼자인 상태(lone), lonesome 역시 혼자라는 뜻이 있다. 슬프지 않다는 말만으로 두 단어의 비감정적 용법을 배제하지 못한다. / X4: lonely와 lonesome이 반드시 슬픔을 동반한다는 근거로 오답 처리한 것은 지나친 단정이다.",
+          "response": "탈락: lonely·lonesome에 감정 없이 \"홀로 있는\" 뜻이 사전에 있어 \"슬프지 않다\"로는 배제가 확정되지 않는다. 2회 연속 X3이고 문맥 한 번 보강으로 깔끔히 해결되지 않는다"
         }
       ],
       "revisions": [
@@ -185,6 +216,18 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: lonely·lonesome 해설을 '주로 감정'으로 한정"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 3차 재검수로 탈락: lonely·lonesome에 감정 없이 \"홀로 있는\" 뜻이 사전에 있어 \"슬프지 않다\"로는 배제가 확정되지 않는다. 2회 연속 X3이고 문맥 한 번 보강으로 깔끔히 해결되지 않는다"
         }
       ],
       "approval": null,

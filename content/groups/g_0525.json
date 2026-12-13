@@ -38,7 +38,7 @@
           "text": "이해할 만한",
           "isAnswer": false,
           "from": "w_understandable#s1",
-          "rationale": "understandable의 뜻이다. 사람이 아니라 일·감정에 쓴다."
+          "rationale": "understandable의 뜻이다. 주로 일·감정·행동에 쓴다."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "misunderstand(오해하다)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "사람을 두고 understanding이라 하면 \"이해심 있는\"이다. 접미사가 다른 understandable은 일이나 감정이 \"이해할 만한\"이다.",
+      "explanation": "사람을 두고 understanding이라 하면 남의 사정을 헤아리는 \"이해심 있는\"이다. 접미사가 다른 understandable은 주로 일이나 감정이 \"이해할 만한\"이다.",
       "example": {
         "en": "My parents were understanding when I changed my major.",
         "ko": "내가 전공을 바꿨을 때 부모님은 이해심 있게 받아 주셨다.",
         "surface": "understanding"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5 understandable도 사람(말·행동)에 쓸 수 있음",
+          "response": "반영: \"사람이 아니라\"를 \"주로 일·감정·행동에\"로 한정"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: \"사람이 아니라\"를 \"주로 일·감정·행동에\"로 한정"
         }
       ],
       "approval": null,
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W underground·underwater 쉽게 제거",
+          "response": "미반영: 의미로 지워지는 오답은 출제 의도(오답 단어의 뜻을 아는지 묻는다). 품사·문형 단서만으로 지워지지 않는다(under- 철자 함정)"
         }
       ],
       "revisions": [

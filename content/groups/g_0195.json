@@ -8,11 +8,11 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "둘 다 \"애매한\"으로 외우기 쉽다. ambiguous는 두 가지 이상으로 읽히는 것, vague는 내용이 흐릿해 자세하지 않은 것이다.",
+  "confusionReason": "둘 다 \"애매한\"으로 외우기 쉽다. ambiguous는 주로 두 가지 이상으로 읽히는 것, vague는 내용이 흐릿해 자세하지 않은 것이다.",
   "comparison": [
     {
       "member": "w_ambiguous#s1",
-      "point": "두 가지 이상으로 해석되는 (중의적인)"
+      "point": "주로 두 가지 이상으로 해석되는 (중의적인)"
     },
     {
       "member": "w_vague#s1",
@@ -25,8 +25,8 @@
       "type": "cloze_choice",
       "target": "w_ambiguous#s1",
       "stem": {
-        "en": "The headline is ____ because it can be read in two different ways.",
-        "ko": "그 기사 제목은 두 가지로 읽힐 수 있어서 중의적이다."
+        "en": "The word 'bank' is ____: it can mean the side of a river or a place that keeps money.",
+        "ko": "bank라는 단어는 중의적이다. 강둑을 뜻할 수도, 돈을 맡기는 곳을 뜻할 수도 있다."
       },
       "options": [
         {
@@ -34,34 +34,34 @@
           "text": "ambiguous",
           "isAnswer": true,
           "from": "w_ambiguous#s1",
-          "rationale": "정답. 두 가지로 읽힌다는 것이 곧 \"중의적인\"이다."
+          "rationale": "정답. 뜻이 둘로 갈리는 것이 곧 \"중의적인\"이다."
         },
         {
           "id": "b",
           "text": "vague",
           "isAnswer": false,
           "from": "w_vague#s1",
-          "rationale": "내용이 흐릿하고 자세하지 않다는 뜻이다. 해석이 둘로 갈린다는 이유와 맞지 않는다."
+          "rationale": "뜻이 흐릿해 자세하지 않다는 말이다. 강둑과 은행이라는 두 뜻은 각각 분명하므로 vague로 설명하지 않는다."
         },
         {
           "id": "c",
           "text": "ambitious",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮은 \"야심 찬\"이라 제목을 설명하는 이유와 맞지 않는다."
+          "rationale": "철자가 닮은 \"야심 찬\"이라 단어를 설명하지 못한다."
         },
         {
           "id": "d",
           "text": "anonymous",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"익명의\"라서 두 가지로 읽힌다는 이유와 이어지지 않는다."
+          "rationale": "\"익명의\"라서 뜻이 둘로 갈린다는 설명과 이어지지 않는다."
         }
       ],
-      "explanation": "because 뒤의 \"두 가지로 읽힐 수 있다\"가 단서다. 해석이 둘 이상으로 갈리는 것은 ambiguous다. vague는 내용이 흐릿한 것이다.",
+      "explanation": "콜론 뒤에 서로 분명한 두 뜻이 나온다. 뜻이 둘 이상으로 갈리는 것은 ambiguous다. vague는 뜻 자체가 흐릿해 자세하지 않은 것이다.",
       "example": null,
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -85,7 +85,7 @@
           "text": "ambiguous",
           "isAnswer": false,
           "from": "w_ambiguous#s1",
-          "rationale": "두 가지로 해석된다는 뜻이라 호텔 위치를 잘 몰랐다는 문맥과 맞지 않는다."
+          "rationale": "주로 두 가지로 해석된다는 뜻이라, 위치를 자세히 몰랐다는 이 문맥에는 a vague idea가 자연스럽다."
         },
         {
           "id": "c",
@@ -102,10 +102,10 @@
           "rationale": "철자가 닮은 \"비어 있는\"이라 idea를 꾸미는 이 문맥과 맞지 않는다."
         }
       ],
-      "explanation": "only와 so we got lost가 단서다. 위치를 자세히 몰랐다는 뜻이라 vague가 맞다. ambiguous는 해석이 둘로 갈릴 때 쓴다.",
+      "explanation": "only와 so we got lost가 단서다. 위치를 자세히 몰랐다는 뜻이라 vague가 맞고, a vague idea는 굳어진 결합이다. ambiguous는 주로 해석이 둘로 갈릴 때 쓴다.",
       "example": null,
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3/X4: 두 가지로 읽히는 제목을 vague라고 해도 성립",
+          "response": "반영: 각각 분명한 두 뜻을 가진 단어(bank) 문맥으로 재설계"
         }
       ],
       "revisions": [
@@ -148,6 +156,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 빈칸 문장을 bank 다의 예로 재설계, 선택지 해설·해설 수정"
         }
       ],
       "approval": null,
@@ -162,7 +176,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -176,6 +190,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5: ambiguous에 판단하기 어려운 뜻도 있어 중의성으로만 한정 부정확",
+          "response": "반영: \"주로\"로 한정하고 a vague idea 결합 설명"
         }
       ],
       "revisions": [
@@ -184,6 +206,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 b 해설·해설·그룹 설명 수정"
         }
       ],
       "approval": null,

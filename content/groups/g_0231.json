@@ -5,20 +5,20 @@
     "w_sit#s1",
     "w_set#s1"
   ],
-  "primaryCause": "pos",
+  "primaryCause": "spelling",
   "secondaryCauses": [
     "spelling"
   ],
   "difficulty": "intermediate",
-  "confusionReason": "모음 한 글자만 다르다. sit은 스스로 \"앉다\"이고, set은 물건을 \"놓다\"라서 목적어가 필요하다. set은 과거형도 set이라 더 헷갈린다.",
+  "confusionReason": "모음 한 글자만 다르다. sit은 주로 스스로 \"앉다\"이고, set은 주로 물건을 \"놓다\"라서 목적어와 함께 쓴다(the sun sets처럼 목적어 없이 쓰는 뜻도 있다). set은 과거형도 set이라 더 헷갈린다.",
   "comparison": [
     {
       "member": "w_sit#s1",
-      "point": "스스로 앉다 (목적어 없음)"
+      "point": "스스로 앉다 (주로 목적어 없음)"
     },
     {
       "member": "w_set#s1",
-      "point": "물건을 놓다 (목적어 필요)"
+      "point": "물건을 놓다 (이 뜻일 때 목적어 필요)"
     }
   ],
   "questions": [
@@ -64,7 +64,7 @@
         "surface": "set"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -88,14 +88,14 @@
           "text": "set",
           "isAnswer": false,
           "from": "w_set#s1",
-          "rationale": "물건을 \"놓다\"라서 무엇을 놓는지 목적어가 있어야 한다."
+          "rationale": "물건을 \"놓다\"라는 뜻일 때는 무엇을 놓는지 목적어가 있어야 한다. 이 문장은 우리가 스스로 앉는 행동이다."
         },
         {
           "id": "c",
           "text": "seat",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"앉히다\"라서 누구를 앉히는지 목적어가 필요하다."
+          "rationale": "\"앉히다\"라서 보통 누구를 앉히는지 목적어와 함께 쓴다."
         },
         {
           "id": "d",
@@ -108,7 +108,7 @@
       "explanation": "의자가 없어 우리가 바닥에 \"앉는\" 상황이므로 sit이다. set은 물건을 놓는 것이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -129,7 +129,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -143,6 +143,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: sit도 타동사, set도 자동사로 쓰인다. X8: 둘 다 동사라 pos보다 spelling이 맞다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -151,6 +159,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 07"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 원인을 spelling으로 바꾸고 자동사/타동사 설명을 '주로'로 한정"
         }
       ],
       "approval": null,
@@ -165,7 +179,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -179,6 +193,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: set이 항상 목적어를 요구한다는 단정이 틀리다. X8: 같은 품사라 pos가 아니다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -187,6 +209,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 07"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: set·seat 해설의 단정을 풀고 그룹 원인을 spelling으로 변경"
         }
       ],
       "approval": null,

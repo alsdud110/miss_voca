@@ -8,7 +8,7 @@
   "primaryCause": "pos",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 \"살아 있는\"이지만 쓰는 자리가 다르다. living은 명사 앞에(living things), alive는 주로 동사 뒤에(be alive, found alive) 쓴다.",
+  "confusionReason": "둘 다 \"살아 있는\"이지만 쓰는 자리가 다르다. living은 주로 명사 앞에(living things), alive는 주로 동사 뒤에(be alive, found alive) 쓴다.",
   "comparison": [
     {
       "member": "w_alive#s1",
@@ -78,7 +78,7 @@
           "text": "living",
           "isAnswer": false,
           "from": "w_living#s1",
-          "rationale": "뜻은 같지만 이렇게 문장 끝에서 상태를 덧붙일 때는 쓰지 않는다."
+          "rationale": "뜻은 같지만 pull ~ out 뒤에 상태를 덧붙이는 이 자리에는 보통 alive를 쓴다. living은 주로 명사 앞에 쓴다(He is still living처럼 be 뒤에도 쓰기는 한다)."
         },
         {
           "id": "b",
@@ -105,7 +105,7 @@
       "explanation": "구조된 소년의 상태를 문장 끝에 덧붙인다. 이 자리의 \"살아 있는\"은 alive이고, living은 주로 명사 앞에 쓴다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -162,7 +162,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -176,6 +176,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: living도 서술적으로 쓸 수 있음(He is still living)",
+          "response": "반영: 오답 해설에 서술 용법 인정, 그룹 설명 \"주로\"로 한정"
         }
       ],
       "revisions": [
@@ -184,6 +192,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 a 해설·그룹 혼동 이유 수정"
         }
       ],
       "approval": null,

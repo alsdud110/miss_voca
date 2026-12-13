@@ -8,11 +8,11 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "한국에서 머릿결 제품을 \"린스\"라고 부르지만 영어로는 conditioner이다. 영어 rinse는 동사로 물로 \"헹구다\"이다.",
+  "confusionReason": "한국에서 머릿결 제품을 \"린스\"라고 부르지만 영어에서는 보통 conditioner라고 한다(예전에는 cream rinse라고도 했다). 영어 rinse는 주로 물로 \"헹구다\"이다.",
   "comparison": [
     {
       "member": "w_rinse#s1",
-      "point": "동사: 물로 헹구다"
+      "point": "주로 동사: 물로 헹구다"
     },
     {
       "member": "w_conditioner#s1",
@@ -24,7 +24,7 @@
       "id": "q_0289_m1",
       "type": "meaning_choice",
       "target": "w_rinse#s1",
-      "context": null,
+      "context": "Rinse the vegetables in cold water before cooking.",
       "options": [
         {
           "id": "a",
@@ -38,7 +38,7 @@
           "text": "린스를 바르다",
           "isAnswer": false,
           "from": "w_conditioner#s1",
-          "rationale": "한국어 \"린스\"에서 떠올린 함정이다. 그 제품은 영어로 conditioner이다."
+          "rationale": "한국어 \"린스\"에서 떠올린 함정이다. 채소를 찬물에 씻는 문맥이라 머리에 바르는 것과 관계없다."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "머리 감기 과정에서 떠올리기 쉽지만 dry의 뜻이다."
         }
       ],
-      "explanation": "동사 rinse는 물로 \"헹구다\"이다. 한국어 \"린스\"라고 부르는 머릿결 제품은 conditioner이다.",
+      "explanation": "채소를 찬물에 씻는 문맥이다. rinse는 물로 \"헹구다\"이다. 한국어로 \"린스\"라 부르는 머릿결 제품은 보통 conditioner라고 한다.",
       "example": {
         "en": "Rinse your mouth with water after eating.",
         "ko": "먹은 뒤에는 물로 입을 헹궈라.",
         "surface": "Rinse"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -83,7 +83,7 @@
           "text": "헹굼",
           "isAnswer": false,
           "from": "w_rinse#s1",
-          "rationale": "rinse의 뜻이다. 이름이 \"린스\"와 같아 헷갈리기 쉽다."
+          "rationale": "rinse의 주된 뜻이다. 이름이 \"린스\"와 같아 헷갈리기 쉽다."
         },
         {
           "id": "c",
@@ -100,14 +100,14 @@
           "rationale": "머리에 바르는 제품이지만 hair dye의 뜻이다."
         }
       ],
-      "explanation": "한국어로 \"린스\"라 부르는 머릿결 제품은 영어로 conditioner이다. rinse는 \"헹구다, 헹굼\"이다.",
+      "explanation": "한국어로 \"린스\"라 부르는 머릿결 제품은 영어로 보통 conditioner이다. rinse는 주로 \"헹구다, 헹굼\"이다.",
       "example": {
         "en": "This conditioner makes my hair soft and smooth.",
         "ko": "이 린스를 쓰면 머리카락이 부드럽고 매끄러워진다.",
         "surface": "conditioner"
       },
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3·X4·X5: 사전에 rinse의 머리 관리 제품 뜻과 '머리에 린스를 쓰다' 동사 뜻이 있어 '린스를 바르다'도 가능.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 08"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 채소 헹굼 문맥(context) 추가, 그룹 설명에 cream rinse 용법 언급"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: conditioner = air conditioner가 사전(Random House 미국판)에 실림 → 에어컨 오답을 샴푸로 교체"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5: cream rinse처럼 rinse가 머리 관리 제품을 뜻하기도 한다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -192,6 +214,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 오답 에어컨→샴푸: conditioner가 미국 사전(Random House)에 air conditioner의 뜻으로 실려 있어 복수 정답 위험"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: rinse 설명을 '주로'로 한정하고 conditioner가 보통 쓰는 이름이라고 수정"
         }
       ],
       "approval": null,

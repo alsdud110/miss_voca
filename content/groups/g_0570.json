@@ -8,7 +8,7 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "한국에서는 가게나 카드에서 쌓는 적립금을 \"마일리지\"라고 부르기도 한다. 영어 mileage는 주로 \"주행 거리\"이고, 가게 적립금은 (reward) points다.",
+  "confusionReason": "한국에서는 가게나 카드에서 쌓는 적립금을 \"마일리지\"라고 부르기도 한다. 영어 mileage는 주로 \"주행 거리\"이고(항공사 적립에는 쓰기도 한다), 카페·가게 적립금은 (reward) points다.",
   "comparison": [
     {
       "member": "w_mileage#s1",
@@ -38,7 +38,7 @@
           "text": "적립 포인트",
           "isAnswer": false,
           "from": "w_point#s1",
-          "rationale": "한국식 \"마일리지\"에서 온 함정이다. 적립 포인트는 points다."
+          "rationale": "한국식 \"마일리지\"에서 온 함정이다. 항공사 적립에는 mileage를 쓰기도 하지만, 이 문장은 중고차가 달린 거리 이야기다."
         },
         {
           "id": "c",
@@ -62,7 +62,7 @@
         "surface": "mileage"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -86,7 +86,7 @@
           "text": "mileage",
           "isAnswer": false,
           "from": "w_mileage#s1",
-          "rationale": "한국식 \"마일리지\"를 옮긴 함정이다. mileage는 \"주행 거리\"라 이렇게 세지 않는다."
+          "rationale": "한국식 \"마일리지\"를 옮긴 함정이다. mileage는 주로 \"주행 거리\"이고, 카페에서 잔마다 받는 적립은 point로 센다."
         },
         {
           "id": "c",
@@ -106,7 +106,7 @@
       "explanation": "커피마다 하나씩 받아 모아서 음료로 바꾸는 것은 적립 point다. 한국에서 \"마일리지\"라고도 부르지만 영어 mileage는 \"주행 거리\"다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5 mileage는 항공 적립 등에도 쓰임",
+          "response": "반영: 그룹 설명과 오답 해설에 항공사 용법을 인정"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 설명과 오답 해설에 항공사 용법을 인정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5 mileage를 주행 거리로만 설명",
+          "response": "반영: \"주로\"로 한정하고 카페 적립은 point라고 설명"
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: \"주로\"로 한정하고 카페 적립은 point라고 설명"
         }
       ],
       "approval": null,

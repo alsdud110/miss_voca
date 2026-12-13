@@ -31,7 +31,7 @@
           "text": "대저택",
           "isAnswer": true,
           "from": "w_mansion#s1",
-          "rationale": "정답. 방이 스무 개에 정원까지 있는 크고 호화로운 집이다."
+          "rationale": "정답. 크고 호화로운 집이다."
         },
         {
           "id": "b",
@@ -62,7 +62,7 @@
         "surface": "mansion"
       },
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "W: 문맥이 정답을 그대로 풀어 써서 오답 셋이 즉시 지워짐"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X2: 방 스무 개라는 근거 없는 조건",
+          "response": "반영: 조건 삭제"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 문맥 문장 교체: \"huge, twenty rooms, large garden\"이 뜻을 거의 그대로 알려 줘 오답 셋이 보자마자 지워짐. 영국식 Mansions(공동주택 이름)와 겹치지 않게 단수 일반 명사 문맥은 유지"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 정답 해설에서 방 개수 삭제"
         }
       ],
       "approval": null,

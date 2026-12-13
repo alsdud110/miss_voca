@@ -8,15 +8,15 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "한국에서 \"글래머\"는 몸매가 풍만한 사람을 말한다. 영어 glamour는 \"화려한 매력\"이고, 그 몸매는 curvy로 나타낸다.",
+  "confusionReason": "한국에서 \"글래머\"는 몸매가 풍만한 사람을 말한다. 영어 glamour는 \"화려한 매력\"이다. 외모의 매력을 말할 수는 있지만 몸매 자체를 뜻하지는 않는다. 그런 몸매는 curvy figure, 그런 몸매를 가진은 curvy로 나타낸다.",
   "comparison": [
     {
       "member": "w_glamour#s1",
-      "point": "화려하고 멋진 매력 (몸매와 무관)"
+      "point": "명사: 화려하고 멋진 매력 (몸매 자체를 뜻하지 않음, 형용사는 glamorous)"
     },
     {
       "member": "w_curvy#s1",
-      "point": "몸매가 곡선미 있는"
+      "point": "형용사: 몸매가 곡선미 있는 (curvy figure)"
     }
   ],
   "questions": [
@@ -35,10 +35,10 @@
         },
         {
           "id": "b",
-          "text": "풍만한 몸매",
+          "text": "풍만한 몸매의",
           "isAnswer": false,
           "from": "w_curvy#s1",
-          "rationale": "한국식 \"글래머\"의 뜻이다. 영어로는 curvy로 나타낸다."
+          "rationale": "한국식 \"글래머\"에서 떠올린 함정이다. 몸매가 풍만한 것은 curvy(곡선미 있는)로 나타낸다."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "철자가 닮은 gloom(우울함)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "glamour는 화려하고 멋진 \"화려한 매력\"이다. 한국식 \"글래머\"처럼 몸매를 말할 때는 curvy를 쓴다.",
+      "explanation": "glamour는 화려하고 멋진 \"화려한 매력\"이다. 한국식 \"글래머\"처럼 몸매를 말할 때는 curvy(curvy figure)를 쓴다.",
       "example": {
         "en": "Many young people are drawn to the glamour of the fashion world.",
         "ko": "많은 젊은이가 패션계의 화려한 매력에 끌린다.",
         "surface": "glamour"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -80,10 +80,10 @@
         },
         {
           "id": "b",
-          "text": "화려한",
+          "text": "화려한 매력이 있는",
           "isAnswer": false,
           "from": "w_glamour#s1",
-          "rationale": "glamour(화려한 매력)의 뜻이다. 몸매와는 관계가 없다."
+          "rationale": "glamour(화려한 매력)에서 떠올린 함정이다. 이 뜻의 형용사는 glamorous이고, 몸매의 굴곡을 말하지 않는다."
         },
         {
           "id": "c",
@@ -100,14 +100,14 @@
           "rationale": "앞부분이 닮은 curious(호기심 많은)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "curvy는 몸매가 \"곡선미 있는\"이다. 한국식 \"글래머\"에 가까운 말이고, glamour는 \"화려한 매력\"이다.",
+      "explanation": "curvy는 몸매가 \"곡선미 있는\"이다. 한국식 \"글래머\"에 가까운 말이다. glamour는 명사 \"화려한 매력\"이고 형용사는 glamorous다.",
       "example": {
         "en": "The dress was designed for women with a curvy figure.",
         "ko": "그 드레스는 곡선미 있는 몸매의 여성을 위해 만들어졌다.",
         "surface": "curvy"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X1: curvy는 형용사라 \"풍만한 몸매\"(명사구)와 맞지 않음. X5: glamour가 몸매와 무관하다는 단정",
+          "response": "반영: 오답 문구를 형용사 \"풍만한 몸매의\"로 바꾸고 혼동 이유·비교에서 단정을 완화"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: curvy 오답 품사 일치, 혼동 이유 완화"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X1: glamour는 명사라 \"화려한\"에 대응하는 것은 glamorous. X4·X5: glamour가 몸매와 관계없다는 단정",
+          "response": "반영: 오답 문구·해설에서 glamour/glamorous 품사를 구분하고 혼동 이유 단정 완화"
         }
       ],
       "revisions": [
@@ -186,6 +208,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: glamour 오답 품사 구분, 혼동 이유 완화"
         }
       ],
       "approval": null,

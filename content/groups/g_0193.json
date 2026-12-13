@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "barely는 bare에 -ly가 붙은 모양이라 \"맨몸으로\"처럼 짐작하기 쉽다. 실제 뜻은 \"간신히, 거의 ~않을 만큼\"이다.",
+  "confusionReason": "barely는 bare에 -ly가 붙은 모양이라 \"맨몸으로\"처럼 짐작하기 쉽다. 실제로는 bare의 \"겨우 최소한인\"이라는 뜻에서 나온 \"간신히, 거의 ~않을 만큼\"이다.",
   "comparison": [
     {
       "member": "w_bare#s1",
@@ -55,14 +55,14 @@
           "rationale": "끝이 닮은 fairly의 뜻이다."
         }
       ],
-      "explanation": "barely는 \"간신히, 겨우\"이다. 형용사 bare(헐벗은)와 모양은 닮았지만 뜻이 이어지지 않는다.",
+      "explanation": "barely는 \"간신히, 겨우\"이다. bare의 \"겨우 최소한인\"이라는 뜻과 이어져 있지만 \"맨몸으로\"라는 뜻은 없다.",
       "example": {
         "en": "We barely caught the last train.",
         "ko": "우리는 간신히 막차를 탔다.",
         "surface": "barely"
       },
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -90,10 +90,10 @@
         },
         {
           "id": "c",
-          "text": "barley",
+          "text": "bravely",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮은 명사 \"보리\"라 문장과 맞지 않는다."
+          "rationale": "\"용감하게\"라서 너무 기운이 없었다는 앞말과 이어지지 않는다. barely와 철자가 닮은 함정이다."
         },
         {
           "id": "d",
@@ -106,7 +106,7 @@
       "explanation": "so weak that(너무 기운이 없어서)이 단서다. 겨우 일어설 수 있었다는 뜻이라 \"간신히\"인 barely가 맞다. bare는 \"헐벗은\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: barely의 고어 뜻(plainly, openly)이 사전에 있어 단정이 부정확"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X4/X5: barely에 검소하게·빈약하게 뜻이 있고 bare와 의미가 이어짐",
+          "response": "반영: \"뜻이 이어지지 않는다\"를 고치고 최소한의 의미 연결을 설명"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: '드러내 놓고' 해설의 'barely에는 이런 뜻이 없다'를 '현대 영어의 barely에는'으로 고침(사전에 고어 뜻 plainly가 있음)"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 해설·그룹 혼동 이유 수정"
         }
       ],
       "approval": null,
@@ -169,7 +183,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -183,6 +197,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: barley는 명사라 부사 자리에서 바로 제거됨",
+          "response": "반영: 부사형 오답 bravely로 교체"
         }
       ],
       "revisions": [
@@ -191,6 +213,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 barley → bravely"
         }
       ],
       "approval": null,

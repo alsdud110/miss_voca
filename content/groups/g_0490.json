@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "같은 tolerate(참다)에서 끝만 다르다. tolerable은 상황이 \"참을 만한\", tolerant는 사람이 \"관대한\"이다.",
+  "confusionReason": "같은 tolerate(참다)에서 끝만 다르다. tolerable은 상황이 \"참을 만한\", tolerant는 사람이 \"관대한\"이거나 생물이 무언가를 \"잘 견디는\"(heat-tolerant) 성질이다.",
   "comparison": [
     {
       "member": "w_tolerable#s1",
@@ -86,7 +86,7 @@
           "text": "tolerant",
           "isAnswer": false,
           "from": "w_tolerant#s1",
-          "rationale": "\"관대한\"은 사람에게 쓰는 말이라 통증을 꾸밀 수 없다."
+          "rationale": "\"관대한, 잘 견디는\"은 참는 주체(사람·생물)의 성질이라 통증 자체를 꾸밀 수 없다."
         },
         {
           "id": "c",
@@ -106,7 +106,7 @@
       "explanation": "decided not to take any medicine(약을 먹지 않기로 했다)이 단서다. 통증이 \"참을 만한\" 것은 tolerable이고, tolerant는 사람이 \"관대한\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: tolerant는 식물·생물의 내성에도 씀(heat-tolerant plants)",
+          "response": "반영: 오답 해설을 \"참는 주체의 성질\"로 수정하고 혼동 이유에 내성 용법 추가"
         }
       ],
       "revisions": [
@@ -185,6 +193,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: tolerant 오답 해설·혼동 이유 수정"
         }
       ],
       "approval": null,

@@ -8,7 +8,7 @@
   "primaryCause": "polarity",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "in-을 부정으로 보고 \"평가할 가치도 없는\"으로 짐작하기 쉽다. 실제로는 값을 헤아릴 수 없을 만큼 \"더없이 귀중한\"이다. 정말로 하찮은 것은 negligible이다.",
+  "confusionReason": "in-이 부정 접두사라서 \"가치가 없는\"으로 짐작하기 쉽다. 하지만 in-이 부정하는 것은 가치가 아니라 \"헤아릴 수 있음\"이다. 값을 헤아릴 수 없을 만큼 \"더없이 귀중한\"이라는 뜻이다. 정말로 하찮은 것은 negligible이다.",
   "comparison": [
     {
       "member": "w_inestimable#s1",
@@ -38,7 +38,7 @@
           "text": "미미한",
           "isAnswer": false,
           "from": "w_negligible#s1",
-          "rationale": "in-을 부정으로 읽어 \"하찮은\"으로 짐작한 함정이다. 이 뜻은 negligible이다."
+          "rationale": "in-이 \"가치\"를 부정한다고 보고 \"하찮은\"으로 짐작한 함정이다. 이 뜻은 negligible이다."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "estimate(추정)에 in-이 붙어 \"추정이 틀린\"으로 짐작하기 쉬운 오답이다."
         }
       ],
-      "explanation": "inestimable은 헤아릴 수 없을 만큼 \"더없이 귀중한\"이다. in-을 부정으로 읽으면 반대로 짐작하게 된다. 정말 하찮은 것은 negligible이다.",
+      "explanation": "inestimable은 헤아릴 수 없을 만큼 \"더없이 귀중한\"이다. in-이 부정하는 것은 가치가 아니라 \"헤아릴 수 있음\"이다. 정말 하찮은 것은 negligible이다.",
       "example": {
         "en": "Her support during my illness was of inestimable value.",
         "ko": "내가 아플 때 그녀가 보내 준 도움은 더없이 귀중했다.",
         "surface": "inestimable"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: inestimable의 in-은 실제로 부정 접두사다. 부정 대상이 가치가 아니라 평가 가능성",
+          "response": "반영: 혼동 이유·오답 해설·핵심 해설을 \"in-은 부정이지만 부정 대상이 헤아릴 수 있음\"으로 수정"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 13"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: in- 접두사 설명을 정확하게 수정"
         }
       ],
       "approval": null,
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: inedible·inevitable은 조언의 가치와 무관",
+          "response": "미반영: 오답 단어의 뜻을 알아야 지워지는 구성이라 출제 의도대로임. 품사·대명사·숫자 같은 문장 속 단서만으로 지워지지 않음"
         }
       ],
       "revisions": [

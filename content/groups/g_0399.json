@@ -100,14 +100,14 @@
           "rationale": "도시 이름에서 떠올리기 쉽지만 travel의 뜻이다."
         }
       ],
-      "explanation": "move to + 장소는 사는 곳을 옮기는 \"이사하다\"이다. 사람을 목적어로 받으면 \"감동시키다\"가 된다.",
+      "explanation": "move to + 장소는 사는 곳을 옮기는 \"이사하다\"이다. 마음을 움직이는 문맥에서 사람을 목적어로 받으면 \"감동시키다\"가 된다.",
       "example": {
         "en": "They moved to a bigger apartment last year.",
         "ko": "그들은 작년에 더 큰 아파트로 이사했다.",
         "surface": "moved"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -170,7 +170,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -184,6 +184,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5: move + 사람은 물리적 이동 뜻도 있음",
+          "response": "반영: \"사람 목적어면 감동시키다\" 단정을 감정 문맥으로 한정"
         }
       ],
       "revisions": [
@@ -192,6 +200,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: \"사람 목적어면 감동시키다\" 단정을 감정 문맥으로 한정"
         }
       ],
       "approval": null,

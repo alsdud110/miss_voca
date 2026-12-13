@@ -28,10 +28,10 @@
       "options": [
         {
           "id": "a",
-          "text": "빵을 굽다",
+          "text": "빵",
           "isAnswer": false,
           "from": "w_bread#s1",
-          "rationale": "ea와 ee만 다른 bread(빵)에서 떠올린 함정이다."
+          "rationale": "ea와 ee만 다른 bread의 뜻이다."
         },
         {
           "id": "b",
@@ -62,7 +62,7 @@
         "surface": "breeds"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -83,10 +83,10 @@
         },
         {
           "id": "b",
-          "text": "braid",
+          "text": "bead",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"땋은 머리\"라서 가게에서 우유와 함께 사는 것이 아니다."
+          "rationale": "\"구슬\"이라 가게에서 우유와 함께 사는 빵 한 덩이가 아니다. r만 빠진 철자 함정이다."
         },
         {
           "id": "c",
@@ -106,7 +106,7 @@
       "explanation": "a loaf of(한 덩이)가 단서다. \"빵\"은 bread이고 ee가 들어간 breed는 \"사육하다, 품종\"이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: bread의 뜻을 \"빵을 굽다\"로 인위적으로 바꿈",
+          "response": "반영: 오답 a를 실제 뜻 \"빵\"으로"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 a \"빵을 굽다\" → \"빵\""
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: braid는 땋은 빵도 뜻함 / W: beard 쉽게 제거",
+          "response": "일부 반영: braid를 bead로 교체해 논란 제거. beard는 오답 단어의 뜻을 알아야 지울 수 있는 오답이라 출제 의도대로다(품사·문형 단서로 지워지지 않음)."
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: bead와 beard는 빵 한 덩이와 우유를 구매하는 문맥에서 즉시 제거된다.",
+          "response": "미반영: 오답이 뜻으로만 지워진다(품사·문형 단서 없음). 오답 단어의 뜻을 아는지 묻는 것이 출제 의도라 유지"
         }
       ],
       "revisions": [
@@ -185,6 +216,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 braid → bead"
         }
       ],
       "approval": null,

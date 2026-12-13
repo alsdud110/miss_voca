@@ -8,7 +8,7 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "한국에서 출연료를 \"개런티\"라고 해서 guarantee를 출연료로 알기 쉽다. 영어 guarantee의 기본 뜻은 \"보증\"이고, 출연료는 보통 fee라고 한다.",
+  "confusionReason": "한국에서 출연료를 \"개런티\"라고 해서 guarantee를 출연료로 알기 쉽다. 영어 guarantee의 기본 뜻은 \"보증\"이다. 공연 계약에서 \"최소 보장 출연료\"를 guarantee라고 부르기도 하지만, 일반적인 출연료·보수는 fee라고 한다.",
   "comparison": [
     {
       "member": "w_guarantee#s1",
@@ -38,7 +38,7 @@
           "text": "출연료",
           "isAnswer": false,
           "from": "w_fee#s1",
-          "rationale": "한국식 \"개런티\"에서 떠올린 함정이다. 출연료는 fee라고 한다."
+          "rationale": "한국식 \"개런티\"에서 떠올린 함정이다. 공연 계약에서 \"최소 보장 출연료\"를 guarantee라고 하기도 하지만, 시계에 딸려 오는 것은 출연료가 아니다."
         },
         {
           "id": "c",
@@ -62,7 +62,7 @@
         "surface": "guarantee"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -86,7 +86,7 @@
           "text": "guarantee",
           "isAnswer": false,
           "from": "w_guarantee#s1",
-          "rationale": "\"보증\"이라 상담 대가로 청구하는 돈이 될 수 없다."
+          "rationale": "\"보증\"이 기본 뜻이다. 공연 계약의 \"최소 보장 출연료\"라는 쓰임도 있지만 변호사가 상담 대가로 청구하는 보수는 아니다."
         },
         {
           "id": "c",
@@ -106,7 +106,7 @@
       "explanation": "charged(청구했다)와 legal advice(법률 상담)가 단서다. 전문 서비스의 보수는 fee이고, guarantee는 \"보증\"이다.",
       "example": null,
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5/X8: 공연 업계 guarantee=최소 보장 출연료, 콩글리시 분류 부정확",
+          "response": "일부 반영: 혼동 이유에 공연 업계의 guarantee(최소 보장 출연료) 용법을 밝히고 2번 해설 보완(원인 코드는 한국식 쓰임 함정이라 konglish 유지)"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 혼동 이유에 공연 업계의 guarantee(최소 보장 출연료) 용법을 밝히고 2번 해설 보완(원인 코드는 한국식 쓰임 함정이라 konglish 유지)"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5/X8: 공연 업계 guarantee 용법 인정 필요",
+          "response": "일부 반영: 혼동 이유·2번 해설에 공연 업계 guarantee 용법을 인정(원인 코드 konglish 유지)"
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 09"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 혼동 이유·2번 해설에 공연 업계 guarantee 용법을 인정(원인 코드 konglish 유지)"
         }
       ],
       "approval": null,

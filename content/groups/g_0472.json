@@ -8,15 +8,15 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 한국어로 \"습관·관습\"처럼 들린다. habit은 한 사람의 버릇이고, custom은 사회나 집단이 지켜 온 관습이다.",
+  "confusionReason": "둘 다 한국어로 \"습관·관습\"처럼 들린다. habit은 주로 한 사람의 버릇이고, custom은 주로 사회나 집단이 대대로 지켜 온 관습이다(habit을 집단의 행동 방식에 쓰기도 한다).",
   "comparison": [
     {
       "member": "w_habit#s1",
-      "point": "한 사람이 되풀이하는 버릇"
+      "point": "주로 한 사람이 되풀이하는 버릇"
     },
     {
       "member": "w_custom#s1",
-      "point": "사회·집단이 함께 지키는 관습"
+      "point": "주로 사회·집단이 대대로 지켜 온 관습"
     }
   ],
   "questions": [
@@ -24,7 +24,7 @@
       "id": "q_0472_m1",
       "type": "meaning_choice",
       "target": "w_habit#s1",
-      "context": null,
+      "context": "My father has a habit of reading the newspaper every morning.",
       "options": [
         {
           "id": "a",
@@ -38,7 +38,7 @@
           "text": "관습",
           "isAnswer": false,
           "from": "w_custom#s1",
-          "rationale": "뜻이 닮은 custom의 뜻이다. 사회가 함께 지키는 방식을 말한다."
+          "rationale": "뜻이 닮은 custom의 뜻이다. 아버지 한 사람이 매일 하는 행동이라 문맥과 맞지 않는다."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "habit이 들어 있는 inhabitant(주민)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "habit은 한 사람이 되풀이하는 \"습관\"이다. 사회나 집단이 지켜 온 \"관습\"은 custom이다.",
+      "explanation": "아버지 한 사람이 매일 아침 되풀이하는 행동이다. habit은 주로 한 사람이 되풀이하는 \"습관\"이다. 사회나 집단이 지켜 온 \"관습\"은 custom이다.",
       "example": {
         "en": "Reading before bed is a good habit.",
         "ko": "자기 전에 책을 읽는 것은 좋은 습관이다.",
         "surface": "habit"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -70,8 +70,8 @@
       "type": "cloze_choice",
       "target": "w_custom#s1",
       "stem": {
-        "en": "It is an old Korean ____ to bow deeply to elders on New Year's Day.",
-        "ko": "설날에 어른께 큰절을 하는 것은 한국의 오랜 관습이다."
+        "en": "Bowing deeply to elders on New Year's Day is a ____ passed down for generations in Korea.",
+        "ko": "설날에 어른께 큰절을 하는 것은 한국에서 대대로 이어져 온 관습이다."
       },
       "options": [
         {
@@ -79,14 +79,14 @@
           "text": "custom",
           "isAnswer": true,
           "from": "w_custom#s1",
-          "rationale": "정답. 한국 사회가 오랫동안 함께 지켜 온 방식이다."
+          "rationale": "정답. 한국 사회가 대대로 이어 온 방식이다."
         },
         {
           "id": "b",
           "text": "habit",
           "isAnswer": false,
           "from": "w_habit#s1",
-          "rationale": "한 사람의 버릇을 말해서 한 나라가 오래 지켜 온 예절과 어울리지 않는다."
+          "rationale": "주로 한 사람의 버릇을 말한다. 집단의 행동 방식에 쓰기도 하지만 대대로 이어져 온(passed down for generations) 예절은 custom이라고 한다."
         },
         {
           "id": "c",
@@ -103,11 +103,11 @@
           "rationale": "\"고객\"이라서 문장의 뜻이 통하지 않는다."
         }
       ],
-      "explanation": "an old Korean(한국의 오랜)이 단서다. 사회가 함께 지켜 온 방식은 custom이고, habit은 한 사람의 버릇이다.",
+      "explanation": "passed down for generations(대대로 이어져 온)가 단서다. 사회가 대대로 지켜 온 방식은 custom이고, habit은 주로 한 사람의 버릇이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
-      "status": "struct_passed"
+      "rev": 2,
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3·X4·X5: AHD에 habit의 \"관습적인 행동 방식\" 뜻이 있어 문맥 없이는 \"관습\"도 가능",
+          "response": "반영: 한 사람의 반복 행동을 보여 주는 문맥 문장 추가, 혼동 이유를 \"주로\"로 완화"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 문맥 문장 추가, 혼동 이유 완화"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3·X4·X5: habit도 집단의 반복 행동에 쓰여 2번이 성립",
+          "response": "반영: 빈칸 문장에 \"대대로 이어져 온\" 단서를 넣고 해설을 \"주로\"로 완화"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3: habit은 집단과 가족의 습관에도 쓰이며 대대로 물려받을 수 있다. 실제 연구에서 'a habit passed down through generations'라는 표현이 사용됐다. https://repositorio.ufsc.br/bitstream/handle/123456789/264788/PNTR0379-T.pdf",
+          "response": "탈락: habit을 대대로 이어지는 집단 행동에 쓴 용례. 두 번째 X3이고 habit은 그룹 멤버라 뺄 수 없다"
         }
       ],
       "revisions": [
@@ -185,6 +216,18 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 14"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 빈칸 문장에 대대로 전해진다는 단서 추가"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 3차 재검수로 탈락: habit을 대대로 이어지는 집단 행동에 쓴 용례 → 복수 정답(두 번째 X3)"
         }
       ],
       "approval": null,

@@ -85,17 +85,17 @@
         },
         {
           "id": "b",
-          "text": "견딜 만한",
+          "text": "견디다",
           "isAnswer": false,
           "from": "w_bear#s2",
-          "rationale": "소리가 같은 bear(견디다)에서 온 함정이다. \"견딜 만한\"은 bearable이다."
+          "rationale": "소리가 같은 bear의 뜻이다."
         },
         {
           "id": "c",
-          "text": "털이 많은",
+          "text": "곰",
           "isAnswer": false,
           "from": null,
-          "rationale": "소리가 같은 bear(곰)에서 떠올린 함정이다."
+          "rationale": "소리가 같은 bear의 대표 뜻이다."
         },
         {
           "id": "d",
@@ -112,7 +112,7 @@
         "surface": "bare"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -169,7 +169,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -183,6 +183,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: 견딜 만한(bearable)·털이 많은(곰 변형)은 인위적 오답",
+          "response": "반영: bear의 실제 뜻 \"견디다\", \"곰\"으로 교체"
         }
       ],
       "revisions": [
@@ -191,6 +199,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 b \"견딜 만한\" → \"견디다\", c \"털이 많은\" → \"곰\""
         }
       ],
       "approval": null,

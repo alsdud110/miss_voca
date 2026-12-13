@@ -8,15 +8,15 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 \"~ 동안\"으로 외운다. during 뒤에는 방학·영화처럼 기간의 이름이, for 뒤에는 3일처럼 기간의 길이가 온다.",
+  "confusionReason": "둘 다 \"~ 동안\"으로 외운다. during은 어떤 기간 \"도중에\" 일이 일어난 때(during the movie)에, for는 얼마나 오래인지 \"지속 기간\"(for three days)에 초점이 있다.",
   "comparison": [
     {
       "member": "w_during#s1",
-      "point": "기간의 이름 앞: during the movie, during the vacation"
+      "point": "기간 도중에 일어난 때: during the movie, during the vacation"
     },
     {
       "member": "w_for#s1",
-      "point": "기간의 길이 앞: for three days, for two hours"
+      "point": "얼마나 오래인지: for three days, for two hours"
     }
   ],
   "questions": [
@@ -41,14 +41,14 @@
           "text": "for",
           "isAnswer": false,
           "from": "w_for#s1",
-          "rationale": "기간의 길이 앞에 쓴다. for the movie는 \"영화를 위해\"로 읽혀 뜻이 맞지 않는다."
+          "rationale": "주로 얼마나 오래인지(지속 기간)를 말할 때 쓴다. 영화 상영 도중에 잠든 때를 말하는 이 문장에는 맞지 않는다."
         },
         {
           "id": "c",
           "text": "while",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"~하는 동안\"이지만 뒤에 주어와 동사가 있는 절이 와야 한다."
+          "rationale": "\"~하는 동안\"이지만 보통 뒤에 절이나 -ing가 온다(while watching). 명사 the movie만 바로 받지 않는다."
         },
         {
           "id": "d",
@@ -58,10 +58,10 @@
           "rationale": "\"~ 이후로\"라서 한 번 잠든 일과 어울리지 않는다."
         }
       ],
-      "explanation": "the movie는 길이가 아니라 어떤 일이 벌어진 기간이다. 이럴 때는 during을 쓴다. for는 three days처럼 길이 앞에 쓴다.",
+      "explanation": "영화를 보던 도중에 잠든 때를 말하므로 during을 쓴다. for는 for three days처럼 얼마나 오래인지를 말할 때 쓴다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -85,14 +85,14 @@
           "text": "during",
           "isAnswer": false,
           "from": "w_during#s1",
-          "rationale": "기간의 이름 앞에 쓴다. three days 같은 길이 앞에는 쓰지 않는다."
+          "rationale": "어떤 기간 도중에 일이 일어난 때를 말할 때 쓴다. 머문 기간의 길이를 말하는 이 문장에는 for가 맞다."
         },
         {
           "id": "c",
           "text": "while",
           "isAnswer": false,
           "from": null,
-          "rationale": "뒤에 절이 와야 해서 three days 앞에 올 수 없다."
+          "rationale": "보통 뒤에 절이나 -ing가 와서 three days만 바로 받지 않는다."
         },
         {
           "id": "d",
@@ -102,10 +102,10 @@
           "rationale": "\"~ 이후로\"라서 시작 시점 앞에 쓴다. 길이 앞에는 쓰지 않는다."
         }
       ],
-      "explanation": "three days는 얼마나 오래인지를 나타내는 길이다. 길이 앞에는 for를 쓴다. during은 the summer처럼 기간의 이름 앞에 쓴다.",
+      "explanation": "three days는 얼마나 오래 머물렀는지를 나타낸다. 지속 기간에는 for를 쓴다. during은 그 기간 도중에 일어난 일을 말할 때 쓴다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: for the summer처럼 for도 기간 이름 앞에 오고, while은 while sleeping처럼 축약절도 받는다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -148,6 +156,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: during/for를 '도중/지속 기간'으로 다시 설명하고 while 해설의 단정을 풀음"
         }
       ],
       "approval": null,
@@ -162,7 +176,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -176,6 +190,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4·X5: during 뒤에도 길이를 포함한 명사구가 올 수 있고 while도 축약절을 받는다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -184,6 +206,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: during/for를 '도중/지속 기간'으로 다시 설명하고 while 해설의 단정을 풀음"
         }
       ],
       "approval": null,

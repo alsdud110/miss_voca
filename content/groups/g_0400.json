@@ -8,7 +8,7 @@
   "primaryCause": "polysemy",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "execute를 계획을 \"실행하다\"로만 알기 쉽다. 사람이 목적어면 사형을 집행해 \"처형하다\"라는 뜻이 된다.",
+  "confusionReason": "execute를 계획을 \"실행하다\"로만 알기 쉽다. 사람을 대상으로 하면 사형을 집행해 \"처형하다\"라는 뜻이 된다.",
   "comparison": [
     {
       "member": "w_execute#s1",
@@ -38,7 +38,7 @@
           "text": "실행하다",
           "isAnswer": false,
           "from": "w_execute#s1",
-          "rationale": "아는 뜻 \"실행하다\"에서 떠올린 함정이다. 목적어가 사람(the traitor)이면 이 뜻이 아니다."
+          "rationale": "아는 뜻 \"실행하다\"에서 떠올린 함정이다. 처형되는 대상이 사람(the traitor)이라 이 뜻이 아니다."
         },
         {
           "id": "c",
@@ -55,14 +55,14 @@
           "rationale": "반역자라는 문맥에서 떠올리기 쉽지만 arrest의 뜻이다."
         }
       ],
-      "explanation": "목적어가 사람(the traitor, 반역자)이다. 이때 execute는 \"처형하다\"이다. 계획이나 명령이 목적어일 때는 \"실행하다\"이다.",
+      "explanation": "to be executed는 수동태로, 처형되는 대상이 사람(the traitor, 반역자)이다. 이때 execute는 \"처형하다\"이다. 계획이나 명령이 대상일 때는 \"실행하다\"이다.",
       "example": {
         "en": "The prisoner was executed in 1820.",
         "ko": "그 죄수는 1820년에 처형되었다.",
         "surface": "executed"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: the traitor는 execute의 직접목적어가 아님",
+          "response": "반영: 수동태 부정사 구조에 맞게 \"목적어\" 대신 \"처형되는 대상\"으로 설명 수정"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 11"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 수동태 부정사 구조에 맞게 \"목적어\" 대신 \"처형되는 대상\"으로 설명 수정"
         }
       ],
       "approval": null,

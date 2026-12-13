@@ -95,20 +95,20 @@
           "text": "complain",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"불평하다\"는 목적어를 바로 받지 않고 와인과도 어울리지 않는다."
+          "rationale": "\"불평하다\"라 와인이 스테이크를 불평한다는 말이 되어 뜻이 통하지 않는다."
         },
         {
           "id": "d",
           "text": "comply",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"따르다\"는 with가 필요하고 문장의 뜻과 맞지 않는다."
+          "rationale": "\"따르다, 준수하다\"라 와인과 스테이크의 관계를 나타낼 수 없다."
         }
       ],
       "explanation": "주어가 와인이라 칭찬하는 행동을 할 수 없다. 음식과 어울려 맛을 채우는 것은 complement다. 발음이 같은 compliment는 \"칭찬하다\"다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -165,7 +165,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -179,6 +179,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4 complain·comply 문형 단정 / W 쉽게 제거",
+          "response": "일부 반영: 오답 해설의 문형 단정을 뜻 중심 설명으로 고침. W는 의미로 지워지는 오답은 출제 의도(오답 단어의 뜻을 아는지 묻는다). 품사·문형 단서만으로 지워지지 않는다"
         }
       ],
       "revisions": [
@@ -187,6 +195,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: complain·comply 오답 해설을 뜻 중심으로 고침"
         }
       ],
       "approval": null,

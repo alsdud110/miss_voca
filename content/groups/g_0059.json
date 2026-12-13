@@ -8,7 +8,7 @@
   "primaryCause": "spelling",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "ll과 rr 한 글자 차이라 철자를 헷갈리기 쉽다. l과 r 발음도 한국어 화자가 구분하기 어렵다.",
+  "confusionReason": "가운데 두 글자 ll과 rr만 다르다. l과 r 발음도 한국어 화자가 구분하기 어렵다.",
   "comparison": [
     {
       "member": "w_collect#s1",
@@ -62,7 +62,7 @@
         "surface": "collect"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -106,7 +106,7 @@
       "explanation": "시험지를 내기 전에 틀린 곳을 어떻게 하는지가 단서다. '고치다'는 correct이고, 철자가 닮은 collect는 '모으다'다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: ll과 rr은 한 글자 차이가 아님",
+          "response": "반영: 그룹 혼동 이유를 \"가운데 두 글자 ll/rr만 다르다\"로 고쳤다"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 혼동 이유의 철자 설명 수정"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: 한 글자 차이라는 설명 부정확",
+          "response": "반영: 그룹 혼동 이유를 고쳤다"
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 혼동 이유의 철자 설명 수정"
         }
       ],
       "approval": null,

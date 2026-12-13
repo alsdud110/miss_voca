@@ -58,11 +58,11 @@
       "explanation": "corporal은 \"신체의\"로, corporal punishment(체벌)로 자주 쓴다. 끝이 -ate인 corporate는 \"기업의\"다.",
       "example": {
         "en": "Corporal punishment is not allowed in our schools.",
-        "ko": "우리 학교에서는 신체에 가하는 벌이 금지돼 있다.",
+        "ko": "우리 학교에서는 체벌이 금지돼 있다.",
         "surface": "Corporal"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7 corporal punishment는 \"체벌\"",
+          "response": "반영: 예문 번역을 \"체벌\"로 고침"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 15"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 예문 번역을 \"체벌\"로 고침"
         }
       ],
       "approval": null,

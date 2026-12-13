@@ -63,11 +63,11 @@
       "explanation": "pay a fine은 \"벌금을 내다\"이고, 이유는 because 뒤의 잘못된 주차다. 형용사 fine(좋은)과 달리 여기서는 명사다.",
       "example": {
         "en": "The library charges a small fine for late books.",
-        "ko": "도서관은 늦게 반납한 책에 적은 벌금을 물린다.",
+        "ko": "도서관은 책을 늦게 반납하면 소액의 연체료를 물린다.",
         "surface": "fine"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -133,7 +133,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -147,6 +147,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7: 도서관 fine을 벌금으로 옮기면 오해 소지",
+          "response": "반영: 예문 번역을 연체료로"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 예문 번역 수정"
         }
       ],
       "approval": null,

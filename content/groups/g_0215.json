@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: deceit는 명사이고 receive·decide는 문맥과 명백히 맞지 않는다.",
+          "response": "미반영: deceit는 pos 그룹 멤버라 품사 구별이 출제 의도다. receive·decide는 같은 동사 자리에 들어가 뜻을 알아야 지워진다. 뜻이 가까운 동사(trick, fool)는 복수 정답이 된다."
         }
       ],
       "revisions": [
@@ -176,6 +184,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: deceive는 명사 자리에 안 맞고 receipt·descent는 문맥과 관련이 없다.",
+          "response": "미반영: deceive는 pos 그룹 멤버라 품사 구별이 출제 의도다. receipt·descent는 같은 명사 자리에 들어가 뜻을 알아야 지워진다."
         }
       ],
       "revisions": [

@@ -1,0 +1,12 @@
+[
+  { "id": "w_momentous", "lemma": "momentous", "senses": [{ "id": "s1", "pos": "adj", "ko": "중대한" }], "ipa": { "us": null } },
+  { "id": "w_momentary", "lemma": "momentary", "senses": [{ "id": "s1", "pos": "adj", "ko": "순간적인" }], "ipa": { "us": null } },
+  { "id": "w_considerate", "lemma": "considerate", "senses": [{ "id": "s1", "pos": "adj", "ko": "배려하는" }], "ipa": { "us": null } },
+  { "id": "w_considerable", "lemma": "considerable", "senses": [{ "id": "s1", "pos": "adj", "ko": "상당한" }], "ipa": { "us": null } },
+  { "id": "w_invaluable", "lemma": "invaluable", "senses": [{ "id": "s1", "pos": "adj", "ko": "매우 귀중한" }], "ipa": { "us": null } },
+  { "id": "w_valueless", "lemma": "valueless", "senses": [{ "id": "s1", "pos": "adj", "ko": "가치 없는" }], "ipa": { "us": null } },
+  { "id": "w_cunning", "lemma": "cunning", "senses": [{ "id": "s1", "pos": "adj", "ko": "교활한" }], "ipa": { "us": null } },
+  { "id": "w_cheating", "lemma": "cheating", "senses": [{ "id": "s1", "pos": "n", "ko": "부정행위" }], "ipa": { "us": null } },
+  { "id": "w_affect", "lemma": "affect", "senses": [{ "id": "s1", "pos": "v", "ko": "영향을 주다" }], "ipa": { "us": null } },
+  { "id": "w_effect", "lemma": "effect", "senses": [{ "id": "s1", "pos": "n", "ko": "영향, 효과" }], "ipa": { "us": null } }
+]

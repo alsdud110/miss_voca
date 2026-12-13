@@ -5,10 +5,10 @@
     "w_urban#s1",
     "w_urbane#s1"
   ],
-  "primaryCause": "affix",
+  "primaryCause": "spelling",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "끝에 e 하나가 더 붙었을 뿐이다. urban은 '도시의', urbane은 사람의 말과 태도가 '세련되고 점잖은'이다.",
+  "confusionReason": "끝에 e 하나가 더 붙었을 뿐이다. urban은 '도시의', urbane은 주로 사람의 말과 태도, 분위기가 '세련되고 점잖은'이다.",
   "comparison": [
     {
       "member": "w_urban#s1",
@@ -62,51 +62,7 @@
         "surface": "urbane"
       },
       "difficulty": "advanced",
-      "rev": 1,
-      "status": "struct_passed"
-    },
-    {
-      "id": "q_0068_c1",
-      "type": "cloze_choice",
-      "target": "w_urban#s1",
-      "stem": {
-        "en": "Traffic is a serious problem in big ____ areas like Seoul.",
-        "ko": "서울 같은 대도시 지역에서는 교통이 심각한 문제다."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "urban",
-          "isAnswer": true,
-          "from": "w_urban#s1",
-          "rationale": "정답. urban areas는 '도시 지역'이다."
-        },
-        {
-          "id": "b",
-          "text": "urbane",
-          "isAnswer": false,
-          "from": "w_urbane#s1",
-          "rationale": "'세련된'은 사람의 태도를 말해서 areas와 어울리지 않는다."
-        },
-        {
-          "id": "c",
-          "text": "rural",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "'시골의'라서 서울 같은 대도시와 맞지 않는다."
-        },
-        {
-          "id": "d",
-          "text": "suburban",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "'교외의'라서 서울 같은 대도시 자체를 가리키지 않는다."
-        }
-      ],
-      "explanation": "like Seoul(서울 같은)이 단서다. '도시의'는 urban이고, e가 붙은 urbane은 '세련된'이다.",
-      "example": null,
-      "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +83,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +97,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X8: 어말 e는 접사가 아니라 철자 유사(spelling)",
+          "response": "반영: 그룹 원인 코드를 spelling으로 바꿨다"
         }
       ],
       "revisions": [
@@ -149,42 +113,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
-    "q_0068_c1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
+        },
         {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
+          "rev": 2,
           "at": "2026-12-11",
           "by": "claude",
-          "summary": "대량 생성 배치 02"
+          "summary": "GPT 2차 검수 반영: 그룹 원인 코드 affix→spelling"
         }
       ],
       "approval": null,

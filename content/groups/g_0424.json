@@ -50,7 +50,7 @@
           "text": "attend",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"참석하다\"라서 to finish와 이어지지 않는다."
+          "rationale": "\"참석하다\"라서 뜻이 맞지 않는다. attend to(~을 처리하다, 돌보다)로 써도 뒤에 명사가 와서 to finish와 이어지지 않는다."
         },
         {
           "id": "d",
@@ -63,7 +63,7 @@
       "explanation": "주어 I 뒤에서 \"~할 작정이다\"를 나타내는 동사는 intend다. t로 끝나는 intent는 명사 \"의도\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -129,7 +129,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -143,6 +143,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4: attend to(주의를 기울이다) 용법이 있음. W: intent는 동사 자리에 안 맞고 extend는 의미 관련 낮음",
+          "response": "일부 반영: X4 반영(attend to 용법을 인정하고 배제 근거 보강). W는 오답 단어의 뜻을 알아야 지워지는 구성이라 출제 의도대로임. 품사·대명사·숫자 같은 문장 속 단서만으로 지워지지 않음"
         }
       ],
       "revisions": [
@@ -151,6 +159,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: attend 오답 해설에 attend to 용법 반영"
         }
       ],
       "approval": null,

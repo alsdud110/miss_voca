@@ -70,8 +70,8 @@
       "type": "cloze_choice",
       "target": "w_tracksuit#s1",
       "stem": {
-        "en": "He put on a ____ and went out for a jog.",
-        "ko": "그는 운동복을 입고 조깅하러 나갔다."
+        "en": "He put on a ____ with a matching jacket and pants and went out for a jog.",
+        "ko": "그는 재킷과 바지가 한 벌인 운동복을 입고 조깅하러 나갔다."
       },
       "options": [
         {
@@ -79,7 +79,7 @@
           "text": "tracksuit",
           "isAnswer": true,
           "from": "w_tracksuit#s1",
-          "rationale": "정답. put on과 어울리는 옷이고, 조깅할 때 입는 운동복이다."
+          "rationale": "정답. 재킷과 바지가 한 벌인 운동복이다."
         },
         {
           "id": "b",
@@ -93,7 +93,7 @@
           "text": "swimsuit",
           "isAnswer": false,
           "from": null,
-          "rationale": "-suit가 같은 \"수영복\"이라 조깅하러 나가는 문맥과 맞지 않는다."
+          "rationale": "-suit가 같은 \"수영복\"이라 재킷과 바지가 한 벌인 옷이 아니다."
         },
         {
           "id": "d",
@@ -103,10 +103,10 @@
           "rationale": "앞 철자가 닮은 \"트레일러\"라 입을 수 없다."
         }
       ],
-      "explanation": "조깅하러 나가며 입는 옷이니 tracksuit \"운동복\"이다. 한국식 \"추리닝\"을 그대로 옮긴 training은 \"훈련\"이다.",
+      "explanation": "재킷과 바지가 한 벌인(matching jacket and pants) 운동복은 tracksuit다. 한국식 \"추리닝\"을 그대로 옮긴 training은 \"훈련\"이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,23 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3 해변 조깅이면 swimsuit도 가능 / W trailer 쉽게 제거",
+          "response": "일부 반영: \"재킷과 바지가 한 벌\" 단서를 넣어 swimsuit 배제. W는 의미로 지워지는 오답은 출제 의도(오답 단어의 뜻을 아는지 묻는다). 품사·문형 단서만으로 지워지지 않는다"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "W: trailer(트레일러)는 몸에 입는 물건이 아니므로 바로 배제된다.",
+          "response": "미반영: trailer는 같은 명사라 뜻을 알아야 지울 수 있다(지난 라운드와 같은 판단)"
         }
       ],
       "revisions": [
@@ -185,6 +202,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 상하 한 벌 단서 추가"
         }
       ],
       "approval": null,

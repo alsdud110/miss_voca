@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "둘 다 honor(명예)에서 나왔고 끝만 다르다. honorable은 정직하고 도덕적이어서 \"존경할 만한\", honorary는 보수나 실권 없이 이름만 주는 \"명예직의\"다.",
+  "confusionReason": "둘 다 honor(명예)에서 나왔고 끝만 다르다. honorable은 정직하고 도덕적이어서 \"존경할 만한\", honorary는 보통의 자격 요건 없이 명예로 주는 \"명예직의\"다. 명예직은 보수나 실권이 없는 경우가 많다.",
   "comparison": [
     {
       "member": "w_honorable#s1",
@@ -34,7 +34,7 @@
           "text": "honorary",
           "isAnswer": true,
           "from": "w_honorary#s1",
-          "rationale": "정답. 회비·투표 같은 의무와 권리 없이 이름만 주는 명예 회원이다."
+          "rationale": "정답. 명예로 주는 회원 자격이다. 이 클럽에서는 명예 회원이 회비를 내지 않고 투표도 하지 않는다."
         },
         {
           "id": "b",
@@ -58,10 +58,10 @@
           "rationale": "\"정직한\"이라서 회비를 내지 않는 이유가 되지 않는다."
         }
       ],
-      "explanation": "회비도 안 내고 투표도 안 한다는 so 뒤 내용이 단서다. 이름만 주는 자리이므로 honorary다. honorable은 \"존경할 만한\"이다.",
+      "explanation": "회비도 안 내고 투표도 안 한다는 so 뒤 내용이 단서다. 정식 회원이 아니라 명예로 주는 자리이므로 honorary다. honorable은 \"존경할 만한\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5: honorary 정의 과잉 단정",
+          "response": "반영: 명예 회원의 권리·의무 없음을 일반 규칙이 아니라 이 클럽의 사례로 한정하고 혼동 이유 완화"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 명예 회원의 권리·의무 없음을 일반 규칙이 아니라 이 클럽의 사례로 한정하고 혼동 이유 완화"
         }
       ],
       "approval": null,

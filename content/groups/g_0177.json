@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "둘 다 element에서 나왔고 끝만 다르다. elementary는 \"초보의, 기초 단계의\"(elementary school), elemental은 바람·물·불 같은 \"자연력의\"이다.",
+  "confusionReason": "둘 다 element에서 나왔고 끝만 다르다. elementary는 \"초보의, 기초 단계의\"(elementary school), elemental은 주로 바람·물·불 같은 \"자연력의\"이고, \"근본적인\"이라는 뜻도 있다.",
   "comparison": [
     {
       "member": "w_elementary#s1",
@@ -16,54 +16,10 @@
     },
     {
       "member": "w_elemental#s1",
-      "point": "자연의 힘과 관련된(elemental forces)"
+      "point": "자연의 힘과 관련된(elemental forces), 근본적인"
     }
   ],
   "questions": [
-    {
-      "id": "q_0177_c1",
-      "type": "cloze_choice",
-      "target": "w_elementary#s1",
-      "stem": {
-        "en": "My little brother is in the third grade of ____ school.",
-        "ko": "내 남동생은 초등학교 3학년이다."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "elementary",
-          "isAnswer": true,
-          "from": "w_elementary#s1",
-          "rationale": "정답. elementary school은 \"초등학교\"이다."
-        },
-        {
-          "id": "b",
-          "text": "elemental",
-          "isAnswer": false,
-          "from": "w_elemental#s1",
-          "rationale": "\"자연력의\"라서 school과 짝을 이루지 않는다."
-        },
-        {
-          "id": "c",
-          "text": "elegant",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "\"우아한\"이라 학년을 나타내는 문맥과 맞지 않는다."
-        },
-        {
-          "id": "d",
-          "text": "eventual",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "\"최종적인\"이라 school과 어울리지 않는다."
-        }
-      ],
-      "explanation": "third grade(3학년)가 단서다. 초등학교는 elementary school이다. elemental은 \"자연력의\"이다.",
-      "example": null,
-      "difficulty": "advanced",
-      "rev": 1,
-      "status": "struct_passed"
-    },
     {
       "id": "q_0177_m1",
       "type": "meaning_choice",
@@ -118,42 +74,6 @@
   },
   "status": "struct_passed",
   "history": {
-    "q_0177_c1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 1,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
-        {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 1,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "pass",
-          "notes": ""
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
-          "at": "2026-12-11",
-          "by": "claude",
-          "summary": "대량 생성 배치 05"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
     "q_0177_m1": {
       "generation": {
         "by": "claude",

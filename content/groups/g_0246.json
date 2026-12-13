@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "advanced",
-  "confusionReason": "같은 cred-(믿다)에서 나왔고 끝만 다르다. incredible은 믿기 어려울 만큼 \"놀라운\", incredulous는 사람이 \"믿지 않는\"이다.",
+  "confusionReason": "같은 cred-(믿다)에서 나왔고 끝만 다르다. incredible은 믿기 어려울 만큼 \"놀라운\", incredulous는 사람이 \"믿지 않는\"이다. incredulous를 \"놀라운\"으로 쓰는 예도 사전에 비표준으로 실려 있지만 잘못 쓴 것으로 여겨진다.",
   "comparison": [
     {
       "member": "w_incredible#s1",
@@ -24,7 +24,7 @@
       "id": "q_0246_m1",
       "type": "meaning_choice",
       "target": "w_incredulous#s1",
-      "context": null,
+      "context": "He was incredulous when I said I'd won; he thought I was joking.",
       "options": [
         {
           "id": "a",
@@ -55,58 +55,58 @@
           "rationale": "in-이 없는 credible의 뜻이다."
         }
       ],
-      "explanation": "incredulous는 사람이 \"믿지 않는\"이다. incredible은 믿기 어려울 만큼 \"놀라운\"이다.",
+      "explanation": "he thought I was joking(농담인 줄 알았다)이 단서다. incredulous는 사람이 \"믿지 않는\"이다. incredible은 믿기 어려울 만큼 \"놀라운\"이다.",
       "example": {
         "en": "She gave me an incredulous look when I told her the news.",
         "ko": "내가 그 소식을 전하자 그녀는 믿지 않는 눈빛으로 나를 봤다.",
         "surface": "incredulous"
       },
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
       "id": "q_0246_c1",
       "type": "cloze_choice",
-      "target": "w_incredible#s1",
+      "target": "w_incredulous#s1",
       "stem": {
-        "en": "The view from the top of the mountain was absolutely ____.",
-        "ko": "산꼭대기에서 본 경치는 정말 놀라웠다."
+        "en": "When I told him I had won, he looked ____, as if he thought I was lying.",
+        "ko": "내가 이겼다고 하자 그는 내가 거짓말이라도 한다는 듯 믿지 않는 표정을 지었다."
       },
       "options": [
         {
           "id": "a",
-          "text": "incredible",
+          "text": "incredulous",
           "isAnswer": true,
-          "from": "w_incredible#s1",
-          "rationale": "정답. 경치가 믿기 어려울 만큼 놀랍다."
+          "from": "w_incredulous#s1",
+          "rationale": "정답. 상대 말을 믿지 않는 표정이다. as if he thought I was lying이 단서다."
         },
         {
           "id": "b",
-          "text": "incredulous",
+          "text": "incredible",
           "isAnswer": false,
-          "from": "w_incredulous#s1",
-          "rationale": "\"믿지 않는\"이라 사람에게 쓴다. 경치는 믿거나 의심하지 않는다."
+          "from": "w_incredible#s1",
+          "rationale": "믿기 어려울 만큼 \"놀라운\"이라 거짓말로 여기는 표정을 나타내지 못한다."
         },
         {
           "id": "c",
           "text": "credulous",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"잘 믿는\"이라 사람에게 쓴다."
+          "rationale": "in-이 없는 \"잘 믿는\"이라 거짓말로 여긴다는 말과 어긋난다."
         },
         {
           "id": "d",
           "text": "inedible",
           "isAnswer": false,
           "from": null,
-          "rationale": "철자가 닮은 \"먹을 수 없는\"이라 경치와 맞지 않는다."
+          "rationale": "철자가 닮은 \"먹을 수 없는\"이라 표정을 나타내지 않는다."
         }
       ],
-      "explanation": "경치가 믿기 어려울 만큼 \"놀라운\" 것이므로 incredible이다. incredulous는 사람이 \"믿지 않는\"이다.",
+      "explanation": "as if he thought I was lying(거짓말로 여기는 듯)이 단서다. 사람이 믿지 않는 상태는 incredulous다. incredible은 \"놀라운\"이다.",
       "example": null,
       "difficulty": "advanced",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3: MW에 incredulous=incredible(비표준) 뜻이 실려 있어 '놀라운'도 가능. X4·X5: 논란 용법 누락.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 07"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 믿지 않는 상태를 보여 주는 문맥(context) 추가, 그룹 설명에 비표준 용법 언급"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3: incredulous의 비표준 뜻(=incredible)이 사전에 있어 2번도 성립. X4·X5: 논란 용법 누락. W: inedible이 경치와 무관.",
+          "response": "반영: 정답이 incredible인 한 비표준 뜻 때문에 incredulous를 배제할 수 없어, 타깃을 incredulous로 바꾸고 믿지 않는 눈빛 문장으로 다시 냈다."
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 07"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 타깃을 incredulous로 바꿔 문장·선택지·해설을 새로 씀(비표준 뜻 겹침 해소)"
         }
       ],
       "approval": null,

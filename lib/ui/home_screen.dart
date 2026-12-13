@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/content.dart';
 import '../data/models.dart';
+import '../data/stats.dart';
+import '../data/wrong_notes.dart';
 import '../quiz/deck.dart';
 import '../theme/tokens.dart';
 import 'motion.dart';
@@ -10,21 +13,73 @@ import 'pen.dart';
 import 'quiz_screen.dart';
 import 'text_anim.dart';
 
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key, required this.content, this.today});
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({
+    super.key,
+    required this.content,
+    this.today,
+    this.notes,
+    this.stats,
+  });
   final Content content;
+  final WrongNotes? notes;
+  final Stats? stats;
 
   /// 테스트에서 날짜를 고정할 때 쓴다.
   final DateTime Function()? today;
 
-  void _start(BuildContext context, String title, List<Dealt> deck) {
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  // 오늘의 5문제를 끝까지 푼 날(기기 현지 날짜). 하루 한 번만 풀 수 있다.
+  // TODO(PART 4): 풀이 기록을 SQLite로 옮기면 거기서 읽는다.
+  static const _doneKey = 'dailyDoneOn';
+  String? _doneOn;
+
+  Content get content => widget.content;
+
+  static String _day(DateTime d) => '${d.year}-${d.month}-${d.day}';
+
+  @override
+  void initState() {
+    super.initState();
+    SharedPreferences.getInstance().then((p) {
+      if (mounted) {
+        setState(() => _doneOn = p.getString(_doneKey));
+      }
+    });
+  }
+
+  Future<void> _markDone(DateTime day) async {
+    setState(() => _doneOn = _day(day));
+    await (await SharedPreferences.getInstance()).setString(
+      _doneKey,
+      _day(day),
+    );
+  }
+
+  void _start(
+    BuildContext context,
+    String title,
+    List<Dealt> deck, {
+    VoidCallback? onFinished,
+  }) {
     if (deck.isEmpty) {
       showAppSnack(context, '아직 이 조건의 문제가 없어요');
       return;
     }
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => QuizScreen(content: content, title: title, deck: deck),
+        builder: (_) => QuizScreen(
+          content: content,
+          title: title,
+          deck: deck,
+          onFinished: onFinished,
+          notes: widget.notes,
+          stats: widget.stats,
+        ),
       ),
     );
   }
@@ -38,7 +93,8 @@ class HomeScreen extends StatelessWidget {
         note: '문제 데이터가 들어오면 여기서 바로 풀 수 있어요.',
       );
     }
-    final now = (today ?? DateTime.now)();
+    final now = (widget.today ?? DateTime.now)();
+    final doneToday = _doneOn == _day(now);
     int countFor(Cause c) =>
         qs.where((q) => content.groupOf(q).primaryCause == c).length;
 
@@ -75,10 +131,12 @@ class HomeScreen extends StatelessWidget {
           ),
           const SizedBox(height: Gap.xl),
           _TodayBlock(
+            done: doneToday,
             onStart: () => _start(
               context,
               '오늘의 5문제',
               Deck.daily(qs, now, content.manifest.dataVersion),
+              onFinished: () => _markDone(now),
             ),
           ),
           const SizedBox(height: Gap.m),
@@ -132,7 +190,8 @@ class HomeScreen extends StatelessWidget {
 }
 
 class _TodayBlock extends StatelessWidget {
-  const _TodayBlock({required this.onStart});
+  const _TodayBlock({required this.done, required this.onStart});
+  final bool done;
   final VoidCallback onStart;
 
   @override
@@ -156,8 +215,8 @@ class _TodayBlock extends StatelessWidget {
         FilledButton(
           key: const Key('today-start'),
           style: FilledButton.styleFrom(backgroundColor: Palette.redPen),
-          onPressed: onStart,
-          child: const Text('시험 시작'),
+          onPressed: done ? null : onStart,
+          child: Text(done ? '오늘 시험 완료' : '시험 시작'),
         ),
       ],
     ),

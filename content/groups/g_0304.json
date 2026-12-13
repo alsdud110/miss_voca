@@ -8,7 +8,7 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "발음과 철자가 비슷하고 둘 다 \"확보하다, 보장하다\"처럼 들린다. ensure는 어떤 일이 반드시 되게 하는 것이고, insure는 보험을 드는 것이다.",
+  "confusionReason": "발음과 철자가 비슷하고 둘 다 \"확보하다, 보장하다\"처럼 들린다. ensure는 어떤 일이 반드시 되게 하는 것이다. 미국 영어에서는 insure를 \"확실히 하다\"로, ensure를 \"보험에 들다\"로 쓰기도 하지만, 보험을 드는 뜻으로는 보통 insure를 쓴다.",
   "comparison": [
     {
       "member": "w_ensure#s1",
@@ -20,51 +20,6 @@
     }
   ],
   "questions": [
-    {
-      "id": "q_0304_m1",
-      "type": "meaning_choice",
-      "target": "w_ensure#s1",
-      "context": "Check the address twice to ensure the package arrives safely.",
-      "options": [
-        {
-          "id": "a",
-          "text": "확실히 하다",
-          "isAnswer": true,
-          "from": "w_ensure#s1",
-          "rationale": "정답. 어떤 일이 반드시 그렇게 되도록 하는 것이다."
-        },
-        {
-          "id": "b",
-          "text": "보험에 들다",
-          "isAnswer": false,
-          "from": "w_insure#s1",
-          "rationale": "발음이 비슷한 insure의 뜻이다."
-        },
-        {
-          "id": "c",
-          "text": "견디다",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "철자가 닮은 endure(견디다)에서 떠올리기 쉬운 오답이다."
-        },
-        {
-          "id": "d",
-          "text": "비난하다",
-          "isAnswer": false,
-          "from": null,
-          "rationale": "철자가 닮은 censure(비난하다)에서 떠올리기 쉬운 오답이다."
-        }
-      ],
-      "explanation": "ensure는 어떤 일이 반드시 되도록 \"확실히 하다\"이다. 보험과 관련된 말은 insure이다.",
-      "example": {
-        "en": "Please ensure that all the windows are closed before you leave.",
-        "ko": "나가기 전에 창문이 모두 닫혔는지 확실히 해 주세요.",
-        "surface": "ensure"
-      },
-      "difficulty": "intermediate",
-      "rev": 2,
-      "status": "struct_passed"
-    },
     {
       "id": "q_0304_c1",
       "type": "cloze_choice",
@@ -118,48 +73,6 @@
   },
   "status": "struct_passed",
   "history": {
-    "q_0304_m1": {
-      "generation": {
-        "by": "claude",
-        "model": "claude-opus-5-5",
-        "promptVersion": "gen-v1",
-        "at": "2026-12-11"
-      },
-      "sources": [],
-      "structCheck": {
-        "rev": 2,
-        "passed": true,
-        "toolVersion": "0.1.0",
-        "at": "2026-12-11"
-      },
-      "reviews": [
-        {
-          "by": "claude",
-          "kind": "self_review",
-          "rev": 2,
-          "at": "2026-12-11",
-          "blind": "일치",
-          "verdict": "fixed",
-          "notes": "X3: 사전(Random House)에 ensure = insure 뜻이 실림 → 문맥 없으면 보험에 들다도 정답 후보. 문맥 문장 추가"
-        }
-      ],
-      "revisions": [
-        {
-          "rev": 1,
-          "at": "2026-12-11",
-          "by": "claude",
-          "summary": "대량 생성 배치 09"
-        },
-        {
-          "rev": 2,
-          "at": "2026-12-11",
-          "by": "claude",
-          "summary": "자체 검수 반영: 문맥 문장 추가: ensure에 insure(보험에 들다) 뜻이 사전(Random House)에 실려 있어 문맥 없이 보험에 들다가 정답 후보가 됨"
-        }
-      ],
-      "approval": null,
-      "reports": []
-    },
     "q_0304_c1": {
       "generation": {
         "by": "claude",

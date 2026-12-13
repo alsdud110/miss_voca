@@ -5,10 +5,10 @@
     "w_lie_1#s1",
     "w_lay#s1"
   ],
-  "primaryCause": "pos",
+  "primaryCause": "spelling",
   "secondaryCauses": [],
   "difficulty": "intermediate",
-  "confusionReason": "lie(눕다)의 과거형이 lay라서 lay(놓다)와 모양이 겹친다. lie는 목적어 없이 \"눕다\", lay는 무엇을 \"놓다\"이다.",
+  "confusionReason": "lie(눕다)의 과거형이 lay라서 lay(놓다)와 모양이 겹친다. 둘 다 동사이고, 대표 용법은 lie가 목적어 없이 \"눕다\", lay가 무엇을 \"놓다\"이다. lay는 닭이 알을 낳을 때처럼 목적어 없이 쓰기도 하고, 구어에서 lie 대신 lay를 쓰기도 하지만 표준 용법은 아니다.",
   "comparison": [
     {
       "member": "w_lie_1#s1",
@@ -16,7 +16,7 @@
     },
     {
       "member": "w_lay#s1",
-      "point": "타동사: ~을 놓다 (lay - laid - laid)"
+      "point": "주로 타동사: ~을 놓다 (lay - laid - laid)"
     }
   ],
   "questions": [
@@ -61,7 +61,7 @@
       "explanation": "빈칸 뒤에 목적어 the baby가 있고, 아기를 침대에 놓는 것이다. 그래서 \"놓다\" lay다. lie는 스스로 \"눕다\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -99,14 +99,14 @@
           "rationale": "철자가 같은 다른 단어 lie(거짓말하다)의 뜻이다. 그 과거형은 lied다."
         }
       ],
-      "explanation": "The cat lay ...에서 lay는 목적어가 없고 lie(눕다)의 과거형이다. \"놓다\"라는 lay는 뒤에 놓을 대상이 온다.",
+      "explanation": "The cat lay ...에서 lay는 목적어가 없고 시제가 과거인 lie(눕다)의 과거형이다. \"놓다\"라는 lay라면 뒤에 놓을 대상이 와야 한다.",
       "example": {
         "en": "I like to lie on the grass and look at the clouds.",
         "ko": "나는 풀밭에 누워 구름을 보는 것을 좋아한다.",
         "surface": "lie"
       },
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: lay 자동사·비표준 용법 / X8: 둘 다 동사라 pos 부적절 / W: Play·Delay 약함",
+          "response": "일부 반영: 원인 코드를 pos→spelling(형태 겹침)으로 바꾸고 lay의 자동사·비표준 용법을 혼동 이유에 밝힘(Play·Delay 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "revisions": [
@@ -149,6 +157,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 원인 코드를 pos→spelling(형태 겹침)으로 바꾸고 lay의 자동사·비표준 용법을 혼동 이유에 밝힘(Play·Delay 오답은 뜻으로 지워지는 출제 의도라 유지)"
         }
       ],
       "approval": null,
@@ -163,7 +177,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +191,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5/X8: lay 자동사·비표준 용법, 품사 분류 부적절",
+          "response": "반영: 해설을 문맥·시제 근거로 보강하고 원인 코드·혼동 이유 수정(lay 자동사 용법 명시)"
         }
       ],
       "revisions": [
@@ -185,6 +207,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 10"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 해설을 문맥·시제 근거로 보강하고 원인 코드·혼동 이유 수정(lay 자동사 용법 명시)"
         }
       ],
       "approval": null,

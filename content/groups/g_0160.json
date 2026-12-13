@@ -8,15 +8,15 @@
   "primaryCause": "nuance",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 한국어로 \"돈이 들다, 돈을 쓰다\"로 옮겨진다. cost는 물건이나 일이 주어이고(It cost $10), spend는 돈을 쓰는 사람이 주어다(I spent $10 on it).",
+  "confusionReason": "둘 다 한국어로 \"돈이 들다, 돈을 쓰다\"로 옮겨진다. cost는 비용을 생기게 하는 쪽이 주어이고(It cost me $10), spend는 돈을 쓰는 쪽이 주어다(I spent $10 on it).",
   "comparison": [
     {
       "member": "w_cost#s2",
-      "point": "물건·일이 주어: ~에 돈이 들다"
+      "point": "비용을 생기게 하는 쪽이 주어: ~에게 돈이 들게 하다"
     },
     {
       "member": "w_spend#s1",
-      "point": "사람이 주어: ~에 돈을 쓰다(spend A on B)"
+      "point": "돈을 쓰는 쪽이 주어: spend A on B"
     }
   ],
   "questions": [
@@ -58,10 +58,10 @@
           "rationale": "\"샀다\"라서 휴대폰이 800달러를 샀다는 말이 되어 뜻이 통하지 않는다."
         }
       ],
-      "explanation": "주어가 The new phone(물건)이다. 물건이 주어일 때는 cost를 쓰고, 사람이 돈을 쓸 때는 spend를 쓴다.",
+      "explanation": "주어가 비용을 생기게 한 The new phone이다. 비용이 들게 한 쪽이 주어면 cost, 돈을 쓴 쪽이 주어면 spend다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -85,7 +85,7 @@
           "text": "cost",
           "isAnswer": false,
           "from": "w_cost#s2",
-          "rationale": "물건이 주어일 때 쓰는 동사라 I가 주어인 이 문장과 맞지 않는다."
+          "rationale": "비용을 생기게 한 쪽이 주어일 때 쓴다. 돈 on 물건 형태로 \"~에 돈을 쓰다\"를 나타내지 못한다."
         },
         {
           "id": "c",
@@ -102,10 +102,10 @@
           "rationale": "\"빌려주었다\"라서 on a new phone과 이어지지 않는다."
         }
       ],
-      "explanation": "주어가 I(사람)이고 뒤에 on a new phone이 온다. 사람이 무엇에 돈을 쓸 때는 spend를 쓴다. 물건이 주어면 cost다.",
+      "explanation": "주어 I가 돈을 쓴 쪽이고 뒤에 on a new phone이 온다. 돈을 쓰는 것은 spend 돈 on 물건이다. cost는 비용을 생기게 한 쪽이 주어다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,23 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: \"paid는 휴대폰이 주어가 될 수 없다\"는 단정(사물 주어 pay 가능)"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5: cost 주어를 물건으로 한정(You cost me a lot 가능)",
+          "response": "반영: 비용을 생기게 하는 쪽/쓰는 쪽으로 설명"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 3,
+          "at": "2026-12-11",
+          "notes": "W: bought는 휴대폰을 주어로 하여 돈을 샀다는 의미가 되므로 즉시 제거된다.",
+          "response": "미반영: 오답이 뜻으로만 지워진다(품사·문형 단서 없음). 오답 단어의 뜻을 아는지 묻는 것이 출제 의도라 유지(bought는 동사 자리에 문법적으로 들어간다)"
         }
       ],
       "revisions": [
@@ -154,6 +171,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 오답 paid 해설의 \"휴대폰이 주어가 될 수 없다\" 단정 수정(The job paid me처럼 사물 주어 pay가 있음)"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 설명·비교, 해설 수정"
         }
       ],
       "approval": null,
@@ -168,7 +191,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -182,6 +205,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5: 사람도 cost의 주어가 될 수 있음",
+          "response": "반영: spend 돈 on 물건 문형으로 설명"
         }
       ],
       "revisions": [
@@ -190,6 +221,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 05"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 오답 b 해설·해설 수정"
         }
       ],
       "approval": null,

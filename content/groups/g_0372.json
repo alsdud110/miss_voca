@@ -107,7 +107,7 @@
       "example": null,
       "difficulty": "basic",
       "rev": 2,
-      "status": "struct_passed"
+      "status": "rejected"
     }
   ],
   "candidate": {
@@ -183,6 +183,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: one-piece 해설 \"영어로는 수영복\"이 단정적(one-piece는 한 벌로 된 옷 전반에도 씀)"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3/X4/X5/X8: Collins 등에서 one-piece는 한 벌로 된 옷 일반을 뜻해 결혼식에 입은 긴 one-piece도 성립",
+          "response": "탈락: one-piece를 \"한 벌로 된 옷\"으로 풀이하는 사전 뜻이 있어 긴 빨간 one-piece도 성립한다. 빈칸형은 그룹 멤버 선택지가 2개 필요해 one-piece를 뺄 수 없고, 문맥을 보강해도 dress와 갈리지 않는다"
         }
       ],
       "revisions": [
@@ -197,6 +205,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: one-piece 오답 해설의 단정을 \"주로 수영복\"으로 누그러뜨림"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수로 탈락: one-piece를 \"한 벌로 된 옷\"으로 풀이하는 사전 뜻이 있어 긴 빨간 one-piece도 성립한다. 빈칸형은 그룹 멤버 선택지가 2개 필요해 one-piece를 뺄 수 없고, 문맥을 보강해도 dress와 갈리지 않는다"
         }
       ],
       "approval": null,

@@ -32,8 +32,8 @@
       "type": "cloze_choice",
       "target": "w_clothes#s1",
       "stem": {
-        "en": "I took off my wet ____ and put on dry ones.",
-        "ko": "나는 젖은 옷을 벗고 마른 옷으로 갈아입었다."
+        "en": "After the rain, I took off my wet ____ and changed into dry pajamas.",
+        "ko": "비를 맞은 뒤 나는 젖은 옷을 벗고 마른 잠옷으로 갈아입었다."
       },
       "options": [
         {
@@ -41,14 +41,14 @@
           "text": "clothes",
           "isAnswer": true,
           "from": "w_clothes#s1",
-          "rationale": "정답. 벗고 입는 것은 옷이고, 뒤의 ones도 복수를 받는다."
+          "rationale": "정답. 젖어서 벗고 다른 옷으로 갈아입는 것은 옷이다."
         },
         {
           "id": "b",
           "text": "cloth",
           "isAnswer": false,
           "from": "w_cloth#s1",
-          "rationale": "\"천\"이라서 벗고 입는 대상이 아니고, 뒤의 복수 ones와도 맞지 않는다."
+          "rationale": "\"천\"이라서 몸에 입었다 벗고 잠옷으로 갈아입는 대상이 아니다."
         },
         {
           "id": "c",
@@ -65,10 +65,10 @@
           "rationale": "\"닫다\"의 3인칭 형태라서 뜻이 통하지 않는다."
         }
       ],
-      "explanation": "벗고(take off) 입는(put on) 것은 옷이라 clothes다. cloth는 옷감인 \"천\"이고, clothe는 \"옷을 입히다\"라는 동사다.",
+      "explanation": "젖은 것을 벗고(took off) 잠옷으로 갈아입었다(changed into). 몸에 입는 옷은 clothes다. cloth는 옷감인 \"천\"이고, clothe는 \"옷을 입히다\"라는 동사다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -134,7 +134,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -148,6 +148,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: 뒤의 복수 대명사 ones만으로 단수 cloth·동사 clothe가 제거됨",
+          "response": "반영: 복수 단서 ones를 없애고 잠옷으로 갈아입는 문장으로 바꿔 뜻으로 판단하게 함"
         }
       ],
       "revisions": [
@@ -156,6 +164,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 12"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 빈칸 문장에서 복수 대명사 단서(ones) 제거"
         }
       ],
       "approval": null,

@@ -70,8 +70,8 @@
       "type": "cloze_choice",
       "target": "w_distinct#s1",
       "stem": {
-        "en": "Lions and tigers look alike in some ways, but they are two ____ species, not one.",
-        "ko": "사자와 호랑이는 몇 가지 면에서 닮았지만 하나가 아니라 서로 다른 두 종이다."
+        "en": "Your private life should be kept ____ from your work.",
+        "ko": "사생활은 일과 별개로 두어야 한다."
       },
       "options": [
         {
@@ -79,34 +79,34 @@
           "text": "distinct",
           "isAnswer": true,
           "from": "w_distinct#s1",
-          "rationale": "정답. 서로 분명히 다른 별개의 종이라는 뜻이다."
+          "rationale": "정답. distinct from ~은 \"~와 별개인\"이다."
         },
         {
           "id": "b",
           "text": "distinctive",
           "isAnswer": false,
           "from": "w_distinctive#s1",
-          "rationale": "\"독특한\"이라 하나가 아니라 둘, 곧 서로 별개라는 뜻을 나타내지 못한다."
+          "rationale": "\"독특한\"이라 그것만의 특징을 말할 뿐, from과 함께 \"~와 별개인\"을 나타내지 않는다."
         },
         {
           "id": "c",
           "text": "instinctive",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"본능적인\"이라 종이 서로 다르다는 문장 뜻과 맞지 않는다."
+          "rationale": "\"본능적인\"이라 일과 떼어 둔다는 뜻이 되지 않는다."
         },
         {
           "id": "d",
           "text": "extinct",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"멸종한\"이라 지금 살아 있는 사자와 호랑이에 맞지 않는다."
+          "rationale": "\"멸종한\"이라 사생활에 쓸 수 없다."
         }
       ],
-      "explanation": "two ... not one(하나가 아니라 둘)이 단서다. 닮았지만 서로 다른 두 종이므로 \"별개의\" distinct다. distinctive는 그것만의 특징이 있는 \"독특한\"이다.",
+      "explanation": "kept ____ from your work(일과 떼어 둔)가 단서다. ~와 별개인 것은 distinct from이다. distinctive는 그것만의 특징이 있는 \"독특한\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3/C2: distinctive를 넣어도 '특징이 뚜렷한 두 종'으로 말이 됨. 오답 해설 단정"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X3/X4: two distinctive species도 실제 용례가 있어 복수 정답 가능",
+          "response": "반영: distinct from(~와 별개인) 문형으로 빈칸 문장 재설계"
         }
       ],
       "revisions": [
@@ -191,6 +199,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 'two distinctive species, even though they look alike'도 '저마다 특징이 뚜렷한 두 종'으로 읽혀 단서를 'two ... not one'으로 바꾸고 오답 해설 정리"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 빈칸 문장을 kept distinct from으로 재설계, 선택지 해설·해설 수정"
         }
       ],
       "approval": null,

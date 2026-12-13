@@ -13,7 +13,7 @@
   "comparison": [
     {
       "member": "w_already#s1",
-      "point": "이미, 벌써 (일이 끝남)"
+      "point": "이미, 벌써 (기준 시점보다 앞서 일어났거나 이미 그런 상태)"
     },
     {
       "member": "w_yet#s1",
@@ -36,7 +36,7 @@
           "text": "이미",
           "isAnswer": true,
           "from": "w_already#s1",
-          "rationale": "정답. 일이 벌써 끝났다는 뜻이다."
+          "rationale": "정답. 어떤 일이 생각보다 앞서 일어났거나 이미 그런 상태라는 뜻이다."
         },
         {
           "id": "b",
@@ -67,7 +67,7 @@
         "surface": "already"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -111,7 +111,7 @@
       "explanation": "전화하지 말라는 이유가 '이미 자러 갔다'는 것이다. 긍정문의 '이미'는 already이고, yet은 부정·의문문의 '아직', still은 '여전히'다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -132,7 +132,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -146,6 +146,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X2·X5: already를 일이 끝남으로만 정의(I already know)",
+          "response": "반영: 그룹 비교와 정답 해설을 고쳤다"
         }
       ],
       "revisions": [
@@ -154,6 +162,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: already 정의 수정"
         }
       ],
       "approval": null,
@@ -168,7 +182,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -182,6 +196,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: 그룹의 already 설명이 완료된 일에만 쓰는 것처럼 부정확",
+          "response": "반영: 그룹 비교를 고쳤다. 문항 해설은 이 문맥에 한정돼 유지"
         }
       ],
       "revisions": [
@@ -190,6 +212,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 02"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 비교의 already 정의 수정"
         }
       ],
       "approval": null,

@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: fifth·forty가 3층 바로 위라는 숫자 단서로 즉시 제거",
+          "response": "미반영: \"3층 바로 위\"는 정답을 가르는 필수 단서이고, fifth·forty를 지우려면 그 단어의 뜻을 알아야 한다. 핵심인 forth/fourth 구별은 그대로 남는다"
         }
       ],
       "revisions": [

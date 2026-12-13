@@ -8,15 +8,15 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "-ed와 -ing만 다르다. confused는 사람이 \"혼란스러워하는\", confusing은 대상이 사람을 \"혼란스럽게 하는\"이다.",
+  "confusionReason": "-ed와 -ing만 다르다. confused는 주로 사람이 \"혼란스러워하는\"(설명·생각이 뒤죽박죽인 것에도 쓴다), confusing은 무엇이 남을 \"혼란스럽게 하는\"이다.",
   "comparison": [
     {
       "member": "w_confused#s1",
-      "point": "사람이 혼란을 느끼는 (-ed)"
+      "point": "혼란을 느끼는, 뒤죽박죽인 (-ed)"
     },
     {
       "member": "w_confusing#s1",
-      "point": "대상이 혼란을 일으키는 (-ing)"
+      "point": "남에게 혼란을 일으키는 (-ing)"
     }
   ],
   "questions": [
@@ -41,7 +41,7 @@
           "text": "confused",
           "isAnswer": false,
           "from": "w_confused#s1",
-          "rationale": "사람이 혼란을 느낀다는 뜻이라, 학생들에게 헷갈림을 준 문제를 나타내지 못한다."
+          "rationale": "혼란을 느끼거나 뒤죽박죽인 상태를 말해서, 학생들을 헷갈리게 한(to many students) 문제를 나타내지 못한다."
         },
         {
           "id": "c",
@@ -61,7 +61,7 @@
       "explanation": "to many students와 대부분이 틀렸다는 결과가 단서다. 학생들을 헷갈리게 한 쪽인 문제에는 confusing을 쓴다. confused는 헷갈려하는 사람에게 쓴다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     },
     {
@@ -99,14 +99,14 @@
           "rationale": "con-f로 시작하는 confined의 뜻이다."
         }
       ],
-      "explanation": "-ed로 끝나는 confused는 사람이 \"혼란스러워하는\"이다. confusing은 대상이 \"혼란스럽게 하는\"이다.",
+      "explanation": "-ed로 끝나는 confused는 주로 사람이 \"혼란스러워하는\"이다. confusing은 무엇이 남을 \"혼란스럽게 하는\"이다.",
       "example": {
         "en": "I was confused because the teacher changed the room.",
         "ko": "선생님이 교실을 바꾸셔서 나는 혼란스러웠다.",
         "surface": "confused"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -127,7 +127,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -141,6 +141,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3/C2: 'The instructions were so confused'도 '설명서가 뒤죽박죽이었다'로 성립"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X4·X5: confused는 confused argument처럼 설명·논리에도 쓰여 사람/사물 이분법은 부정확하다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -155,6 +163,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: confused도 사물을 꾸며 '뒤죽박죽인'(confused instructions)으로 쓰여 복수 정답 — 'to many students' 구조로 문장을 바꾸고 해설 정리"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 사람/사물 구분 대신 '혼란을 느낌/혼란을 일으킴'으로 해설·그룹 설명 수정"
         }
       ],
       "approval": null,
@@ -169,7 +183,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -183,6 +197,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: confused는 정리되지 않은 설명이나 생각도 꾸민다.",
+          "response": "반영"
         }
       ],
       "revisions": [
@@ -191,6 +213,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 그룹 설명·해설을 '주로 사람'으로 한정하고 의미 역할 차이로 설명"
         }
       ],
       "approval": null,

@@ -100,13 +100,13 @@
           "text": "fault",
           "isAnswer": false,
           "from": "w_fault#s1",
-          "rationale": "\"탓, 책임\"이라 make와 함께 실수를 저질렀다는 뜻으로 쓰지 않는다."
+          "rationale": "fault에도 \"잘못, 결함\"이라는 뜻은 있지만 make와 함께 \"실수하다\"로 쓰지 않는다. 이 문장에는 make a mistake가 자연스럽다."
         }
       ],
       "explanation": "made a careless ____로 점수가 깎였다는 것이 단서다. \"실수\"는 mistake이고, miss는 \"놓치다\"이다.",
       "example": null,
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,23 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X4: \"영어에서 a careless miss라고 하지 않는다\"는 단정(운동 경기의 빗나간 슛은 a careless miss라고 한다) → 시험 실수에는 쓰지 않는다로 한정"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X4: fault에도 실수·결함이라는 뜻이 있음",
+          "response": "반영: fault 오답 해설에 \"잘못\"이라는 뜻을 인정하고 make와 어울리지 않는다고 고쳤다"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "round": 4,
+          "rev": 3,
+          "at": "2026-12-11",
+          "notes": "W: mist는 시험에서 발생한 실수를 나타낼 수 없는 날씨 명사다.",
+          "response": "미반영: 오답이 뜻으로만 지워진다(품사·문형 단서 없음). 오답 단어의 뜻을 아는지 묻는 것이 출제 의도라 유지(mist는 철자 닮은 명사로 같은 명사 자리에 들어간다)"
         }
       ],
       "revisions": [
@@ -191,6 +208,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: miss 해설의 단정을 시험 실수 문맥으로 한정"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: fault 오답 해설 수정"
         }
       ],
       "approval": null,

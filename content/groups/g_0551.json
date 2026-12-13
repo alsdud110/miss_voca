@@ -105,11 +105,11 @@
       "explanation": "royal은 \"왕실의\"다. l로 시작하는 loyal은 \"충성스러운\"이다.",
       "example": {
         "en": "The royal family lives in a large palace.",
-        "ko": "왕실 가족은 큰 궁전에 산다.",
+        "ko": "왕실 일가는 큰 궁전에 산다.",
         "surface": "royal"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -166,7 +166,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -180,6 +180,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X7 \"왕실 가족\" 어색",
+          "response": "반영: 예문 번역을 \"왕실 일가\"로 고침"
         }
       ],
       "revisions": [
@@ -188,6 +196,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 예문 번역을 \"왕실 일가\"로 고침"
         }
       ],
       "approval": null,

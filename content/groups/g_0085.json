@@ -70,8 +70,8 @@
       "type": "cloze_choice",
       "target": "w_access#s2",
       "stem": {
-        "en": "Without a password, you can't ____ the school's computers.",
-        "ko": "비밀번호가 없으면 학교 컴퓨터에 접속할 수 없다."
+        "en": "Students can ____ their email from any school computer with a password.",
+        "ko": "학생들은 비밀번호만 있으면 학교의 어느 컴퓨터에서나 자기 이메일에 접속할 수 있다."
       },
       "options": [
         {
@@ -79,34 +79,34 @@
           "text": "access",
           "isAnswer": true,
           "from": "w_access#s2",
-          "rationale": "정답. 비밀번호로 시스템에 들어가는 것은 access다."
+          "rationale": "정답. 비밀번호를 넣고 이메일에 들어가 쓰는 것은 access다."
         },
         {
           "id": "b",
           "text": "assess",
           "isAnswer": false,
           "from": "w_assess#s1",
-          "rationale": "\"평가하다\"라서 비밀번호가 없다는 조건과 이어지지 않는다. 철자가 닮은 함정이다."
+          "rationale": "\"평가하다\"라서 이메일에 들어가 쓴다는 뜻이 되지 않는다. 철자가 닮은 함정이다."
         },
         {
           "id": "c",
           "text": "possess",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"소유하다\"라서 비밀번호와 관련된 문장의 뜻이 통하지 않는다."
+          "rationale": "\"소유하다\"라서 컴퓨터에서 이메일에 들어간다는 뜻이 되지 않는다."
         },
         {
           "id": "d",
           "text": "assert",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"주장하다\"라서 컴퓨터를 목적어로 쓰는 문장의 뜻이 통하지 않는다."
+          "rationale": "\"주장하다\"라서 이메일을 목적어로 쓰면 뜻이 통하지 않는다."
         }
       ],
-      "explanation": "Without a password가 단서다. 비밀번호로 들어가 쓰는 것은 access(접근하다)다. 철자가 닮은 assess는 \"평가하다\"이다.",
+      "explanation": "비밀번호로 이메일에 들어가 쓰는 것이 단서다. 이것은 access(접근하다)이고, 철자가 닮은 assess는 \"평가하다\"이다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -163,7 +163,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -177,6 +177,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X3·X4: 비밀번호 없이 학교 컴퓨터를 평가(assess)할 수 없다는 해석도 가능",
+          "response": "반영: 이메일 접속 문맥으로 바꿔 assess가 성립하지 않게 했다"
         }
       ],
       "revisions": [
@@ -185,6 +193,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 03"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 복수 정답 위험 해소를 위해 문장을 이메일 접속 문맥으로 교체"
         }
       ],
       "approval": null,

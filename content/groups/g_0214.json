@@ -45,10 +45,10 @@
         },
         {
           "id": "c",
-          "text": "analyst",
+          "text": "catalyze",
           "isAnswer": false,
           "from": null,
-          "rationale": "\"분석가\"라는 명사라 동사 자리에 맞지 않는다."
+          "rationale": "끝이 같은 \"촉매 작용을 하다\"라서 실험실에서 물 샘플을 다루는 뜻과 맞지 않는다."
         },
         {
           "id": "d",
@@ -61,7 +61,7 @@
       "explanation": "will 뒤라 동사가 와야 하고, 실험실에서 샘플을 다루는 문맥이다. 동사 \"분석하다\"는 analyze다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -96,16 +96,16 @@
         },
         {
           "id": "d",
-          "text": "analyzes",
+          "text": "analogy",
           "isAnswer": false,
           "from": null,
-          "rationale": "동사 analyze의 3인칭 단수형이라 명사 자리에 맞지 않는다."
+          "rationale": "철자가 닮은 \"비유, 유추\"라서 데이터를 꼼꼼히 살핀 결과를 나타내지 못한다."
         }
       ],
       "explanation": "A careful ... of the data는 명사구라 명사가 와야 한다. 명사 \"분석\"은 analysis다.",
       "example": null,
       "difficulty": "intermediate",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -126,7 +126,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -140,6 +140,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: analysis·analyst는 명사라 will 뒤에서 지워지고 paralyze는 뜻이 멀다.",
+          "response": "일부 반영: 품사로만 지워지던 analyst를 동사 catalyze로 교체. analysis는 pos 그룹 멤버라 품사 구별이 출제 의도이고, paralyze는 뜻을 알아야 지워져 유지. 뜻이 가까운 동사(examine 등)는 복수 정답 위험이 있어 쓰지 않았다."
         }
       ],
       "revisions": [
@@ -148,6 +156,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 품사로만 지워지던 analyst를 동사 catalyze로 교체"
         }
       ],
       "approval": null,
@@ -162,7 +176,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -176,6 +190,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "W: analyze·analyzes는 명사 자리에 못 오고 paralysis는 뜻이 멀다.",
+          "response": "일부 반영: 같은 동사의 변화형이라 품사로만 지워지던 analyzes를 명사 analogy로 교체. analyze는 pos 그룹 멤버라 유지, paralysis는 뜻을 알아야 지워져 유지."
         }
       ],
       "revisions": [
@@ -184,6 +206,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 06"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 품사로만 지워지던 analyzes를 명사 analogy로 교체"
         }
       ],
       "approval": null,

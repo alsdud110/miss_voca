@@ -8,7 +8,7 @@
   "primaryCause": "affix",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "둘 다 awe(경외)에서 왔는데 뜻은 반대 방향으로 갈렸다. awful은 \"끔찍한\", awesome은 \"멋진\"이다.",
+  "confusionReason": "둘 다 awe(경외)에서 왔지만, 요즘 일상 영어에서는 awful이 주로 \"끔찍한\", awesome이 \"멋진\"으로 쓰여 방향이 반대다.",
   "comparison": [
     {
       "member": "w_awful#s1",
@@ -24,14 +24,14 @@
       "id": "q_0140_m1",
       "type": "meaning_choice",
       "target": "w_awful#s1",
-      "context": null,
+      "context": "The soup tasted awful, so nobody finished it.",
       "options": [
         {
           "id": "a",
           "text": "멋진",
           "isAnswer": false,
           "from": "w_awesome#s1",
-          "rationale": "같은 awe에서 온 awesome의 뜻이다."
+          "rationale": "같은 awe에서 온 awesome의 뜻이다. 아무도 다 먹지 않은 수프와 맞지 않는다."
         },
         {
           "id": "b",
@@ -55,14 +55,14 @@
           "rationale": "aw-로 시작하는 awkward의 뜻이다."
         }
       ],
-      "explanation": "awful은 \"끔찍한\"이다. 같은 awe에서 온 awesome은 \"멋진\"이라 뜻이 반대다.",
+      "explanation": "아무도 다 먹지 않은 수프의 맛이므로 awful은 \"끔찍한\"이다. 같은 awe에서 온 awesome은 요즘 \"멋진\"으로 쓰여 뜻이 거의 반대다.",
       "example": {
         "en": "The food at that place was awful.",
         "ko": "그 식당 음식은 끔찍했다.",
         "surface": "awful"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -100,14 +100,14 @@
           "rationale": "정답. 아주 좋거나 굉장하다는 뜻이다."
         }
       ],
-      "explanation": "awesome은 \"멋진\"이다. 같은 awe에서 왔지만 awful은 \"끔찍한\"이다.",
+      "explanation": "awesome은 \"멋진\"이다. 같은 awe에서 왔지만 awful은 요즘 주로 \"끔찍한\"으로 쓴다.",
       "example": {
         "en": "The view from the top of the mountain was awesome.",
         "ko": "산꼭대기에서 본 경치는 멋졌다.",
         "surface": "awesome"
       },
       "difficulty": "basic",
-      "rev": 2,
+      "rev": 3,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X4/X5: awful에 경외심을 일으키는 뜻이 있어 반대 의미 단정 부정확",
+          "response": "반영: 부정적 의미가 확실한 문맥 추가, \"요즘 일상 영어에서\"로 한정"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 04"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 문맥 문장 추가, 오답 a 해설·해설·그룹 혼동 이유 수정"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 2,
+        "rev": 3,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "fixed",
           "notes": "X3: awesome의 본뜻(두려움을 일으킬 만큼 어마어마한)이 오답 \"끔찍한\"과 겹칠 여지"
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 2,
+          "at": "2026-12-11",
+          "notes": "X5: awful과 awesome이 항상 반대라고 설명",
+          "response": "반영: 현대 일상 용법으로 한정"
         }
       ],
       "revisions": [
@@ -192,6 +214,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "자체 검수 반영: 문맥 문장 추가: awesome의 본뜻(경외심·두려움을 일으키는, the awesome power of a storm)이 \"끔찍한\"과 겹칠 수 있어 구어 \"멋진\"으로 정해지는 문장을 넣음"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 해설·그룹 혼동 이유 수정"
         }
       ],
       "approval": null,

@@ -8,15 +8,15 @@
   "primaryCause": "konglish",
   "secondaryCauses": [],
   "difficulty": "basic",
-  "confusionReason": "한국에서 \"핫도그\"라 하면 막대에 꽂아 튀긴 소시지를 떠올린다. 영어 hot dog은 길쭉한 빵에 소시지를 끼운 음식이고, 막대에 꽂은 것은 corn dog이다.",
+  "confusionReason": "한국에서 \"핫도그\"라 하면 막대에 꽂아 튀긴 소시지를 떠올린다. 영어 hot dog은 길쭉한 빵에 소시지를 끼운 음식(또는 그 소시지)이고, 막대에 꽂아 옥수숫가루 반죽을 입혀 튀긴 것은 corn dog이다.",
   "comparison": [
     {
       "member": "w_hot_dog#s1",
-      "point": "길쭉한 빵에 소시지를 끼운 것"
+      "point": "길쭉한 빵에 소시지를 끼운 것 (그 소시지 자체도 가리킴)"
     },
     {
       "member": "w_corn_dog#s1",
-      "point": "막대에 꽂아 반죽을 입혀 튀긴 소시지"
+      "point": "막대에 꽂아 옥수숫가루 반죽을 입혀 튀긴 소시지"
     }
   ],
   "questions": [
@@ -31,7 +31,7 @@
           "text": "소시지를 끼운 빵",
           "isAnswer": true,
           "from": "w_hot_dog#s1",
-          "rationale": "정답. 길쭉한 빵을 갈라 소시지를 끼운 음식이다."
+          "rationale": "정답. 길쭉한 빵을 갈라 소시지를 끼운 음식이다. 그 소시지 자체를 hot dog이라 부르기도 한다."
         },
         {
           "id": "b",
@@ -62,7 +62,7 @@
         "surface": "hot dogs"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     },
     {
@@ -76,7 +76,7 @@
           "text": "막대에 꽂은 튀김 소시지",
           "isAnswer": true,
           "from": "w_corn_dog#s1",
-          "rationale": "정답. 소시지에 반죽을 입혀 막대에 꽂아 튀긴 음식이다."
+          "rationale": "정답. 소시지에 보통 옥수숫가루 반죽을 입혀 막대에 꽂아 튀긴 음식이다."
         },
         {
           "id": "b",
@@ -100,14 +100,14 @@
           "rationale": "corn(옥수수)에서 떠올리기 쉬운 오답이다."
         }
       ],
-      "explanation": "corn dog은 막대에 꽂아 튀긴 소시지로, 한국에서 흔히 \"핫도그\"라 부르는 음식이다. 영어 hot dog은 빵에 소시지를 끼운 것이다.",
+      "explanation": "corn dog은 막대에 꽂아 옥수숫가루 반죽을 입혀 튀긴 소시지다. 한국식 핫도그와 반죽·재료는 조금 다를 수 있지만 영어로는 이쪽에 가깝다. 영어 hot dog은 빵에 소시지를 끼운 것이다.",
       "example": {
         "en": "The kids each had a corn dog at the fair.",
         "ko": "아이들은 축제에서 막대에 꽂은 튀김 소시지를 하나씩 먹었다.",
         "surface": "corn dog"
       },
       "difficulty": "basic",
-      "rev": 1,
+      "rev": 2,
       "status": "struct_passed"
     }
   ],
@@ -128,7 +128,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -142,6 +142,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5 hot dog은 소시지 자체도 뜻함",
+          "response": "반영: 정답 해설과 그룹 비교에 소시지 자체 뜻을 추가"
         }
       ],
       "revisions": [
@@ -150,6 +158,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 정답 해설과 그룹 비교에 소시지 자체 뜻을 추가"
         }
       ],
       "approval": null,
@@ -164,7 +178,7 @@
       },
       "sources": [],
       "structCheck": {
-        "rev": 1,
+        "rev": 2,
         "passed": true,
         "toolVersion": "0.1.0",
         "at": "2026-12-11"
@@ -178,6 +192,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X2/X5 corn dog의 핵심은 옥수숫가루 반죽, 한국식 핫도그와 다를 수 있음",
+          "response": "반영: 해설·그룹에 옥수숫가루 반죽과 한국식과의 차이를 명시(선택지는 정답 노출을 피해 유지)"
         }
       ],
       "revisions": [
@@ -186,6 +208,12 @@
           "at": "2026-12-11",
           "by": "claude",
           "summary": "대량 생성 배치 16"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-11",
+          "by": "claude",
+          "summary": "GPT 2차 검수 반영: 해설·그룹에 옥수숫가루 반죽과 한국식과의 차이를 명시(선택지는 정답 노출을 피해 유지)"
         }
       ],
       "approval": null,

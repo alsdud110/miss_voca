@@ -144,6 +144,14 @@
           "blind": "일치",
           "verdict": "pass",
           "notes": ""
+        },
+        {
+          "by": "gpt",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-11",
+          "notes": "X5: conscience에는 i 뒤 e가 추가로 들어가 -ous/-ence만의 차이가 아님",
+          "response": "미반영: 철자를 세어 보면 conscious = consci+ous, conscience = consci+ence로 혼동 이유의 설명이 정확함. 지적한 e는 -ence의 e임"
         }
       ],
       "revisions": [
