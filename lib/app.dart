@@ -6,6 +6,7 @@ import 'data/wrong_notes.dart';
 import 'theme/tokens.dart';
 import 'ui/home_screen.dart';
 import 'ui/motion.dart';
+import 'ui/nav.dart';
 import 'ui/pen.dart';
 import 'ui/report_screen.dart';
 import 'ui/settings_screen.dart';
@@ -22,6 +23,16 @@ class MissVocaApp extends StatelessWidget {
     debugShowCheckedModeBanner: false,
     theme: buildTheme(),
     // TODO(PART 2): 다크 모드 테마. 설정의 화면 모드(시스템·라이트·다크)와 연결한다.
+    // 아이패드처럼 넓은 화면에서는 시험지 한 장 폭으로 가운데에 둔다.
+    builder: (context, child) => ColoredBox(
+      color: Palette.paper,
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 640),
+          child: child,
+        ),
+      ),
+    ),
     home: _Boot(loader: loader),
   );
 }
@@ -82,13 +93,14 @@ class HomeShell extends StatefulWidget {
 }
 
 class _HomeShellState extends State<HomeShell> {
-  int _tab = 0;
   final _notes = WrongNotes()..load();
   final _stats = Stats()..load();
 
   @override
   void initState() {
     super.initState();
+    homeTab.value = 0;
+    homeTab.addListener(_onTab);
     if (widget.content.manifest.sample) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) showAppToast(context, '예시 데이터로 보고 있어요');
@@ -96,8 +108,11 @@ class _HomeShellState extends State<HomeShell> {
     }
   }
 
+  void _onTab() => setState(() {});
+
   @override
   void dispose() {
+    homeTab.removeListener(_onTab);
     _notes.dispose();
     _stats.dispose();
     super.dispose();
@@ -112,7 +127,7 @@ class _HomeShellState extends State<HomeShell> {
       SettingsScreen(content: widget.content),
     ];
     return Scaffold(
-      body: IndexedStack(index: _tab, children: pages),
+      body: IndexedStack(index: homeTab.value, children: pages),
       bottomNavigationBar: DecoratedBox(
         position: DecorationPosition.foreground,
         decoration: const BoxDecoration(
@@ -141,8 +156,8 @@ class _HomeShellState extends State<HomeShell> {
             ),
           ),
           child: NavigationBar(
-            selectedIndex: _tab,
-            onDestinationSelected: (i) => setState(() => _tab = i),
+            selectedIndex: homeTab.value,
+            onDestinationSelected: (i) => homeTab.value = i,
             destinations: const [
               NavigationDestination(
                 icon: Icon(Icons.edit_note_outlined),

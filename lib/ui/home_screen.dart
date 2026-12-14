@@ -246,21 +246,27 @@ class _CauseRow extends StatelessWidget {
         decoration: const BoxDecoration(
           border: Border(bottom: BorderSide(color: Palette.rule)),
         ),
-        child: Row(
-          children: [
-            SizedBox(
-              width: Gap.l,
-              child: Text('$number.', style: AppText.label),
-            ),
-            Text(
-              label,
-              style: AppText.body.copyWith(
-                color: muted ? Palette.faded : Palette.ink,
+        // 이름은 제 폭만 쓰고(너무 길면 폭의 60%에서 줄바꿈), 점선이 남은 칸을 채워 문제 수를 오른쪽 끝에 붙인다.
+        child: LayoutBuilder(
+          builder: (context, box) => Row(
+            children: [
+              SizedBox(
+                width: Gap.l,
+                child: Text('$number.', style: AppText.label),
               ),
-            ),
-            const Expanded(child: _DotLeader()),
-            Text('$count문제', style: AppText.caption),
-          ],
+              ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: box.maxWidth * 0.6),
+                child: Text(
+                  label,
+                  style: AppText.body.copyWith(
+                    color: muted ? Palette.faded : Palette.ink,
+                  ),
+                ),
+              ),
+              const Expanded(child: _DotLeader()),
+              Text('$count문제', style: AppText.caption),
+            ],
+          ),
         ),
       ),
     );

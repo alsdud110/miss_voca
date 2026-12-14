@@ -138,8 +138,10 @@ affect와 effect, 정말 구분하나요? 안다고 착각한 영단어를 찾�
 
 ## 5. 스크린샷
 
-- `docs/store/screenshots/ios/`: iPhone 17 Pro Max 시뮬레이터, 1320×2868(App Store 6.9인치 규격)
-- `docs/store/screenshots/android/`: 같은 이미지를 1320×2600으로 맞춘 것. Google Play는 세로가 가로의 2배를 넘으면 안 된다
+- `docs/store/screenshots/iphone/`: iPhone 17 Pro Max 시뮬레이터, 1320×2868(App Store 6.9인치 규격)
+- `docs/store/screenshots/ipad/`: iPad Pro 13인치(M4) 시뮬레이터, 2064×2752(App Store 13인치 규격)
+- `docs/store/screenshots/android/`: 1080×1920(정확히 9:16). Google Play 휴대전화 스크린샷은 16:9 또는 9:16만 받는다
+- `docs/store/play/`: Play 아이콘 512×512, 그래픽 이미지 1024×500
 - 다시 찍을 때: 화면 문구나 데이터가 바뀌면 다시 만든다. 예시 학습 기록(오답노트·성적표)을 미리 넣고 찍었다
 
 | 순서 | 파일 | 문구 |
@@ -150,3 +152,25 @@ affect와 effect, 정말 구분하나요? 안다고 착각한 영단어를 찾�
 | 4 | 04_home.png | 하루 5문제, 모두 같은 시험지 |
 | 5 | 05_notes.png | 틀린 단어는 오답노트에 |
 | 6 | 06_report.png | 내가 약한 유형을 한눈에 |
+
+## 6. App Store Connect 등록 기록 (2026-12-13)
+
+- 앱 Apple ID 6846686943, SKU `missvoca-ios-001`, 기본 언어 한국어, 번들 ID `com.missvoca.app`
+- 입력함: 부제, 개인정보처리방침·지원·마케팅 URL, 설명·키워드·프로모션 텍스트, 저작권, 카테고리(교육 / 참고), 연령 등급 설문(광고 있음, 나머지 없음), 콘텐츠 권리(제3자 콘텐츠 없음), 가격 무료, 판매 국가 한국·미국(하루살이와 같음), 심사 연락처(하루살이와 같음)·심사 메모, 앱 개인정보(기기 ID·대략적 위치·광고 데이터 → 타사 광고 / 충돌·성능 데이터 → 분석, 모두 사용자와 연결 안 됨, 추적 안 함, 게시함)
+- 스크린샷: iPhone 6.9인치 6장, iPad 13인치 6장
+- 빌드 1.0 (1) 업로드·처리 완료, 버전 1.0에 연결. 수출 규정은 Info.plist `ITSAppUsesNonExemptEncryption=false`
+- 출시 방식: 승인 후 자동 출시(기본값)
+- 심사 제출은 하지 않음
+- 다시 올릴 때: pubspec `version`의 빌드 번호(+1)를 올리고 `flutter build ipa --release` → `xcodebuild -exportArchive -archivePath build/ios/archive/Runner.xcarchive -exportOptionsPlist <method app-store-connect, destination upload, teamID 5G27CPCN56> -allowProvisioningUpdates`
+
+## 7. Google Play Console 등록 기록 (2026-12-13)
+
+- 앱 ID 4973908097173442696, 패키지 `com.missvoca.app`, 이름 "미스보카 - 헷갈리는 영단어 퀴즈", 기본 언어 한국어, 무료, 카테고리 교육
+- 연락처: alsdudlove010@gmail.com, 웹사이트 https://alsdud110.github.io/miss_voca/privacy/ (app-ads.txt는 계정 공용 https://alsdud110.github.io/app-ads.txt)
+- 스토어 등록정보: 간단한 설명·자세한 설명·아이콘·그래픽 이미지·휴대전화 스크린샷 6장. AI 애셋 라벨 지정 안 함
+- 앱 콘텐츠: 개인정보처리방침 URL, 광고 있음, 로그인 불필요, 광고 ID 사용(분석·광고·사기 방지), 정부·금융·건강 해당 없음, 타겟층 13세 이상, 판매자 상태 계정 상속, 콘텐츠 등급(IARC, 교육용, 전체이용가/3+), 데이터 보안(대략적 위치·앱 상호작용·비정상 종료 로그·진단·기기 ID 수집·공유, 목적 분석·광고·사기 방지, 전송 암호화, 계정 없음)
+- 내부 테스트: 1 (1.0.0) 출시, 테스터 목록 "테스터"
+- 비공개 테스트(Alpha): 대한민국, 테스터 목록 "테스트1127"+"테스터", 의견 메일 alsdudlove010@gmail.com. 1 (1.0.0) 검토 제출(2026-12-13)
+- 프로덕션 신청 조건: 테스터 12명 이상이 14일 이상 비공개 테스트 참여
+- 업로드 키: `android/upload-keystore.jks` + `android/key.properties`(git 제외). SHA-256 03:C5:4E:2C:…:4F:57. 별도 백업 필요
+- 다시 올릴 때: pubspec 빌드 번호 +1 → `flutter build appbundle --release` → Play Console 내부/비공개 트랙에 업로드

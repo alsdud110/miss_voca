@@ -1,6 +1,15 @@
 // 앱 번들 데이터 모델. 구조의 기준은 docs/11_taxonomy_schema.md 5절이다.
 // 번들에는 approved 문제만 들어가므로 이력(history)·검수 필드는 모델에 없다.
 
+/// 한국어를 단어(띄어쓰기) 단위로만 줄바꿈하게 한다.
+/// Flutter는 한글 음절 사이 어디서나 줄을 바꿔 "부정행/위"처럼 끊기므로,
+/// 한글이 낀 글자 사이에 보이지 않는 단어 결합자(U+2060)를 넣는다.
+/// 화면 표시용 긴 설명에만 쓴다. 단어 하나가 한 줄보다 길면 Flutter가 알아서 자른다.
+String keepWords(String s) => s.replaceAllMapped(
+  RegExp(r'(?<=[가-힣])(?=[^\s])|(?<=[^\s])(?=[가-힣])'),
+  (_) => '\u2060',
+);
+
 enum QuestionType {
   meaningChoice('meaning_choice'),
   clozeChoice('cloze_choice');
@@ -102,8 +111,10 @@ class Comparison {
   final String member; // 단어ID#뜻ID
   final String point;
 
-  factory Comparison.fromJson(Map<String, dynamic> j) =>
-      Comparison(member: j['member'] as String, point: j['point'] as String);
+  factory Comparison.fromJson(Map<String, dynamic> j) => Comparison(
+    member: j['member'] as String,
+    point: keepWords(j['point'] as String),
+  );
 }
 
 class Group {
@@ -130,7 +141,7 @@ class Group {
     members: [for (final m in j['members'] as List) m as String],
     primaryCause: Cause.parse(j['primaryCause'] as String),
     difficulty: Difficulty.parse(j['difficulty'] as String),
-    confusionReason: j['confusionReason'] as String,
+    confusionReason: keepWords(j['confusionReason'] as String),
     comparison: [
       for (final c in j['comparison'] as List)
         Comparison.fromJson(c as Map<String, dynamic>),
@@ -154,7 +165,7 @@ class Option {
     id: j['id'] as String,
     text: j['text'] as String,
     isAnswer: j['isAnswer'] as bool,
-    rationale: j['rationale'] as String,
+    rationale: keepWords(j['rationale'] as String),
   );
 }
 
@@ -165,7 +176,7 @@ class Sentence {
 
   static Sentence? maybe(Object? j) {
     if (j is! Map<String, dynamic>) return null;
-    return Sentence(en: j['en'] as String, ko: j['ko'] as String);
+    return Sentence(en: j['en'] as String, ko: keepWords(j['ko'] as String));
   }
 }
 
@@ -210,7 +221,7 @@ class Question {
         for (final o in j['options'] as List)
           Option.fromJson(o as Map<String, dynamic>),
       ],
-      explanation: j['explanation'] as String,
+      explanation: keepWords(j['explanation'] as String),
       example: Sentence.maybe(j['example']),
       difficulty: Difficulty.parse(j['difficulty'] as String),
     );

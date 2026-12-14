@@ -448,11 +448,13 @@ class _Explanation extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: Gap.m),
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: Gap.xs),
-                    child: Text(
-                      '정답 ${circled(ans)} ${q.answer.text}',
-                      style: AppText.label,
+                  Flexible(
+                    child: Padding(
+                      padding: const EdgeInsets.only(bottom: Gap.xs),
+                      child: Text(
+                        '정답 ${circled(ans)} ${q.answer.text}',
+                        style: AppText.label,
+                      ),
                     ),
                   ),
                 ],
@@ -581,7 +583,7 @@ class ComparisonRows extends StatelessWidget {
             border: Border(bottom: BorderSide(color: Palette.rule)),
           ),
           child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               SizedBox(
                 width: 120,

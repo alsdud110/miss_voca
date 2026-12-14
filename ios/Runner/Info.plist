@@ -9,6 +9,9 @@
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<!-- 표준 HTTPS 외 암호화를 쓰지 않는다(수출 규정 질문 생략) -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>CFBundleDisplayName</key>
 	<string>미스보카</string>
 	<key>CFBundleExecutable</key>
