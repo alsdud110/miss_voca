@@ -88,7 +88,10 @@ class _Line extends StatelessWidget {
     child: Row(
       children: [
         Expanded(child: Text(label, style: AppText.body)),
-        Text(value, style: AppText.label),
+        const SizedBox(width: Gap.s),
+        Flexible(
+          child: Text(value, textAlign: TextAlign.right, style: AppText.label),
+        ),
       ],
     ),
   );

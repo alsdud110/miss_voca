@@ -33,7 +33,8 @@ lib/
   ui/report_screen.dart      성적표 탭
   ui/error_report.dart       문제 오류 신고 메일(D30)
   ads/ads.dart               광고(D33): 결과 배너 ResultBanner, 3번에 1번 전면 광고. release만 실제 ID
-  ui/share_screen.dart       문제 공유 이미지(9:16·1:1, share_plus, D32)
+  ui/share_screen.dart       공유 이미지(문제 카드·점수 카드, 9:16·1:1, share_plus, D32)
+  ui/nav.dart                하단 탭 번호 homeTab(결과 화면 → 오답노트로 이동)
   ui/speech.dart             발음 듣기(flutter_tts, D31) SpeakButton
   ui/settings_screen.dart    설정 탭: 문의, 개인정보처리방침, 오픈소스 라이선스, 출처, 버전
 assets/data/                 앱 번들 데이터 (manifest/words/groups/questions.json). `dart run tool/export.dart`로 생성
@@ -41,6 +42,7 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 ```
 
 ## 지켜야 할 규칙
+- 화면에 보이는 긴 한국어 설명(해설·혼동 이유·선택지 해설·비교 포인트·예문 번역)은 `keepWords()`(models.dart)로 단어 단위 줄바꿈을 한다. 모델 파싱 때 적용돼 있다.
 - **선택지 순서는 데이터에 저장하지 않는다.** 출제 때 섞는다(D12). 풀이 기록에는 화면 번호가 아니라 선택지 ID(a~d)를 저장한다.
 - **오늘의 5문제는 모든 기기에서 같아야 한다.** `dart:math Random(seed)`나 `String.hashCode`를 쓰지 않는다. `StableRng`(mulberry32)·`stableHash`(FNV-1a)만 쓴다. `deck_test`의 골든 값이 깨지면 알고리즘이 바뀐 것이다.
 - 문제의 그룹 ID는 별도 필드 없이 문제 ID에서 얻는다(`q_0012_m1` → `g_0012`).
@@ -61,6 +63,8 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - 아이콘·다크 모드 없음(PART 2).
 
 ## 스토어 자료
+- Google Play: 앱 ID 4973908097173442696, 내부 테스트 출시·비공개 테스트 검토 제출(2026-12-13). 업로드 키는 android/key.properties·upload-keystore.jks(git 제외, 백업 필요). 기록은 docs/store/listing.md 7절
+- App Store Connect: 앱 ID 6846686943, 1.0 (1) 업로드·메타데이터·스크린샷 입력 완료, 심사 제출 전(2026-12-13). 기록은 docs/store/listing.md 6절
 - 개인정보처리방침: `docs/privacy/index.html`(한·영). GitHub Pages(main, /docs)로 `https://alsdud110.github.io/miss_voca/privacy/`에 게시. 다른 앱과 같은 방식
 - app-ads.txt는 계정 공용 `https://alsdud110.github.io/app-ads.txt`에 이미 있다
 - `docs/store/`: listing.md(스토어 문구·개인정보 항목 작성 안), screenshots/ios·android
@@ -68,7 +72,7 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 ## 다음에 할 일 (코드의 TODO(PART n) 참조)
 - PART 1: 검증·내보내기 완료. HTML 검수 도구는 D26으로 선택 사항
 - PART 2: 색 대비 측정, 다크 모드, 빨간펜 채점 애니메이션, 아이콘
-- PART 3: 결과 이미지 공유, Riverpod 여부. 문제 공유(D32)·발음 듣기(D31)·오류 신고 완료(D30, 받는 주소 확정 필요)
+- PART 3: Riverpod 여부. 결과 점수 공유·오답노트로 버튼 완료(1.0.1 예정). 문제 공유(D32)·발음 듣기(D31)·오류 신고 완료(D30, 받는 주소 확정 필요)
 - PART 4: 오답노트·성적표 완료(shared_preferences, D28·D29). SQLite는 보류
 - PART 6: AdMob 완료(D33). 남은 것: 광고 제거 인앱결제·구매 복원, GitHub Pages 켜기
 

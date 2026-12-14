@@ -386,30 +386,38 @@ class _WaveTextState extends State<WaveText>
   Widget build(BuildContext context) {
     final total = playDuration.inMilliseconds;
     final lift = (widget.style.fontSize ?? 20) * 0.45;
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        for (var i = 0; i < chars.length; i++)
-          AnimatedBuilder(
-            animation: c,
-            builder: (_, child) {
-              final t = Interval(
-                _step * i / total,
-                ((_step * i + _each) / total).clamp(0, 1),
-              ).transform(c.value);
-              final y =
-                  -lift *
-                  (t < 0.5
-                      ? Curves.easeOut.transform(t * 2)
-                      : 1 - Curves.bounceOut.transform((t - 0.5) * 2));
-              return Opacity(
-                opacity: (t * 3).clamp(0, 1),
-                child: Transform.translate(offset: Offset(0, y), child: child),
-              );
-            },
-            child: Text(chars[i], style: widget.style),
-          ),
-      ],
+    // 글자 단위 Row라 줄바꿈이 안 된다. 좁은 화면·큰 글씨에서는 한 줄로 줄인다.
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      alignment: Alignment.centerLeft,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var i = 0; i < chars.length; i++)
+            AnimatedBuilder(
+              animation: c,
+              builder: (_, child) {
+                final t = Interval(
+                  _step * i / total,
+                  ((_step * i + _each) / total).clamp(0, 1),
+                ).transform(c.value);
+                final y =
+                    -lift *
+                    (t < 0.5
+                        ? Curves.easeOut.transform(t * 2)
+                        : 1 - Curves.bounceOut.transform((t - 0.5) * 2));
+                return Opacity(
+                  opacity: (t * 3).clamp(0, 1),
+                  child: Transform.translate(
+                    offset: Offset(0, y),
+                    child: child,
+                  ),
+                );
+              },
+              child: Text(chars[i], style: widget.style),
+            ),
+        ],
+      ),
     );
   }
 }

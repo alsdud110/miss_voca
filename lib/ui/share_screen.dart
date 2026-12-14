@@ -5,6 +5,7 @@ import 'package:flutter/rendering.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../data/content.dart';
+import '../data/models.dart';
 import '../quiz/deck.dart';
 import '../theme/tokens.dart';
 import 'motion.dart';
@@ -12,7 +13,7 @@ import 'paper.dart';
 import 'quiz_screen.dart';
 
 /// 문제 공유 이미지(문서 02 3.7절): 문제와 선택지 4개, 앱 이름. 정답·해설은 넣지 않는다.
-class ShareQuestionScreen extends StatefulWidget {
+class ShareQuestionScreen extends StatelessWidget {
   const ShareQuestionScreen({
     super.key,
     required this.content,
@@ -22,10 +23,30 @@ class ShareQuestionScreen extends StatefulWidget {
   final Dealt dealt;
 
   @override
-  State<ShareQuestionScreen> createState() => _ShareQuestionScreenState();
+  Widget build(BuildContext context) => ShareImageScreen(
+    title: '문제 공유',
+    fileName: 'missvoca_${dealt.question.id}.png',
+    card: _ShareCard(content: content, dealt: dealt),
+  );
 }
 
-class _ShareQuestionScreenState extends State<ShareQuestionScreen> {
+/// 카드 하나를 9:16·1:1로 미리 보여 주고 PNG(1080px 폭)로 OS 공유 시트에 넘긴다.
+class ShareImageScreen extends StatefulWidget {
+  const ShareImageScreen({
+    super.key,
+    required this.title,
+    required this.fileName,
+    required this.card,
+  });
+  final String title;
+  final String fileName;
+  final Widget card;
+
+  @override
+  State<ShareImageScreen> createState() => _ShareImageScreenState();
+}
+
+class _ShareImageScreenState extends State<ShareImageScreen> {
   static const _width = 360.0; // 논리 크기. 3배로 저장해 1080px 폭이 된다.
   final _card = GlobalKey();
   final _button = GlobalKey();
@@ -41,7 +62,7 @@ class _ShareQuestionScreenState extends State<ShareQuestionScreen> {
       final png = await image.toByteData(format: ui.ImageByteFormat.png);
       image.dispose();
       final box = _button.currentContext?.findRenderObject() as RenderBox?;
-      final name = 'missvoca_${widget.dealt.question.id}.png';
+      final name = widget.fileName;
       await SharePlus.instance.share(
         ShareParams(
           files: [
@@ -68,21 +89,31 @@ class _ShareQuestionScreenState extends State<ShareQuestionScreen> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('문제 공유')),
+    appBar: AppBar(title: Text(widget.title)),
     body: SafeArea(
       child: Padding(
         padding: const EdgeInsets.all(Gap.m),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            SegmentedButton<bool>(
-              segments: const [
-                ButtonSegment(value: false, label: Text('스토리 9:16')),
-                ButtonSegment(value: true, label: Text('정사각형 1:1')),
+            // 붙은 토글 대신 떨어진 버튼 두 개. 고른 쪽은 채운 버튼으로 보인다.
+            Row(
+              children: [
+                for (final (square, label) in const [
+                  (false, '스토리 9:16'),
+                  (true, '정사각형 1:1'),
+                ]) ...[
+                  if (square) const SizedBox(width: Gap.s),
+                  Expanded(
+                    child: _square == square
+                        ? FilledButton(onPressed: () {}, child: Text(label))
+                        : OutlinedButton(
+                            onPressed: () => setState(() => _square = square),
+                            child: Text(label),
+                          ),
+                  ),
+                ],
               ],
-              selected: {_square},
-              showSelectedIcon: false,
-              onSelectionChanged: (s) => setState(() => _square = s.first),
             ),
             const SizedBox(height: Gap.m),
             Expanded(
@@ -101,10 +132,7 @@ class _ShareQuestionScreenState extends State<ShareQuestionScreen> {
                     child: SizedBox(
                       width: _width,
                       height: _square ? _width : _width * 16 / 9,
-                      child: _ShareCard(
-                        content: widget.content,
-                        dealt: widget.dealt,
-                      ),
+                      child: widget.card,
                     ),
                   ),
                 ),
@@ -159,6 +187,80 @@ class _ShareCard extends StatelessWidget {
               const SizedBox(height: Gap.m),
               Text(
                 '정답은? · 미스보카',
+                textAlign: TextAlign.right,
+                style: AppText.penNote.copyWith(fontSize: 26),
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+/// 결과 공유 이미지(문서 02 3.7절): 점수, 날짜, 앱 이름.
+class ResultShareCard extends StatelessWidget {
+  const ResultShareCard({
+    super.key,
+    required this.title,
+    required this.score,
+    required this.right,
+    required this.total,
+    required this.comment,
+    required this.date,
+  });
+  final String title;
+  final int score;
+  final int right;
+  final int total;
+  final String comment;
+  final DateTime date;
+
+  @override
+  Widget build(BuildContext context) => ColoredBox(
+    color: Palette.paper,
+    child: Padding(
+      padding: const EdgeInsets.all(Gap.l),
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: SizedBox(
+          width: 360 - Gap.l * 2,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              ExamHeader(
+                title: '헷갈리는 영단어',
+                left: '${date.month}월 ${date.day}일',
+              ),
+              const SizedBox(height: Gap.s),
+              Text(title, textAlign: TextAlign.center, style: AppText.label),
+              const SizedBox(height: Gap.l),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.baseline,
+                textBaseline: TextBaseline.alphabetic,
+                children: [
+                  Text('$score', style: AppText.penMark.copyWith(fontSize: 96)),
+                  Text('점', style: AppText.penMark.copyWith(fontSize: 48)),
+                ],
+              ),
+              Text(
+                '$total문제 중 $right문제',
+                textAlign: TextAlign.center,
+                style: AppText.caption,
+              ),
+              const SizedBox(height: Gap.m),
+              Text(
+                keepWords(comment),
+                textAlign: TextAlign.center,
+                style: AppText.title,
+              ),
+              const SizedBox(height: Gap.l),
+              const DoubleRule(),
+              const SizedBox(height: Gap.m),
+              Text(
+                '나도 풀어 보기 · 미스보카',
                 textAlign: TextAlign.right,
                 style: AppText.penNote.copyWith(fontSize: 26),
               ),

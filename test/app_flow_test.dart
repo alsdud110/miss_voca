@@ -251,15 +251,42 @@ void main() {
       await tester.tap(find.byKey(const Key('next-bar')));
       await tester.pumpAndSettle();
     }
-    await tester.tap(find.text('홈으로'));
-    await tester.pumpAndSettle();
-    await tester.tap(
-      find.descendant(
-        of: find.byType(NavigationBar),
-        matching: find.text('오답노트'),
-      ),
+    // 점수 공유: 결과 카드 미리보기
+    await tester.scrollUntilVisible(
+      find.byKey(const Key('share-result')),
+      300,
+      scrollable: find.byType(Scrollable).first,
     );
+    await tester.ensureVisible(find.byKey(const Key('share-result')));
     await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('share-result')));
+    await tester.pumpAndSettle();
+    expect(find.text('나도 풀어 보기 · 미스보카'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    if (wrong > 0) {
+      // 결과 화면에서 바로 오답노트 탭으로 간다.
+      await tester.scrollUntilVisible(
+        find.byKey(const Key('to-notes')),
+        300,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.ensureVisible(find.byKey(const Key('to-notes')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const Key('to-notes')));
+    } else {
+      expect(find.byKey(const Key('to-notes')), findsNothing);
+      await tester.tap(find.text('홈으로'));
+      await tester.pumpAndSettle();
+      await tester.tap(
+        find.descendant(
+          of: find.byType(NavigationBar),
+          matching: find.text('오답노트'),
+        ),
+      );
+    }
+    await tester.pumpAndSettle();
+    expect(find.text('오답노트'), findsWidgets);
     // 그룹별 틀린 횟수의 합 = 틀린 문제 수
     final total = find
         .textContaining('번 틀림')

@@ -31,6 +31,8 @@ class SpeakButton extends StatelessWidget {
   Widget build(BuildContext context) => IconButton(
     tooltip: '발음 듣기',
     visualDensity: VisualDensity.compact,
+    padding: EdgeInsets.zero,
+    constraints: const BoxConstraints(minWidth: 44, minHeight: 32),
     icon: const Icon(Icons.volume_up_outlined, size: 20, color: Palette.faded),
     onPressed: () => speak(text),
   );

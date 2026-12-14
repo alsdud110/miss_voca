@@ -4,7 +4,9 @@ import '../ads/ads.dart';
 import '../data/content.dart';
 import '../theme/tokens.dart';
 import 'paper.dart';
+import 'nav.dart';
 import 'quiz_screen.dart';
+import 'share_screen.dart';
 import 'text_anim.dart';
 
 class ResultScreen extends StatelessWidget {
@@ -77,12 +79,58 @@ class ResultScreen extends StatelessWidget {
                         style: AppText.label.copyWith(fontSize: 17),
                       ),
                     ),
-                    Text(a.dealt.question.answer.text, style: AppText.body),
+                    const SizedBox(width: Gap.s),
+                    Flexible(
+                      child: Text(
+                        a.dealt.question.answer.text,
+                        textAlign: TextAlign.right,
+                        style: AppText.body,
+                      ),
+                    ),
                   ],
                 ),
               ),
           ],
-          // TODO: 결과 이미지 공유, "오답노트로" 버튼.
+          const SizedBox(height: Gap.l),
+          Row(
+            children: [
+              if (wrong.isNotEmpty) ...[
+                Expanded(
+                  child: OutlinedButton(
+                    key: const Key('to-notes'),
+                    onPressed: () {
+                      homeTab.value = 1; // 오답노트 탭
+                      Navigator.of(context).popUntil((r) => r.isFirst);
+                    },
+                    child: const Text('오답노트로'),
+                  ),
+                ),
+                const SizedBox(width: Gap.s),
+              ],
+              Expanded(
+                child: OutlinedButton(
+                  key: const Key('share-result'),
+                  onPressed: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => ShareImageScreen(
+                        title: '점수 공유',
+                        fileName: 'missvoca_score_$score.png',
+                        card: ResultShareCard(
+                          title: title,
+                          score: score,
+                          right: right,
+                          total: answers.length,
+                          comment: _comment(wrong.length),
+                          date: DateTime.now(),
+                        ),
+                      ),
+                    ),
+                  ),
+                  child: const Text('점수 공유'),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
       bottomNavigationBar: SafeArea(
