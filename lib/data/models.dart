@@ -36,16 +36,18 @@ enum Difficulty {
   );
 }
 
-/// 혼동 원인 8종. 앱의 "카테고리"다.
+/// 혼동 원인 10종(D34로 prefix·collocation 추가). 앱의 "카테고리"다.
 enum Cause {
   spelling('spelling', '철자가 닮은 단어'),
   affix('affix', '끝이 다른 단어'),
+  prefix('prefix', '앞이 다른 단어'),
   sound('sound', '소리가 닮은 단어'),
   nuance('nuance', '뜻이 닮은 단어'),
   polarity('polarity', '반대로 아는 단어'),
   konglish('konglish', '콩글리시'),
   polysemy('polysemy', '뜻이 여러 개인 단어'),
-  pos('pos', '품사가 헷갈리는 단어');
+  pos('pos', '품사가 헷갈리는 단어'),
+  collocation('collocation', '함께 쓰는 말이 헷갈리는 단어');
 
   const Cause(this.code, this.label);
   final String code;

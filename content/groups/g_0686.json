@@ -1,0 +1,219 @@
+{
+  "id": "g_0686",
+  "title": "grant / extend",
+  "members": [
+    "w_grant#s1",
+    "w_extend#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "grant an extension(연장을 허락하다)과 extend the deadline(기한을 연장하다)처럼 한 장면에 함께 나와 헷갈린다. grant는 요청을 \"들어주다\", 허가를 \"내주다\"(grant a request), extend는 기한·기간을 \"연장하다\"(extend the deadline)이다.",
+  "comparison": [
+    {
+      "member": "w_grant#s1",
+      "point": "요청을 들어주다, 허가를 내주다 (grant a request)"
+    },
+    {
+      "member": "w_extend#s1",
+      "point": "기한을 연장하다 (extend the deadline)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0686_c1",
+      "type": "cloze_choice",
+      "target": "w_grant#s1",
+      "stem": {
+        "en": "The judge ____ her request to delay the trial.",
+        "ko": "판사는 재판을 미뤄 달라는 그녀의 요청을 들어주었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "granted",
+          "isAnswer": true,
+          "from": "w_grant#s1",
+          "rationale": "정답. grant a request는 \"요청을 들어주다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "extended",
+          "isAnswer": false,
+          "from": "w_extend#s1",
+          "rationale": "기한을 \"연장하다\"라서 request와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "waived",
+          "isAnswer": false,
+          "from": "w_waive#s2",
+          "rationale": "요금·조건을 \"면제하다\"라서 요청을 받아들인다는 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "garnered",
+          "isAnswer": false,
+          "from": "w_garner#s1",
+          "rationale": "지지를 \"얻다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "request와 짝지어 \"요청을 들어주다\"는 grant다. extend는 deadline·period와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0686_c2",
+      "type": "cloze_choice",
+      "target": "w_extend#s1",
+      "stem": {
+        "en": "The library agreed to ____ the loan period by two weeks.",
+        "ko": "도서관은 대출 기간을 2주 연장해 주기로 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "extend",
+          "isAnswer": true,
+          "from": "w_extend#s1",
+          "rationale": "정답. extend the period by two weeks는 \"기간을 2주 연장하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "grant",
+          "isAnswer": false,
+          "from": "w_grant#s1",
+          "rationale": "요청을 \"들어주다\", 허가를 \"내주다\"라서 기간을 2주 늘린다는 뜻을 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "waive",
+          "isAnswer": false,
+          "from": "w_waive#s2",
+          "rationale": "요금을 \"면제하다\"라서 by two weeks와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "exercise",
+          "isAnswer": false,
+          "from": "w_exercise#s1",
+          "rationale": "주의·권리를 \"기울이다, 행사하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "loan period를 2주 \"연장하다\"는 extend다. grant는 request·permission을 받아들이는 말이라 기간 자체를 늘리지 못한다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0686_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: 그룹 비교의 ‘요청·허가를 허락하다’는 ‘허가를 허락하다’라는 부자연스러운 중복 표현을 만든다. / W: garnered는 판사가 재판 연기 요청을 처리하는 상황에서 쉽게 제거된다.",
+          "response": "일부: X7 반영(비교 문구 수정), 혼동 이유 보강. W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유를 grant an extension/extend the deadline으로 보강, \"허가를 허락하다\" 표현 수정(X7)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 혼동 이유를 grant an extension/extend the deadline으로 보강, \"허가를 허락하다\" 표현 수정(X7)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0686_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: grant가 by two weeks와 함께 쓰이지 않는다는 단정은 지나치다. grant a request to extend the deadline by two weeks처럼 함께 쓰일 수 있으며, 문제는 grant가 기간의 증가를 직접 나타내지 못한다는 점이다. / X7: ‘허가를 들어주다’와 그룹 비교의 ‘허가를 허락하다’는 부자연스럽다. / W: exercise는 대출 기간을 2주 늘리는 상황에서 쉽게 제거된다.",
+          "response": "일부: X4·X7 반영(grant 해설 수정). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "grant 해설의 by two weeks 단정 수정(X4), \"허가를 들어주다\" 표현 수정(X7)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: grant 해설의 by two weeks 단정 수정(X4), \"허가를 들어주다\" 표현 수정(X7)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

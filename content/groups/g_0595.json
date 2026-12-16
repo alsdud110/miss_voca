@@ -1,0 +1,227 @@
+{
+  "id": "g_0595",
+  "title": "perspective / prospective / retrospective",
+  "members": [
+    "w_perspective#s1",
+    "w_prospective#s1",
+    "w_retrospective#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -spective로 끝나고 앞만 다르다. 가운데 spect는 라틴어에서 \"보다\"를 뜻한다. per-(꿰뚫어)가 붙은 perspective는 명사 \"관점\", pro-(앞으로)가 붙은 prospective는 \"장래의\", retro-(뒤로)가 붙은 retrospective는 \"회고하는\"이다.",
+  "comparison": [
+    {
+      "member": "w_perspective#s1",
+      "point": "명사: 관점, 시각 (per-)"
+    },
+    {
+      "member": "w_prospective#s1",
+      "point": "형용사: 장래의, ~이 될 예정인 (pro-)"
+    },
+    {
+      "member": "w_retrospective#s1",
+      "point": "형용사: 지난 일을 돌아보는 (retro-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0595_m1",
+      "type": "meaning_choice",
+      "target": "w_prospective#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "장래의",
+          "isAnswer": true,
+          "from": "w_prospective#s1",
+          "rationale": "정답. 앞으로 그렇게 될 사람이나 일에 쓴다. prospective buyer는 \"구매 희망자\"다."
+        },
+        {
+          "id": "b",
+          "text": "회고하는",
+          "isAnswer": false,
+          "from": "w_retrospective#s1",
+          "rationale": "retrospective의 뜻이다. retro-는 \"뒤로\"라서 방향이 반대다."
+        },
+        {
+          "id": "c",
+          "text": "신중한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "circumspect와 -spect가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "각각의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "respective와 끝이 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "prospective는 \"장래의, ~이 될 예정인\"이다. pro-가 \"앞으로\"를 나타낸다. 철자가 닮은 perspective는 명사 \"관점\", retrospective는 \"회고하는\"이다.",
+      "example": {
+        "en": "The school holds a tour for prospective students every spring.",
+        "ko": "그 학교는 매년 봄 입학 희망자들을 대상으로 학교 견학을 진행한다.",
+        "surface": "prospective"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0595_c1",
+      "type": "cloze_choice",
+      "target": "w_perspective#s1",
+      "stem": {
+        "en": "Living abroad for a year gave me a whole new ____ on my own culture.",
+        "ko": "1년 동안 외국에 살면서 우리 문화를 완전히 새로운 관점으로 보게 되었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "perspective",
+          "isAnswer": true,
+          "from": "w_perspective#s1",
+          "rationale": "정답. a new perspective on은 \"~에 대한 새로운 관점\"이다."
+        },
+        {
+          "id": "b",
+          "text": "prospective",
+          "isAnswer": false,
+          "from": "w_prospective#s1",
+          "rationale": "형용사 \"장래의\"라서 a whole new 뒤 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "retrospective",
+          "isAnswer": false,
+          "from": "w_retrospective#s1",
+          "rationale": "명사로는 회고·회고전 따위를 뜻해 \"~을 보는 관점\"이라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "respective",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "형용사 \"각각의\"라서 명사 자리에 맞지 않는다."
+        }
+      ],
+      "explanation": "a whole new ____ on 자리에는 \"관점\"이라는 명사가 필요하다. per-가 붙은 perspective가 \"관점\"이고, pro-가 붙은 prospective는 형용사 \"장래의\"다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0595_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: ‘보다’에 해당하는 어근은 spect이며, -spective 전체가 ‘보다’를 뜻하는 것은 아니다. / X7: prospective students는 입학이 확정된 학생뿐 아니라 입학을 고려하는 학생도 포함한다. ‘입학 예정 학생들’은 의미를 지나치게 한정한다. ‘견학을 연다’도 어색하다.",
+          "response": "반영: 그룹 어원 설명과 예문 번역 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 어원 설명(spect=보다) 바로잡음, 예문 번역·정답 해설 \"희망자\"로 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 어원 설명(spect=보다) 바로잡음, 예문 번역·정답 해설 \"희망자\"로 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0595_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: retrospective의 명사 뜻은 ‘회고전’에 한정되지 않는다. 과거를 돌아보는 글·방송·검토 등도 가리킨다. / X5: ‘보다’에 해당하는 어근은 spect이며 -spective 전체가 아니다.",
+          "response": "반영: 3번 해설과 그룹 어원 설명 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 어원 설명 바로잡음, retrospective 명사 뜻 넓혀 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 어원 설명 바로잡음, retrospective 명사 뜻 넓혀 해설 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

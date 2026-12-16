@@ -1,0 +1,206 @@
+{
+  "id": "g_0748",
+  "title": "perpetrate / perpetuate",
+  "members": [
+    "w_perpetrate#s1",
+    "w_perpetuate#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "perpetrate와 perpetuate는 perpet-까지 철자가 같고 뒤만 조금 다르다. perpetrate는 범죄를 \"저지르다\", perpetuate는 어떤 상태를 \"영속시키다\"이다.",
+  "comparison": [
+    {
+      "member": "w_perpetrate#s1",
+      "point": "범죄·잘못을 저지르다"
+    },
+    {
+      "member": "w_perpetuate#s1",
+      "point": "(편견·관행 등을) 계속 이어지게 하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0748_m1",
+      "type": "meaning_choice",
+      "target": "w_perpetrate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "저지르다",
+          "isAnswer": true,
+          "from": "w_perpetrate#s1",
+          "rationale": "정답. 범죄나 잘못을 저지른다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "영속시키다",
+          "isAnswer": false,
+          "from": "w_perpetuate#s1",
+          "rationale": "철자가 닮은 perpetuate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "꿰뚫다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-trate로 끝나는 penetrate(꿰뚫다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "퍼뜨리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "p로 시작해 -ate로 끝나는 propagate(퍼뜨리다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "perpetrate는 범죄나 잘못을 \"저지르다\"이다. 철자가 닮은 perpetuate는 무언가를 \"영속시키다\"이다.",
+      "example": {
+        "en": "The police are still looking for whoever perpetrated the robbery.",
+        "ko": "경찰은 아직 그 강도 사건을 저지른 사람을 찾고 있다.",
+        "surface": "perpetrated"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0748_c1",
+      "type": "cloze_choice",
+      "target": "w_perpetuate#s1",
+      "stem": {
+        "en": "Parents who pass old stereotypes on to their children help ____ them for another generation.",
+        "ko": "낡은 고정관념을 자녀에게 물려주는 부모는 그 고정관념이 한 세대 더 이어지게 만든다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "perpetuate",
+          "isAnswer": true,
+          "from": "w_perpetuate#s1",
+          "rationale": "정답. 고정관념이 다음 세대까지 계속 이어지게 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "perpetrate",
+          "isAnswer": false,
+          "from": "w_perpetrate#s1",
+          "rationale": "범죄나 잘못을 저지른다는 뜻이라 고정관념을 다음 세대로 잇는다는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "penetrate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"꿰뚫다, 침투하다\"라서 이 문장 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "perforate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"구멍을 뚫다\"라서 이 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "pass on to their children과 for another generation이 단서다. 무언가를 다음 세대까지 이어지게 하는 것은 perpetuate다. perpetrate는 범죄를 저지를 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0748_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: propagate의 pr-는 perpetrate와 맞지 않음",
+          "response": "반영: p로 시작해 -ate로 끝난다로 고침"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "4번 해설의 pr- 설명을 p로 시작해 -ate로 끝난다로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 4번 해설의 pr- 설명을 p로 시작해 -ate로 끝난다로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0748_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

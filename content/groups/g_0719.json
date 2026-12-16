@@ -1,0 +1,214 @@
+{
+  "id": "g_0719",
+  "title": "personal / personnel",
+  "members": [
+    "w_personal#s1",
+    "w_personnel#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "pos"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "personal은 형용사 \"개인적인\", personnel은 명사 \"직원\"(조직의 인원 전체)이다. 철자가 비슷하지만 personnel은 n이 둘이고 끝에 강세가 있다.",
+  "comparison": [
+    {
+      "member": "w_personal#s1",
+      "point": "형용사: 개인적인"
+    },
+    {
+      "member": "w_personnel#s1",
+      "point": "명사: 직원, 인원 (n 두 개, -nel)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0719_c1",
+      "type": "cloze_choice",
+      "target": "w_personnel#s1",
+      "stem": {
+        "en": "Only authorized ____ may enter this area.",
+        "ko": "허가받은 직원만 이 구역에 들어올 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "personnel",
+          "isAnswer": true,
+          "from": "w_personnel#s1",
+          "rationale": "정답. authorized의 꾸밈을 받는 명사 \"직원\"이고 들어오는 주체다."
+        },
+        {
+          "id": "b",
+          "text": "personal",
+          "isAnswer": false,
+          "from": "w_personal#s1",
+          "rationale": "형용사 \"개인적인\"이라 may enter의 주어가 될 명사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "personalty",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 법률 용어 \"동산, 개인 재산\"이라 구역에 들어오는 주체가 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "personhood",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"인격, 사람으로서의 지위\"라서 구역에 들어오는 주체가 되지 않는다."
+        }
+      ],
+      "explanation": "authorized 뒤에서 구역에 들어오는 사람들, 곧 명사 \"직원\"이 와야 한다. 이 뜻은 personnel이고, personal은 형용사 \"개인적인\"이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0719_m1",
+      "type": "meaning_choice",
+      "target": "w_personnel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "직원",
+          "isAnswer": true,
+          "from": "w_personnel#s1",
+          "rationale": "정답. 조직에 속한 인원 전체를 가리킨다."
+        },
+        {
+          "id": "b",
+          "text": "개인적인",
+          "isAnswer": false,
+          "from": "w_personal#s1",
+          "rationale": "철자가 닮은 형용사 personal의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "성격",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 personality(성격)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "호감 가는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 personable(호감 가는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "personnel은 명사 \"직원\"으로, 조직의 인원 전체를 가리킨다. 철자가 닮은 personal은 형용사 \"개인적인\"이다.",
+      "example": {
+        "en": "All personnel must wear their ID badges at work.",
+        "ko": "모든 직원은 근무 중에 신분증을 달아야 한다.",
+        "surface": "personnel"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0719_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4 personality의 \"유명 인사\" 용법, X8 난이도 과함",
+          "response": "반영: 형태로 지워지던 오답 교체, 난이도 intermediate로 낮춤"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "관사 없는 단수 가산 명사(personality)·형용사(personable)라 형태로 지워지던 오답을 불가산 명사 personalty·personhood로 교체. personnel은 토익 수준이라 난이도 intermediate, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 관사 없는 단수 가산 명사(personality)·형용사(personable)라 형태로 지워지던 오답을 불가산 명사 personalty·personhood로 교체. personnel은 토익 수준이라 난이도 intermediate, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0719_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "personnel은 토익 수준이라 난이도 intermediate, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: personnel은 토익 수준이라 난이도 intermediate, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

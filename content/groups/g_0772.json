@@ -1,0 +1,206 @@
+{
+  "id": "g_0772",
+  "title": "troop / troupe",
+  "members": [
+    "w_troop#s1",
+    "w_troupe#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "troop과 troupe는 발음이 같다. troop은 군인들의 '부대'(복수형 troops는 '군대, 병력'), troupe는 배우·곡예사 등의 '공연단'이다.",
+  "comparison": [
+    {
+      "member": "w_troop#s1",
+      "point": "명사: 부대, (troops) 군대·병력"
+    },
+    {
+      "member": "w_troupe#s1",
+      "point": "명사: 배우·곡예사 등의 공연단"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0772_m1",
+      "type": "meaning_choice",
+      "target": "w_troupe#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "공연단",
+          "isAnswer": true,
+          "from": "w_troupe#s1",
+          "rationale": "정답. 함께 다니며 공연하는 배우·무용수·곡예사의 무리다."
+        },
+        {
+          "id": "b",
+          "text": "부대",
+          "isAnswer": false,
+          "from": "w_troop#s1",
+          "rationale": "발음이 같은 troop의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "전리품",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 trophy(전리품)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비유",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 trope(비유, 상투적 표현)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "troupe는 배우·곡예사 등의 '공연단'이다. 발음이 같은 troop은 군인들의 '부대'다.",
+      "example": {
+        "en": "A small dance troupe toured villages across the country.",
+        "ko": "작은 무용 공연단이 전국의 마을을 돌며 공연했다.",
+        "surface": "troupe"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0772_c1",
+      "type": "cloze_choice",
+      "target": "w_troop#s1",
+      "stem": {
+        "en": "The government sent armed ____ to guard the border.",
+        "ko": "정부는 국경을 지키려고 무장한 병력을 보냈다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "troops",
+          "isAnswer": true,
+          "from": "w_troop#s1",
+          "rationale": "정답. troops는 '군대, 병력'이다."
+        },
+        {
+          "id": "b",
+          "text": "troupes",
+          "isAnswer": false,
+          "from": "w_troupe#s1",
+          "rationale": "발음이 같은 troupe는 '공연단'이라 무장하고 국경을 지키는 주체로 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "tropes",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 닮은 trope는 '비유, 상투적 표현'이라 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "trophies",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 trophy는 '트로피, 전리품'이라 국경을 지킬 수 없다."
+        }
+      ],
+      "explanation": "무장하고 국경을 지키는 것은 군인들이므로 troops(병력)다. 발음이 같은 troupe는 '공연단'이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0772_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0772_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: ③ tropes와 ④ trophies는 국경 경비를 수행할 수 없는 비인격 명사여서 쉽게 제거된다.",
+          "response": "미반영: tropes·trophies는 뜻으로 지워지는 오답(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "3차: 정답 troops가 쉬운 말이라 난이도 intermediate"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 3차: 정답 troops가 쉬운 말이라 난이도 intermediate"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

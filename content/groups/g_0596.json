@@ -1,0 +1,198 @@
+{
+  "id": "g_0596",
+  "title": "conceive / perceive / deceive",
+  "members": [
+    "w_conceive#s1",
+    "w_perceive#s1",
+    "w_deceive#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -ceive(잡다)로 끝나고 앞만 다르다. con-(함께)이 붙은 conceive는 생각을 \"구상하다\", per-(꿰뚫어)가 붙은 perceive는 \"인지하다\", deceive는 \"속이다\"이다.",
+  "comparison": [
+    {
+      "member": "w_conceive#s1",
+      "point": "생각·계획을 구상하다, 임신하다 (con-)"
+    },
+    {
+      "member": "w_perceive#s1",
+      "point": "감각이나 마음으로 알아차리다 (per-)"
+    },
+    {
+      "member": "w_deceive#s1",
+      "point": "남을 속이다 (de-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0596_m1",
+      "type": "meaning_choice",
+      "target": "w_perceive#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "인지하다",
+          "isAnswer": true,
+          "from": "w_perceive#s1",
+          "rationale": "정답. 보거나 느껴서 알아차린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "구상하다",
+          "isAnswer": false,
+          "from": "w_conceive#s1",
+          "rationale": "conceive의 뜻이다. -ceive가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "속이다",
+          "isAnswer": false,
+          "from": "w_deceive#s1",
+          "rationale": "deceive의 뜻이다. 역시 -ceive로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "받다",
+          "isAnswer": false,
+          "from": "w_receive#s1",
+          "rationale": "receive의 뜻이다. 가장 익숙한 -ceive 단어라 떠올리기 쉽다."
+        }
+      ],
+      "explanation": "perceive는 \"인지하다, 알아차리다\"다. per-는 \"꿰뚫어, 완전히\"를 나타낸다. 끝이 같은 conceive는 \"구상하다\", deceive는 \"속이다\"다.",
+      "example": {
+        "en": "Dogs can perceive sounds that humans cannot hear.",
+        "ko": "개는 사람이 듣지 못하는 소리를 알아차릴 수 있다.",
+        "surface": "perceive"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0596_m2",
+      "type": "meaning_choice",
+      "target": "w_conceive#s1",
+      "context": "The idea for the app was first conceived during a long train ride.",
+      "options": [
+        {
+          "id": "a",
+          "text": "구상하다",
+          "isAnswer": true,
+          "from": "w_conceive#s1",
+          "rationale": "정답. 계획이나 생각을 처음 떠올려 만든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "인지하다",
+          "isAnswer": false,
+          "from": "w_perceive#s1",
+          "rationale": "perceive의 뜻이다. 철자가 닮아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "속이다",
+          "isAnswer": false,
+          "from": "w_deceive#s1",
+          "rationale": "deceive의 뜻이다. -ceive가 같아 떠올리기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "숨기다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "conceal과 con-이 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "conceive는 생각이나 계획을 \"구상하다\"다. 아이를 \"임신하다\"라는 뜻도 있다. 철자가 닮은 perceive는 \"인지하다\"다.",
+      "example": {
+        "en": "She conceived a plan to turn the old factory into a library.",
+        "ko": "그녀는 낡은 공장을 도서관으로 바꾸는 계획을 구상했다.",
+        "surface": "conceived"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0596_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0596_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

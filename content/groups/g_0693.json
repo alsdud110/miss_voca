@@ -1,0 +1,205 @@
+{
+  "id": "g_0693",
+  "title": "turn / reduce",
+  "members": [
+    "w_turn#s1",
+    "w_reduce#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로는 둘 다 \"줄이다\"라서 헷갈린다. TV·음악 소리를 줄이는 것은 turn down, 양·비용을 줄이는 것은 reduce다.",
+  "comparison": [
+    {
+      "member": "w_turn#s1",
+      "point": "turn down the TV: TV 소리를 줄이다"
+    },
+    {
+      "member": "w_reduce#s1",
+      "point": "reduce plastic use: 플라스틱 사용을 줄이다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0693_c1",
+      "type": "cloze_choice",
+      "target": "w_turn#s1",
+      "stem": {
+        "en": "The baby is sleeping. Can you ____ the TV a little?",
+        "ko": "아기가 자고 있어. TV 소리 좀 줄여 줄래?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "turn down",
+          "isAnswer": true,
+          "from": "w_turn#s1",
+          "rationale": "정답. 기기의 소리를 줄이는 것은 turn down the TV라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "reduce",
+          "isAnswer": false,
+          "from": "w_reduce#s1",
+          "rationale": "\"줄이다\"를 그대로 옮긴 함정이다. reduce the TV라고 하면 소리를 줄인다는 뜻이 되지 않는다(reduce the volume은 가능하다)."
+        },
+        {
+          "id": "c",
+          "text": "shorten",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(길이를) 줄이다\"에서 온 함정이다. TV 소리를 줄인다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "decrease",
+          "isAnswer": false,
+          "from": "w_decrease#s1",
+          "rationale": "\"감소하다\"에서 온 함정이다. decrease the TV라고 해도 소리를 줄인다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "TV·라디오처럼 기기를 목적어로 소리를 줄일 때는 turn down을 쓴다. reduce는 양·비용·사용량을 줄일 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0693_c2",
+      "type": "cloze_choice",
+      "target": "w_reduce#s1",
+      "stem": {
+        "en": "We should ____ the amount of plastic we use.",
+        "ko": "우리는 쓰는 플라스틱 양을 줄여야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "reduce",
+          "isAnswer": true,
+          "from": "w_reduce#s1",
+          "rationale": "정답. 양을 줄이는 것은 reduce the amount라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "turn down",
+          "isAnswer": false,
+          "from": "w_turn#s1",
+          "rationale": "\"(소리를) 줄이다\"의 turn down에서 온 함정이다. 양을 줄인다는 뜻으로는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "shorten",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(길이를) 줄이다\"에서 온 함정이다. shorten은 길이·시간을 줄일 때 쓰고, 플라스틱 사용량을 줄인다는 뜻으로는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "narrow",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(폭을) 줄이다\"에서 온 함정이다. 폭·차이를 좁힐 때 쓰고 양을 줄인다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "양·비용·사용량을 줄이는 것은 reduce다. turn down은 TV·음악처럼 소리를 줄일 때, shorten은 길이·시간을 줄일 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0693_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1b"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0693_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: shorten은 양에 쓰지 않는다는 단정이 지나침(shorten the amount of time)",
+          "response": "반영: shorten 해설을 길이·시간으로 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "shorten 해설 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: shorten 해설을 '길이·시간을 줄일 때 쓰고 사용량에는 쓰지 않는다'로 한정(Codex X4)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

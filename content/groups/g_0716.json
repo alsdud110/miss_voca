@@ -1,0 +1,222 @@
+{
+  "id": "g_0716",
+  "title": "moral / morale",
+  "members": [
+    "w_moral#s1",
+    "w_morale#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "pos"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "e 하나 차이다. moral은 형용사 \"도덕적인\", 명사로는 \"교훈\"이고, morale은 명사 \"사기(士氣)\"이다. 둘 다 명사로 쓸 수 있어 품사보다 철자와 뜻으로 구별해야 한다. 강세도 moral은 앞, morale은 뒤에 있다.",
+  "comparison": [
+    {
+      "member": "w_moral#s1",
+      "point": "형용사: 도덕적인 (명사로는 \"교훈\")"
+    },
+    {
+      "member": "w_morale#s1",
+      "point": "명사: 사기(士氣), 집단의 의욕 (끝에 e)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0716_c1",
+      "type": "cloze_choice",
+      "target": "w_morale#s1",
+      "stem": {
+        "en": "After three losses in a row, the team's ____ was at an all-time low.",
+        "ko": "세 번 연속 진 뒤 팀의 사기는 역대 최저였다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "morale",
+          "isAnswer": true,
+          "from": "w_morale#s1",
+          "rationale": "정답. 연패 뒤 떨어진 팀의 \"사기\"이다."
+        },
+        {
+          "id": "b",
+          "text": "moral",
+          "isAnswer": false,
+          "from": "w_moral#s1",
+          "rationale": "형용사 \"도덕적인\"이나 명사 \"교훈\"이라 연패로 떨어진 팀의 상태가 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "mortal",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"죽을 운명인\"(명사로는 \"인간\")이라 연패로 떨어지는 팀의 상태가 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mural",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"벽화\"라서 연패로 낮아질 수 있는 것이 아니다."
+        }
+      ],
+      "explanation": "연패 뒤 바닥으로 떨어진 것은 팀의 의욕, 곧 \"사기\"이다. 명사 \"사기\"는 e로 끝나는 morale이고, moral은 \"도덕적인\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0716_m1",
+      "type": "meaning_choice",
+      "target": "w_morale#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "사기(士氣)",
+          "isAnswer": true,
+          "from": "w_morale#s1",
+          "rationale": "정답. 집단이 가진 의욕과 자신감이다."
+        },
+        {
+          "id": "b",
+          "text": "도덕적인",
+          "isAnswer": false,
+          "from": "w_moral#s1",
+          "rationale": "e가 없는 형용사 moral의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "죽을 운명인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mortal(죽을 운명인)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "벽화",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mural(벽화)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "morale은 명사 \"사기(士氣)\"로, 집단의 의욕과 자신감을 말한다. e가 없는 moral은 \"도덕적인\", 명사로는 \"교훈\"이다.",
+      "example": {
+        "en": "The coach's speech lifted the players' morale.",
+        "ko": "감독의 연설이 선수들의 사기를 높였다.",
+        "surface": "morale"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0716_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4 mortal 명사 용법, X8 원인은 spelling, W mural",
+          "response": "일부: X4·X8 반영. W(mural)는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "mortal의 명사 용법(\"인간\")을 인정해 해설 고침, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: mortal의 명사 용법(\"인간\")을 인정해 해설 고침, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0716_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8 원인은 spelling",
+          "response": "반영: 원인 변경"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "원인 pos→spelling(그룹). 오답 \"교훈\"은 morale의 옛 뜻(도덕 원칙·가르침)과 겹칠 수 있어 mortal \"죽을 운명인\"으로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 원인 pos→spelling(그룹). 오답 \"교훈\"은 morale의 옛 뜻(도덕 원칙·가르침)과 겹칠 수 있어 mortal \"죽을 운명인\"으로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

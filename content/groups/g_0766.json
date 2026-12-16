@@ -1,0 +1,214 @@
+{
+  "id": "g_0766",
+  "title": "palate / palette",
+  "members": [
+    "w_palate#s1",
+    "w_palette#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "palate와 palette는 발음이 같다. palate는 입천장에서 나온 말로 맛을 가리는 '미각', palette는 물감을 섞는 '팔레트'다.",
+  "comparison": [
+    {
+      "member": "w_palate#s1",
+      "point": "명사: 미각(원래 뜻은 입천장)"
+    },
+    {
+      "member": "w_palette#s1",
+      "point": "명사: 물감을 섞는 판, 팔레트"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0766_m1",
+      "type": "meaning_choice",
+      "target": "w_palate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "미각",
+          "isAnswer": true,
+          "from": "w_palate#s1",
+          "rationale": "정답. 맛을 가려내는 감각을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "팔레트",
+          "isAnswer": false,
+          "from": "w_palette#s1",
+          "rationale": "발음이 같은 palette의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "궁전",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 palace(궁전)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "창백함",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 pale(창백한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "palate는 맛을 가려내는 '미각'이다(원래 뜻은 입천장). 발음이 같은 palette는 물감을 섞는 '팔레트'다.",
+      "example": {
+        "en": "The chef has a sharp palate and can taste even a pinch of extra salt.",
+        "ko": "그 요리사는 미각이 예민해서 소금이 한 꼬집만 더 들어가도 알아챈다.",
+        "surface": "palate"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0766_c1",
+      "type": "cloze_choice",
+      "target": "w_palette#s1",
+      "stem": {
+        "en": "The painter mixed blue and white on her ____ before touching the canvas.",
+        "ko": "화가는 캔버스에 붓을 대기 전에 팔레트에 파란색과 흰색을 섞었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "palette",
+          "isAnswer": true,
+          "from": "w_palette#s1",
+          "rationale": "정답. 물감을 섞는 판이다."
+        },
+        {
+          "id": "b",
+          "text": "palate",
+          "isAnswer": false,
+          "from": "w_palate#s1",
+          "rationale": "발음이 같은 palate는 '미각, 입천장'이라 물감을 섞는 곳이 될 수 없다."
+        },
+        {
+          "id": "c",
+          "text": "palace",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 palace는 '궁전'이라 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "pellet",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 pellet은 '작은 알갱이'라 물감을 섞는 곳이 될 수 없다."
+        }
+      ],
+      "explanation": "물감을 섞는 판은 palette다. 발음이 같은 palate는 '미각, 입천장'이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0766_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: palate의 첫 음절은 /pæl/이고 pale은 /peɪl/이므로 ‘앞소리가 닮은’이라는 설명은 부정확하다.",
+          "response": "반영: '앞 철자가 닮은 pale'로 고침"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "X4 pale 해설을 '앞소리'에서 '앞 철자'로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: X4 pale 해설을 '앞소리'에서 '앞 철자'로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0766_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: ③ palace와 ④ pellet은 on her 뒤에서 물감을 섞는 장소나 도구로 해석하기 어려워 쉽게 제거된다.",
+          "response": "미반영: palace·pellet은 뜻으로 지워지는 오답(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

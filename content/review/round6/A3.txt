@@ -1,0 +1,251 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0726 | appeal / highlight (어필) | 원인 konglish
+혼동 이유: 한국어 "어필하다"는 "자기 장점을 내세우다, 강조하다"로 많이 쓴다. 영어 appeal은 "호소하다, (마음을) 끌다(appeal to)"에 더해 법정에서 "항소하다"로 자주 쓰이고, 장점을 내세운다는 뜻으로는 보통 쓰지 않는다. 장점을 드러내 보인다는 말은 highlight나 emphasize로 한다.
+비교: appeal = 판결에 불복해 항소하다 (appeal to: 호소하다, 마음을 끌다) / highlight = 장점·요점을 강조하다, 내세우다 (한국어 "어필하다")
+
+[q_0726_m1] 뜻 고르기 · advanced
+문제: appeal  (문맥: The company said it would appeal against the court's ruling.)
+  ★1. 항소하다 — 정답. 판결에 불복해 상급 법원에 다시 재판을 청하는 것이다.
+   2. 강조하다 — 한국식 "어필하다(내세우다)"에서 온 함정이다. 이 문장에서 판결을 강조한다는 뜻이 되지 않고, 장점을 내세운다는 말은 highlight다.
+   3. 수용하다 — 판결 이야기에서 떠올리기 쉽지만, appeal against는 판결에 맞서는 것이라 받아들인다는 뜻과 반대다.
+   4. 공개하다 — 회사가 판결을 두고 할 만한 행동으로 떠올릴 수 있지만 appeal의 뜻이 아니다.
+해설: 판결(ruling)에 맞선다는 문맥에서 appeal against는 "항소하다"이다. 한국어 "어필하다"처럼 장점을 내세운다는 뜻으로는 영어에서 보통 highlight를 쓴다.
+예문: He plans to appeal the decision to a higher court. / 그는 그 판결에 불복해 상급 법원에 항소할 계획이다.
+
+[q_0726_c1] 빈칸 · advanced
+문제: In your cover letter, ____ the skills that make you right for the job.
+번역: 자기소개서에는 그 일에 맞는 능력을 강조해라.
+  ★1. highlight — 정답. 능력을 눈에 띄게 드러내라는 뜻이다.
+   2. appeal — 한국식 "어필하다"를 그대로 옮긴 함정이다. appeal이 목적어를 바로 받으면 "항소하다"(미국식)가 되어 능력을 내세운다는 뜻이 되지 않는다.
+   3. attract — "어필"을 마음을 끈다는 뜻으로 떠올린 함정이다. 능력을 끌어당기라는 어색한 말이 된다.
+   4. approve — 철자가 닮은 "승인하다"라서 자기 능력을 승인하라는 어색한 말이 된다.
+해설: 자기소개서에서 능력을 눈에 띄게 드러내라는 문맥이라 highlight(강조하다)가 맞다. 한국어 "어필하다"를 appeal로 옮기기 쉽지만, appeal은 "호소하다, 마음을 끌다, 항소하다"이다.
+--------------------------------------------------------------------
+그룹 g_0727 | rebate / kickback (리베이트) | 원인 konglish
+혼동 이유: 한국에서 "리베이트"는 주로 거래를 대가로 몰래 주고받는 뒷돈을 가리킨다. 영어 rebate는 보통 낸 돈의 일부를 돌려주는 "환급금"이고, 불법적인 뒷돈은 흔히 kickback이라고 한다.
+비교: rebate = 낸 돈의 일부를 돌려받는 환급금 (tax rebate) / kickback = 일을 따 준 대가로 몰래 받는 뒷돈 (한국어 "리베이트")
+
+[q_0727_m1] 뜻 고르기 · advanced
+문제: kickback  (문맥: The official was jailed for taking kickbacks from a construction firm.)
+  ★1. 뒷돈 — 정답. 일을 따 준 대가로 몰래 받은 돈이다.
+   2. 환급금 — rebate의 뜻이다. 한국어 "리베이트(뒷돈)"와 영어 rebate를 섞어 생긴 함정으로, 환급금은 받았다고 감옥에 갈 돈이 아니다.
+   3. 휴식 — kick back(편히 쉬다)이라는 구동사에서 떠올리기 쉽지만, 공무원이 회사에서 받은 것이라는 문맥과 맞지 않는다.
+   4. 위약금 — 회사와 돈이 오간 문맥에서 떠올릴 수 있지만 위약금은 penalty다.
+해설: 공무원이 건설 회사에서 받아 감옥에 갔다는 문맥이라 kickback은 "뒷돈"이다. 한국어로 "리베이트"라 부르는 돈이 영어로는 보통 kickback이고, rebate는 "환급금"이다.
+예문: The manager admitted he had received kickbacks from suppliers. / 그 관리자는 납품 업체들에게서 뒷돈을 받았다고 인정했다.
+
+[q_0727_c1] 빈칸 · advanced
+문제: Mail the form with your receipt to get a $30 ____ from the maker.
+번역: 영수증과 함께 신청서를 보내면 제조사에서 30달러 환급금을 받는다.
+  ★1. rebate — 정답. 산 뒤에 값의 일부를 돌려받는 돈이다.
+   2. kickback — "뒷돈"이라 영수증과 신청서를 보내 제조사에서 받는 돈이 아니다.
+   3. deposit — "보증금"이라 맡겨 두는 돈이다. 영수증을 보내 돌려받는 돈이 아니다.
+   4. invoice — "청구서"라 돈을 내라는 서류다. 영수증을 보내 받는 것과 맞지 않는다.
+해설: 영수증을 보내면 제조사가 30달러를 돌려준다는 문맥이라 rebate(환급금)가 맞다. 한국어 "리베이트"는 뒷돈을 뜻하지만, 영어 rebate는 보통 낸 돈의 일부를 돌려받는 돈이다.
+--------------------------------------------------------------------
+그룹 g_0728 | force / presence (포스) | 원인 konglish
+혼동 이유: 한국어 "포스 있다"는 사람에게서 느껴지는 강한 존재감이나 카리스마를 말한다. 영어 force는 "힘, 무력"이고, 법이 come into force하면 "효력"이 생긴다는 뜻이다. 사람이 풍기는 존재감은 보통 presence로 말한다.
+비교: force = 힘, 무력. 법·규칙의 효력 (come into force: 시행되다) / presence = 사람이 풍기는 존재감 (stage presence, 한국어 "포스")
+
+[q_0728_m1] 뜻 고르기 · advanced
+문제: force  (문맥: The new recycling law will come into force next month.)
+  ★1. 효력 — 정답. come into force는 법이 효력을 갖게 되는 것, 곧 시행되는 것이다.
+   2. 존재감 — 한국식 "포스(존재감)"에서 온 함정이다. 법이 존재감을 갖게 된다는 말이 되지 않는다.
+   3. 단속 — 법 시행에서 떠올리기 쉽지만 단속은 crackdown이다. come into force는 효력이 생긴다는 말이다.
+   4. 처벌 — 법과 관련된 말이라 떠올리기 쉽지만 force의 뜻이 아니다.
+해설: 법(law)이 다음 달에 come into force한다는 문맥이라 force는 "효력"이다. 법이 시행된다는 뜻이다. 한국어 "포스 있다"의 존재감은 영어로 presence에 가깝다.
+예문: The agreement remains in force until the end of the year. / 그 협정은 연말까지 효력이 있다.
+
+[q_0728_c1] 빈칸 · advanced
+문제: A good actor needs strong stage ____ to hold the audience's attention.
+번역: 좋은 배우에게는 관객의 시선을 붙잡는 무대 위 존재감이 필요하다.
+  ★1. presence — 정답. stage presence는 무대에서 시선을 끄는 존재감이다.
+   2. force — 한국식 "포스"를 옮긴 함정이다. force는 "힘, 효력"이고, 무대 위 존재감을 stage force라고 하지 않는다.
+   3. fright — stage fright는 "무대 공포증"이라 관객의 시선을 붙잡는 데 필요한 것이 아니다.
+   4. pressure — "압력"이라 무대에서 관객을 사로잡는 힘을 나타내지 못한다.
+해설: 관객의 시선을 붙잡는 힘을 말하므로 stage presence(무대 위 존재감)가 맞다. 한국어 "포스 있다"를 force로 옮기기 쉽지만, force는 "힘, 효력"이다.
+--------------------------------------------------------------------
+그룹 g_0729 | manner / manners (매너) | 원인 konglish
+혼동 이유: 한국어 "매너"는 "예절"이라 영어 manner도 예절로 알기 쉽다. 예절은 복수형 manners로 쓰고, 단수 manner는 "방식"이나 "태도"를 뜻한다.
+비교: manner = 단수: 방식, 태도 (in a calm manner) / manners = 복수: 예절 (good manners, table manners)
+
+[q_0729_m1] 뜻 고르기 · advanced
+문제: manner  (문맥: The data was collected in a careful and systematic manner.)
+  ★1. 방식 — 정답. in a ~ manner는 "~한 방식으로"이다.
+   2. 예절 — 한국어 "매너"에서 온 함정이다. 예절은 복수형 manners이고, 자료를 예절 있게 모았다는 말은 문맥과 맞지 않는다.
+   3. 규칙 — systematic(체계적인)과 어울려 떠올리기 쉽지만, manner는 규칙이 아니라 일을 하는 방식이다.
+   4. 목적 — 자료를 모은 이유로 떠올릴 수 있지만 manner의 뜻이 아니다. 목적은 purpose다.
+해설: in a careful and systematic manner는 "신중하고 체계적인 방식으로"이다. 단수 manner는 "방식"이고, 한국어 "매너(예절)"는 영어로 복수형 manners다.
+예문: Each team solved the problem in a different manner. / 팀마다 다른 방식으로 그 문제를 풀었다.
+
+[q_0729_c1] 빈칸 · advanced
+문제: It's bad ____ to check your phone while someone is talking to you.
+번역: 누가 말하고 있을 때 휴대폰을 보는 것은 예절에 어긋난다.
+  ★1. manners — 정답. bad manners는 "예절에 어긋나는 행동"이다.
+   2. manner — 단수 manner는 "방식, 태도"라서 bad manner로는 예절이 나쁘다는 뜻이 되지 않는다. 예절은 복수형 manners로 쓴다.
+   3. matters — 철자가 닮은 matter(문제)의 복수형이라 이 문장에서 행동을 평가하는 말이 되지 않는다.
+   4. measures — "조치"라서 휴대폰을 보는 행동을 평가하는 말이 되지 않는다.
+해설: 남이 말할 때 휴대폰을 보는 행동을 두고 It's bad manners(예절에 어긋난다)라고 한다. 예절은 복수형 manners이고, 단수 manner는 "방식"이다.
+--------------------------------------------------------------------
+그룹 g_0730 | picket / placard (피켓) | 원인 konglish
+혼동 이유: 한국에서는 시위 때 들고 다니는 글씨 판을 "피켓"이라고 한다. 영어 picket은 파업 때 일터 앞을 지키는 "시위대"(또는 울타리 말뚝)를 주로 뜻하고, 손에 드는 판은 보통 placard나 sign이라고 한다.
+비교: picket = 파업 때 일터 앞을 지키는 시위대 (picket line) / placard = 시위 때 들고 다니는 손팻말 (한국어 "피켓")
+
+[q_0730_m1] 뜻 고르기 · advanced
+문제: picket  (문맥: Striking nurses formed a picket outside the hospital gates.)
+  ★1. 시위대 — 정답. 파업 중에 일터 앞에서 출입을 막고 지키는 사람들이다.
+   2. 손팻말 — 한국식 "피켓"에서 온 함정이다. 간호사들이 손팻말을 이룬다(formed)는 말이 되지 않고, 손팻말은 보통 placard다.
+   3. 천막 — 시위 현장에서 떠올리기 쉽지만 천막은 tent다.
+   4. 확성기 — 시위 현장의 물건이라 떠올리기 쉽지만 확성기는 megaphone이다.
+해설: 파업 중인 간호사들이 병원 정문 앞에 picket을 이뤘다는 문맥이라 picket은 출입을 막고 지키는 "시위대"다. 한국어 "피켓"처럼 손에 드는 판은 영어로 보통 placard다.
+예문: Workers on the picket line asked drivers not to enter the factory. / 파업 시위대에 선 노동자들이 운전자들에게 공장에 들어가지 말아 달라고 했다.
+
+[q_0730_m2] 뜻 고르기 · advanced
+문제: placard  (문맥: The protesters carried placards that read "Save Our Forest.")
+  ★1. 손팻말 — 정답. 시위 때 문구를 적어 들고 다니는 판이다.
+   2. 시위대 — picket의 뜻이다. 시위하는 사람들이 시위대를 들고 다닌다는 말이 되지 않는다.
+   3. 전단지 — 글씨가 적힌 종이라 떠올리기 쉽지만 전단지는 leaflet이나 flyer다.
+   4. 확성기 — 시위 현장의 물건이라 떠올리기 쉽지만 확성기는 megaphone이고, 문구가 적혀 있지 않다.
+해설: 시위대가 "숲을 지키자"라는 문구를 들고 다녔다는 문맥이라 placard는 "손팻말"이다. 한국에서 "피켓"이라 부르는 판이 영어로는 보통 placard이고, picket은 파업 "시위대"다.
+예문: A man stood outside the station holding a placard. / 한 남자가 손팻말을 들고 역 밖에 서 있었다.
+--------------------------------------------------------------------
+그룹 g_0731 | pension / guesthouse (펜션) | 원인 konglish
+혼동 이유: 한국에서 "펜션"은 휴가 때 빌리는 숙소를 말한다. 영어 pension은 보통 퇴직 후 받는 "연금"이다. 유럽식 작은 숙소를 pension이라고 하기도 하지만, 한국식 펜션은 영어로 guesthouse나 vacation rental이라고 하는 편이 자연스럽다.
+비교: pension = 퇴직 후 받는 연금 (pension fund: 연금 기금) / guesthouse = 작은 숙소, 민박 (한국어 "펜션"에 가까움)
+
+[q_0731_m1] 뜻 고르기 · advanced
+문제: pension  (문맥: After 35 years as a teacher, she now lives on her pension.)
+  ★1. 연금 — 정답. 퇴직 후 정기적으로 받는 돈이다.
+   2. 민박 — 한국식 "펜션(숙소)"에서 온 함정이다. 유럽에서는 작은 숙소를 pension이라 하기도 하지만, live on(~로 생활하다) 뒤라 숙소로 읽히지 않는다.
+   3. 저축 — 생활비의 출처로 떠올리기 쉽지만 저축은 savings다.
+   4. 보험 — 노후 대비라는 점에서 떠올리기 쉽지만 보험은 insurance다.
+해설: 35년 교사 생활 뒤 그것으로 생활한다(live on)는 문맥이라 pension은 "연금"이다. 한국어 "펜션"처럼 휴가 숙소를 가리킬 때는 guesthouse가 자연스럽다.
+예문: My grandfather receives a small pension every month. / 할아버지는 매달 적은 연금을 받는다.
+
+[q_0731_c1] 빈칸 · advanced
+문제: Many workers pay into a ____ fund to have money after they retire.
+번역: 많은 노동자가 퇴직 후에 쓸 돈을 마련하려고 연금 기금에 돈을 붓는다.
+  ★1. pension — 정답. pension fund는 퇴직 후 받을 돈을 모으는 "연금 기금"이다.
+   2. guesthouse — "민박"이라 퇴직 후 쓸 돈을 붓는 기금과 맞지 않는다. 한국식 "펜션"에서 온 함정이다.
+   3. mansion — 끝이 닮은 "대저택"이라 문맥과 맞지 않는다.
+   4. tuition — "수업료"라 퇴직 후 쓸 돈과 맞지 않는다.
+해설: 퇴직 후에 쓸 돈을 붓는 기금은 pension fund(연금 기금)다. 한국어 "펜션"의 숙소 뜻으로는 guesthouse를 쓴다.
+--------------------------------------------------------------------
+그룹 g_0732 | dash (대시) | 원인 konglish
+혼동 이유: 한국어 "대시하다"는 좋아하는 사람에게 적극적으로 다가간다는 뜻으로 쓴다. 영어 dash는 그런 뜻으로 쓰지 않고, "서둘러 가다"나 희망을 "꺾다"로 쓴다. 이성에게 다가간다는 말은 ask out이나 make a move로 한다.
+비교: dash = 서둘러 가다 (I have to dash: 급히 가 봐야 해) / dash = 희망을 꺾다 (dash one's hopes)
+
+[q_0732_m1] 뜻 고르기 · advanced
+문제: dash  (문맥: The knee injury dashed his hopes of playing in the final.)
+  ★1. 꺾다 — 정답. dash one's hopes는 희망을 꺾는다는 뜻이다.
+   2. 서둘러 가다 — dash의 다른 뜻이다. 부상이 희망을 서둘러 가게 했다는 말은 되지 않는다.
+   3. 고백하다 — 한국어 "대시하다"에서 온 함정이다. 영어 dash는 이성에게 다가가거나 고백한다는 뜻으로 쓰지 않는다.
+   4. 부풀리다 — 희망과 어울리는 동사로 떠올리기 쉽지만, 부상 때문에 결승 출전 희망이 사라진 장면이라 뜻이 반대다.
+해설: 무릎 부상이 결승에 뛸 희망을 dash했다는 문맥이라 "꺾다"이다. 한국어 "대시하다"처럼 이성에게 다가간다는 뜻으로는 영어 dash를 쓰지 않는다.
+예문: Losing the first game dashed the team's hopes of winning the cup. / 첫 경기에서 지면서 우승하겠다는 그 팀의 희망이 꺾였다.
+
+[q_0732_m2] 뜻 고르기 · advanced
+문제: dash  (문맥: Sorry, I have to dash—my bus leaves in five minutes.)
+  ★1. 서둘러 가다 — 정답. I have to dash는 "급히 가 봐야 해"이다.
+   2. 꺾다 — dash의 다른 뜻(희망을 꺾다)이라 버스가 곧 떠난다는 문맥과 맞지 않는다.
+   3. 고백하다 — 한국어 "대시하다"에서 온 함정이다. 버스가 곧 떠나서 해야 하는 일로 말이 되지 않는다.
+   4. 기다리다 — 버스 이야기라 떠올리기 쉽지만, 버스가 5분 뒤 떠나서 서둘러야 하는 상황과 맞지 않는다.
+해설: 버스가 5분 뒤 떠난다는 문맥이라 I have to dash는 "서둘러 가야 해"이다. 한국어 "대시하다"처럼 이성에게 다가간다는 말은 영어로 ask out 등으로 한다.
+예문: He dashed to the station to catch the last train. / 그는 막차를 타려고 역으로 서둘러 갔다.
+--------------------------------------------------------------------
+그룹 g_0733 | matador / smear (마타도어) | 원인 konglish
+혼동 이유: 한국 정치 기사에서 "마타도어"는 근거 없는 말로 상대를 깎아내리는 흑색선전을 뜻한다. 영어 matador는 투우에서 소를 마지막에 찌르는 "투우사"이고, 보통 그런 뜻으로 쓰지 않는다. 흑색선전은 영어로 smear campaign이라고 한다.
+비교: matador = 투우사 / smear = 비방 (smear campaign: 흑색선전, 한국어 "마타도어")
+
+[q_0733_m1] 뜻 고르기 · advanced
+문제: matador
+  ★1. 투우사 — 정답. 투우에서 소를 마지막에 찌르는 사람이다.
+   2. 흑색선전 — 한국 정치 기사의 "마타도어"에서 온 함정이다. 영어 matador는 보통 그런 뜻으로 쓰지 않고, 흑색선전은 smear campaign이다.
+   3. 독재자 — 끝이 닮은 dictator에서 떠올리기 쉽지만 matador의 뜻이 아니다.
+   4. 중재자 — 철자가 닮은 mediator에서 떠올리기 쉽지만 matador의 뜻이 아니다.
+해설: matador는 투우에서 소를 마지막에 찌르는 "투우사"다. 한국어 "마타도어(흑색선전)"와 달리 영어 matador는 보통 그런 뜻으로 쓰지 않고, 흑색선전은 smear campaign이라고 한다.
+예문: The matador bowed to the crowd after the bullfight. / 그 투우사는 투우가 끝나자 관중에게 고개 숙여 인사했다.
+
+[q_0733_c1] 빈칸 · advanced
+문제: The candidate said his rival was running a ____ campaign full of lies.
+번역: 그 후보는 상대 후보가 거짓말투성이 흑색선전을 벌이고 있다고 말했다.
+  ★1. smear — 정답. smear campaign은 거짓으로 상대를 깎아내리는 "흑색선전"이다.
+   2. matador — 한국어 "마타도어"를 옮긴 함정이다. matador는 "투우사"라서 영어에서 보통 matador campaign이라고 하지 않는다.
+   3. smash — 철자가 닮은 "박살 내다"라서 거짓말투성이 선거 운동을 나타내지 못한다.
+   4. spear — "창"이라 투우를 떠올리게 하지만 선거 운동을 꾸미는 말이 되지 않는다.
+해설: 거짓말로 상대를 깎아내리는 선거 운동은 smear campaign(흑색선전)이다. 한국어 "마타도어"를 그대로 옮겨 matador campaign이라고 하지는 않는다.
+--------------------------------------------------------------------
+그룹 g_0734 | reform / alter (리폼) | 원인 konglish
+혼동 이유: 한국에서 "리폼"은 헌 옷이나 가구를 고쳐 새로 만든다는 뜻이다. 영어 reform은 제도·조직을 "개혁하다"이고, 옷을 고칠 때는 보통 alter(수선하다)나 remake를 쓴다.
+비교: reform = 제도·조직을 개혁하다 (tax reform) / alter = 옷을 수선하다 (have a dress altered, 한국어 "리폼"에 가까움)
+
+[q_0734_m1] 뜻 고르기 · advanced
+문제: reform  (문맥: The new government promised to reform the tax system.)
+  ★1. 개혁하다 — 정답. 제도를 고쳐 더 낫게 바꾸는 것이다.
+   2. 수선하다 — 한국식 "리폼"에서 온 함정이다. 세금 제도를 옷처럼 수선한다는 말은 되지 않는다.
+   3. 폐지하다 — 제도를 바꾼다는 점에서 떠올리기 쉽지만 폐지는 abolish다. reform은 없애는 것이 아니라 고쳐서 낫게 하는 것이다.
+   4. 신고하다 — 세금(tax)과 어울리는 말이라 떠올리기 쉽지만 reform의 뜻이 아니다.
+해설: 새 정부가 세금 제도를 reform하겠다는 문맥이라 "개혁하다"이다. 한국어 "리폼"처럼 옷이나 가구를 고친다는 뜻으로는 영어에서 보통 alter나 remake를 쓴다.
+예문: The school plans to reform the way it grades students. / 그 학교는 학생을 평가하는 방식을 개혁할 계획이다.
+
+[q_0734_c1] 빈칸 · advanced
+문제: The sleeves were too long, so I had them ____ by a tailor.
+번역: 소매가 너무 길어서 재단사에게 수선을 맡겼다.
+  ★1. altered — 정답. 옷의 치수를 고친다는 "수선하다"이다.
+   2. reformed — 한국식 "리폼"에서 온 함정이다. reform은 "개혁하다"라서 소매 길이를 고친다는 뜻이 되지 않는다.
+   3. alternated — 철자가 닮은 "번갈아 하다"라서 소매를 고친다는 뜻이 되지 않는다.
+   4. reported — re-로 시작하는 "보고하다"라서 재단사에게 맡긴 일과 맞지 않는다.
+해설: 긴 소매를 재단사에게 맡겼다는 문맥이라 옷을 고친다는 alter(수선하다)가 맞다. 한국어 "리폼"을 reform으로 옮기기 쉽지만 reform은 제도를 "개혁하다"이다.
+--------------------------------------------------------------------
+그룹 g_0735 | bargain / sale (바겐세일) | 원인 konglish
+혼동 이유: 한국에서는 할인 행사를 "바겐세일"이라 해서 bargain을 할인 판매로 알기 쉽다. 영어 bargain은 "싸게 산 물건"이나 "합의"(strike a bargain)를 뜻하고, 할인 행사 자체는 sale이라고 한다.
+비교: bargain = 합의, 거래 약속 (strike a bargain). 싸게 산 물건 / sale = 할인 판매, 할인 행사 (a winter sale)
+
+[q_0735_m1] 뜻 고르기 · advanced
+문제: bargain  (문맥: After hours of talks, the two sides finally struck a bargain.)
+  ★1. 합의 — 정답. strike a bargain은 서로 조건을 맞춰 합의를 본다는 뜻이다.
+   2. 할인 판매 — 한국식 "바겐세일"에서 온 함정이다. 할인 행사는 sale이고, 두 쪽이 협상 끝에 할인 판매를 맺었다는 말은 되지 않는다.
+   3. 경매 — 사고파는 장면에서 떠올리기 쉽지만 경매는 auction이다.
+   4. 소송 — 두 쪽(two sides)이 맞서는 장면에서 떠올리기 쉽지만 소송은 lawsuit이다.
+해설: 긴 협상 끝에 두 쪽이 strike a bargain했다는 문맥이라 bargain은 "합의"다. 한국어 "바겐세일"의 할인 행사는 영어로 sale이다.
+예문: We made a bargain: I would cook, and he would wash the dishes. / 우리는 내가 요리하고 그가 설거지하기로 합의했다.
+
+[q_0735_c1] 빈칸 · advanced
+문제: The department store is holding its winter ____, with coats at 40% off.
+번역: 그 백화점은 겨울 할인 판매를 하고 있어서 코트가 40% 할인된다.
+  ★1. sale — 정답. 백화점이 여는 "할인 판매" 행사다.
+   2. bargain — 한국식 "바겐세일"에서 온 함정이다. bargain은 "싸게 산 물건, 합의"라 백화점이 여는 할인 행사를 가리키지 않는다.
+   3. auction — "경매"라서 값을 40% 깎아 파는 행사와 맞지 않는다.
+   4. sail — 발음이 같은 "항해"라서 백화점 행사와 맞지 않는다.
+해설: 백화점이 겨울 행사를 열고 코트를 40% 깎아 판다는 문맥이라 sale(할인 판매)이 맞다. 한국어 "바겐세일"의 bargain은 영어에서 "싸게 산 물건"이나 "합의"를 뜻한다.

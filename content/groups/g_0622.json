@@ -1,0 +1,206 @@
+{
+  "id": "g_0622",
+  "title": "implicit / explicit",
+  "members": [
+    "w_implicit#s1",
+    "w_explicit#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-plicit(접힌)은 같고 앞만 im-/ex-로 다르다. 안(im-)에 접혀 드러나지 않으면 implicit \"암묵적인\", 밖(ex-)으로 펼쳐 드러나면 explicit \"명시적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_implicit#s1",
+      "point": "말하지 않아도 담겨 있는, 암묵적인 (im- 안)"
+    },
+    {
+      "member": "w_explicit#s1",
+      "point": "분명히 말로 밝힌, 명시적인 (ex- 밖)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0622_m1",
+      "type": "meaning_choice",
+      "target": "w_implicit#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "암묵적인",
+          "isAnswer": true,
+          "from": "w_implicit#s1",
+          "rationale": "정답. 직접 말하지 않았지만 담겨 있다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "명시적인",
+          "isAnswer": false,
+          "from": "w_explicit#s1",
+          "rationale": "explicit의 뜻이다. 앞만 다른 반대말이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "공모한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "complicit과 -plicit이 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "충동적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "impulsive와 im-이 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "implicit은 \"암묵적인\"이다. 말로 하지 않아도 안에 담긴 것을 가리킨다. 앞만 다른 explicit은 \"명시적인\"이다.",
+      "example": {
+        "en": "There was an implicit agreement that no one would mention the accident.",
+        "ko": "아무도 그 사고를 꺼내지 않기로 하는 암묵적인 합의가 있었다.",
+        "surface": "implicit"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0622_c1",
+      "type": "cloze_choice",
+      "target": "w_explicit#s1",
+      "stem": {
+        "en": "The sign was ____: \"No photos inside the museum.\" Nobody could miss it.",
+        "ko": "표지판은 분명했다. \"박물관 안 사진 촬영 금지.\" 누구나 알아볼 수 있었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "explicit",
+          "isAnswer": true,
+          "from": "w_explicit#s1",
+          "rationale": "정답. 금지 내용을 글로 분명히 적었으니 \"명시적인\"이다."
+        },
+        {
+          "id": "b",
+          "text": "implicit",
+          "isAnswer": false,
+          "from": "w_implicit#s1",
+          "rationale": "\"암묵적인\"이라서 문구를 그대로 적은 표지판과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "complicit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"공모한\"이라서 표지판을 설명하는 말로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "implicated",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"연루된\"이라서 표지판을 설명하는 말로 맞지 않는다."
+        }
+      ],
+      "explanation": "금지 문구를 그대로 적어 누구나 알아볼 수 있었으니 \"명시적인\" explicit이다. im-이 붙은 implicit은 말하지 않고 담긴 \"암묵적인\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0622_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0622_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: Nobody could miss it은 여기서 ‘누구나 알아볼 수 있었다’가 자연스럽다. ‘아무도 모를 수 없었다’는 이중 부정이 어색하고 표지판의 눈에 띄는 성격도 제대로 전달하지 못한다. / W: complicit과 implicated는 범행이나 사건에 연루되는 의미여서 표지판과 직접적인 금지 문구만으로 쉽게 제거된다.",
+          "response": "일부: 번역·해설 반영. W는 의미로 지워지는 오답이라 미반영(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "\"아무도 모를 수 없었다\" 이중 부정을 \"누구나 알아볼 수 있었다\"로 고침(번역·해설)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: \"아무도 모를 수 없었다\" 이중 부정을 \"누구나 알아볼 수 있었다\"로 고침(번역·해설)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

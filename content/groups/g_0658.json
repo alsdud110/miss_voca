@@ -1,0 +1,219 @@
+{
+  "id": "g_0658",
+  "title": "close / deep",
+  "members": [
+    "w_close#s2",
+    "w_deep#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로 \"가까운 친구\", \"깊은 우정\"이라 해서 friend 앞에 deep을 붙이기 쉽다. 친한 친구는 close friend, 깊은 숨은 deep breath로 짝이 정해져 있다.",
+  "comparison": [
+    {
+      "member": "w_close#s2",
+      "point": "a close friend: 친한 친구"
+    },
+    {
+      "member": "w_deep#s1",
+      "point": "a deep breath: 깊은 숨"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0658_c1",
+      "type": "cloze_choice",
+      "target": "w_close#s2",
+      "stem": {
+        "en": "Mina is my ____ friend; we share all our secrets.",
+        "ko": "미나는 내 친한 친구라서 우리는 비밀을 모두 털어놓는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "close",
+          "isAnswer": true,
+          "from": "w_close#s2",
+          "rationale": "정답. a close friend는 \"친한 친구\"다."
+        },
+        {
+          "id": "b",
+          "text": "deep",
+          "isAnswer": false,
+          "from": "w_deep#s1",
+          "rationale": "\"깊은 우정\"에 끌린 오답이다. deep friendship은 쓰지만 친한 친구를 deep friend라고는 잘 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "long",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"오랜 친구\"는 old friend라고 하고 long friend라고는 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "far",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"먼\"이라서 비밀을 다 털어놓는 친구와 맞지 않는다."
+        }
+      ],
+      "explanation": "친한 친구는 close friend다. \"깊은 사이\"라는 한국어에 끌려 deep을 쓰기 쉽지만, deep은 breath·sleep 같은 말과 짝을 이룬다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0658_c2",
+      "type": "cloze_choice",
+      "target": "w_deep#s1",
+      "stem": {
+        "en": "Take a ____ breath and try to relax.",
+        "ko": "숨을 깊게 들이쉬고 긴장을 풀어 봐."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "deep",
+          "isAnswer": true,
+          "from": "w_deep#s1",
+          "rationale": "정답. take a deep breath는 \"숨을 깊게 쉬다\"다."
+        },
+        {
+          "id": "b",
+          "text": "close",
+          "isAnswer": false,
+          "from": "w_close#s2",
+          "rationale": "close는 friend·attention과 짝을 이루고 breath와는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "thick",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"두꺼운\"이라서 숨과는 짝이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "hard",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "a hard breath는 힘겹고 거친 숨이라, 긴장을 풀려고 깊이 들이쉬는 숨에는 맞지 않는다."
+        }
+      ],
+      "explanation": "숨을 깊게 쉬는 것은 take a deep breath다. 친한 친구에 쓰는 close는 breath와 짝을 이루지 않는다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0658_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: deep friend는 close friend보다 드물지만 깊은 유대 관계를 맺은 친구를 가리키는 실제 용례가 있어 전혀 쓰지 않는다는 단정은 부정확하다. / W: far는 물리적 거리와 친밀도를 혼동할 근거가 약하고 far friend 자체도 일반적인 표현이 아니어서 쉽게 제거된다.",
+          "response": "일부: deep 해설 한정. far W는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "deep 해설을 \"deep friendship은 쓰지만 deep friend는 잘 쓰지 않는다\"로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: deep 해설을 \"deep friendship은 쓰지만 deep friend는 잘 쓰지 않는다\"로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0658_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: a hard breath는 힘겹거나 거센 숨을 묘사할 때 쓰인다. hard에는 힘을 많이 들이거나 강하게 한다는 의미도 있어 해당 표현 자체를 부정할 수 없다.",
+          "response": "반영: hard 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "hard 해설을 \"힘겨운 숨이라 이 문맥과 맞지 않는다\"로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: hard 해설을 \"힘겨운 숨이라 이 문맥과 맞지 않는다\"로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

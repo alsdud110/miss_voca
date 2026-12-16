@@ -1,0 +1,427 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0648 | pay / give | 원인 collocation
+혼동 이유: 한국어로는 "방문을 하다", "연설을 하다"처럼 둘 다 "하다"라서 영어 동사를 하나로 쓰기 쉽다. 영어는 visit에는 pay, speech에는 give를 짝지어 쓴다.
+비교: pay = pay a visit: 방문하다, 찾아뵙다 / give = give a speech: 연설하다
+
+[q_0648_c1] 빈칸 · intermediate
+문제: We ____ a visit to our grandparents every Sunday.
+번역: 우리는 일요일마다 할아버지 할머니를 찾아뵌다.
+  ★1. pay — 정답. pay a visit는 "방문하다, 찾아가다"로 굳어진 짝이다.
+   2. give — give는 speech와 짝을 이루지만 visit와는 쓰지 않는다.
+   3. take — "하다"를 take로 옮기기 쉽지만 take a visit라고는 하지 않는다.
+   4. hold — hold는 회의·행사를 "열다"이고 visit와는 짝이 아니다.
+해설: visit와 짝을 이루는 동사는 pay다. pay a visit는 "방문하다"라는 뜻이다. 연설을 "하다"는 give a speech로 짝이 다르다.
+
+[q_0648_c2] 빈칸 · intermediate
+문제: The principal will ____ a speech at the graduation ceremony.
+번역: 교장 선생님이 졸업식에서 연설을 하실 것이다.
+  ★1. give — 정답. give a speech는 "연설하다"로 자주 쓰는 짝이다.
+   2. pay — pay는 visit·attention과 짝을 이루고 speech와는 쓰지 않는다.
+   3. take — "하다"를 take로 옮기기 쉽지만 take a speech라고는 하지 않는다.
+   4. hold — hold는 회의를 "열다"이고 연설에는 쓰지 않는다.
+해설: speech와 짝을 이루는 동사는 give다(make a speech도 쓴다). 방문을 "하다"는 pay a visit로 짝이 다르다.
+--------------------------------------------------------------------
+그룹 g_0649 | keep / meet / protect | 원인 collocation
+혼동 이유: 한국어로는 "약속을 지키다", "마감을 지키다", "환경을 지키다"가 모두 "지키다"다. 영어는 약속은 keep, 마감은 meet, 위험에서 지키는 것은 protect로 짝이 갈린다.
+비교: keep = keep a promise: 약속을 지키다 / meet = meet a deadline: 마감을 지키다 / protect = 위험에서 보호하다
+
+[q_0649_c1] 빈칸 · intermediate
+문제: Don't worry, I always ____ my promises.
+번역: 걱정 마, 나는 약속은 꼭 지켜.
+  ★1. keep — 정답. keep a promise는 "약속을 지키다"다.
+   2. protect — "지키다"지만 위험에서 보호한다는 뜻이라 약속과는 쓰지 않는다.
+   3. meet — 마감·요구를 "지키다"에는 meet을 쓰지만 약속에는 쓰지 않는다.
+   4. guard — "지키다, 경비하다"지만 약속과는 짝을 이루지 않는다.
+해설: 약속을 "지키다"는 keep a promise다. 한국어가 같아도 마감은 meet, 위험에서 보호하는 것은 protect를 쓴다.
+
+[q_0649_c2] 빈칸 · intermediate
+문제: We worked all night to ____ the deadline.
+번역: 우리는 마감을 지키려고 밤새 일했다.
+  ★1. meet — 정답. meet a deadline은 "마감을 지키다"다.
+   2. keep — 약속은 keep이지만 deadline과는 짝을 이루지 않는다.
+   3. protect — 위험에서 보호한다는 뜻이라 마감과는 맞지 않는다.
+   4. hold — "붙잡다, 유지하다"라서 deadline을 지킨다는 뜻이 되지 않는다.
+해설: 마감을 "지키다"는 meet a deadline이다. 약속을 지킬 때는 keep을 쓰므로 둘을 섞기 쉽다.
+--------------------------------------------------------------------
+그룹 g_0650 | commit / break | 원인 collocation
+혼동 이유: 한국어로는 "죄를 범하다", "법을 범하다"처럼 같은 말을 쓴다. 영어는 범죄(crime)는 commit, 법(law)은 break와 짝을 이룬다.
+비교: commit = commit a crime: 범죄를 저지르다 / break = break the law: 법을 어기다
+
+[q_0650_c1] 빈칸 · intermediate
+문제: Police believe the man ____ the crime alone.
+번역: 경찰은 그 남자가 혼자 범행을 저질렀다고 본다.
+  ★1. committed — 정답. commit a crime은 "범죄를 저지르다"다.
+   2. broke — break는 law·rule과 짝을 이루고 crime과는 쓰지 않는다.
+   3. made — "하다"를 make로 옮기기 쉽지만 make a crime이라고는 하지 않는다.
+   4. performed — 수술·공연을 "하다"에 쓰고 범죄와는 짝이 아니다.
+해설: 범죄를 "저지르다"는 commit a crime이다. 법을 "어기다"는 break the law로 짝이 다르다.
+
+[q_0650_c2] 빈칸 · intermediate
+문제: He ____ the law by driving without a license.
+번역: 그는 무면허 운전으로 법을 어겼다.
+  ★1. broke — 정답. break the law는 "법을 어기다"다.
+   2. committed — commit은 crime과 짝을 이루고 law와는 쓰지 않는다.
+   3. made — make the law는 "법을 만들다"라서 문맥과 맞지 않는다.
+   4. did — "하다"를 do로 옮기기 쉽지만 do the law라고는 하지 않는다.
+해설: 법을 "어기다"는 break the law다. 범죄를 "저지르다"는 commit a crime으로 짝이 다르다.
+--------------------------------------------------------------------
+그룹 g_0651 | gain / win | 원인 collocation
+혼동 이유: 둘 다 "얻다"로 외우기 쉽다. 경험·지식처럼 조금씩 쌓는 것은 gain, 복권·상처럼 겨루거나 뽑혀서 받는 것은 win과 짝을 이룬다.
+비교: gain = gain experience: 경험을 쌓다 / win = win the lottery: 복권에 당첨되다
+
+[q_0651_c1] 빈칸 · intermediate
+문제: She ____ a lot of experience working at the hospital.
+번역: 그녀는 병원에서 일하며 많은 경험을 쌓았다.
+  ★1. gained — 정답. gain experience는 "경험을 쌓다"다.
+   2. won — win은 상·복권·경기와 짝을 이루고 experience와는 쓰지 않는다.
+   3. raised — "올리다"라서 경험과는 짝이 아니다.
+   4. took — "얻다"를 take로 옮기기 쉽지만 take experience라고는 하지 않는다.
+해설: 경험을 "쌓다"는 gain experience다. 둘 다 "얻다"로 외우는 win은 복권·상과 짝을 이룬다.
+
+[q_0651_c2] 빈칸 · intermediate
+문제: He ____ the lottery and bought a new house.
+번역: 그는 복권에 당첨되어 새집을 샀다.
+  ★1. won — 정답. win the lottery는 "복권에 당첨되다"다.
+   2. gained — gain은 경험·체중과 짝을 이루고 lottery와는 쓰지 않는다.
+   3. earned — 일해서 "벌다"라서 복권 당첨에는 쓰지 않는다.
+   4. took — take the lottery라고는 하지 않는다.
+해설: 복권에 "당첨되다"는 win the lottery다. 둘 다 "얻다"로 외우는 gain은 경험처럼 쌓아 가는 것과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0652 | hold / keep | 원인 collocation
+혼동 이유: hold와 keep은 둘 다 "유지하다, 지니다"로 외워 섞어 쓰기 쉽다. 숨을 "참다"는 hold, 일기를 "쓰다"는 keep과 짝을 이룬다.
+비교: hold = hold your breath: 숨을 참다 / keep = keep a diary: 일기를 (꾸준히) 쓰다
+
+[q_0652_c1] 빈칸 · intermediate
+문제: Try to ____ your breath for ten seconds under the water.
+번역: 물속에서 10초 동안 숨을 참아 봐.
+  ★1. hold — 정답. hold your breath는 "숨을 참다"다.
+   2. keep — "유지하다"로 떠올리기 쉽지만 keep your breath라고는 하지 않는다.
+   3. carry — "나르다, 지니다"라서 숨과는 짝이 아니다.
+   4. raise — "올리다"라서 숨을 참는다는 뜻이 되지 않는다.
+해설: 숨을 "참다"는 hold your breath다. 비슷하게 "유지하다"로 외우는 keep은 일기(keep a diary)와 짝을 이룬다.
+
+[q_0652_c2] 빈칸 · intermediate
+문제: She has ____ a diary since she was ten.
+번역: 그녀는 열 살 때부터 일기를 써 왔다.
+  ★1. kept — 정답. keep a diary는 "일기를 꾸준히 쓰다"다.
+   2. held — hold는 숨·기록과 짝을 이루고 diary와는 쓰지 않는다.
+   3. taken — take a diary라고는 하지 않는다.
+   4. drawn — "그리다"라서 일기를 쓴다는 뜻이 되지 않는다.
+해설: 일기를 꾸준히 "쓰다"는 keep a diary다. 한국어 "쓰다"에 끌리기 쉽지만 짝은 keep이다. hold는 숨(hold your breath)과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0653 | raise / carry | 원인 collocation
+혼동 이유: 한국어로는 "손을 들다", "짐을 들다"가 모두 "들다"다. 영어는 손을 위로 올리는 것은 raise, 물건을 들고 옮기는 것은 carry로 갈린다.
+비교: raise = raise your hand: 손을 들다(위로 올리다) / carry = carry a box: 짐을 들고 나르다
+
+[q_0653_c1] 빈칸 · intermediate
+문제: If you know the answer, please ____ your hand.
+번역: 답을 알면 손을 들어 주세요.
+  ★1. raise — 정답. raise your hand는 "손을 들다"다.
+   2. carry — 짐을 "들고 나르다"라서 손을 드는 데는 쓰지 않는다.
+   3. take — take your hand는 남의 손을 "잡다"라서 문맥과 맞지 않는다.
+   4. give — "주다"라서 손을 든다는 뜻이 되지 않는다.
+해설: 손을 "들다"는 raise your hand다. 같은 "들다"라도 물건을 들고 옮기는 것은 carry다.
+
+[q_0653_c2] 빈칸 · intermediate
+문제: Can you help me ____ these heavy boxes to the car?
+번역: 이 무거운 상자들을 차까지 드는 것 좀 도와줄래?
+  ★1. carry — 정답. carry는 물건을 들고 옮긴다는 뜻이다.
+   2. raise — 위로 "올리다"라서 차까지 옮긴다는 뜻이 되지 않는다.
+   3. give — "주다"라서 to the car와 맞지 않는다.
+   4. hold — "들고 있다"일 뿐 옮긴다는 뜻이 없어 to the car와 맞지 않는다.
+해설: 짐을 들고 옮기는 것은 carry다. 같은 "들다"라도 손을 위로 드는 것은 raise your hand다.
+--------------------------------------------------------------------
+그룹 g_0654 | tell / express | 원인 collocation
+혼동 이유: 한국어로는 "이야기를 하다", "감사를 전하다"처럼 모두 말로 한다는 뜻이다. 영어는 이야기·농담은 tell, 감정·감사는 express와 짝을 이룬다.
+비교: tell = tell a story: 이야기를 들려주다 / express = express thanks: 감사를 표현하다
+
+[q_0654_c1] 빈칸 · intermediate
+문제: Grandpa loves to ____ funny stories to the kids.
+번역: 할아버지는 아이들에게 재미있는 이야기를 들려주는 것을 좋아하신다.
+  ★1. tell — 정답. tell a story는 "이야기를 들려주다"다.
+   2. express — 감정·생각을 "표현하다"라서 story와는 짝이 아니다.
+   3. say — "말하다"로 떠올리기 쉽지만 say a story라고는 하지 않는다.
+   4. speak — 언어나 말 자체에 쓰고 story와는 짝이 아니다.
+해설: 이야기를 "들려주다"는 tell a story다. 감사나 감정을 말로 나타낼 때는 express를 쓴다.
+
+[q_0654_c2] 빈칸 · intermediate
+문제: I'd like to ____ my thanks to everyone who helped me.
+번역: 도와주신 모든 분께 감사를 표하고 싶습니다.
+  ★1. express — 정답. express one's thanks는 "감사를 표하다"다.
+   2. tell — tell은 이야기·농담과 짝을 이루고 thanks와는 쓰지 않는다.
+   3. speak — speak my thanks라고는 하지 않는다.
+   4. talk — "이야기하다"라서 목적어 my thanks를 바로 받지 않는다.
+해설: 감사를 "표하다"는 express my thanks다. 이야기를 들려줄 때 쓰는 tell은 thanks와 짝을 이루지 않는다.
+--------------------------------------------------------------------
+그룹 g_0655 | draw / elect | 원인 collocation
+혼동 이유: 한국어로는 "제비를 뽑다", "반장을 뽑다"가 모두 "뽑다"다. 영어는 제비·카드를 뽑는 것은 draw, 투표로 뽑는 것은 elect다.
+비교: draw = draw lots: 제비를 뽑다 / elect = 투표로 뽑다, 선출하다
+
+[q_0655_c1] 빈칸 · intermediate
+문제: Let's ____ lots to decide who goes first.
+번역: 누가 먼저 할지 제비를 뽑아 정하자.
+  ★1. draw — 정답. draw lots는 "제비를 뽑다"다.
+   2. elect — 투표로 "선출하다"라서 제비뽑기에는 쓰지 않는다.
+   3. choose — "고르다"로 떠올리기 쉽지만 choose lots라고는 하지 않는다.
+   4. pull — "당기다"를 "뽑다"로 옮기기 쉽지만 lots와는 짝이 아니다.
+해설: 제비를 "뽑다"는 draw lots다. 같은 "뽑다"라도 투표로 뽑을 때는 elect를 쓴다.
+
+[q_0655_c2] 빈칸 · intermediate
+문제: Next week, the students will ____ a new class president.
+번역: 다음 주에 학생들이 새 반장을 뽑는다.
+  ★1. elect — 정답. elect는 투표로 "선출하다"다.
+   2. draw — 제비·카드를 "뽑다"라서 반장 선출에는 쓰지 않는다.
+   3. pull — "당기다"라서 사람을 뽑는다는 뜻이 되지 않는다.
+   4. raise — "올리다"라서 반장을 뽑는다는 뜻이 되지 않는다.
+해설: 반장처럼 투표로 "뽑다"는 elect다. 제비를 뽑을 때 쓰는 draw와 한국어가 같아 섞기 쉽다.
+--------------------------------------------------------------------
+그룹 g_0656 | take / give | 원인 collocation
+혼동 이유: 한국어로는 시험을 "보다", 시험을 "내다"라고 하는데 영어는 학생이 치는 쪽은 take, 선생님이 내는 쪽은 give다. "보다"에 끌려 see를 쓰기 쉽다.
+비교: take = take a test: (학생이) 시험을 보다 / give = give a test: (선생님이) 시험을 내다
+
+[q_0656_c1] 빈칸 · intermediate
+문제: I'm nervous because I have to ____ a math test tomorrow, and I haven't studied.
+번역: 내일 수학 시험을 봐야 하는데 공부를 안 해서 불안하다.
+  ★1. take — 정답. take a test는 "시험을 보다"다.
+   2. give — give a test는 선생님이 "시험을 내다"라서 공부를 안 했다는 문맥과 맞지 않는다.
+   3. see — "보다"를 그대로 옮긴 오답이다. see a test라고는 하지 않는다.
+   4. watch — "지켜보다"라서 시험을 친다는 뜻이 되지 않는다.
+해설: 시험을 "보다"는 take a test다. "공부를 안 했다"가 시험을 치는 학생이라는 단서다. 선생님이 시험을 내는 것은 give a test다.
+
+[q_0656_c2] 빈칸 · intermediate
+문제: The teacher ____ us a surprise quiz this morning.
+번역: 선생님이 오늘 아침 깜짝 쪽지 시험을 내셨다.
+  ★1. gave — 정답. give A a quiz는 "A에게 시험을 내다"다.
+   2. took — take a quiz는 학생이 "시험을 보다"라서 us를 앞에 두는 이 문장과 맞지 않는다.
+   3. saw — "보다"를 그대로 옮긴 오답이다.
+   4. held — "열다"로 떠올리기 쉽지만 hold us a quiz라고는 하지 않는다.
+해설: 선생님이 시험을 "내다"는 give a test(quiz)다. 학생이 시험을 "보다"는 take a test로, 주는 쪽과 받는 쪽이 갈린다.
+--------------------------------------------------------------------
+그룹 g_0657 | set / hold | 원인 collocation
+혼동 이유: 한국어로 기록을 "세우다"와 "갖고 있다"는 영어에서 동사가 갈린다. 새 기록을 처음 만드는 것은 set, 그 기록을 지금 보유하고 있는 것은 hold다.
+비교: set = set a record: (새) 기록을 세우다 / hold = hold a record: 기록을 보유하다
+
+[q_0657_c1] 빈칸 · intermediate
+문제: She still ____ the world record for the 100 meters.
+번역: 그녀는 지금도 100미터 세계 기록을 보유하고 있다.
+  ★1. holds — 정답. hold a record는 "기록을 보유하다"이고 still과 잘 어울린다.
+   2. sets — set은 기록을 "세우는" 한 번의 일이라 still(아직도)과 맞지 않는다.
+   3. keeps — "유지하다"로 떠올리기 쉽지만 기록 보유에는 hold를 쓴다.
+   4. takes — take a record라고는 하지 않는다.
+해설: 기록을 "보유하다"는 hold a record다. still이 지금도 갖고 있다는 단서다. 기록을 새로 "세우다"는 set a record다.
+
+[q_0657_c2] 빈칸 · intermediate
+문제: She ____ a new world record at the last Olympics.
+번역: 그녀는 지난 올림픽에서 세계 신기록을 세웠다.
+  ★1. set — 정답. set a record는 "기록을 세우다"다.
+   2. held — hold는 기록을 "보유하다"라서 a new record를 어느 대회에서 세웠다는 문맥과 맞지 않는다.
+   3. kept — keep a record는 "기록해 두다"라서 신기록과는 맞지 않는다.
+   4. built — "세우다"를 그대로 옮긴 오답이다. build a record라고는 하지 않는다.
+해설: 새 기록을 "세우다"는 set a record다. 한국어 "세우다"에 끌려 build를 쓰기 쉽다. 이미 가진 기록을 "보유하다"는 hold다.
+--------------------------------------------------------------------
+그룹 g_0658 | close / deep | 원인 collocation
+혼동 이유: 한국어로 "가까운 친구", "깊은 우정"이라 해서 friend 앞에 deep을 붙이기 쉽다. 친한 친구는 close friend, 깊은 숨은 deep breath로 짝이 정해져 있다.
+비교: close = a close friend: 친한 친구 / deep = a deep breath: 깊은 숨
+
+[q_0658_c1] 빈칸 · intermediate
+문제: Mina is my ____ friend; we share all our secrets.
+번역: 미나는 내 친한 친구라서 우리는 비밀을 모두 털어놓는다.
+  ★1. close — 정답. a close friend는 "친한 친구"다.
+   2. deep — "깊은 우정"에 끌린 오답이다. deep friend라고는 하지 않는다.
+   3. long — "오랜 친구"는 old friend라고 하고 long friend라고는 하지 않는다.
+   4. far — "먼"이라서 비밀을 다 털어놓는 친구와 맞지 않는다.
+해설: 친한 친구는 close friend다. "깊은 사이"라는 한국어에 끌려 deep을 쓰기 쉽지만, deep은 breath·sleep 같은 말과 짝을 이룬다.
+
+[q_0658_c2] 빈칸 · intermediate
+문제: Take a ____ breath and try to relax.
+번역: 숨을 깊게 들이쉬고 긴장을 풀어 봐.
+  ★1. deep — 정답. take a deep breath는 "숨을 깊게 쉬다"다.
+   2. close — close는 friend·attention과 짝을 이루고 breath와는 쓰지 않는다.
+   3. thick — "두꺼운"이라서 숨과는 짝이 아니다.
+   4. hard — "힘든, 딱딱한"이라서 a hard breath라고는 하지 않는다.
+해설: 숨을 깊게 쉬는 것은 take a deep breath다. 친한 친구에 쓰는 close는 breath와 짝을 이루지 않는다.
+--------------------------------------------------------------------
+그룹 g_0659 | bitter / hard | 원인 collocation
+혼동 이유: 둘 다 "쓰라린, 힘든, 모진"처럼 한국어로 겹친다. 원수처럼 감정이 극심한 사이는 bitter, 몸과 마음이 고된 일은 hard와 짝을 이룬다.
+비교: bitter = bitter enemies: 서로 몹시 미워하는 원수 / hard = hard work: 고된 일, 노력
+
+[q_0659_c1] 빈칸 · intermediate
+문제: The two brothers became ____ enemies after the fight.
+번역: 그 싸움 뒤로 두 형제는 앙숙이 되었다.
+  ★1. bitter — 정답. bitter enemies는 "서로 몹시 미워하는 원수"다.
+   2. hard — "모진"으로 떠올리기 쉽지만 hard enemies라고는 하지 않는다.
+   3. close — "친한"이라서 enemies와는 짝이 맞지 않는다.
+   4. deep — "깊은 원한"에 끌린 오답이다. deep enemies라고는 하지 않는다.
+해설: 서로 몹시 미워하는 원수는 bitter enemies다. 한국어 "모진, 깊은"에 끌려 hard나 deep을 쓰기 쉽다. hard는 work와 짝을 이룬다.
+
+[q_0659_c2] 빈칸 · intermediate
+문제: Building this company took years of ____ work.
+번역: 이 회사를 세우는 데 몇 년의 고된 노력이 들었다.
+  ★1. hard — 정답. hard work는 "고된 일, 노력"이다.
+   2. bitter — "쓰라린"이라서 work와는 짝을 이루지 않는다.
+   3. sharp — "날카로운"이라서 work와는 짝이 아니다.
+   4. thick — "두꺼운"이라서 work와는 짝이 아니다.
+해설: 고된 일, 노력은 hard work다. 같은 "힘든"으로 떠올리는 bitter는 enemies·cold 같은 말과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0660 | run / receive | 원인 collocation
+혼동 이유: 한국어로는 "목욕물을 받다", "메일을 받다"가 모두 "받다"다. 영어는 목욕물을 받는 것은 run a bath, 무엇이 내게 오는 것은 receive다.
+비교: run = run a bath: 욕조에 물을 받다 / receive = 보내온 것을 받다
+
+[q_0660_c1] 빈칸 · intermediate
+문제: Could you ____ a warm bath for the baby?
+번역: 아기 목욕시키게 따뜻한 물 좀 받아 줄래?
+  ★1. run — 정답. run a bath는 "욕조에 물을 받다"다.
+   2. receive — "받다"를 그대로 옮긴 오답이다. 보내온 것을 받는 뜻이라 목욕물에는 쓰지 않는다.
+   3. take — take a bath는 "목욕하다"라서 아기를 위해 물을 받는다는 문맥과 맞지 않는다.
+   4. hold — "붙잡다"라서 bath와는 짝이 아니다.
+해설: 욕조에 물을 받는 것은 run a bath다. 한국어 "받다"에 끌려 receive를 쓰기 쉽다. receive는 메일·선물처럼 남이 보낸 것을 받을 때 쓴다.
+
+[q_0660_c2] 빈칸 · intermediate
+문제: Did you ____ the email I sent you yesterday?
+번역: 어제 내가 보낸 메일 받았어?
+  ★1. receive — 정답. 남이 보낸 메일을 받는다는 뜻이다.
+   2. run — run은 목욕물을 "받다"에 쓰고 email과는 짝이 아니다.
+   3. take — "받다"로 떠올리기 쉽지만 take the email이라고는 하지 않는다.
+   4. hold — "붙잡다"라서 메일을 받는다는 뜻이 되지 않는다.
+해설: 보낸 메일을 받는 것은 receive다. 같은 "받다"라도 목욕물은 run a bath로 짝이 다르다.
+--------------------------------------------------------------------
+그룹 g_0661 | reach / achieve / meet | 원인 collocation
+혼동 이유: 한국어로 "이르다, 이루다, 채우다"는 뜻이 가까워 영어 짝을 섞기 쉽다. 수치·나이에 다다르는 것은 reach, 성공을 이루는 것은 achieve, 기대·요구를 채우는 것은 meet이다.
+비교: reach = reach 35°C: 어떤 수치에 이르다 / achieve = achieve success: 성공을 이루다 / meet = meet expectations: 기대에 부응하다
+
+[q_0661_c1] 빈칸 · intermediate
+문제: The temperature will ____ 35°C this afternoon.
+번역: 오늘 오후 기온이 35도까지 오를 것이다.
+  ★1. reach — 정답. reach는 어떤 수치나 지점에 "이르다"다.
+   2. achieve — 노력해서 "이루다"라서 기온이 주어인 문장과 맞지 않는다.
+   3. meet — 기대·요구를 "채우다"라서 기온과는 짝이 아니다.
+   4. gain — "얻다"라서 gain 35°C라고는 하지 않는다.
+해설: 기온이 어떤 수치에 "이르다"는 reach다. achieve는 사람이 노력해 성공을 이룰 때, meet은 기대를 채울 때 쓴다.
+
+[q_0661_c2] 빈칸 · intermediate
+문제: Sadly, the new phone did not ____ customers' expectations.
+번역: 안타깝게도 새 휴대폰은 고객의 기대에 미치지 못했다.
+  ★1. meet — 정답. meet expectations는 "기대에 부응하다"다.
+   2. achieve — "이루다"로 떠올리기 쉽지만 achieve expectations라고는 하지 않는다.
+   3. keep — 약속은 keep이지만 expectations와는 짝이 아니다.
+   4. gain — "얻다"라서 기대를 채운다는 뜻이 되지 않는다.
+해설: 기대에 "부응하다"는 meet expectations다. 한국어 "이루다, 채우다"에 끌려 achieve를 쓰기 쉽다. achieve는 success·goal과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0662 | draw / take | 원인 collocation
+혼동 이유: 한국어로 결론을 "내리다", 조치를 "취하다"는 영어로 옮길 때 make를 쓰기 쉽다. 영어는 결론은 draw, 조치·행동은 take와 짝을 이룬다.
+비교: draw = draw a conclusion: 결론을 내리다 / take = take action: 조치를 취하다
+
+[q_0662_c1] 빈칸 · intermediate
+문제: What conclusion can we ____ from these results?
+번역: 이 결과로부터 어떤 결론을 내릴 수 있을까?
+  ★1. draw — 정답. draw a conclusion은 "결론을 내리다, 끌어내다"다.
+   2. take — take는 action과 짝을 이루고 conclusion과는 쓰지 않는다.
+   3. pull — "끌어내다"를 pull로 옮기기 쉽지만 pull a conclusion이라고는 하지 않는다.
+   4. give — "내다"를 give로 옮기기 쉽지만 from these results와 함께 결론을 끌어낸다는 뜻이 되지 않는다.
+해설: 자료에서 결론을 "내리다"는 draw a conclusion이다. 조치를 "취하다"는 take action으로 짝이 다르다.
+
+[q_0662_c2] 빈칸 · intermediate
+문제: The city must ____ action to reduce air pollution.
+번역: 시는 대기 오염을 줄이기 위해 조치를 취해야 한다.
+  ★1. take — 정답. take action은 "조치를 취하다"다.
+   2. draw — draw는 conclusion과 짝을 이루고 action과는 쓰지 않는다.
+   3. make — "하다"를 make로 옮기기 쉽지만 make action이라고는 하지 않는다.
+   4. give — give action이라고는 하지 않는다.
+해설: 조치를 "취하다"는 take action이다. "하다"에 끌려 make를 쓰기 쉽다. 결론을 내릴 때는 draw를 쓴다.
+--------------------------------------------------------------------
+그룹 g_0663 | attract / pay | 원인 collocation
+혼동 이유: 한국어로 관심을 "끌다"와 주의를 "기울이다"는 모두 attention과 함께 쓴다. 남의 관심을 끄는 쪽은 attract, 내가 주의를 기울이는 쪽은 pay다.
+비교: attract = attract attention: (남의) 관심을 끌다 / pay = pay attention: (내가) 주의를 기울이다
+
+[q_0663_c1] 빈칸 · intermediate
+문제: The bright red car ____ a lot of attention on the street.
+번역: 그 새빨간 차는 거리에서 많은 관심을 끌었다.
+  ★1. attracted — 정답. attract attention은 "관심을 끌다"다.
+   2. paid — pay attention은 사람이 "주의를 기울이다"라서 차가 주어인 문장과 맞지 않는다.
+   3. gave — "주다"라서 관심을 끈다는 뜻이 되지 않는다.
+   4. made — "하다"를 make로 옮기기 쉽지만 make attention이라고는 하지 않는다.
+해설: 관심을 "끌다"는 attract attention이다. 주어 car가 남의 관심을 받는 쪽이라는 단서다. 내가 주의를 기울이는 것은 pay attention이다.
+
+[q_0663_c2] 빈칸 · intermediate
+문제: You need to ____ close attention to the road while driving.
+번역: 운전할 때는 도로에 세심하게 주의를 기울여야 한다.
+  ★1. pay — 정답. pay attention to는 "~에 주의를 기울이다"다.
+   2. attract — 남의 관심을 "끌다"라서 운전자가 도로에 주의한다는 뜻이 되지 않는다.
+   3. make — make attention이라고는 하지 않는다.
+   4. take — take attention이라고는 하지 않는다.
+해설: 주의를 "기울이다"는 pay attention이다. 같은 attention이라도 남의 관심을 끄는 것은 attract attention이다.
+--------------------------------------------------------------------
+그룹 g_0664 | beat / break | 원인 collocation
+혼동 이유: 한국어로 달걀을 "풀다"와 "깨다"는 다른 일인데 영어 짝을 모르면 둘 다 break로 쓰기 쉽다. 껍데기를 깨는 것은 break, 깬 달걀을 휘저어 푸는 것은 beat다.
+비교: beat = beat eggs: 달걀을 풀다(휘젓다) / break = break an egg: 달걀을 깨다
+
+[q_0664_c1] 빈칸 · intermediate
+문제: Use a fork to ____ the eggs until they are smooth.
+번역: 포크로 달걀을 매끄러워질 때까지 풀어라.
+  ★1. beat — 정답. beat eggs는 달걀을 휘저어 "풀다"다.
+   2. break — 껍데기를 "깨다"라서 매끄러워질 때까지 젓는다는 문맥과 맞지 않는다.
+   3. crack — 껍데기에 금을 내 "깨다"라서 until they are smooth와 맞지 않는다.
+   4. hit — "치다"로 떠올리기 쉽지만 달걀을 푼다는 뜻으로는 쓰지 않는다.
+해설: 달걀을 휘저어 "풀다"는 beat다. until they are smooth가 젓는다는 단서다. 껍데기를 깨는 것은 break다.
+
+[q_0664_c2] 빈칸 · intermediate
+문제: Carefully ____ an egg into the pan so the yolk stays whole.
+번역: 노른자가 터지지 않게 팬에 달걀을 조심해서 깨 넣어라.
+  ★1. break — 정답. break an egg into는 달걀을 "깨서 넣다"다.
+   2. beat — 달걀을 "풀다"라서 노른자를 그대로 두라는 문맥과 맞지 않는다.
+   3. stir — "젓다"라서 노른자를 그대로 두라는 문맥과 맞지 않는다.
+   4. hit — "치다"라서 달걀을 깨 넣는다는 뜻으로는 쓰지 않는다.
+해설: 달걀을 "깨다"는 break다. 노른자를 그대로 둔다는 말이 휘젓지 않는다는 단서다. 휘저어 푸는 것은 beat다.
+--------------------------------------------------------------------
+그룹 g_0665 | beat / run | 원인 collocation
+혼동 이유: 한국어 "뛰다"는 run으로 외우지만 심장이 "뛰다"는 beat다. 거꾸로 run은 콧물이 "흐르다"에도 쓴다.
+비교: beat = My heart beats.: 심장이 뛰다 / run = My nose is running.: 콧물이 흐르다
+
+[q_0665_c1] 빈칸 · intermediate
+문제: My heart ____ fast when I went up on stage.
+번역: 무대에 올라가자 심장이 빠르게 뛰었다.
+  ★1. beat — 정답. 심장이 "뛰다"는 beat다.
+   2. ran — "뛰다"를 run으로 옮긴 오답이다. 심장에는 run을 쓰지 않는다.
+   3. hit — "치다"라서 심장이 뛴다는 뜻으로는 쓰지 않는다.
+   4. kicked — "차다"라서 심장이 뛴다는 뜻으로는 쓰지 않는다.
+해설: 심장이 "뛰다"는 beat다. 한국어 "뛰다"에 끌려 run을 쓰기 쉽다. run은 오히려 콧물이 흐를 때 쓴다.
+
+[q_0665_c2] 빈칸 · intermediate
+문제: My nose is ____ because I have a bad cold.
+번역: 감기가 심해서 콧물이 흐른다.
+  ★1. running — 정답. My nose is running은 "콧물이 흐른다"다.
+   2. beating — 심장이 "뛰다"에 쓰고 코와는 짝이 아니다.
+   3. walking — "걷다"라서 콧물이 흐른다는 뜻이 되지 않는다.
+   4. falling — "떨어지다"로 떠올리기 쉽지만 코가 주어일 때는 쓰지 않는다.
+해설: 콧물이 "흐르다"는 my nose is running이다. 주어가 콧물이 아니라 코(nose)인 점도 다르다. 심장이 뛸 때는 beat를 쓴다.

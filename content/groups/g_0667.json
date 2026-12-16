@@ -1,0 +1,219 @@
+{
+  "id": "g_0667",
+  "title": "wage / trigger",
+  "members": [
+    "w_wage#s2",
+    "w_trigger#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"(전쟁·위기를) 일으키다\"로 옮기기 쉽다. wage는 전쟁·캠페인을 \"벌이다, 수행하다\"(wage war), trigger는 어떤 일이 일어나게 \"촉발하다\"(trigger a crisis)이다.",
+  "comparison": [
+    {
+      "member": "w_wage#s2",
+      "point": "전쟁·캠페인을 벌이다, 수행하다 (wage war)"
+    },
+    {
+      "member": "w_trigger#s1",
+      "point": "어떤 일이 일어나게 촉발하다 (trigger a crisis)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0667_c1",
+      "type": "cloze_choice",
+      "target": "w_wage#s2",
+      "stem": {
+        "en": "The rebels have ____ war against the government for over ten years.",
+        "ko": "반군은 10년 넘게 정부를 상대로 전쟁을 벌여 왔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "waged",
+          "isAnswer": true,
+          "from": "w_wage#s2",
+          "rationale": "정답. wage war against는 \"~을 상대로 전쟁을 벌이다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "triggered",
+          "isAnswer": false,
+          "from": "w_trigger#s1",
+          "rationale": "전쟁·위기가 일어나게 \"촉발하다\"라서, 10년 넘게 전쟁을 수행해 왔다는 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "wielded",
+          "isAnswer": false,
+          "from": "w_wield#s1",
+          "rationale": "권력·무기를 \"휘두르다\"라서 war와 짝이 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "lodged",
+          "isAnswer": false,
+          "from": "w_lodge#s1",
+          "rationale": "이의·항소를 \"제기하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "war against와 함께 10년 넘게 전쟁을 \"벌여 왔다\"이므로 wage다. trigger는 전쟁·위기가 일어나는 계기를 만들 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0667_c2",
+      "type": "cloze_choice",
+      "target": "w_trigger#s1",
+      "stem": {
+        "en": "The bank's sudden collapse ____ a global financial crisis.",
+        "ko": "그 은행의 갑작스러운 파산이 세계 금융 위기를 촉발했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "triggered",
+          "isAnswer": true,
+          "from": "w_trigger#s1",
+          "rationale": "정답. trigger a crisis는 \"위기를 촉발하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "waged",
+          "isAnswer": false,
+          "from": "w_wage#s2",
+          "rationale": "war·campaign을 \"벌이다\"라서 crisis와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "exerted",
+          "isAnswer": false,
+          "from": "w_exert#s1",
+          "rationale": "압력·힘을 \"가하다\"라서 crisis와는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "cast",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"던지다\"라서 위기와 짝이 맞지 않는다."
+        }
+      ],
+      "explanation": "파산이 위기를 \"촉발했다\"이므로 trigger다. wage는 사람이 전쟁·캠페인을 벌일 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0667_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: trigger a war against는 가능한 표현이다. 이 문장에서 triggered가 어색한 핵심은 단일 전쟁의 발발을 나타내는 동사와 지속 기간의 결합이다. / X5: wage 자체에 오랫동안이라는 필수 의미는 없다. 짧은 기간의 전쟁에도 쓸 수 있다. / W: lodged는 전쟁을 벌이는 문맥에서 쉽게 탈락한다.",
+          "response": "일부: X4·X5 반영(그룹 혼동 이유에서 \"오랫동안\" 삭제, trigger 해설을 기간 단정 없이 고침). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "wage 기간 단정 삭제, trigger 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: wage 기간 단정 삭제, trigger 해설 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0667_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: wage는 전쟁이나 캠페인을 수행한다는 뜻이며 장기간이어야 한다는 의미 제약은 없다. / W: exerted와 cast는 금융 위기가 발생하는 문맥에서 경쟁력이 낮다.",
+          "response": "일부: X5 반영(그룹 혼동 이유·비교에서 \"오랫동안·계속\" 삭제). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유 수정(q_0667_c1과 같음)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 혼동 이유 수정(q_0667_c1과 같음)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

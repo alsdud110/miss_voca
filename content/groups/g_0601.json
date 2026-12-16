@@ -1,0 +1,223 @@
+{
+  "id": "g_0601",
+  "title": "emigrate / immigrate",
+  "members": [
+    "w_emigrate#s1",
+    "w_immigrate#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [
+    "sound"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 migrate(이주하다)에 접두사만 붙었다. e-(밖으로)가 붙은 emigrate는 자기 나라에서 \"이민 가다\", im-(안으로)이 붙은 immigrate는 다른 나라로 \"이민 오다\"이다. 같은 이주를 어느 나라 쪽에서 보느냐가 다르다.",
+  "comparison": [
+    {
+      "member": "w_emigrate#s1",
+      "point": "자기 나라를 떠나 이민 가다 (e- 밖으로, emigrate from 떠나는 나라)"
+    },
+    {
+      "member": "w_immigrate#s1",
+      "point": "다른 나라에 들어와 이민 오다 (im- 안으로, immigrate to 들어가는 나라)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0601_m1",
+      "type": "meaning_choice",
+      "target": "w_emigrate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "이민 가다",
+          "isAnswer": true,
+          "from": "w_emigrate#s1",
+          "rationale": "정답. 자기 나라를 떠나 다른 나라로 옮겨 산다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "이민 오다",
+          "isAnswer": false,
+          "from": "w_immigrate#s1",
+          "rationale": "immigrate의 뜻이다. 들어오는 나라 쪽에서 본 말이다."
+        },
+        {
+          "id": "c",
+          "text": "제거하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "eliminate의 뜻이다. e-로 시작해 -ate로 끝나는 모양이 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "통합하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "integrate와 끝 -grate가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "emigrate는 자기 나라를 떠나 \"이민 가다\"다. e-(ex-)가 \"밖으로\"를 나타내고, 떠나는 나라를 emigrate from으로 쓴다. 철자가 닮은 immigrate는 다른 나라로 \"이민 오다\"다.",
+      "example": {
+        "en": "His family emigrated from Ireland when he was ten.",
+        "ko": "그가 열 살 때 그의 가족은 아일랜드를 떠나 이민을 갔다.",
+        "surface": "emigrated"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0601_m2",
+      "type": "meaning_choice",
+      "target": "w_immigrate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "이민 오다",
+          "isAnswer": true,
+          "from": "w_immigrate#s1",
+          "rationale": "정답. 다른 나라에서 들어와 산다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "이민 가다",
+          "isAnswer": false,
+          "from": "w_emigrate#s1",
+          "rationale": "emigrate의 뜻이다. 떠나는 나라 쪽에서 본 말이다."
+        },
+        {
+          "id": "c",
+          "text": "통합하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "integrate와 끝 -grate가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "모방하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "imitate와 im-이 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "immigrate는 다른 나라에서 \"이민 오다\"다. im-(in-)이 \"안으로\"를 나타내고, 들어가는 나라를 immigrate to로 쓴다. 철자가 닮은 emigrate는 \"이민 가다\"다.",
+      "example": {
+        "en": "Many workers immigrate to Canada each year.",
+        "ko": "해마다 많은 노동자가 캐나다로 이민 온다.",
+        "surface": "immigrate"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0601_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: emigrate와 eliminate는 첫 글자 e 다음부터 철자가 달라 ‘앞 철자가 닮았다’는 설명의 근거가 약하다. / W: ‘제거하다’와 ‘모방하다’는 핵심 혼동쌍과 의미상 거리가 멀고, 특히 imitate는 emigrate와 철자 유사성도 낮다.",
+          "response": "일부: eliminate 해설 수정, imitate를 integrate(통합하다)로 교체. migrate \"계절에 따라 이동하다\"는 emigrate와 뜻이 겹칠 위험이 있어 쓰지 않음"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "eliminate 해설 바로잡음, 모방하다→통합하다(integrate) 교체, emigrate from 쓰임 추가"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: eliminate 해설 바로잡음, 모방하다→통합하다(integrate) 교체, emigrate from 쓰임 추가"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0601_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: 4번 imitate는 처음 두 글자 im만 같고 ‘모방하다’라는 의미도 이주와 거리가 멀어 쉽게 제거된다.",
+          "response": "미반영: imitate는 im-이 같은 철자 함정이고 뜻으로 지워지는 오답은 출제 의도. migrate는 뜻이 겹칠 위험"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "immigrate to 쓰임 추가(그룹·해설)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: immigrate to 쓰임 추가(그룹·해설)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

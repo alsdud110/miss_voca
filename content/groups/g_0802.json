@@ -1,0 +1,215 @@
+{
+  "id": "g_0802",
+  "title": "adverse / averse",
+  "members": [
+    "w_adverse#s1",
+    "w_averse#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"돌리다\"라는 라틴어 vertere에서 왔고 앞만 ad-/a-로 다르다. ad-(~쪽으로) 향해 맞서는 adverse는 \"불리한\", a-(ab-, ~에서 떨어져) 고개를 돌리는 averse는 \"싫어하는\"이다. d 한 글자 차이라 섞기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_adverse#s1",
+      "point": "ad-: 일이나 상황에 불리한, 해로운"
+    },
+    {
+      "member": "w_averse#s1",
+      "point": "a-: 사람이 ~을 싫어하는 (be averse to)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0802_m1",
+      "type": "meaning_choice",
+      "target": "w_averse#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "싫어하는",
+          "isAnswer": true,
+          "from": "w_averse#s1",
+          "rationale": "정답. 사람이 어떤 일을 꺼리고 싫어한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "불리한",
+          "isAnswer": false,
+          "from": "w_adverse#s1",
+          "rationale": "d 한 글자가 더 있는 adverse의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "다양한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-verse가 같은 diverse(다양한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "평균의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 average(평균의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "averse는 사람이 무엇을 \"싫어하는\"이다. 주로 be averse to 형태로 쓴다. d가 더 있는 adverse는 상황이 \"불리한\"이다.",
+      "example": {
+        "en": "He is not averse to working late when a deadline is near.",
+        "ko": "그는 마감이 다가오면 늦게까지 일하는 것을 싫어하지 않는다.",
+        "surface": "averse"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0802_m2",
+      "type": "meaning_choice",
+      "target": "w_adverse#s1",
+      "context": "The new drug had adverse effects on some patients' livers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "불리한",
+          "isAnswer": true,
+          "from": "w_adverse#s1",
+          "rationale": "정답. 일이 잘되지 않게 하거나 해롭다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "싫어하는",
+          "isAnswer": false,
+          "from": "w_averse#s1",
+          "rationale": "d가 없는 averse의 뜻이다. adverse도 드물게 not adverse to처럼 averse 자리에 쓰이지만, 약의 영향을 말하는 이 문장에는 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "다양한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-verse가 같은 diverse(다양한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "평균의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 average(평균의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "adverse는 주로 상황이나 결과가 \"불리한, 해로운\"이다. adverse weather, adverse effects처럼 쓴다. d가 없는 averse는 사람이 \"싫어하는\"이다.",
+      "example": {
+        "en": "The flight was delayed because of adverse weather.",
+        "ko": "악천후로 항공편이 지연되었다.",
+        "surface": "adverse"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A8"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0802_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W average",
+          "response": "미반영: 뜻으로 지워지는 오답. 제안한 반대의는 averse(반대하는)와 겹쳐 X3 위험"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A8"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0802_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3 adverse to 용법, X4 설명, X7 번역, W average",
+          "response": "일부: 문맥 추가·해설·번역 수정. W는 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "adverse to 용법과 겹치지 않게 약 부작용 문맥 추가(Codex X3), 해설을 주로 쓰는 용법으로 완화(X4), 번역 악천후(X7)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A8"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: adverse to 용법과 겹치지 않게 약 부작용 문맥 추가(Codex X3), 해설을 주로 쓰는 용법으로 완화(X4), 번역 악천후(X7)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

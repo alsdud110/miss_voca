@@ -1,0 +1,219 @@
+{
+  "id": "g_0645",
+  "title": "have / open",
+  "members": [
+    "w_have#s1",
+    "w_open#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어 \"열다·벌리다\"와 영어 짝이 엇갈린다. 파티를 \"열다\"는 open이 아니라 have a party, 입을 \"벌리다\"는 open your mouth다.",
+  "comparison": [
+    {
+      "member": "w_have#s1",
+      "point": "have a party: 파티를 열다"
+    },
+    {
+      "member": "w_open#s1",
+      "point": "open your mouth: 입을 벌리다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0645_c1",
+      "type": "cloze_choice",
+      "target": "w_have#s1",
+      "stem": {
+        "en": "We're going to ____ a party for Mom's birthday.",
+        "ko": "엄마 생신에 파티를 열 거야."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "have",
+          "isAnswer": true,
+          "from": "w_have#s1",
+          "rationale": "정답. 파티를 여는 것은 have a party라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "open",
+          "isAnswer": false,
+          "from": "w_open#s1",
+          "rationale": "\"열다\"를 그대로 옮긴 함정이다. 파티를 연다는 뜻으로 open a party라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "make",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"만들다\"에서 온 함정이다. make a party라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "set",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(자리를) 마련하다\"에서 떠올릴 수 있지만 set a party라고 하지 않는다."
+        }
+      ],
+      "explanation": "파티를 여는 것은 have a party(또는 throw a party)다. 한국어 \"열다\"를 그대로 옮겨 open을 쓰면 틀린다. open은 문·입처럼 닫힌 것을 열 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0645_c2",
+      "type": "cloze_choice",
+      "target": "w_open#s1",
+      "stem": {
+        "en": "Please ____ your mouth wide and say \"ah.\"",
+        "ko": "입을 크게 벌리고 \"아\" 해 보세요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "open",
+          "isAnswer": true,
+          "from": "w_open#s1",
+          "rationale": "정답. 입을 벌리는 것은 open your mouth라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "have",
+          "isAnswer": false,
+          "from": "w_have#s1",
+          "rationale": "\"(파티를) 열다\"의 have에서 온 함정이다. 입을 벌린다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "spread",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"벌리다\"를 그대로 옮긴 함정이다. 팔·다리를 벌릴 때는 쓰지만 입을 벌린다는 뜻으로 spread your mouth라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "turn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"돌리다\"라서 입을 벌린다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "입은 \"벌리다\"라고 하지만 영어로는 open your mouth다. have는 have a party처럼 행사를 열 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0645_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: play a party는 음악가나 밴드가 파티에서 공연한다는 뜻으로 실제 쓰인다. We're going to play a party for Mom's birthday도 공연을 예정한 화자의 말로 성립한다. / X4: play a party라는 표현 자체를 부정하는 해설은 틀리다. open도 open a meeting처럼 행사를 개시하는 뜻으로 쓰인다.",
+          "response": "반영: play a party(밴드가 파티에서 공연하다)가 성립해 play를 set으로 교체, open 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "play→set 교체(play a party 공연 뜻), open 해설 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: play→set 교체(play a party 공연 뜻), open 해설 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0645_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: spread는 입이나 입술을 옆으로 벌리는 모습을 묘사할 때도 쓸 수 있다. 입에는 쓰지 않는다는 단정은 지나치다. / W: turn은 입을 크게 벌리고 발성하는 상황과 의미상 거리가 멀다.",
+          "response": "일부: spread 해설을 \"입을 벌린다는 뜻으로 spread your mouth라고 하지 않는다\"로 한정. turn W는 품사·문형 단서가 아니라 뜻으로 지워지는 오답은 출제 의도라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "spread 해설 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: spread 해설 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

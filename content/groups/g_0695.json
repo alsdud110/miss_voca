@@ -1,0 +1,223 @@
+{
+  "id": "g_0695",
+  "title": "leave / forget",
+  "members": [
+    "w_leave#s1",
+    "w_forget#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"깜빡 두고 왔다\"를 \"잊다\"로 옮겨 forget을 쓰기 쉽다. 두고 온 장소를 함께 말할 때는 보통 leave, 장소 없이 깜빡 안 가져왔다고 할 때는 forget을 쓴다.",
+  "comparison": [
+    {
+      "member": "w_leave#s1",
+      "point": "leave my umbrella on the bus: 버스에 우산을 두고 내리다"
+    },
+    {
+      "member": "w_forget#s1",
+      "point": "forget my umbrella: 우산을 깜빡 안 가져오다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0695_c1",
+      "type": "cloze_choice",
+      "target": "w_leave#s1",
+      "stem": {
+        "en": "I ____ my umbrella on the bus this morning.",
+        "ko": "오늘 아침 버스에 우산을 두고 내렸다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "left",
+          "isAnswer": true,
+          "from": "w_leave#s1",
+          "rationale": "정답. 어떤 곳에 물건을 두고 온 것은 leave를 쓴다."
+        },
+        {
+          "id": "b",
+          "text": "forgot",
+          "isAnswer": false,
+          "from": "w_forget#s1",
+          "rationale": "\"깜빡 두고 왔다\"를 \"잊다\"로 옮긴 함정이다. forget은 보통 장소 없이 \"깜빡 안 가져왔다\"고 할 때 쓰고, 두고 온 곳을 함께 말할 때는 leave를 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "missed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"놓치다\"에서 온 함정이다. miss는 버스를 놓치거나 무엇을 그리워할 때 쓰고 우산을 두고 내렸다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "kept",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"두다\"에서 떠올릴 수 있지만 keep은 계속 지니거나 보관하는 것이라 두고 내렸다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "버스·집처럼 두고 온 장소를 함께 말할 때는 보통 leave를 쓴다(I left my umbrella on the bus). forget은 장소 없이 \"깜빡 안 가져왔다\"고 할 때 쓴다(I forgot my umbrella).",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "rejected"
+    },
+    {
+      "id": "q_0695_c2",
+      "type": "cloze_choice",
+      "target": "w_forget#s1",
+      "stem": {
+        "en": "I'll never ____ the day we first met.",
+        "ko": "우리가 처음 만난 날을 절대 잊지 못할 거야."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "forget",
+          "isAnswer": true,
+          "from": "w_forget#s1",
+          "rationale": "정답. 기억에서 잊는 것은 forget이다."
+        },
+        {
+          "id": "b",
+          "text": "leave",
+          "isAnswer": false,
+          "from": "w_leave#s1",
+          "rationale": "\"(메시지를) 남기다\"의 leave에서 온 함정이다. 그날을 잊는다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lose",
+          "isAnswer": false,
+          "from": "w_lose#s1",
+          "rationale": "\"잊다\"와 \"잃다\"의 소리가 비슷해서 생기는 함정이다. 날을 잊는다는 뜻으로 lose를 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "pass",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(시간이) 지나다\"에서 떠올릴 수 있지만 그날을 잊는다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "기억에서 잊는 것은 forget이다. \"잃다\"와 헷갈려 lose를 쓰면 틀린다. leave는 메시지·물건을 남겨 둘 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1b"
+  },
+  "status": "rejected",
+  "history": {
+    "q_0695_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5·X9: 혼동 이유가 leave/remain, forget/lose만 설명. W: forget이 뜻으로 쉽게 지워짐",
+          "response": "반영: 물건을 두고 온 상황(장소 있음 → leave)으로 문장·그룹 설명 재작성"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "leave/forget 장소 용법으로 재작성. lose는 버스에서 잃어버렸다로 성립해 오답에서 뺌"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "forget + 장소도 구어에서 흔함 → 복수 정답"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 혼동을 '물건을 두고 오다' leave/forget으로 재편, 문장·오답(forgot·missed·kept) 새로 씀(Codex X5·X9·W)"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R02): 'forgot my umbrella on the bus'도 일상 영어에서 자연스럽게 쓰여 정답이 둘(총괄 최종 확인)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0695_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5·X8·X9: 실제 혼동은 forget/lose(발음), collocation 아님. W: leave·pass 약함",
+          "response": "반영(탈락): 지적 맞음"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "R08 원인 분류 불일치"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1b"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R08): 겨냥한 혼동이 forget/lose의 한국어 발음 유사라 collocation이 아니고, 재편한 leave/forget 구도에서 forget만 답이 되는 문장은 I've left my wallet처럼 장소 없는 leave도 성립해 만들기 어렵다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

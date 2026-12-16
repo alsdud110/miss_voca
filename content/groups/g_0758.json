@@ -1,0 +1,207 @@
+{
+  "id": "g_0758",
+  "title": "mendacious / mendicant",
+  "members": [
+    "w_mendacious#s1",
+    "w_mendicant#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "mendacious와 mendicant는 mend-로 시작해 철자가 닮았다. mendacious는 \"거짓된\", mendicant는 \"구걸하는\"이다. 둘 다 고급 어휘라 뜻을 섞어 기억하기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_mendacious#s1",
+      "point": "-acious: 거짓된, 거짓말하는"
+    },
+    {
+      "member": "w_mendicant#s1",
+      "point": "-icant: 구걸하는, 탁발하는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0758_m1",
+      "type": "meaning_choice",
+      "target": "w_mendacious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "거짓된",
+          "isAnswer": true,
+          "from": "w_mendacious#s1",
+          "rationale": "정답. 거짓말을 하거나 사실이 아니라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "구걸하는",
+          "isAnswer": false,
+          "from": "w_mendicant#s1",
+          "rationale": "철자가 닮은 mendicant의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "수선하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "mend(수선하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "위협적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "men-으로 시작하는 menacing(위협적인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "mendacious는 \"거짓된, 거짓말하는\"이다. 철자가 닮은 mendicant는 \"구걸하는\"이다.",
+      "example": {
+        "en": "The report was full of mendacious claims about the product.",
+        "ko": "그 보고서는 제품에 관한 거짓된 주장으로 가득했다.",
+        "surface": "mendacious"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0758_m2",
+      "type": "meaning_choice",
+      "target": "w_mendicant#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "구걸하는",
+          "isAnswer": true,
+          "from": "w_mendicant#s1",
+          "rationale": "정답. 남에게 음식이나 돈을 구걸하며 살아간다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "거짓된",
+          "isAnswer": false,
+          "from": "w_mendacious#s1",
+          "rationale": "철자가 닮은 mendacious의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "의무적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mandatory(의무적인)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "약효가 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 medicinal(약효가 있는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "mendicant는 \"구걸하는\"이다. 철자가 닮은 mendacious는 \"거짓된\"이다.",
+      "example": {
+        "en": "Mendicant monks traveled from village to village, living on food that people gave them.",
+        "ko": "구걸하는 수도승들은 마을을 떠돌며 사람들이 준 음식으로 살았다.",
+        "surface": "Mendicant"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0758_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0758_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: 얻어 먹고산다 띄어쓰기·표현",
+          "response": "반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "정답 해설 '얻어 먹고산다'를 '구걸하며 살아간다'로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 정답 해설 '얻어 먹고산다'를 '구걸하며 살아간다'로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

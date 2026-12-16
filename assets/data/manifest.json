@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "0.1.0",
-  "builtAt": "2026-12-11",
+  "dataVersion": "0.3.0",
+  "builtAt": "2026-12-16",
   "sample": false,
   "counts": {
-    "words": 909,
-    "groups": 521,
-    "questions": 1013
+    "words": 1307,
+    "groups": 760,
+    "questions": 1485
   },
   "sha256": {}
 }

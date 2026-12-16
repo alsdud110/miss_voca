@@ -12,6 +12,9 @@ import 'motion.dart';
 import 'paper.dart';
 import 'quiz_screen.dart';
 
+/// 받는 사람 기기(iOS/Android)에 맞는 스토어로 보내는 설치 링크(docs/get/, GitHub Pages).
+const installLink = 'https://alsdud110.github.io/miss_voca/get/';
+
 /// 문제 공유 이미지(문서 02 3.7절): 문제와 선택지 4개, 앱 이름. 정답·해설은 넣지 않는다.
 class ShareQuestionScreen extends StatelessWidget {
   const ShareQuestionScreen({
@@ -26,6 +29,7 @@ class ShareQuestionScreen extends StatelessWidget {
   Widget build(BuildContext context) => ShareImageScreen(
     title: '문제 공유',
     fileName: 'missvoca_${dealt.question.id}.png',
+    text: '이 영단어 문제, 맞힐 수 있어? 미스보카에서 풀어 봐\n$installLink',
     card: _ShareCard(content: content, dealt: dealt),
   );
 }
@@ -37,10 +41,14 @@ class ShareImageScreen extends StatefulWidget {
     required this.title,
     required this.fileName,
     required this.card,
+    required this.text,
   });
   final String title;
   final String fileName;
   final Widget card;
+
+  /// 이미지와 함께 보내는 글. 설치 링크를 넣어 받은 사람도 풀어 보게 한다.
+  final String text;
 
   @override
   State<ShareImageScreen> createState() => _ShareImageScreenState();
@@ -65,6 +73,7 @@ class _ShareImageScreenState extends State<ShareImageScreen> {
       final name = widget.fileName;
       await SharePlus.instance.share(
         ShareParams(
+          text: widget.text,
           files: [
             XFile.fromData(
               png!.buffer.asUint8List(),
@@ -142,7 +151,7 @@ class _ShareImageScreenState extends State<ShareImageScreen> {
             FilledButton(
               key: _button,
               onPressed: _busy ? null : _share,
-              child: const Text('이미지로 공유하기'),
+              child: const Text('공유하기'),
             ),
           ],
         ),

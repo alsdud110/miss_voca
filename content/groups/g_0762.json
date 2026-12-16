@@ -1,0 +1,212 @@
+{
+  "id": "g_0762",
+  "title": "ascetic / aesthetic",
+  "members": [
+    "w_ascetic#s1",
+    "w_aesthetic#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "ascetic과 aesthetic은 a로 시작해 -etic로 끝나 철자가 닮았다. ascetic은 즐거움을 멀리하는 \"금욕적인\", aesthetic은 아름다움과 관련된 \"미적인\"이다.",
+  "comparison": [
+    {
+      "member": "w_ascetic#s1",
+      "point": "asc-: 즐거움을 멀리하는, 금욕적인"
+    },
+    {
+      "member": "w_aesthetic#s1",
+      "point": "aesth-: 아름다움과 관련된, 미적인"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0762_m1",
+      "type": "meaning_choice",
+      "target": "w_ascetic#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "금욕적인",
+          "isAnswer": true,
+          "from": "w_ascetic#s1",
+          "rationale": "정답. 편안함과 즐거움을 스스로 멀리한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "미적인",
+          "isAnswer": false,
+          "from": "w_aesthetic#s1",
+          "rationale": "철자가 닮은 aesthetic의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "산성의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 acidic(산성의)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "무균의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "a-로 시작해 -tic로 끝나는 aseptic(무균의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ascetic은 즐거움을 멀리하는 \"금욕적인\"이다. 철자가 닮은 aesthetic은 \"미적인\"이다.",
+      "example": {
+        "en": "The monk lived an ascetic life with no comforts at all.",
+        "ko": "그 수도승은 편안함이라고는 전혀 없는 금욕적인 삶을 살았다.",
+        "surface": "ascetic"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0762_c1",
+      "type": "cloze_choice",
+      "target": "w_aesthetic#s1",
+      "stem": {
+        "en": "We chose the blue tiles for purely ____ reasons; they cost more and are harder to clean.",
+        "ko": "우리는 순전히 미적인 이유로 파란 타일을 골랐다. 값도 더 비싸고 청소하기도 더 어렵다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "aesthetic",
+          "isAnswer": true,
+          "from": "w_aesthetic#s1",
+          "rationale": "정답. 보기 좋아서 골랐다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "ascetic",
+          "isAnswer": false,
+          "from": "w_ascetic#s1",
+          "rationale": "\"금욕적인\"이라서 더 비싼 타일을 고른 이유로 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "athletic",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"운동의\"라서 타일을 고른 이유로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "anesthetic",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"마취의\"라서 이 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "cost more and are harder to clean이 단서다. 비싸고 불편해도 고른 것은 보기 좋아서이므로 aesthetic이다. ascetic은 즐거움을 멀리하는 금욕적인 태도다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0762_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "ascetic·aesthetic 뒤 조사를 받침 발음에 맞게(과·은) 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: ascetic·aesthetic 뒤 조사를 받침 발음에 맞게(과·은) 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0762_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: athletic·anesthetic 쉽게 소거",
+          "response": "미반영: 뜻으로 지워지는 오답(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "ascetic·aesthetic 뒤 조사를 받침 발음에 맞게(과·은) 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: ascetic·aesthetic 뒤 조사를 받침 발음에 맞게(과·은) 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

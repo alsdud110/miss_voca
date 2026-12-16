@@ -30,12 +30,14 @@ const allowedSources = {
 const causes = {
   'spelling',
   'affix',
+  'prefix',
   'sound',
   'nuance',
   'polarity',
   'konglish',
   'polysemy',
   'pos',
+  'collocation',
 };
 const difficulties = {'basic', 'intermediate', 'advanced'};
 const statuses = {
@@ -188,10 +190,13 @@ List<Issue> validate(ContentSet c) {
     for (final m in members) {
       if (!senses.containsKey(m)) fail('V02', gid, '없는 멤버 $m');
     }
-    final key = ([...members]..sort()).join('|');
-    final dup = memberSets[key];
-    if (dup != null) fail('V13', gid, '$dup 과 멤버 조합이 같다');
-    memberSets[key] = gid;
+    // 탈락(rejected) 그룹은 기록으로만 남으므로 중복 검사에서 뺀다(중복이라 탈락시킨 경우 포함).
+    if (g['status'] != 'rejected') {
+      final key = ([...members]..sort()).join('|');
+      final dup = memberSets[key];
+      if (dup != null) fail('V13', gid, '$dup 과 멤버 조합이 같다');
+      memberSets[key] = gid;
+    }
     final compared = (g['comparison'] as List? ?? const [])
         .map((x) => (x as Map)['member'])
         .toSet();

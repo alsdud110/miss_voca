@@ -1,0 +1,224 @@
+{
+  "id": "g_0661",
+  "title": "reach / achieve / meet",
+  "members": [
+    "w_reach#s1",
+    "w_achieve#s1",
+    "w_meet#s3"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로 \"이르다, 이루다, 채우다\"는 뜻이 가까워 영어 짝을 섞기 쉽다. 수치·나이에 다다르는 것은 reach, 성공을 이루는 것은 achieve, 기대·요구를 채우는 것은 meet이다.",
+  "comparison": [
+    {
+      "member": "w_reach#s1",
+      "point": "reach 35°C: 어떤 수치에 이르다"
+    },
+    {
+      "member": "w_achieve#s1",
+      "point": "achieve success: 성공을 이루다"
+    },
+    {
+      "member": "w_meet#s3",
+      "point": "meet expectations: 기대에 부응하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0661_c1",
+      "type": "cloze_choice",
+      "target": "w_reach#s1",
+      "stem": {
+        "en": "The temperature will ____ 35°C this afternoon.",
+        "ko": "오늘 오후 기온이 35도까지 오를 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "reach",
+          "isAnswer": true,
+          "from": "w_reach#s1",
+          "rationale": "정답. reach는 어떤 수치나 지점에 \"이르다\"다."
+        },
+        {
+          "id": "b",
+          "text": "achieve",
+          "isAnswer": false,
+          "from": "w_achieve#s1",
+          "rationale": "노력해 목표·성공을 \"이루다\"라서 기온이 어떤 수치에 이른다는 뜻으로는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "meet",
+          "isAnswer": false,
+          "from": "w_meet#s3",
+          "rationale": "기대·요구를 \"채우다\"라서 기온과는 짝이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "gain",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "gain은 \"얼마만큼 늘다\"를 나타낼 수는 있어도 35도라는 도달점에 이른다는 뜻이 아니다."
+        }
+      ],
+      "explanation": "기온이 어떤 수치에 \"이르다\"는 reach다. achieve는 노력해 목표·성공을 이룰 때, meet은 기대를 채울 때 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0661_c2",
+      "type": "cloze_choice",
+      "target": "w_meet#s3",
+      "stem": {
+        "en": "Sadly, the new phone did not ____ customers' expectations.",
+        "ko": "안타깝게도 새 휴대폰은 고객의 기대에 미치지 못했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "meet",
+          "isAnswer": true,
+          "from": "w_meet#s3",
+          "rationale": "정답. meet expectations는 \"기대에 부응하다\"다."
+        },
+        {
+          "id": "b",
+          "text": "achieve",
+          "isAnswer": false,
+          "from": "w_achieve#s1",
+          "rationale": "\"이루다\"로 떠올리기 쉽지만 고객의 기대에 부응한다는 뜻으로는 meet을 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "keep",
+          "isAnswer": false,
+          "from": "w_keep#s1",
+          "rationale": "약속은 keep이지만 expectations와는 짝이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "gain",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"얻다\"라서 기대를 채운다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "기대에 \"부응하다\"는 meet expectations다. 한국어 \"이루다, 채우다\"에 끌려 achieve를 쓰기 쉽다. achieve는 success·goal과 짝을 이룬다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0661_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: gain은 수치가 증가한다는 뜻으로도 쓰인다. 온도 변화량을 나타내는 gain과 도달 온도를 나타내는 reach의 차이를 설명해야 한다. achieve 역시 사람만을 주어로 요구하지 않는다.",
+          "response": "반영: achieve·gain 해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "achieve·gain 해설 수정(gain은 증가량, reach는 도달값)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: achieve·gain 해설 수정(gain은 증가량, reach는 도달값)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0661_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: achieve expectations는 특히 교육·성과 평가에서 기대 수준을 달성한다는 뜻으로 쓰인다. 해당 조합이 존재하지 않는다는 설명은 틀리다.",
+          "response": "일부: achieve 해설 한정. achieve는 그룹 멤버(V08)이고 고객 기대에 부응한다는 문맥에서는 표준 영어가 meet이라 교체 안 함"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "achieve 해설을 \"고객 기대에 부응한다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: achieve 해설을 \"고객 기대에 부응한다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

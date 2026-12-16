@@ -1,0 +1,220 @@
+{
+  "id": "g_0749",
+  "title": "mitigate / militate",
+  "members": [
+    "w_mitigate#s1",
+    "w_militate#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "mitigate와 militate는 mi-로 시작해 -gate/-tate로 끝나 철자가 닮았다. mitigate는 피해를 \"완화하다\", militate는 주로 against와 함께 \"불리하게 작용하다\"이다. mitigate against라는 표현도 쓰이지만 militate against와 섞인 쓰임이라 피하라는 지적이 많다.",
+  "comparison": [
+    {
+      "member": "w_mitigate#s1",
+      "point": "피해·고통을 덜다(목적어를 바로 받는다)"
+    },
+    {
+      "member": "w_militate#s1",
+      "point": "주로 militate against: 불리하게 작용하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0749_m1",
+      "type": "meaning_choice",
+      "target": "w_militate#s1",
+      "context": "Poor weather may militate against holding the festival outdoors.",
+      "options": [
+        {
+          "id": "a",
+          "text": "불리하게 작용하다",
+          "isAnswer": true,
+          "from": "w_militate#s1",
+          "rationale": "정답. 어떤 일이 일어나기 어렵게 작용한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "완화하다",
+          "isAnswer": false,
+          "from": "w_mitigate#s1",
+          "rationale": "철자가 닮은 mitigate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "군사화하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "milit-이 같은 militarize(군사화하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "명상하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-itate로 끝나는 meditate(명상하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "militate는 주로 against와 함께 \"불리하게 작용하다\"이다. 철자가 닮은 mitigate는 피해를 \"완화하다\"이다.",
+      "example": {
+        "en": "His lack of experience may militate against him in the job interview.",
+        "ko": "경험이 부족하다는 점이 면접에서 그에게 불리하게 작용할 수 있다.",
+        "surface": "militate"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0749_c1",
+      "type": "cloze_choice",
+      "target": "w_mitigate#s1",
+      "stem": {
+        "en": "Planting trees along the river can help ____ the damage from floods.",
+        "ko": "강을 따라 나무를 심으면 홍수 피해를 줄이는 데 도움이 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "mitigate",
+          "isAnswer": true,
+          "from": "w_mitigate#s1",
+          "rationale": "정답. 홍수 피해를 덜어 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "militate",
+          "isAnswer": false,
+          "from": "w_militate#s1",
+          "rationale": "주로 militate against로 \"불리하게 작용하다\"라는 뜻이라 피해를 덜어 준다는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "migrate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"이주하다\"라서 이 문장 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "meditate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"명상하다\"라서 이 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "help와 the damage from floods가 단서다. 피해를 줄이는 것은 mitigate다. militate는 주로 against와 함께 불리하게 작용한다는 뜻이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0749_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: -tate/-gate 순서 뒤바뀜, mitigate against 단정",
+          "response": "반영: 순서 수정, 논란 용법으로 완화"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유의 어말 순서를 -gate/-tate로 바로잡고 mitigate against 단정을 논란 용법으로 완화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 혼동 이유의 어말 순서를 -gate/-tate로 바로잡고 mitigate against 단정을 논란 용법으로 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0749_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: -tate/-gate 순서 뒤바뀜, mitigate against 단정",
+          "response": "반영: 순서 수정, 논란 용법으로 완화"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유의 어말 순서를 -gate/-tate로 바로잡고 mitigate against 단정을 논란 용법으로 완화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 혼동 이유의 어말 순서를 -gate/-tate로 바로잡고 mitigate against 단정을 논란 용법으로 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

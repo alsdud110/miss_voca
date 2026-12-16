@@ -1,0 +1,222 @@
+{
+  "id": "g_0717",
+  "title": "rational / rationale",
+  "members": [
+    "w_rational#s1",
+    "w_rationale#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "pos"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "e 하나 차이다. rational은 형용사 \"합리적인\", rationale은 명사 \"근거\"(결정이나 행동의 이유)이다.",
+  "comparison": [
+    {
+      "member": "w_rational#s1",
+      "point": "형용사: 합리적인"
+    },
+    {
+      "member": "w_rationale#s1",
+      "point": "명사: 근거, 이유 (끝에 e)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0717_c1",
+      "type": "cloze_choice",
+      "target": "w_rational#s1",
+      "stem": {
+        "en": "It is not ____ to spend all your savings on lottery tickets.",
+        "ko": "저축한 돈을 전부 복권에 쓰는 것은 합리적이지 않다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "rational",
+          "isAnswer": true,
+          "from": "w_rational#s1",
+          "rationale": "정답. is not 뒤 형용사 자리이고 \"합리적인\"이다."
+        },
+        {
+          "id": "b",
+          "text": "rationale",
+          "isAnswer": false,
+          "from": "w_rationale#s1",
+          "rationale": "명사 \"근거\"라서 It is not 뒤에서 행동을 평가하는 형용사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "national",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"국가의\"라서 돈 쓰는 방식을 평가하는 말이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "notional",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"개념상의\"라서 돈 쓰는 방식을 평가하는 말이 되지 않는다."
+        }
+      ],
+      "explanation": "저축을 전부 복권에 쓰는 행동을 평가하는 형용사 자리다. \"합리적인\"은 rational이고, e가 붙은 rationale은 명사 \"근거\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0717_m1",
+      "type": "meaning_choice",
+      "target": "w_rationale#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "근거",
+          "isAnswer": true,
+          "from": "w_rationale#s1",
+          "rationale": "정답. 어떤 결정이나 행동을 뒷받침하는 이유다."
+        },
+        {
+          "id": "b",
+          "text": "합리적인",
+          "isAnswer": false,
+          "from": "w_rational#s1",
+          "rationale": "e가 없는 형용사 rational의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "배급량",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 ration(배급량)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "비율",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 ratio(비율)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "rationale은 명사 \"근거\"로, the rationale for ~(~의 근거)처럼 쓴다. e가 없는 rational은 형용사 \"합리적인\"이다.",
+      "example": {
+        "en": "I don't understand the rationale for closing the library on weekends.",
+        "ko": "주말에 도서관 문을 닫기로 한 근거를 이해할 수 없다.",
+        "surface": "rationale"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0717_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W national·ration 쉽게 제거",
+          "response": "일부: ration은 관사 없는 가산 명사라 형태로 지워져 notional로 교체. national은 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "관사 없는 단수 명사라 형태로 지워지던 ration을 형용사 notional로 교체, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 관사 없는 단수 명사라 형태로 지워지던 ration을 형용사 notional로 교체, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0717_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7 예문 번역 어색",
+          "response": "반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "예문 번역을 \"문을 닫기로 한 근거\"로, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 예문 번역을 \"문을 닫기로 한 근거\"로, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

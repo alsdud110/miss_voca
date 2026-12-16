@@ -1,0 +1,219 @@
+{
+  "id": "g_0662",
+  "title": "draw / take",
+  "members": [
+    "w_draw#s5",
+    "w_take#s3"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로 결론을 \"내리다\", 조치를 \"취하다\"는 영어로 옮길 때 make를 쓰기 쉽다. 영어는 결론은 draw, 조치·행동은 take와 짝을 이룬다.",
+  "comparison": [
+    {
+      "member": "w_draw#s5",
+      "point": "draw a conclusion: 결론을 내리다"
+    },
+    {
+      "member": "w_take#s3",
+      "point": "take action: 조치를 취하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0662_c1",
+      "type": "cloze_choice",
+      "target": "w_draw#s5",
+      "stem": {
+        "en": "With so little data, it is too early to ____ any conclusions.",
+        "ko": "자료가 이렇게 적어서는 아직 결론을 내리기 이르다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "draw",
+          "isAnswer": true,
+          "from": "w_draw#s5",
+          "rationale": "정답. draw a conclusion은 \"결론을 내리다, 끌어내다\"다."
+        },
+        {
+          "id": "b",
+          "text": "take",
+          "isAnswer": false,
+          "from": "w_take#s3",
+          "rationale": "take는 action과 짝을 이루고, 결론을 내린다는 뜻으로 take conclusions라고는 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "pull",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"끌어내다\"를 pull로 옮기기 쉽지만 결론을 pull하지는 않는다."
+        },
+        {
+          "id": "d",
+          "text": "put",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"내리다\"를 put (down)으로 옮기기 쉽지만 결론을 내린다는 뜻으로 put을 쓰지 않는다."
+        }
+      ],
+      "explanation": "결론을 \"내리다\"는 draw a conclusion이다. 조치를 \"취하다\"는 take action으로 짝이 다르다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0662_c2",
+      "type": "cloze_choice",
+      "target": "w_take#s3",
+      "stem": {
+        "en": "The city must ____ action to reduce air pollution.",
+        "ko": "시는 대기 오염을 줄이기 위해 조치를 취해야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "take",
+          "isAnswer": true,
+          "from": "w_take#s3",
+          "rationale": "정답. take action은 \"조치를 취하다\"다."
+        },
+        {
+          "id": "b",
+          "text": "draw",
+          "isAnswer": false,
+          "from": "w_draw#s5",
+          "rationale": "draw action은 다른 쪽의 조치를 이끌어 낸다는 뜻이라, 시가 직접 조치를 취한다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "make",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"하다\"를 make로 옮기기 쉽지만 make action이라고는 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "give",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "give action이라고는 하지 않는다."
+        }
+      ],
+      "explanation": "조치를 \"취하다\"는 take action이다. \"하다\"에 끌려 make를 쓰기 쉽다. 결론을 내릴 때는 draw를 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0662_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: take a conclusion from something도 무엇에서 결론을 얻거나 도출한다는 뜻으로 쓰인다. What conclusion can we take from these results?도 자연스럽게 해석된다. / X4: take가 conclusion과 함께 쓰이지 않는다는 설명은 실제 용례와 맞지 않는다.",
+          "response": "반영: from 없는 문장으로 바꿔 take를 지움, give를 put으로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "take a conclusion from도 쓰여 from 없는 문장으로 바꿈. give conclusions(결론을 밝히다)도 읽혀 give를 put으로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: take a conclusion from도 쓰여 from 없는 문장으로 바꿈. give conclusions(결론을 밝히다)도 읽혀 give를 put으로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0662_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: draw action은 반응이나 조치를 이끌어 낸다는 뜻으로 쓰일 수 있다. draw와 action이 결합하지 않는다는 설명은 지나치게 넓다.",
+          "response": "반영: draw 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "draw 해설을 \"다른 쪽의 조치를 이끌어 내는 뜻\"으로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: draw 해설을 \"다른 쪽의 조치를 이끌어 내는 뜻\"으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

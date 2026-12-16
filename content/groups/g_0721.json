@@ -1,0 +1,222 @@
+{
+  "id": "g_0721",
+  "title": "strife / strive",
+  "members": [
+    "w_strife#s1",
+    "w_strive#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "f와 v 한 글자 차이다. belief/believe처럼 명사·동사 짝으로 보이지만, 대표 뜻은 strife가 명사 \"갈등, 다툼\", strive가 동사 \"애쓰다\"로 다르다(strive에도 드물게 \"맞서 싸우다\" 뜻이 있다).",
+  "comparison": [
+    {
+      "member": "w_strife#s1",
+      "point": "명사: 갈등, 다툼 (f)"
+    },
+    {
+      "member": "w_strive#s1",
+      "point": "동사: 애쓰다 (v)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0721_c1",
+      "type": "cloze_choice",
+      "target": "w_strive#s1",
+      "stem": {
+        "en": "We should always ____ to improve, even when things are going well.",
+        "ko": "일이 잘 풀릴 때도 우리는 늘 나아지려고 애써야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "strive",
+          "isAnswer": true,
+          "from": "w_strive#s1",
+          "rationale": "정답. should 뒤 동사 자리이고 strive to ~는 \"~하려고 애쓰다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "strife",
+          "isAnswer": false,
+          "from": "w_strife#s1",
+          "rationale": "명사 \"갈등\"이라 should 뒤 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "thrive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 같은 \"번창하다\"라서 to improve와 이어져 \"나아지려고 애쓰다\"의 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "strike",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"치다, 파업하다\"라서 to improve와 뜻이 이어지지 않는다."
+        }
+      ],
+      "explanation": "should 뒤 동사 자리이고, to improve(나아지려고)와 이어지는 \"애쓰다\"가 와야 한다. 동사는 v의 strive, f의 strife는 명사 \"갈등\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0721_m1",
+      "type": "meaning_choice",
+      "target": "w_strife#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "갈등",
+          "isAnswer": true,
+          "from": "w_strife#s1",
+          "rationale": "정답. 사람이나 집단 사이의 격한 다툼이다."
+        },
+        {
+          "id": "b",
+          "text": "애쓰다",
+          "isAnswer": false,
+          "from": "w_strive#s1",
+          "rationale": "v로 쓰는 동사 strive의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "보폭",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 stride(보폭)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "줄무늬",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 stripe(줄무늬)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "strife는 명사 \"갈등\"으로, 집단 사이의 격한 다툼을 말한다. v로 쓰는 strive는 동사 \"애쓰다\"이다.",
+      "example": {
+        "en": "Years of political strife left the country deeply divided.",
+        "ko": "수년간의 정치적 갈등으로 그 나라는 깊이 분열되었다.",
+        "surface": "strife"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0721_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5 strive에도 \"겨루다\" 뜻",
+          "response": "반영: 그룹 혼동 이유 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "strive의 \"맞서 싸우다\" 뜻을 인정해 그룹 혼동 이유를 \"대표 뜻이 다르다\"로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: strive의 \"맞서 싸우다\" 뜻을 인정해 그룹 혼동 이유를 \"대표 뜻이 다르다\"로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0721_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5 strife와 strive 뜻 연결",
+          "response": "반영: 그룹 혼동 이유 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "위와 같음(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 위와 같음(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

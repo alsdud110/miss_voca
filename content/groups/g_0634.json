@@ -1,0 +1,207 @@
+{
+  "id": "g_0634",
+  "title": "brush / wash",
+  "members": [
+    "w_brush#s1",
+    "w_wash#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로는 이를 \"닦다\", 얼굴을 \"씻다\"라고 해서 둘 다 깨끗이 한다는 말로 느껴진다. 영어로 이는 brush, 얼굴·손은 wash와 짝을 짓는다.",
+  "comparison": [
+    {
+      "member": "w_brush#s1",
+      "point": "brush your teeth: 칫솔로 이를 닦다"
+    },
+    {
+      "member": "w_wash#s1",
+      "point": "wash your face: 물로 얼굴을 씻다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0634_c1",
+      "type": "cloze_choice",
+      "target": "w_brush#s1",
+      "stem": {
+        "en": "Don't forget to ____ your teeth before bed.",
+        "ko": "자기 전에 이 닦는 것을 잊지 마."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "brush",
+          "isAnswer": true,
+          "from": "w_brush#s1",
+          "rationale": "정답. 칫솔로 이를 닦는 것은 brush your teeth라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "wash",
+          "isAnswer": false,
+          "from": "w_wash#s1",
+          "rationale": "\"씻다\"에서 온 함정이다. 이를 닦는 데는 wash를 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "comb",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빗질하다\"라서 머리카락에 쓴다. 이에는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "sweep",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"쓸다\"라서 바닥을 비로 쓸 때 쓴다. 이에는 쓰지 않는다."
+        }
+      ],
+      "explanation": "이를 닦을 때는 칫솔(brush)로 닦으므로 brush your teeth라고 한다. wash는 물로 얼굴·손을 씻을 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0634_c2",
+      "type": "cloze_choice",
+      "target": "w_wash#s1",
+      "stem": {
+        "en": "I ____ my face with cold water every morning.",
+        "ko": "나는 매일 아침 찬물로 세수를 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "wash",
+          "isAnswer": true,
+          "from": "w_wash#s1",
+          "rationale": "정답. 물로 얼굴을 씻는 것은 wash your face라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "brush",
+          "isAnswer": false,
+          "from": "w_brush#s1",
+          "rationale": "이에 쓰는 brush에서 온 함정이다. 물로 얼굴을 씻는 데는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "comb",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빗질하다\"라서 머리카락에 쓴다. 얼굴에는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "sweep",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"쓸다\"라서 바닥에 쓴다. 얼굴에는 쓰지 않는다."
+        }
+      ],
+      "explanation": "물로 얼굴을 씻는 것은 wash your face다. brush는 솔로 문지르는 것이라 이(teeth)나 머리카락에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0634_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: comb와 sweep은 각각 머리카락과 바닥을 다루는 기본 동사라서 이를 닦는 상황에서 두 선택지를 즉시 제외할 수 있다.",
+          "response": "미반영: comb·sweep W는 품사·문형 단서가 아니라 뜻으로 지워지는 오답은 출제 의도라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0634_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: comb와 sweep은 찬물로 세수하는 문맥에서 쉽게 제외되며 앞 문항과 오답 구성도 같다.",
+          "response": "미반영: comb·sweep W는 품사·문형 단서가 아니라 뜻으로 지워지는 오답은 출제 의도라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

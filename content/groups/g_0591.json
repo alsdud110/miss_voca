@@ -1,0 +1,210 @@
+{
+  "id": "g_0591",
+  "title": "review / preview / interview",
+  "members": [
+    "w_review#s1",
+    "w_preview#s1",
+    "w_interview#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "세 단어 모두 view(보다)에 앞만 다르다. re-(다시) 보는 review는 \"다시 살펴보다(검토하다, 복습하다)\", pre-(미리) 보는 preview는 \"미리 보다\", inter-(서로 마주) 보는 interview는 \"면접하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_review#s1",
+      "point": "다시 살펴보다, 배운 것을 복습하다 (re-)"
+    },
+    {
+      "member": "w_preview#s1",
+      "point": "나오기 전에 먼저 보다 (pre-)"
+    },
+    {
+      "member": "w_interview#s1",
+      "point": "마주 앉아 묻고 답하다 (inter-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0591_m1",
+      "type": "meaning_choice",
+      "target": "w_preview#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "미리 보다",
+          "isAnswer": true,
+          "from": "w_preview#s1",
+          "rationale": "정답. 정식으로 보기 전에 먼저 본다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "복습하다",
+          "isAnswer": false,
+          "from": "w_review#s1",
+          "rationale": "review의 뜻이다. view가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "면접하다",
+          "isAnswer": false,
+          "from": "w_interview#s1",
+          "rationale": "interview의 뜻이다. view가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "막다",
+          "isAnswer": false,
+          "from": "w_prevent#s1",
+          "rationale": "prevent의 뜻이다. pre-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "preview는 \"미리 보다\"다. pre-가 \"미리\"를 나타낸다. 같은 view의 review는 \"복습하다\"다.",
+      "example": {
+        "en": "You can preview the first chapter before buying the book.",
+        "ko": "책을 사기 전에 첫 장을 미리 볼 수 있다.",
+        "surface": "preview"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0591_m2",
+      "type": "meaning_choice",
+      "target": "w_interview#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "면접하다",
+          "isAnswer": true,
+          "from": "w_interview#s1",
+          "rationale": "정답. 마주 앉아 묻고 답하며 사람을 평가한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "복습하다",
+          "isAnswer": false,
+          "from": "w_review#s1",
+          "rationale": "review의 뜻이다. view가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "미리 보다",
+          "isAnswer": false,
+          "from": "w_preview#s1",
+          "rationale": "preview의 뜻이다. view가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "개입하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "intervene과 inter-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "interview는 \"면접하다\"다. inter-(서로)가 마주 본다는 뜻을 담는다. 같은 view의 review는 \"복습하다\"다.",
+      "example": {
+        "en": "The manager interviewed three people for the job.",
+        "ko": "매니저는 그 일자리에 지원한 세 사람을 면접했다.",
+        "surface": "interviewed"
+      },
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0591_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 설명에 review의 \"검토하다\"를 함께 적음(선택지 \"복습하다\"는 실제 뜻이라 유지)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 3차: 그룹 설명에 review의 대표 뜻 \"검토하다\"를 함께 적음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0591_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 설명 수정(q_0591_m1과 같음)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 3차: 그룹 설명에 review의 대표 뜻 \"검토하다\"를 함께 적음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

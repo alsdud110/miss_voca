@@ -1,0 +1,220 @@
+{
+  "id": "g_0706",
+  "title": "assertive / aggressive",
+  "members": [
+    "w_assertive#s1",
+    "w_aggressive#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"적극적인, 강한\"으로 뭉뚱그려 외우기 쉽다. assertive는 자기 생각을 자신 있게 분명히 말하는 것이고, aggressive는 남을 공격하려 드는 것이다.",
+  "comparison": [
+    {
+      "member": "w_assertive#s1",
+      "point": "자기 생각·요구를 자신 있게 분명히 밝히는"
+    },
+    {
+      "member": "w_aggressive#s1",
+      "point": "남을 공격하거나 위협하려 드는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0706_m1",
+      "type": "meaning_choice",
+      "target": "w_assertive#s1",
+      "context": "She is assertive in meetings, stating her views clearly but politely.",
+      "options": [
+        {
+          "id": "a",
+          "text": "자기주장이 분명한",
+          "isAnswer": true,
+          "from": "w_assertive#s1",
+          "rationale": "정답. 자기 생각을 자신 있게 분명히 밝히는 태도다."
+        },
+        {
+          "id": "b",
+          "text": "공격적인",
+          "isAnswer": false,
+          "from": "w_aggressive#s1",
+          "rationale": "aggressive의 뜻이다. 문장의 but politely와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "갖가지의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 assorted의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "보조하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 assist에서 떠올리기 쉬운 함정이다."
+        }
+      ],
+      "explanation": "assertive는 자기 생각과 요구를 자신 있게 분명히 밝히는 태도다. 문장에서 예의는 but politely가 더해 준다. 남을 공격하거나 위협하려 드는 것은 aggressive다.",
+      "example": {
+        "en": "Be assertive and tell your boss you need more time.",
+        "ko": "자기주장을 분명히 해서 상사에게 시간이 더 필요하다고 말해라.",
+        "surface": "assertive"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0706_c1",
+      "type": "cloze_choice",
+      "target": "w_aggressive#s1",
+      "stem": {
+        "en": "The dog suddenly became ____ and bit the mail carrier.",
+        "ko": "그 개가 갑자기 공격적으로 변해 집배원을 물었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "aggressive",
+          "isAnswer": true,
+          "from": "w_aggressive#s1",
+          "rationale": "정답. 남을 공격하려 드는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "assertive",
+          "isAnswer": false,
+          "from": "w_assertive#s1",
+          "rationale": "자기 생각을 적극적으로 드러내는 태도라, 집배원을 문 공격 행동 자체를 뜻하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "attentive",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"주의 깊은\"이라 물었다는 결과와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "agreeable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"상냥한\"이라 물었다는 결과와 부딪친다."
+        }
+      ],
+      "explanation": "bit the mail carrier가 단서다. 남을 공격하려 드는 것은 aggressive다. assertive는 자기 뜻을 분명히 드러내는 태도를 말한다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0706_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: assertive는 자신감 있게 자기주장을 펼친다는 뜻이며 예의나 상대 존중이 반드시 포함되는 것은 아니다. 이 문장에서는 politely가 그 의미를 추가한다.; W: 갖가지의와 보조하는은 회의에서 의견을 밝히는 태도와 관련성이 낮아 쉽게 제거된다.",
+          "response": "일부: X5 반영. W(갖가지의·보조하는)는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: assertive 뜻풀이에서 \"예의·존중\"을 필수 요소로 넣은 부분을 뺌(그룹·해설)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: assertive 뜻풀이에서 \"예의·존중\"을 필수 요소로 넣은 부분을 뺌(그룹·해설)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0706_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: assertive는 개의 행동이나 기질에도 실제로 쓰인다. 예의를 지키며 생각을 말하는 사람에게만 적용되는 단어가 아니다.; X5: assertive의 핵심 의미에 예의와 상대 존중을 필수 조건으로 넣었다.; X8: 개가 집배원을 물었다는 직접적인 단서로 aggressive를 고르는 문제는 advanced로 보기 어렵다.",
+          "response": "반영: 해설 수정, 난이도 intermediate"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: assertive 오답 해설에서 \"예의\" 조건을 빼고, 직접 단서가 있는 쉬운 문항이라 intermediate로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: assertive 오답 해설에서 \"예의\" 조건을 빼고, 직접 단서가 있는 쉬운 문항이라 intermediate로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

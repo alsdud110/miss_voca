@@ -1,0 +1,220 @@
+{
+  "id": "g_0713",
+  "title": "confide / confess",
+  "members": [
+    "w_confide#s1",
+    "w_confess#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"털어놓다\"로 옮기기도 해 헷갈린다. confide는 믿는 사람에게 비밀·고민을 말하는 것이고, confess는 잘못이나 죄를 인정하는 것이다.",
+  "comparison": [
+    {
+      "member": "w_confide#s1",
+      "point": "믿는 사람에게 비밀·고민을 말하다"
+    },
+    {
+      "member": "w_confess#s1",
+      "point": "자기 잘못이나 죄를 인정하고 말하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0713_m1",
+      "type": "meaning_choice",
+      "target": "w_confide#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "믿고 털어놓다",
+          "isAnswer": true,
+          "from": "w_confide#s1",
+          "rationale": "정답. 믿는 사람에게 비밀이나 고민을 말하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "자백하다",
+          "isAnswer": false,
+          "from": "w_confess#s1",
+          "rationale": "confess의 뜻이다. confide에는 잘못을 인정한다는 뜻이 없다."
+        },
+        {
+          "id": "c",
+          "text": "가두다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 confine의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "확인하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 confirm의 뜻이다."
+        }
+      ],
+      "explanation": "confide는 믿는 사람에게 비밀이나 고민을 털어놓는 것이다. 잘못이나 죄를 인정하고 말하는 것은 confess다.",
+      "example": {
+        "en": "She confided in her sister that she was thinking of quitting.",
+        "ko": "그녀는 일을 그만둘까 고민 중이라고 언니에게 속마음을 털어놓았다.",
+        "surface": "confided"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0713_c1",
+      "type": "cloze_choice",
+      "target": "w_confess#s1",
+      "stem": {
+        "en": "After hours of questioning, the suspect finally ____ that he had stolen the car.",
+        "ko": "몇 시간 동안 신문을 받은 끝에 용의자는 마침내 차를 훔쳤다고 자백했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "confessed",
+          "isAnswer": true,
+          "from": "w_confess#s1",
+          "rationale": "정답. 신문 끝에 자기 죄를 인정하고 말한 것이다."
+        },
+        {
+          "id": "b",
+          "text": "confided",
+          "isAnswer": false,
+          "from": "w_confide#s1",
+          "rationale": "믿는 사람에게 비밀·고민을 털어놓는 것이라, 신문 끝에 죄를 인정한 장면에는 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "concealed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"숨기다\"라 마침내 털어놓았다는 흐름과 반대다."
+        },
+        {
+          "id": "d",
+          "text": "confined",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"가두다\"라 문장 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "suspect와 after hours of questioning이 단서다. 신문 끝에 죄를 인정하는 것은 confess다. confide는 믿는 사람에게 비밀을 털어놓는 것으로, 보통 confide in 사람으로 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0713_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: ‘언니에게 믿고 털어놓았다’는 믿다의 목적어와 털어놓다의 상대가 어색하게 연결된다.",
+          "response": "반영: 번역 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 예문 번역 \"믿고 털어놓았다\"를 \"속마음을 털어놓았다\"로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 예문 번역 \"믿고 털어놓았다\"를 \"속마음을 털어놓았다\"로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0713_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: confide도 범행 사실을 믿는 사람에게 털어놓을 때 쓸 수 있다. 이 문장에서 confided가 부적절한 결정적 이유는 confide to stealing이라는 결합이 표준적이지 않기 때문이다. confirmed 역시 이 뜻으로 confirm to stealing이라고 쓰지 않는다.; X8: confess to doing이라는 동사 결합 방식이 정답을 결정하므로 nuance보다 collocation에 가깝다.",
+          "response": "반영: that절 문장으로 교체해 연어가 아니라 뜻으로 고르게 함"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: confess to doing 결합만으로 정답이 갈리던 문장을 that절로 바꿔 뜻으로 고르게 함. confirmed는 that절에서 성립해 concealed로, conformed는 confined로 교체, intermediate로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: confess to doing 결합만으로 정답이 갈리던 문장을 that절로 바꿔 뜻으로 고르게 함. confirmed는 that절에서 성립해 concealed로, conformed는 confined로 교체, intermediate로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

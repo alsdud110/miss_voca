@@ -1,0 +1,220 @@
+{
+  "id": "g_0745",
+  "title": "exceptionable / exceptional",
+  "members": [
+    "w_exceptionable#s1",
+    "w_exceptional#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "exceptional(뛰어난)과 생김새가 닮아 칭찬하는 말로 짐작하기 쉽다. exception에는 \"이의\"라는 뜻도 있어 exceptionable은 반대로 \"문제 삼을 만한, 불쾌한\"이다.",
+  "comparison": [
+    {
+      "member": "w_exceptionable#s1",
+      "point": "이의를 제기할 만한, 불쾌한"
+    },
+    {
+      "member": "w_exceptional#s1",
+      "point": "보통보다 뛰어난, 이례적인"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0745_m1",
+      "type": "meaning_choice",
+      "target": "w_exceptionable#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "문제 삼을 만한",
+          "isAnswer": true,
+          "from": "w_exceptionable#s1",
+          "rationale": "정답. 이의를 제기할 만하거나 불쾌감을 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "뛰어난",
+          "isAnswer": false,
+          "from": "w_exceptional#s1",
+          "rationale": "닮은 생김새에서 짐작한 함정이다. exceptional의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "흠잡을 데 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "반대말 unexceptionable(흠잡을 데 없는)의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "받아들일 만한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "cept·able 철자가 함께 들어 있는 acceptable에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "exceptionable은 \"문제 삼을 만한, 불쾌한\"이다. exception의 \"이의\"라는 뜻에서 왔다. exceptional과 닮았다고 \"뛰어난\"으로 읽으면 반대가 된다.",
+      "example": {
+        "en": "The comedian removed a few exceptionable jokes before the TV broadcast.",
+        "ko": "그 코미디언은 TV 방송 전에 문제 삼을 만한 농담 몇 개를 뺐다.",
+        "surface": "exceptionable"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0745_c1",
+      "type": "cloze_choice",
+      "target": "w_exceptionable#s1",
+      "stem": {
+        "en": "The station apologized and removed the ____ remarks after hundreds of viewers complained.",
+        "ko": "시청자 수백 명이 항의하자 방송국은 사과하고 문제 삼을 만한 발언을 삭제했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "exceptionable",
+          "isAnswer": true,
+          "from": "w_exceptionable#s1",
+          "rationale": "정답. 항의를 받을 만한 불쾌한 발언이라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "exceptional",
+          "isAnswer": false,
+          "from": "w_exceptional#s1",
+          "rationale": "\"뛰어난, 이례적인\"이라 발언이 비난받을 만하다는 뜻이 없어 항의와 사과가 나온 이유가 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "acceptable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"받아들일 만한\"이라 항의와 사과가 나온 이유가 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "respectable",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"점잖은\"이라 항의와 사과가 나온 내용과 반대다."
+        }
+      ],
+      "explanation": "apologized(사과했다)와 complained(항의했다)가 단서다. 문제 삼을 만한 발언은 exceptionable이고, exceptional은 \"뛰어난, 이례적인\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0745_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: exceptionable에는 -ceptable이라는 연속된 철자가 없다. exceptionable은 -ceptionable로 끝나며 acceptable은 -ceptable로 끝난다.",
+          "response": "반영: \"-ceptable 철자가 같은\"을 \"cept·able 철자가 함께 들어 있는\"으로"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "오답 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: acceptable 오답 해설의 철자 설명 수정(X4)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0745_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: exceptional에는 ‘뛰어난’ 외에 ‘보통과 다른, 이례적인’이라는 뜻도 있다. exceptional remarks를 반드시 칭찬하는 표현으로만 설명하면 오답 배제 근거가 불충분하다.",
+          "response": "반영: exceptional의 \"이례적인\" 뜻을 해설에 넣음. 이례적인 발언은 사과·삭제 이유가 되지 않아 정답은 하나"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "이례적 뜻은 항의·사과 문맥으로 배제됨"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: exceptional 해설에 \"이례적인\" 뜻 반영(X4)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

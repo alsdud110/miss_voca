@@ -1,0 +1,221 @@
+{
+  "id": "g_0730",
+  "title": "picket / placard (피켓)",
+  "members": [
+    "w_picket#s1",
+    "w_placard#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국에서는 시위 때 들고 다니는 글씨 판을 \"피켓\"이라고 한다. 영어 picket은 파업 때 일터 앞에서 항의하거나 동참을 호소하는 \"시위대\"(또는 울타리 말뚝)를 주로 뜻하고, 손에 드는 판은 보통 placard나 sign이라고 한다.",
+  "comparison": [
+    {
+      "member": "w_picket#s1",
+      "point": "파업 때 일터 앞에서 항의하는 시위대 (picket line)"
+    },
+    {
+      "member": "w_placard#s1",
+      "point": "시위 때 들고 다니는 손팻말 (한국어 \"피켓\")"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0730_m1",
+      "type": "meaning_choice",
+      "target": "w_picket#s1",
+      "context": "Striking nurses formed a picket outside the hospital gates.",
+      "options": [
+        {
+          "id": "a",
+          "text": "시위대",
+          "isAnswer": true,
+          "from": "w_picket#s1",
+          "rationale": "정답. 파업 중에 일터 앞에서 항의하거나 파업 동참을 호소하는 사람들이다."
+        },
+        {
+          "id": "b",
+          "text": "손팻말",
+          "isAnswer": false,
+          "from": "w_placard#s1",
+          "rationale": "한국식 \"피켓\"에서 온 함정이다. 간호사들이 손팻말을 이룬다(formed)는 말이 되지 않고, 손팻말은 보통 placard다."
+        },
+        {
+          "id": "c",
+          "text": "천막",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시위 현장에서 떠올리기 쉽지만 천막은 tent다."
+        },
+        {
+          "id": "d",
+          "text": "확성기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시위 현장의 물건이라 떠올리기 쉽지만 확성기는 megaphone이다."
+        }
+      ],
+      "explanation": "파업 중인 간호사들이 병원 정문 앞에 picket을 이뤘다는 문맥이라 picket은 파업 현장에서 항의하는 \"시위대\"다. 한국어 \"피켓\"처럼 손에 드는 판은 영어로 보통 placard다.",
+      "example": {
+        "en": "Workers on the picket line asked drivers not to enter the factory.",
+        "ko": "파업 시위에 참여한 노동자들이 운전자들에게 공장에 들어가지 말아 달라고 했다.",
+        "surface": "picket"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0730_m2",
+      "type": "meaning_choice",
+      "target": "w_placard#s1",
+      "context": "The protesters carried placards that read \"Save Our Forest.\"",
+      "options": [
+        {
+          "id": "a",
+          "text": "손팻말",
+          "isAnswer": true,
+          "from": "w_placard#s1",
+          "rationale": "정답. 시위 때 문구를 적어 들고 다니는 판이다."
+        },
+        {
+          "id": "b",
+          "text": "시위대",
+          "isAnswer": false,
+          "from": "w_picket#s1",
+          "rationale": "picket의 뜻이다. 시위하는 사람들이 시위대를 들고 다닌다는 말이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "전단지",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "글씨가 적힌 종이라 떠올리기 쉽지만 전단지는 leaflet이나 flyer다."
+        },
+        {
+          "id": "d",
+          "text": "확성기",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "시위 현장의 물건이라 떠올리기 쉽지만 확성기는 소리를 키우는 기구(megaphone)이고, placard는 문구를 적어 보여 주는 판이다."
+        }
+      ],
+      "explanation": "시위대가 \"숲을 지키자\"라는 문구를 들고 다녔다는 문맥이라 placard는 \"손팻말\"이다. 한국에서 \"피켓\"이라 부르는 판이 영어로는 보통 placard이고, picket은 파업 \"시위대\"다.",
+      "example": {
+        "en": "A man stood outside the station holding a placard.",
+        "ko": "한 남자가 손팻말을 들고 역 밖에 서 있었다.",
+        "surface": "placard"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0730_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7 picket 뜻 한정·예문 번역 어색, W 천막·확성기",
+          "response": "일부: X7 반영(뜻 설명·예문 번역). W는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "picket 뜻을 \"출입을 막고 지키는\"에서 \"항의하거나 동참을 호소하는\"으로 고침(정답 해설·해설·그룹), 예문 번역 다듬음(X7)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: picket 뜻을 \"출입을 막고 지키는\"에서 \"항의하거나 동참을 호소하는\"으로 고침(정답 해설·해설·그룹), 예문 번역 다듬음(X7)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0730_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4 확성기 문구 단정, W 시위대",
+          "response": "일부: X4 반영. W(시위대)는 picket 뜻 함정이고 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "확성기 선택지 해설의 \"문구가 적혀 있지 않다\" 단정을 고침(X4), 그룹 picket 설명 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 확성기 선택지 해설의 \"문구가 적혀 있지 않다\" 단정을 고침(X4), 그룹 picket 설명 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

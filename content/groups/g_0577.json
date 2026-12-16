@@ -1,0 +1,206 @@
+{
+  "id": "g_0577",
+  "title": "inhale / exhale",
+  "members": [
+    "w_inhale#s1",
+    "w_exhale#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 -hale(숨 쉬다)로 끝나고 앞만 다르다. in-(안으로)이 붙은 inhale은 \"숨을 들이쉬다\", ex-(밖으로)가 붙은 exhale은 \"숨을 내쉬다\"이다.",
+  "comparison": [
+    {
+      "member": "w_inhale#s1",
+      "point": "공기를 몸 안으로 (in-)"
+    },
+    {
+      "member": "w_exhale#s1",
+      "point": "공기를 몸 밖으로 (ex-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0577_m1",
+      "type": "meaning_choice",
+      "target": "w_inhale#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "숨을 들이쉬다",
+          "isAnswer": true,
+          "from": "w_inhale#s1",
+          "rationale": "정답. 공기를 몸 안으로 들이마신다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "숨을 내쉬다",
+          "isAnswer": false,
+          "from": "w_exhale#s1",
+          "rationale": "exhale의 뜻이다. 앞만 달라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "숨을 참다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "숨쉬기와 관련돼 떠올리기 쉬운 오답이다. hold one's breath라고 한다."
+        },
+        {
+          "id": "d",
+          "text": "한숨을 쉬다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "숨쉬기와 관련돼 떠올리기 쉬운 오답이다. sigh라고 한다."
+        }
+      ],
+      "explanation": "inhale은 \"숨을 들이쉬다\"다. in-이 \"안으로\"를 나타낸다. 앞만 다른 exhale은 \"숨을 내쉬다\"다.",
+      "example": {
+        "en": "Inhale slowly through your nose and count to four.",
+        "ko": "코로 천천히 숨을 들이쉬면서 넷까지 세라.",
+        "surface": "Inhale"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0577_c1",
+      "type": "cloze_choice",
+      "target": "w_exhale#s1",
+      "stem": {
+        "en": "Breathe in through your nose, then ____ through your mouth to let the air out.",
+        "ko": "코로 숨을 들이쉰 다음, 입으로 숨을 내쉬어 공기를 내보내라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "exhale",
+          "isAnswer": true,
+          "from": "w_exhale#s1",
+          "rationale": "정답. to let the air out(공기를 내보내다)이 숨을 내쉰다는 단서다."
+        },
+        {
+          "id": "b",
+          "text": "inhale",
+          "isAnswer": false,
+          "from": "w_inhale#s1",
+          "rationale": "\"숨을 들이쉬다\"라서 공기를 내보낸다는 뒷부분과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "exhaust",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지치게 하다, 다 써 버리다\"라서 문장의 뜻과 맞지 않는다. \"(가스를) 배출하다\"라는 뜻도 있지만 그때는 배출할 것을 목적어로 받아 이 빈칸에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "exclaim",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"외치다\"라서 공기를 내보내는 호흡 동작과 맞지 않는다."
+        }
+      ],
+      "explanation": "숨을 들이쉰 다음 공기를 내보내는 동작이라 exhale이 맞다. ex-가 \"밖으로\"이고, in-이 붙은 inhale은 반대로 \"들이쉬다\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0577_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0577_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: exhaust에는 공기나 가스 등을 배출하다는 뜻도 있다. 해당 의미에서는 일반적으로 타동사이므로 이 빈칸에 부적절하다고 설명해야 한다. / W: exclaim은 호흡 동작과 의미상 거리가 멀어 쉽게 제거된다.",
+          "response": "일부: X4 반영(배출 뜻·타동사 용법 명시). W 미반영: 의미로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "exhaust 해설에 \"(가스를) 배출하다\" 뜻과 목적어 필요를 적음. W는 의미로 지워지는 오답이라 미반영"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: exhaust의 배출 뜻과 목적어가 필요한 용법을 해설에 넣음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

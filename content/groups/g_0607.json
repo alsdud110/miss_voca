@@ -1,0 +1,226 @@
+{
+  "id": "g_0607",
+  "title": "implement / supplement / complement",
+  "members": [
+    "w_implement#s1",
+    "w_supplement#s1",
+    "w_complement#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -plement로 끝나고 앞만 다르다. 어원상 \"채우다\"를 뜻하는 라틴어 plere와 이어진다. im-이 붙은 implement는 계획을 \"시행하다\", sup-이 붙은 supplement는 모자란 것을 \"보충하다\", com-(함께)이 붙은 complement는 서로 \"보완하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_implement#s1",
+      "point": "계획·정책을 실제로 시행하다 (im-)"
+    },
+    {
+      "member": "w_supplement#s1",
+      "point": "모자란 것을 덧붙여 보충하다 (sup-)"
+    },
+    {
+      "member": "w_complement#s1",
+      "point": "서로 모자란 점을 채워 보완하다 (com-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0607_m1",
+      "type": "meaning_choice",
+      "target": "w_implement#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "시행하다",
+          "isAnswer": true,
+          "from": "w_implement#s1",
+          "rationale": "정답. 계획이나 정책을 실제로 실행한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "보충하다",
+          "isAnswer": false,
+          "from": "w_supplement#s1",
+          "rationale": "supplement의 뜻이다. -plement가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "보완하다",
+          "isAnswer": false,
+          "from": "w_complement#s1",
+          "rationale": "complement의 뜻이다. 역시 -plement로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "칭찬하다",
+          "isAnswer": false,
+          "from": "w_compliment#s1",
+          "rationale": "compliment의 뜻이다. complement와 소리가 같아 함께 떠올리기 쉽다."
+        }
+      ],
+      "explanation": "implement는 계획·정책을 \"시행하다\"다. 명사로는 \"도구\"라는 뜻이다. 끝이 같은 supplement는 \"보충하다\", complement는 \"보완하다\"다.",
+      "example": {
+        "en": "The school will implement the new rules next month.",
+        "ko": "학교는 다음 달에 새 규칙을 시행한다.",
+        "surface": "implement"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0607_m2",
+      "type": "meaning_choice",
+      "target": "w_supplement#s1",
+      "context": "He supplements his income by driving a taxi at night.",
+      "options": [
+        {
+          "id": "a",
+          "text": "보충하다",
+          "isAnswer": true,
+          "from": "w_supplement#s1",
+          "rationale": "정답. 모자란 것을 덧붙여 채운다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "시행하다",
+          "isAnswer": false,
+          "from": "w_implement#s1",
+          "rationale": "implement의 뜻이다. -plement가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "칭찬하다",
+          "isAnswer": false,
+          "from": "w_compliment#s1",
+          "rationale": "compliment의 뜻이다. 철자가 닮아 떠올리기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "대체하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "supplant와 sup-이 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "supplement는 모자란 것을 덧붙여 \"보충하다\"다. 명사로는 \"보충제\"다. 끝이 같은 implement는 \"시행하다\"다.",
+      "example": {
+        "en": "She supplements her diet with vitamins.",
+        "ko": "그녀는 비타민으로 부족한 영양을 보충한다.",
+        "surface": "supplements"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0607_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: ‘채우다’에 해당하는 라틴어 어근은 ple이며 -ment는 명사 형성 요소다. -plement 전체를 ‘채우다’라는 어근으로 설명하면 형태소 분석이 부정확해진다.",
+          "response": "반영: 그룹 어원 설명 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 어원 설명: -plement 전체가 아니라 plere(채우다)로 바로잡음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 어원 설명: -plement 전체가 아니라 plere(채우다)로 바로잡음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0607_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: -plement 전체가 ‘채우다’를 뜻하는 어근은 아니다. ple와 명사 형성 요소 -ment를 구별해야 한다.",
+          "response": "반영: 그룹 어원 설명 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 어원 설명: -plement 전체가 아니라 plere(채우다)로 바로잡음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 어원 설명: -plement 전체가 아니라 plere(채우다)로 바로잡음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

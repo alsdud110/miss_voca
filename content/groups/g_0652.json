@@ -1,0 +1,219 @@
+{
+  "id": "g_0652",
+  "title": "hold / keep",
+  "members": [
+    "w_hold#s4",
+    "w_keep#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "hold와 keep은 둘 다 \"유지하다, 지니다\"로 외워 섞어 쓰기 쉽다. 숨을 \"참다\"는 hold, 일기를 \"쓰다\"는 keep과 짝을 이룬다.",
+  "comparison": [
+    {
+      "member": "w_hold#s4",
+      "point": "hold your breath: 숨을 참다"
+    },
+    {
+      "member": "w_keep#s2",
+      "point": "keep a diary: 일기를 (꾸준히) 쓰다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0652_c1",
+      "type": "cloze_choice",
+      "target": "w_hold#s4",
+      "stem": {
+        "en": "Try to ____ your breath for ten seconds under the water.",
+        "ko": "물속에서 10초 동안 숨을 참아 봐."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "hold",
+          "isAnswer": true,
+          "from": "w_hold#s4",
+          "rationale": "정답. hold your breath는 \"숨을 참다\"다."
+        },
+        {
+          "id": "b",
+          "text": "keep",
+          "isAnswer": false,
+          "from": "w_keep#s2",
+          "rationale": "\"유지하다\"로 떠올리기 쉽지만 숨을 참는다는 뜻으로는 keep을 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "carry",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"나르다, 지니다\"라서 숨과는 짝이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "raise",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"올리다\"라서 숨을 참는다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "숨을 \"참다\"는 hold your breath다. 비슷하게 \"유지하다\"로 외우는 keep은 일기(keep a diary)와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0652_c2",
+      "type": "cloze_choice",
+      "target": "w_keep#s2",
+      "stem": {
+        "en": "She has ____ a diary since she was ten.",
+        "ko": "그녀는 열 살 때부터 일기를 써 왔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "kept",
+          "isAnswer": true,
+          "from": "w_keep#s2",
+          "rationale": "정답. keep a diary는 \"일기를 꾸준히 쓰다\"다."
+        },
+        {
+          "id": "b",
+          "text": "held",
+          "isAnswer": false,
+          "from": "w_hold#s4",
+          "rationale": "hold a diary는 일기장을 손에 든다는 뜻일 뿐 일기를 꾸준히 쓴다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "taken",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "take a diary는 일기장을 가져간다는 뜻일 뿐 일기를 꾸준히 쓴다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "drawn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"그리다\"라서 일기를 쓴다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "일기를 꾸준히 \"쓰다\"는 keep a diary다. 한국어 \"쓰다\"에 끌리기 쉽지만 짝은 keep이다. hold는 숨(hold your breath)과 짝을 이룬다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0652_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: keep your breath for something처럼 숨을 아끼라는 뜻으로 keep과 breath를 함께 쓰기도 한다. keep your breath 자체를 불가능하다고 해서는 안 된다. / W: raise는 물속에서 잠시 숨을 참는다는 문맥과 의미상 연결이 약하다.",
+          "response": "일부: keep 해설 한정. raise W는 뜻으로 지워지는 오답이라 출제 의도로 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "keep 해설을 \"숨을 참는다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: keep 해설을 \"숨을 참는다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0652_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: hold a diary는 일기장을 손에 들다는 뜻으로, take a diary는 일기장을 가져가다는 뜻으로 자연스럽게 쓰인다. 두 동사 모두 diary와 결합하지 않는다는 설명은 틀리다.",
+          "response": "반영: held·taken 해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "held·taken 해설을 \"들다·가져가다일 뿐 꾸준히 쓴다는 뜻이 아니다\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: held·taken 해설을 \"들다·가져가다일 뿐 꾸준히 쓴다는 뜻이 아니다\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

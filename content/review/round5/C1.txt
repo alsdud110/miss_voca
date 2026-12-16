@@ -1,0 +1,427 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0630 | make / do | 원인 collocation
+혼동 이유: 둘 다 한국어로 "하다"라서 아무 쪽이나 쓰기 쉽다. 실수(mistake)는 make, 설거지(the dishes)는 do와 짝을 짓는다.
+비교: make = make a mistake: 실수를 하다 / do = do the dishes: 설거지를 하다
+
+[q_0630_c1] 빈칸 · basic
+문제: Try not to ____ the same mistake again.
+번역: 같은 실수를 다시 하지 않도록 해.
+  ★1. make — 정답. mistake(실수)는 make와 짝을 지어 make a mistake라고 한다.
+   2. do — "하다"라서 떠올리기 쉽지만 do a mistake라고 하지 않는다.
+   3. have — "하다·가지다"로 떠올릴 수 있지만 have a mistake는 "실수를 하다"의 뜻으로 쓰지 않는다.
+   4. take — "하다"로 옮기는 take a walk 같은 표현에서 온 함정이다. take a mistake라고 하지 않는다.
+해설: "실수를 하다"는 make a mistake로 굳어 있다. 한국어 "하다"만 보고 do를 고르기 쉽지만, do는 설거지·숙제 같은 일과 짝을 짓는다.
+
+[q_0630_c2] 빈칸 · basic
+문제: After dinner, it's my turn to ____ the dishes.
+번역: 저녁 식사 후에는 내가 설거지할 차례다.
+  ★1. do — 정답. 설거지는 do the dishes라고 한다.
+   2. make — "하다"라서 떠올리기 쉽지만 make the dishes라고 하지 않는다.
+   3. have — "하다"로 떠올릴 수 있지만 have the dishes는 설거지한다는 뜻이 아니다.
+   4. play — "하다"로 옮기는 play soccer에서 온 함정이다. 설거지에는 쓰지 않는다.
+해설: 설거지·빨래 같은 집안일은 do와 짝을 짓는다(do the dishes). make는 실수·소음처럼 무언가를 만들어 내는 쪽에 쓴다.
+--------------------------------------------------------------------
+그룹 g_0631 | play / do | 원인 collocation
+혼동 이유: 한국어로는 "피아노를 치다", "요가를 하다"처럼 동사가 제각각이라 영어 짝을 틀리기 쉽다. 악기는 play the piano, 요가처럼 공을 쓰지 않는 운동은 do와 짝을 짓는다.
+비교: play = play the piano: 악기를 연주하다 / do = do yoga: 요가를 하다
+
+[q_0631_c1] 빈칸 · basic
+문제: My sister ____ the piano at church every Sunday.
+번역: 언니는 일요일마다 교회에서 피아노를 친다.
+  ★1. plays — 정답. 악기 연주는 play the piano처럼 play를 쓴다.
+   2. does — "하다"로 떠올리기 쉽지만 악기에는 do를 쓰지 않는다.
+   3. hits — "치다"를 그대로 옮긴 함정이다. hit the piano는 피아노를 때린다는 말이 된다.
+   4. makes — "하다·만들다"로 떠올릴 수 있지만 악기 연주에는 쓰지 않는다.
+해설: 악기를 연주할 때는 play를 쓴다. 한국어 "치다"를 옮겨 hit을 쓰거나 "하다"로 do를 쓰면 틀린다. do는 요가 같은 운동과 짝을 짓는다.
+
+[q_0631_c2] 빈칸 · basic
+문제: I ____ yoga every morning to stay healthy.
+번역: 나는 건강을 지키려고 매일 아침 요가를 한다.
+  ★1. do — 정답. 요가·태권도처럼 공을 쓰지 않는 운동은 do와 짝을 짓는다.
+   2. play — 축구·피아노에 쓰는 play에서 온 함정이다. play yoga라고 하지 않는다.
+   3. make — "하다"로 떠올릴 수 있지만 make yoga라고 하지 않는다.
+   4. go — "요가하러 가다"에서 온 함정이다. go는 바로 yoga를 목적어로 받지 않는다.
+해설: 요가는 do yoga라고 한다. 축구·야구 같은 공놀이와 악기에는 play를 쓰지만 요가에는 쓰지 않는다.
+--------------------------------------------------------------------
+그룹 g_0632 | heavy / strong | 원인 collocation
+혼동 이유: 한국어로는 "비가 세다", "커피가 세다(진하다)"처럼 둘 다 "센"으로 말할 수 있다. 영어로 많이 오는 비는 heavy rain, 진한 커피는 strong coffee다.
+비교: heavy = heavy rain: 많이 오는 비, 폭우 / strong = strong coffee: 진한 커피
+
+[q_0632_c1] 빈칸 · basic
+문제: We had ____ rain all night, and the river flooded.
+번역: 밤새 비가 많이 와서 강이 넘쳤다.
+  ★1. heavy — 정답. 비가 많이 오는 것은 heavy rain이라고 한다.
+   2. strong — "센 비"를 옮긴 함정이다. 비에는 strong을 쓰지 않는다.
+   3. thick — "굵은 빗줄기"에서 떠올릴 수 있지만 thick rain이라고 하지 않는다.
+   4. high — "강수량이 높다"에서 온 함정이다. high rain이라고 하지 않는다.
+해설: 비가 많이 오는 것은 heavy rain이다. 한국어로 "센 비"라고 해서 strong을 쓰면 틀린다. strong은 커피·차가 진할 때 쓴다.
+
+[q_0632_c2] 빈칸 · basic
+문제: I can't sleep if I drink ____ coffee at night.
+번역: 나는 밤에 진한 커피를 마시면 잠을 못 잔다.
+  ★1. strong — 정답. 진한 커피는 strong coffee라고 한다.
+   2. heavy — 비에 쓰는 heavy에서 온 함정이다. heavy coffee라고 하지 않는다.
+   3. deep — "깊은 맛"에서 떠올릴 수 있지만 deep coffee라고 하지 않는다.
+   4. high — "카페인이 높다"에서 온 함정이다. high coffee라고 하지 않는다.
+해설: 커피·차가 진한 것은 strong이다. heavy는 비·눈이 많이 올 때 쓰고 커피에는 쓰지 않는다.
+--------------------------------------------------------------------
+그룹 g_0633 | heavy / high | 원인 collocation
+혼동 이유: "담배를 많이 피운다", "열이 높다"처럼 한국어로는 정도를 "많이·높다"로 말한다. 영어로 담배를 많이 피우는 사람은 heavy smoker, 높은 열은 high fever다.
+비교: heavy = a heavy smoker: 담배를 많이 피우는 사람 / high = a high fever: 높은 열
+
+[q_0633_c1] 빈칸 · basic
+문제: The baby has a ____ fever, so we're taking her to the hospital.
+번역: 아기가 열이 높아서 병원에 데려가는 중이다.
+  ★1. high — 정답. 높은 열은 a high fever라고 한다.
+   2. heavy — "심한"이라는 뜻에서 떠올릴 수 있지만 heavy fever라고 하지 않는다.
+   3. strong — "센 열"을 옮긴 함정이다. strong fever라고 하지 않는다.
+   4. tall — "높은"을 키 큰 쪽으로 옮긴 함정이다. tall은 키·건물에 쓴다.
+해설: 열이 높을 때는 a high fever라고 한다. heavy는 담배·술을 많이 하는 사람(a heavy smoker)에 쓰고 열에는 쓰지 않는다.
+
+[q_0633_c2] 빈칸 · basic
+문제: My uncle is a ____ smoker; he smokes two packs a day.
+번역: 삼촌은 담배를 많이 피운다. 하루에 두 갑을 피운다.
+  ★1. heavy — 정답. 담배를 많이 피우는 사람은 a heavy smoker라고 한다.
+   2. high — 열에 쓰는 high에서 온 함정이다. high smoker라고 하지 않는다.
+   3. strong — "센 담배"에서 떠올릴 수 있지만 사람을 strong smoker라고 하지 않는다.
+   4. deep — "깊이 빠진"에서 떠올릴 수 있지만 deep smoker라고 하지 않는다.
+해설: 담배·술을 많이 하는 사람은 heavy를 붙여 a heavy smoker, a heavy drinker라고 한다. high는 열·온도·가격처럼 수치가 높을 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0634 | brush / wash | 원인 collocation
+혼동 이유: 한국어로는 이를 "닦다", 얼굴을 "씻다"라고 해서 둘 다 깨끗이 한다는 말로 느껴진다. 영어로 이는 brush, 얼굴·손은 wash와 짝을 짓는다.
+비교: brush = brush your teeth: 칫솔로 이를 닦다 / wash = wash your face: 물로 얼굴을 씻다
+
+[q_0634_c1] 빈칸 · basic
+문제: Don't forget to ____ your teeth before bed.
+번역: 자기 전에 이 닦는 것을 잊지 마.
+  ★1. brush — 정답. 칫솔로 이를 닦는 것은 brush your teeth라고 한다.
+   2. wash — "씻다"에서 온 함정이다. 이를 닦는 데는 wash를 쓰지 않는다.
+   3. comb — "빗질하다"라서 머리카락에 쓴다. 이에는 쓰지 않는다.
+   4. sweep — "쓸다"라서 바닥을 비로 쓸 때 쓴다. 이에는 쓰지 않는다.
+해설: 이를 닦을 때는 칫솔(brush)로 닦으므로 brush your teeth라고 한다. wash는 물로 얼굴·손을 씻을 때 쓴다.
+
+[q_0634_c2] 빈칸 · basic
+문제: I ____ my face with cold water every morning.
+번역: 나는 매일 아침 찬물로 세수를 한다.
+  ★1. wash — 정답. 물로 얼굴을 씻는 것은 wash your face라고 한다.
+   2. brush — 이에 쓰는 brush에서 온 함정이다. 물로 얼굴을 씻는 데는 쓰지 않는다.
+   3. comb — "빗질하다"라서 머리카락에 쓴다. 얼굴에는 쓰지 않는다.
+   4. sweep — "쓸다"라서 바닥에 쓴다. 얼굴에는 쓰지 않는다.
+해설: 물로 얼굴을 씻는 것은 wash your face다. brush는 솔로 문지르는 것이라 이(teeth)나 머리카락에 쓴다.
+--------------------------------------------------------------------
+그룹 g_0635 | ride / drive | 원인 collocation
+혼동 이유: 한국어로는 자전거도 차도 "타다"라고 한다. 영어로 자전거·말처럼 올라타서 모는 것은 ride, 차·택시를 운전하는 것은 drive다.
+비교: ride = ride a bike: 자전거를 타다(올라타서 몬다) / drive = drive a car: 차를 운전하다
+
+[q_0635_c1] 빈칸 · basic
+문제: My little sister learned to ____ a bike last summer.
+번역: 여동생은 지난여름에 자전거 타는 법을 배웠다.
+  ★1. ride — 정답. 자전거를 타는 것은 ride a bike라고 한다.
+   2. drive — "몰다"에서 온 함정이다. 자전거에는 drive를 쓰지 않는다.
+   3. take — "버스를 타다(take a bus)"에서 온 함정이다. 자전거 타는 법을 배운다는 뜻이 되지 않는다.
+   4. get — "타다(get on)"에서 떠올릴 수 있지만 learned to get a bike는 자전거를 산다는 쪽으로 읽혀 문맥에 맞지 않는다.
+해설: 자전거·오토바이·말처럼 올라타서 직접 모는 것은 ride다. drive는 차·버스·택시처럼 운전대를 잡고 운전할 때 쓴다.
+
+[q_0635_c2] 빈칸 · basic
+문제: My uncle ____ a taxi for a living.
+번역: 삼촌은 택시를 운전해서 생계를 꾸린다.
+  ★1. drives — 정답. for a living(생계로)이 있어 택시를 모는 직업이다. drive a taxi라고 한다.
+   2. rides — "타다"에서 온 함정이다. 택시 운전을 직업으로 한다는 뜻이 되지 않는다.
+   3. takes — "택시를 타다(take a taxi)"에서 온 함정이다. 손님으로 타는 것이라 for a living과 맞지 않는다.
+   4. gets — "잡다·타다"로 떠올릴 수 있지만 택시를 모는 직업이라는 뜻이 되지 않는다.
+해설: for a living(생계로)이 있어 택시를 모는 일이다. 차·택시를 운전하는 것은 drive다. ride는 자전거·말처럼 올라타서 모는 것에 쓴다.
+--------------------------------------------------------------------
+그룹 g_0636 | watch / look | 원인 collocation
+혼동 이유: 둘 다 한국어로 "보다"다. 움직이는 화면을 지켜보는 TV는 watch, 무언가에 눈을 돌려 볼 때는 look at으로 짝을 짓는다.
+비교: watch = watch TV: 움직이는 것을 지켜보다 / look = look at ~: ~을 쳐다보다(at이 필요)
+
+[q_0636_c1] 빈칸 · basic
+문제: We ____ TV together after dinner every night.
+번역: 우리는 매일 밤 저녁을 먹고 함께 TV를 본다.
+  ★1. watch — 정답. TV를 보는 것은 watch TV라고 한다.
+   2. look — "보다"에서 온 함정이다. look은 at 없이 TV를 목적어로 받지 않는다.
+   3. see — "보다"라서 떠올리기 쉽지만 TV를 시청한다는 뜻으로 see TV라고 하지 않는다.
+   4. show — "보여 주다"라서 TV를 함께 본다는 뜻이 되지 않는다.
+해설: TV처럼 움직이는 화면을 지켜볼 때는 watch를 쓴다. look은 at과 함께 무언가에 눈을 돌릴 때 쓴다.
+
+[q_0636_c2] 빈칸 · basic
+문제: Hey, ____ at this photo of my new puppy!
+번역: 야, 우리 집 새 강아지 사진 좀 봐!
+  ★1. look — 정답. 무언가에 눈을 돌려 보라고 할 때는 look at이다.
+   2. watch — "보다"에서 온 함정이다. watch는 at과 짝을 짓지 않는다.
+   3. see — "보다"라서 떠올리기 쉽지만 see는 at과 짝을 짓지 않는다.
+   4. show — "보여 주다"라서 at과 짝을 짓지 않는다.
+해설: 빈칸 뒤 at이 단서다. "~을 보다"에서 at과 짝을 짓는 것은 look이다. watch는 at 없이 TV·경기처럼 움직이는 것을 지켜볼 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0637 | fast / quick | 원인 collocation
+혼동 이유: 둘 다 한국어로 "빠른"이다. 패스트푸드는 fast food로 굳어 있고, "잠깐 하나 물어볼게"는 a quick question이다. 짝이 정해져 있어 바꿔 쓰지 않는다.
+비교: fast = fast food: 패스트푸드(굳은 표현) / quick = a quick question: 잠깐이면 되는 질문
+
+[q_0637_c1] 빈칸 · basic
+문제: Burgers and fries are typical ____ food.
+번역: 햄버거와 감자튀김은 대표적인 패스트푸드다.
+  ★1. fast — 정답. 패스트푸드는 fast food로 굳어 있다.
+   2. quick — "빠른"이라 떠올리기 쉽지만 패스트푸드를 quick food라고 하지 않는다.
+   3. early — "빨리·일찍"에서 온 함정이다. early food라고 하지 않는다.
+   4. rapid — "빠른"이라 떠올릴 수 있지만 rapid food라고 하지 않는다.
+해설: 패스트푸드는 fast food로 굳은 말이다. quick도 "빠른"이지만 이 자리에 쓰지 않는다. quick은 a quick question처럼 잠깐이면 끝나는 일에 쓴다.
+
+[q_0637_c2] 빈칸 · basic
+문제: Can I ask you a ____ question before class?
+번역: 수업 전에 잠깐 하나 물어봐도 될까?
+  ★1. quick — 정답. 잠깐이면 되는 질문은 a quick question이라고 한다.
+   2. fast — "빠른"에서 온 함정이다. fast question이라고 하지 않는다.
+   3. early — "빨리"에서 온 함정이다. 앞의 a와도 맞지 않고 이른 질문이라는 뜻도 어색하다.
+   4. rapid — "빠른"이라 떠올릴 수 있지만 rapid question이라고 하지 않는다.
+해설: 잠깐이면 끝나는 질문은 a quick question이다. quick은 걸리는 시간이 짧은 일에 붙고, fast는 fast food처럼 정해진 짝이나 속도 자체에 쓴다.
+--------------------------------------------------------------------
+그룹 g_0638 | early / fast | 원인 collocation
+혼동 이유: 한국어 "빨리"는 "빨리 일어나(일찍)"와 "빨리 말해(속도)"에 다 쓴다. 영어로 시간이 이른 것은 early, 속도가 빠른 것은 fast다.
+비교: early = early morning: 시간이 이른 / fast = talk fast: 속도가 빠르게
+
+[q_0638_c1] 빈칸 · basic
+문제: The park is quiet and peaceful in the ____ morning.
+번역: 공원은 이른 아침에 조용하고 평화롭다.
+  ★1. early — 정답. 이른 아침은 the early morning이라고 한다.
+   2. fast — "빨리"에서 온 함정이다. 속도를 말하는 fast는 아침과 짝을 짓지 않는다.
+   3. quick — "빠른"에서 온 함정이다. quick morning이라고 하지 않는다.
+   4. rapid — "빠른"이라 떠올릴 수 있지만 rapid morning이라고 하지 않는다.
+해설: 시간이 이른 것은 early다(the early morning). fast·quick은 속도나 걸리는 시간이 짧은 것을 말해 아침과 짝을 짓지 않는다.
+
+[q_0638_c2] 빈칸 · basic
+문제: Please don't talk so ____. I can't understand you.
+번역: 그렇게 빨리 말하지 마. 무슨 말인지 모르겠어.
+  ★1. fast — 정답. 말하는 속도가 빠른 것은 talk fast라고 한다.
+   2. early — "빨리"를 "일찍"으로 옮긴 함정이다. 너무 일찍 말한다는 뜻은 뒤 문장과 맞지 않는다.
+   3. soon — "곧"이라 시간에 쓴다. 말하는 속도와 맞지 않는다.
+   4. rapid — 형용사 "빠른"이라 talk 뒤에서 부사처럼 쓰지 않는다.
+해설: 뒤 문장 "못 알아듣겠다"가 단서다. 말하는 속도가 빠른 것은 fast다. early는 시간이 이른 것이라 이 문장과 맞지 않는다.
+--------------------------------------------------------------------
+그룹 g_0639 | big / large | 원인 collocation
+혼동 이유: 둘 다 한국어로 "큰"이다. 형·언니는 big brother/sister로 굳어 있고, 옷 치수 "라지"는 large다. 바꿔 쓰면 어색하다.
+비교: big = big brother/sister: 손위 형제 / large = in a large: 라지 사이즈로
+
+[q_0639_c1] 빈칸 · basic
+문제: My ____ brother is three years older than me.
+번역: 우리 형은 나보다 세 살 많다.
+  ★1. big — 정답. 손위 형제는 big brother/sister라고 한다.
+   2. large — "큰"에서 온 함정이다. 형을 large brother라고 하지 않는다.
+   3. high — "높은"이라 나이·지위가 높다는 데서 떠올릴 수 있지만 high brother라고 하지 않는다.
+   4. wide — "넓은"이라 사람의 손위를 나타내지 않는다.
+해설: "older than me"가 단서다. 손위 형제는 big brother로 굳어 있다. large도 "큰"이지만 형제에는 쓰지 않고 옷 치수(large) 같은 데 쓴다.
+
+[q_0639_c2] 빈칸 · basic
+문제: This shirt is a medium. Do you have it in a ____?
+번역: 이 셔츠는 미디엄이네요. 라지 사이즈 있나요?
+  ★1. large — 정답. 옷 치수 라지는 large다. in a large는 "라지 사이즈로"다.
+   2. big — "큰"에서 온 함정이다. 옷 치수 이름으로 big을 쓰지 않는다.
+   3. wide — "넓은"이라 옷 치수 이름이 아니다.
+   4. high — "높은"이라 옷 치수 이름이 아니다.
+해설: 앞의 a medium이 단서다. 옷 치수는 small·medium·large로 부른다. big도 "큰"이지만 치수 이름으로 쓰지 않는다.
+--------------------------------------------------------------------
+그룹 g_0640 | become / go | 원인 collocation
+혼동 이유: 둘 다 한국어로 "되다"로 옮겨진다. 직업·신분이 되는 것은 become, 일이 "잘못되다"는 go wrong으로 짝을 짓는다.
+비교: become = become a doctor: 의사가 되다 / go = go wrong: 일이 잘못되다
+
+[q_0640_c1] 빈칸 · basic
+문제: She wants to ____ a doctor when she grows up.
+번역: 그녀는 커서 의사가 되고 싶어 한다.
+  ★1. become — 정답. 직업을 갖게 되는 것은 become a doctor라고 한다.
+   2. go — "되다"로 옮기는 go wrong에서 온 함정이다. go a doctor라고 하지 않는다.
+   3. turn — "변하다"에서 온 함정이다. turn은 a doctor처럼 관사 붙은 직업 명사를 바로 받지 않는다.
+   4. come — "오다"라서 의사가 된다는 뜻이 되지 않는다.
+해설: 커서 어떤 직업을 갖게 되는 것은 become이다. go도 "되다"로 옮겨지지만 go wrong처럼 상태 변화에 쓰고 직업 명사와 짝을 짓지 않는다.
+
+[q_0640_c2] 빈칸 · basic
+문제: Everything ____ wrong on my first day at the new school.
+번역: 새 학교 첫날에 모든 게 잘못됐다.
+  ★1. went — 정답. 일이 잘못되는 것은 go wrong이라고 한다.
+   2. became — "되다"에서 온 함정이다. become wrong이라고 하지 않는다.
+   3. got — "되다"로 옮기는 get angry에서 온 함정이다. 일이 잘못된다는 뜻으로 get wrong이라고 하지 않는다.
+   4. turned — "변하다"에서 온 함정이다. turn wrong이라고 하지 않는다.
+해설: "잘못되다"는 go wrong으로 굳어 있다. become은 a doctor처럼 직업·신분이 될 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0641 | catch / hold | 원인 collocation
+혼동 이유: "감기에 걸리다", "손을 잡다"처럼 한국어 동사가 달라 영어 짝을 거꾸로 짐작하기 쉽다. 감기는 catch a cold, 손을 잡는 것은 hold hands다.
+비교: catch = catch a cold: 감기에 걸리다 / hold = hold hands: 손을 잡고 있다
+
+[q_0641_c1] 빈칸 · basic
+문제: I ____ a cold after walking home in the rain.
+번역: 빗속에 걸어서 집에 온 뒤 감기에 걸렸다.
+  ★1. caught — 정답. 감기에 걸리는 것은 catch a cold라고 한다.
+   2. held — "잡다"에서 온 함정이다. hold a cold라고 하지 않는다.
+   3. kept — "가지고 있다"에서 떠올릴 수 있지만 keep a cold라고 하지 않는다.
+   4. fell — "병에 걸리다(fall ill)"에서 온 함정이다. fall은 a cold를 목적어로 받지 않는다.
+해설: 감기에 걸리는 것은 catch a cold다. hold는 손으로 잡고 있는 것이라 병과 짝을 짓지 않는다.
+
+[q_0641_c2] 빈칸 · basic
+문제: The two children ____ hands as they crossed the street.
+번역: 두 아이는 손을 잡고 길을 건넜다.
+  ★1. held — 정답. 손을 잡고 있는 것은 hold hands라고 한다.
+   2. caught — "잡다"에서 온 함정이다. 날아오는 것을 잡는 catch는 손을 맞잡는다는 뜻이 아니다.
+   3. kept — "유지하다"에서 떠올릴 수 있지만 keep hands라고 하지 않는다.
+   4. carried — "들고 가다"라서 손을 맞잡는다는 뜻이 아니다.
+해설: 손을 맞잡고 있는 것은 hold hands다. catch도 "잡다"지만 날아오는 공을 받거나 감기에 걸릴 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0642 | make / cook | 원인 collocation
+혼동 이유: 한국어로 커피를 "타다"와 음식을 "하다·만들다"가 섞이기 쉽다. 커피·차는 make coffee, 고기처럼 불로 익히는 것은 cook이다.
+비교: make = make coffee: 커피를 타다 / cook = cook pork: 돼지고기를 익히다
+
+[q_0642_c1] 빈칸 · basic
+문제: Could you ____ me a cup of coffee?
+번역: 커피 한 잔 타 줄 수 있어?
+  ★1. make — 정답. 커피·차를 타는 것은 make coffee라고 한다.
+   2. cook — "요리하다"에서 온 함정이다. 커피에는 cook을 쓰지 않는다.
+   3. boil — "물을 끓이다"에서 온 함정이다. boil me a cup of coffee라고 하지 않는다.
+   4. bake — "굽다"라서 빵·과자에 쓴다. 커피에는 쓰지 않는다.
+해설: 커피·차를 타는 것은 make다. cook은 불로 음식을 익힐 때 쓰고 음료에는 쓰지 않는다.
+
+[q_0642_c2] 빈칸 · basic
+문제: Pork must be ____ well before you eat it.
+번역: 돼지고기는 먹기 전에 잘 익혀야 한다.
+  ★1. cooked — 정답. 고기를 불로 익히는 것은 cook이다.
+   2. made — "만들다"에서 온 함정이다. 고기를 익힌다는 뜻이 되지 않는다.
+   3. brewed — "(커피·차를) 우려내다"라서 고기에는 쓰지 않는다.
+   4. kept — "보관하다"라서 먹기 전에 익혀야 한다는 문맥과 맞지 않는다.
+해설: "before you eat it"이 단서다. 고기를 불로 익히는 것은 cook이다. make는 커피·차를 타거나 무언가를 만들 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0643 | speak / say | 원인 collocation
+혼동 이유: 둘 다 한국어로 "말하다"다. 언어를 구사하는 것은 speak English처럼 speak, "고맙다·안녕" 같은 말을 입 밖에 내는 것은 say thank you처럼 say다.
+비교: speak = speak English: 언어를 하다 / say = say thank you: (어떤 말을) 하다
+
+[q_0643_c1] 빈칸 · basic
+문제: My grandmother can ____ three languages.
+번역: 우리 할머니는 3개 국어를 하신다.
+  ★1. speak — 정답. 언어를 할 줄 아는 것은 speak English처럼 speak다.
+   2. say — "말하다"에서 온 함정이다. say three languages라고 하지 않는다.
+   3. tell — "말해 주다"에서 온 함정이다. 언어를 목적어로 받지 않는다.
+   4. chat — "수다 떨다"라서 언어를 목적어로 받지 않는다.
+해설: 언어를 할 줄 아는 것은 speak다. say는 "thank you"처럼 어떤 말 자체를 입 밖에 낼 때 쓴다.
+
+[q_0643_c2] 빈칸 · basic
+문제: Don't forget to ____ thank you to the bus driver.
+번역: 버스 기사님께 고맙다고 말하는 것 잊지 마.
+  ★1. say — 정답. 고맙다는 말을 하는 것은 say thank you라고 한다.
+   2. speak — "말하다"에서 온 함정이다. speak는 thank you 같은 말을 목적어로 받지 않는다.
+   3. tell — "말해 주다"에서 온 함정이다. tell은 사람을 바로 목적어로 받아 tell thank you라고 하지 않는다.
+   4. talk — "이야기하다"에서 온 함정이다. talk thank you라고 하지 않는다.
+해설: thank you·hello·goodbye 같은 말을 하는 것은 say다. speak는 English처럼 언어를 하거나 말하는 행동 자체에 쓴다.
+--------------------------------------------------------------------
+그룹 g_0644 | go / do | 원인 collocation
+혼동 이유: "낚시를 하다", "숙제를 하다" 모두 한국어로 "하다"지만 영어 짝이 다르다. 낚시·수영 같은 활동은 go fishing, 숙제는 do homework다.
+비교: go = go fishing: 낚시하러 가다(go + -ing) / do = do homework: 숙제를 하다
+
+[q_0644_c1] 빈칸 · basic
+문제: We ____ fishing at the lake every summer.
+번역: 우리는 여름마다 호수로 낚시를 간다.
+  ★1. go — 정답. 낚시·수영·쇼핑 같은 활동은 go fishing처럼 go + -ing로 쓴다.
+   2. do — "낚시를 하다"를 옮긴 함정이다. do fishing이라고 하지 않는다.
+   3. play — "하다"로 옮기는 play soccer에서 온 함정이다. play fishing이라고 하지 않는다.
+   4. make — "하다"로 떠올릴 수 있지만 make fishing이라고 하지 않는다.
+해설: 낚시·캠핑·수영처럼 어디 가서 하는 활동은 go + -ing(go fishing)로 쓴다. do는 숙제·설거지 같은 일과 짝을 짓는다.
+
+[q_0644_c2] 빈칸 · basic
+문제: Did you ____ your homework before dinner?
+번역: 저녁 먹기 전에 숙제 했니?
+  ★1. do — 정답. 숙제를 하는 것은 do homework라고 한다.
+   2. go — go fishing에서 온 함정이다. go는 homework를 목적어로 받지 않는다.
+   3. make — "하다"에서 떠올리기 쉽지만 make homework라고 하지 않는다.
+   4. play — "하다"로 옮기는 play에서 온 함정이다. 숙제에는 쓰지 않는다.
+해설: 숙제는 do homework다. go는 go fishing처럼 -ing 활동과 짝을 짓고 homework를 목적어로 받지 않는다.
+--------------------------------------------------------------------
+그룹 g_0645 | have / open | 원인 collocation
+혼동 이유: 한국어 "열다·벌리다"와 영어 짝이 엇갈린다. 파티를 "열다"는 open이 아니라 have a party, 입을 "벌리다"는 open your mouth다.
+비교: have = have a party: 파티를 열다 / open = open your mouth: 입을 벌리다
+
+[q_0645_c1] 빈칸 · basic
+문제: We're going to ____ a party for Mom's birthday.
+번역: 엄마 생신에 파티를 열 거야.
+  ★1. have — 정답. 파티를 여는 것은 have a party라고 한다.
+   2. open — "열다"를 그대로 옮긴 함정이다. open a party라고 하지 않는다.
+   3. make — "만들다"에서 온 함정이다. make a party라고 하지 않는다.
+   4. play — "놀다"에서 떠올릴 수 있지만 play a party라고 하지 않는다.
+해설: 파티를 여는 것은 have a party다. 한국어 "열다"를 그대로 옮겨 open을 쓰면 틀린다. open은 문·입처럼 닫힌 것을 열 때 쓴다.
+
+[q_0645_c2] 빈칸 · basic
+문제: Please ____ your mouth wide and say "ah."
+번역: 입을 크게 벌리고 "아" 해 보세요.
+  ★1. open — 정답. 입을 벌리는 것은 open your mouth라고 한다.
+   2. have — "(파티를) 열다"의 have에서 온 함정이다. 입을 벌린다는 뜻이 되지 않는다.
+   3. spread — "벌리다"를 그대로 옮긴 함정이다. 팔·다리를 벌릴 때는 쓰지만 입에는 쓰지 않는다.
+   4. turn — "돌리다"라서 입을 벌린다는 뜻이 되지 않는다.
+해설: 입은 "벌리다"라고 하지만 영어로는 open your mouth다. have는 have a party처럼 행사를 열 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0646 | see / meet | 원인 collocation
+혼동 이유: 한국어로 "의사를 만나다", "부모님이 처음 만났다" 모두 "만나다"다. 진찰받는 것은 see a doctor, 사람끼리 처음 만나는 것은 meet이다.
+비교: see = see a doctor: 의사에게 진찰받다 / meet = meet: (사람을) 만나다, 처음 알게 되다
+
+[q_0646_c1] 빈칸 · basic
+문제: You should ____ a doctor about that cough.
+번역: 그 기침 때문에 진찰을 받아 보는 게 좋겠어.
+  ★1. see — 정답. 진찰을 받는 것은 see a doctor라고 한다.
+   2. meet — "의사를 만나다"를 옮긴 함정이다. 진찰받는다는 뜻으로 meet a doctor라고 하지 않는다.
+   3. watch — "보다"에서 온 함정이다. 지켜본다는 뜻이라 진찰과 맞지 않는다.
+   4. look — "보다"에서 온 함정이다. look은 at 없이 a doctor를 목적어로 받지 않는다.
+해설: "about that cough"가 단서다. 병 때문에 의사에게 가는 것은 see a doctor다. meet은 사람을 처음 만나거나 약속해서 만날 때 쓴다.
+
+[q_0646_c2] 빈칸 · basic
+문제: My parents first ____ at a concert in 1995.
+번역: 우리 부모님은 1995년에 한 공연에서 처음 만나셨다.
+  ★1. met — 정답. 두 사람이 처음 만나 알게 되는 것은 meet이다. 목적어 없이 "서로 만나다"로 쓴다.
+   2. saw — "보다"에서 온 함정이다. see는 목적어 없이 "서로 만나다"라는 뜻으로 쓰지 않는다.
+   3. watched — "지켜보다"라서 공연에서 처음 만났다는 뜻이 되지 않는다.
+   4. looked — "보다"에서 온 함정이다. 처음 만났다는 뜻이 되지 않는다.
+해설: first가 단서다. 두 사람이 처음 만나 알게 되는 것은 meet이다. see는 see a doctor처럼 진찰받거나 눈으로 볼 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0647 | look / see | 원인 collocation
+혼동 이유: "피곤해 보이다", "안 보이다"처럼 한국어로 둘 다 "보이다"다. 겉모습이 어떻게 보이는 것은 look tired, 눈에 무언가가 보이는 것은 see다.
+비교: look = look tired: (겉모습이) ~해 보이다 / see = see: 눈으로 보다, 보이다
+
+[q_0647_c1] 빈칸 · basic
+문제: You ____ tired. Did you sleep well last night?
+번역: 너 피곤해 보여. 어젯밤에 잘 잤어?
+  ★1. look — 정답. 겉모습이 ~해 보이는 것은 look tired라고 한다.
+   2. see — "보이다"에서 온 함정이다. see tired라고 하지 않는다.
+   3. watch — "보다"에서 온 함정이다. watch tired라고 하지 않는다.
+   4. show — "보여 주다"라서 피곤해 보인다는 뜻이 되지 않는다.
+해설: "~해 보이다"는 look + 형용사(look tired)다. see는 눈으로 무언가를 볼 때 쓰고 형용사와 짝을 짓지 않는다.
+
+[q_0647_c2] 빈칸 · basic
+문제: It's so dark in here that I can't ____ anything.
+번역: 여기는 너무 어두워서 아무것도 안 보인다.
+  ★1. see — 정답. 눈에 보이는 것은 see다. can't see anything은 "아무것도 안 보이다"다.
+   2. look — "보다"에서 온 함정이다. look은 at 없이 anything을 목적어로 받지 않는다.
+   3. show — "보여 주다"라서 어두워서 안 보인다는 뜻이 되지 않는다.
+   4. seem — "~처럼 보이다"라서 anything을 목적어로 받지 않는다.
+해설: "so dark"가 단서다. 눈에 무언가 보이는 것은 see다. look은 look tired처럼 겉모습이 어떻게 보이는지 말할 때 쓴다.

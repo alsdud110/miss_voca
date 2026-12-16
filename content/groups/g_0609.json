@@ -1,0 +1,212 @@
+{
+  "id": "g_0609",
+  "title": "resume / consume / assume",
+  "members": [
+    "w_resume#s1",
+    "w_consume#s1",
+    "w_assume#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -sume(취하다)로 끝나고 앞만 다르다. re-(다시)가 붙은 resume은 \"재개하다\", con-이 붙은 consume은 \"소비하다\", as-가 붙은 assume은 \"가정하다\"이다. 명사 résumé(이력서) 때문에 resume의 동사 뜻을 놓치기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_resume#s1",
+      "point": "멈췄던 일을 다시 시작하다 (re-)"
+    },
+    {
+      "member": "w_consume#s1",
+      "point": "다 써 버리다, 소비하다 (con-)"
+    },
+    {
+      "member": "w_assume#s1",
+      "point": "사실이라고 여기다, 가정하다 (as-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0609_m1",
+      "type": "meaning_choice",
+      "target": "w_resume#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "재개하다",
+          "isAnswer": true,
+          "from": "w_resume#s1",
+          "rationale": "정답. 멈췄던 일을 다시 시작한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "소비하다",
+          "isAnswer": false,
+          "from": "w_consume#s1",
+          "rationale": "consume의 뜻이다. -sume이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "가정하다",
+          "isAnswer": false,
+          "from": "w_assume#s1",
+          "rationale": "assume의 뜻이다. 역시 -sume으로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "이력서를 쓰다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "이력서를 뜻하는 명사 résumé는 악센트를 빼고 resume으로도 써서 떠올리기 쉬운 오답이다. 동사 resume에는 이 뜻이 없다."
+        }
+      ],
+      "explanation": "resume은 멈췄던 일을 \"재개하다\"다. re-가 \"다시\"를 나타낸다. 이력서를 뜻하는 명사 résumé는 악센트를 빼고 resume으로도 써서 철자가 같아질 수 있지만, 동사로는 이 뜻이다. 끝이 같은 consume은 \"소비하다\"다.",
+      "example": {
+        "en": "The game resumed after a short rain delay.",
+        "ko": "비로 잠시 멈췄던 경기가 다시 시작되었다.",
+        "surface": "resumed"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0609_m2",
+      "type": "meaning_choice",
+      "target": "w_consume#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "소비하다",
+          "isAnswer": true,
+          "from": "w_consume#s1",
+          "rationale": "정답. 에너지·시간·물건 따위를 써서 없앤다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "재개하다",
+          "isAnswer": false,
+          "from": "w_resume#s1",
+          "rationale": "resume의 뜻이다. -sume이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "가정하다",
+          "isAnswer": false,
+          "from": "w_assume#s1",
+          "rationale": "assume의 뜻이다. 역시 -sume으로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "추정하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "presume과 -sume이 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "consume은 \"소비하다\"다. 음식을 \"먹다\", 시간을 \"잡아먹다\"로도 쓴다. 끝이 같은 resume은 \"재개하다\", assume은 \"가정하다\"다.",
+      "example": {
+        "en": "This old fridge consumes a lot of electricity.",
+        "ko": "이 낡은 냉장고는 전기를 많이 소비한다.",
+        "surface": "consumes"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0609_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: 제시된 표기 résumé와 resume은 악센트 부호가 달라 엄밀히 같은 표기가 아니다. 명사 ‘이력서’에도 악센트를 생략한 resume 표기가 허용되므로 그 점을 밝혀야 한다.",
+          "response": "반영: 악센트 생략 표기를 해설·오답 해설에 명시"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "résumé의 악센트 생략 표기 명시"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: résumé의 악센트 생략 표기 명시"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0609_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

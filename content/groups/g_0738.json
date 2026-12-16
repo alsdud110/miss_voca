@@ -1,0 +1,220 @@
+{
+  "id": "g_0738",
+  "title": "bemused / amused",
+  "members": [
+    "w_bemused#s1",
+    "w_amused#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "앞의 be-와 a-만 달라 amused처럼 \"재미있어하는\"으로 짐작하기 쉽다. 표준 뜻은 \"어리둥절한, 멍한\"이다. 요즘 \"살짝 재미있어하는\"으로 쓰는 경우도 있어 문맥으로 가린다.",
+  "comparison": [
+    {
+      "member": "w_bemused#s1",
+      "point": "어찌 된 일인지 몰라 어리둥절한"
+    },
+    {
+      "member": "w_amused#s1",
+      "point": "재미있어하는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0738_m1",
+      "type": "meaning_choice",
+      "target": "w_bemused#s1",
+      "context": "Bemused by the unfamiliar street signs, the tourist stood at the corner, unsure which way to go.",
+      "options": [
+        {
+          "id": "a",
+          "text": "어리둥절한",
+          "isAnswer": true,
+          "from": "w_bemused#s1",
+          "rationale": "정답. 낯선 표지판 때문에 어디로 갈지 몰라 멍한 상태다."
+        },
+        {
+          "id": "b",
+          "text": "재미있어하는",
+          "isAnswer": false,
+          "from": "w_amused#s1",
+          "rationale": "amused와 닮은 생김새에서 짐작한 함정이다. 어디로 갈지 몰랐다는 말과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "즐거움을 주는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "amuse의 다른 형태 amusing(재미있는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "학대받은",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자 -used가 같은 abused에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "이 문장의 bemused는 \"어리둥절한\"이다. 어디로 갈지 몰랐다는 뒤 내용이 단서다. amused와 닮았다고 \"재미있어하는\"으로 읽으면 문장이 어색해진다.",
+      "example": {
+        "en": "He gave a bemused look when a stranger greeted him like an old friend.",
+        "ko": "낯선 사람이 오랜 친구처럼 인사하자 그는 어리둥절한 표정을 지었다.",
+        "surface": "bemused"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0738_c1",
+      "type": "cloze_choice",
+      "target": "w_bemused#s1",
+      "stem": {
+        "en": "The child looked ____, not in the least entertained, and asked what the joke meant.",
+        "ko": "아이는 조금도 재미있어하지 않고 어리둥절한 얼굴로 그 농담이 무슨 뜻이냐고 물었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "bemused",
+          "isAnswer": true,
+          "from": "w_bemused#s1",
+          "rationale": "정답. 농담이 무슨 뜻인지 몰라 어리둥절했다는 흐름이다."
+        },
+        {
+          "id": "b",
+          "text": "amused",
+          "isAnswer": false,
+          "from": "w_amused#s1",
+          "rationale": "\"재미있어하는\"이라 조금도 즐거워하지 않았다(not in the least entertained)는 말과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "pleased",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"기뻐하는\"이라 조금도 즐거워하지 않았다는 말과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "relieved",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"안도한\"이라 농담의 뜻을 몰라 묻는 상황과 이어지지 않는다."
+        }
+      ],
+      "explanation": "not in the least entertained(조금도 재미있어하지 않고)와 asked what the joke meant(농담이 무슨 뜻이냐고 물었다)가 단서다. 어리둥절한 것은 bemused이고, amused는 재미있어한다는 뜻이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0738_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8: ‘어리둥절한’과 ‘재미있어하는’은 반의 관계가 아니며 bemused와 amused의 형태 유사성이 핵심이다. / W: 4번 ‘학대받은’은 길을 찾지 못하는 문맥과 무관해 쉽게 제거된다.",
+          "response": "일부: X8 반영(원인 prefix, 혼동 이유를 be-/a- 차이로). W(학대받은)는 뜻으로 지워지는 오답이라 미반영. 새 뜻 \"재미있어하는\"은 unsure which way to go 문맥으로 갈린다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "새 뜻은 문맥(어디로 갈지 모름)으로 배제됨"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 원인 polarity→prefix, 혼동 이유 수정(X8)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0738_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: The child looked amused, unable to understand why everyone was laughing at the joke.도 자연스럽게 해석할 수 있다. 다른 사람들이 웃는 이유를 이해하지 못하면서도 그 상황 자체를 재미있어할 수 있다. / X4: 원문은 아이가 다른 사람들이 웃는 이유를 이해하지 못했다고 했는데, 2번 해설은 농담 자체를 이해하지 못했다고 바꾸어 설명한다. / X8: bemused와 amused는 반의어가 아니며 형태 유사성에 따른 혼동이다.",
+          "response": "반영: amused·bemused(새 뜻)가 들어갈 수 있어 not in the least entertained 단서를 넣고 해설 수정, 원인 prefix"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "복수 정답 위험 문장 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 문장에 \"재미있어하지 않음\" 단서 추가(X3), 해설 수정(X4), 원인 prefix(X8)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

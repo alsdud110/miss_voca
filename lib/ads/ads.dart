@@ -5,13 +5,13 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-/// 광고(문서 02 5절, D33). 결과 화면 배너 + 퀴즈 3번 끝낼 때마다 결과 직전 전면 광고 1번.
-/// 문제 풀이·해설 도중에는 내지 않는다.
+/// 광고(문서 02 5절, D33·D36). 결과 화면·문제 화면 배너 + 퀴즈 2번 끝낼 때마다 결과 직전 전면 광고 1번.
+/// 풀이 도중 전면 광고는 내지 않는다. 문제 화면 배너는 선택지·버튼과 먼 맨 위에만 둔다(실수 클릭 방지).
 abstract final class Ads {
   /// main()에서 켠다. 테스트에서는 꺼져 있어 플러그인을 부르지 않는다.
   static bool enabled = false;
 
-  static const interstitialEvery = 3;
+  static const interstitialEvery = 2;
   static int _finished = 0; // shortcut: 앱을 다시 켜면 0부터 센다. 빈도를 엄격히 지켜야 하면 저장한다.
   static InterstitialAd? _interstitial;
 
@@ -77,15 +77,15 @@ abstract final class Ads {
   }
 }
 
-/// 결과 화면 아래 배너. 광고가 꺼져 있거나 못 불러오면 자리를 차지하지 않는다.
-class ResultBanner extends StatefulWidget {
-  const ResultBanner({super.key});
+/// 배너(결과 화면 아래, 문제 화면 위). 광고가 꺼져 있거나 못 불러오면 자리를 차지하지 않는다.
+class AdBanner extends StatefulWidget {
+  const AdBanner({super.key});
 
   @override
-  State<ResultBanner> createState() => _ResultBannerState();
+  State<AdBanner> createState() => _AdBannerState();
 }
 
-class _ResultBannerState extends State<ResultBanner> {
+class _AdBannerState extends State<AdBanner> {
   BannerAd? _ad;
   bool _loaded = false;
 

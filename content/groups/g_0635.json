@@ -1,0 +1,205 @@
+{
+  "id": "g_0635",
+  "title": "ride / drive",
+  "members": [
+    "w_ride#s1",
+    "w_drive#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로는 자전거도 차도 \"타다\"라고 한다. 영어로 자전거·말처럼 올라타서 모는 것은 ride, 차·택시를 운전하는 것은 drive다.",
+  "comparison": [
+    {
+      "member": "w_ride#s1",
+      "point": "ride a bike: 자전거를 타다(올라타서 몬다)"
+    },
+    {
+      "member": "w_drive#s1",
+      "point": "drive a car: 차를 운전하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0635_c1",
+      "type": "cloze_choice",
+      "target": "w_ride#s1",
+      "stem": {
+        "en": "My little sister learned to ____ a bike last summer.",
+        "ko": "여동생은 지난여름에 자전거 타는 법을 배웠다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "ride",
+          "isAnswer": true,
+          "from": "w_ride#s1",
+          "rationale": "정답. 자전거를 타는 것은 ride a bike라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "drive",
+          "isAnswer": false,
+          "from": "w_drive#s1",
+          "rationale": "\"몰다\"에서 온 함정이다. 자전거에는 drive를 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "take",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"버스를 타다(take a bus)\"에서 온 함정이다. 자전거 타는 법을 배운다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "get",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"타다(get on)\"에서 떠올릴 수 있지만 get a bike는 자전거를 구한다는 뜻이라 타는 법을 배운다는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "자전거·오토바이·말처럼 올라타서 직접 모는 것은 ride다. drive는 차·버스·택시처럼 운전대를 잡고 운전할 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0635_c2",
+      "type": "cloze_choice",
+      "target": "w_drive#s1",
+      "stem": {
+        "en": "My uncle ____ a taxi for a living.",
+        "ko": "삼촌은 택시를 운전해서 생계를 꾸린다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "drives",
+          "isAnswer": true,
+          "from": "w_drive#s1",
+          "rationale": "정답. for a living(생계로)이 있어 택시를 모는 직업이다. drive a taxi라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "rides",
+          "isAnswer": false,
+          "from": "w_ride#s1",
+          "rationale": "\"타다\"에서 온 함정이다. 택시 운전을 직업으로 한다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "takes",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"택시를 타다(take a taxi)\"에서 온 함정이다. 손님으로 타는 것이라 for a living과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "gets",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"잡다·타다\"로 떠올릴 수 있지만 택시를 모는 직업이라는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "for a living(생계로)이 있어 택시를 모는 일이다. 차·택시를 운전하는 것은 drive다. ride는 자전거·말처럼 올라타서 모는 것에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0635_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: get a bike는 자전거를 구하다·얻다·마련하다 등으로 해석할 수 있다. 구매한다는 쪽으로만 설명하면 get의 의미를 지나치게 좁힌다.",
+          "response": "반영: get a bike를 \"자전거를 구한다\"로 넓혀 씀"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "get 해설을 \"자전거를 구한다\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: get 해설을 \"자전거를 구한다\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0635_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

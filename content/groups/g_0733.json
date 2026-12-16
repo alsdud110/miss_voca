@@ -1,0 +1,206 @@
+{
+  "id": "g_0733",
+  "title": "matador / smear (마타도어)",
+  "members": [
+    "w_matador#s1",
+    "w_smear#s1"
+  ],
+  "primaryCause": "konglish",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국 정치 기사에서 \"마타도어\"는 근거 없는 말로 상대를 깎아내리는 흑색선전을 뜻한다. 영어 matador는 투우에서 소를 마지막에 찌르는 \"투우사\"이고, 보통 그런 뜻으로 쓰지 않는다. 흑색선전은 영어로 smear campaign이라고 한다.",
+  "comparison": [
+    {
+      "member": "w_matador#s1",
+      "point": "투우사"
+    },
+    {
+      "member": "w_smear#s1",
+      "point": "비방 (smear campaign: 흑색선전, 한국어 \"마타도어\")"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0733_m1",
+      "type": "meaning_choice",
+      "target": "w_matador#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "투우사",
+          "isAnswer": true,
+          "from": "w_matador#s1",
+          "rationale": "정답. 투우에서 소를 마지막에 찌르는 사람이다."
+        },
+        {
+          "id": "b",
+          "text": "흑색선전",
+          "isAnswer": false,
+          "from": "w_smear#s1",
+          "rationale": "한국 정치 기사의 \"마타도어\"에서 온 함정이다. 영어 matador는 보통 그런 뜻으로 쓰지 않고, 흑색선전은 smear campaign이다."
+        },
+        {
+          "id": "c",
+          "text": "독재자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 dictator에서 떠올리기 쉽지만 matador의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "중재자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mediator에서 떠올리기 쉽지만 matador의 뜻이 아니다."
+        }
+      ],
+      "explanation": "matador는 투우에서 소를 마지막에 찌르는 \"투우사\"다. 한국어 \"마타도어(흑색선전)\"와 달리 영어 matador는 보통 그런 뜻으로 쓰지 않고, 흑색선전은 smear campaign이라고 한다.",
+      "example": {
+        "en": "The matador bowed to the crowd after the bullfight.",
+        "ko": "그 투우사는 투우가 끝나자 관중에게 고개 숙여 인사했다.",
+        "surface": "matador"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0733_c1",
+      "type": "cloze_choice",
+      "target": "w_smear#s1",
+      "stem": {
+        "en": "The candidate said his rival was running a ____ campaign full of lies.",
+        "ko": "그 후보는 상대 후보가 거짓말투성이 흑색선전을 벌이고 있다고 말했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "smear",
+          "isAnswer": true,
+          "from": "w_smear#s1",
+          "rationale": "정답. smear campaign은 거짓으로 상대를 깎아내리는 \"흑색선전\"이다."
+        },
+        {
+          "id": "b",
+          "text": "matador",
+          "isAnswer": false,
+          "from": "w_matador#s1",
+          "rationale": "한국어 \"마타도어\"를 옮긴 함정이다. matador는 \"투우사\"라서 영어에서 보통 matador campaign이라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "smash",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"박살 내다\"라서 거짓말투성이 선거 운동을 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "spear",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"창\"이라 거짓말투성이 선거 운동을 꾸미는 말이 되지 않는다."
+        }
+      ],
+      "explanation": "거짓말로 상대를 깎아내리는 선거 운동은 smear campaign(흑색선전)이다. 한국어 \"마타도어\"를 그대로 옮겨 matador campaign이라고 하지는 않는다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0733_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0733_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W spear 약함·설명 억지",
+          "response": "일부: 억지 설명만 뺌. spear는 뜻으로 지워지는 오답이라 교체 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "spear 선택지 해설에서 억지스러운 \"투우를 떠올리게 한다\"를 뺌"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: spear 선택지 해설에서 억지스러운 \"투우를 떠올리게 한다\"를 뺌"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

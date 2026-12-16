@@ -1,0 +1,200 @@
+{
+  "id": "g_0767",
+  "title": "raze / raise",
+  "members": [
+    "w_raze#s1",
+    "w_raise#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "raze와 raise는 발음이 같다. raze는 건물·도시를 '완전히 허물다', raise는 '올리다'로 뜻이 거의 정반대다.",
+  "comparison": [
+    {
+      "member": "w_raze#s1",
+      "point": "동사: 건물·도시를 완전히 허물다(raze to the ground)"
+    },
+    {
+      "member": "w_raise#s1",
+      "point": "동사: 올리다, 세우다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0767_m1",
+      "type": "meaning_choice",
+      "target": "w_raze#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "완전히 허물다",
+          "isAnswer": true,
+          "from": "w_raze#s1",
+          "rationale": "정답. 건물이나 도시를 무너뜨려 없애는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "올리다",
+          "isAnswer": false,
+          "from": "w_raise#s1",
+          "rationale": "발음이 같은 raise의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "칭찬하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 praise(칭찬하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "풀을 뜯다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 graze(풀을 뜯다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "raze는 건물이나 도시를 '완전히 허물다'이다. 발음이 같은 raise는 '올리다'다.",
+      "example": {
+        "en": "The old factory was razed to make room for a park.",
+        "ko": "공원 자리를 마련하려고 낡은 공장을 완전히 허물었다.",
+        "surface": "razed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0767_c1",
+      "type": "cloze_choice",
+      "target": "w_raze#s1",
+      "stem": {
+        "en": "The invading army ____ the whole city to the ground.",
+        "ko": "침략군은 도시 전체를 완전히 허물어 버렸다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "razed",
+          "isAnswer": true,
+          "from": "w_raze#s1",
+          "rationale": "정답. raze ~ to the ground는 '~을 완전히 허물다'이다."
+        },
+        {
+          "id": "b",
+          "text": "raised",
+          "isAnswer": false,
+          "from": "w_raise#s1",
+          "rationale": "발음이 같은 raise는 '올리다'라서 도시를 땅바닥까지 올렸다는 엉뚱한 말이 된다."
+        },
+        {
+          "id": "c",
+          "text": "praised",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 praise는 '칭찬하다'라서 침략군이 한 일로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "grazed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 graze는 '풀을 뜯다, 스치다'라서 이 문장의 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "to the ground(땅바닥까지)와 침략군이 단서다. 도시를 '완전히 허물다'는 raze이고, 발음이 같은 raise는 '올리다'다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0767_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0767_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: ③ praised와 ④ grazed는 the whole city to the ground와 결합하기 어려워 문맥만으로 쉽게 제거된다.",
+          "response": "미반영: praised·grazed는 뜻으로 지워지는 오답(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

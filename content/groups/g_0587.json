@@ -1,0 +1,206 @@
+{
+  "id": "g_0587",
+  "title": "protect / detect",
+  "members": [
+    "w_protect#s1",
+    "w_detect#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 -tect(덮다)로 끝나고 앞만 다르다. pro-(앞에서) 덮어 주는 protect는 \"보호하다\", de-(벗겨 내어) 덮개를 여는 detect는 \"탐지하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_protect#s1",
+      "point": "덮어서 지키다 (pro-)"
+    },
+    {
+      "member": "w_detect#s1",
+      "point": "숨은 것을 찾아내다 (de-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0587_m1",
+      "type": "meaning_choice",
+      "target": "w_detect#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "탐지하다",
+          "isAnswer": true,
+          "from": "w_detect#s1",
+          "rationale": "정답. 숨어 있거나 잘 안 보이는 것을 찾아낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "보호하다",
+          "isAnswer": false,
+          "from": "w_protect#s1",
+          "rationale": "protect의 뜻이다. -tect가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "방어하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "defend와 de-가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "덮다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-tect가 \"덮다\"와 관련돼 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "detect는 \"탐지하다\"다. de-(벗겨 내다)에 덮개를 연다는 뜻이 담겼다. 앞만 다른 protect는 \"보호하다\"다.",
+      "example": {
+        "en": "This machine can detect smoke and sound an alarm.",
+        "ko": "이 기계는 연기를 탐지해 경보를 울릴 수 있다.",
+        "surface": "detect"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0587_c1",
+      "type": "cloze_choice",
+      "target": "w_protect#s1",
+      "stem": {
+        "en": "Wear sunglasses to ____ your eyes from strong sunlight.",
+        "ko": "강한 햇빛으로부터 눈을 보호하려면 선글라스를 써라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "protect",
+          "isAnswer": true,
+          "from": "w_protect#s1",
+          "rationale": "정답. protect A from B는 \"B로부터 A를 보호하다\"다."
+        },
+        {
+          "id": "b",
+          "text": "detect",
+          "isAnswer": false,
+          "from": "w_detect#s1",
+          "rationale": "\"탐지하다\"라서 햇빛을 막는 선글라스와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "project",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"비추다, 계획하다\"라서 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "reflect",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"반사하다, 비추다\"라서 햇빛으로부터 눈을 지킨다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "선글라스는 햇빛으로부터 눈을 지켜 주므로 protect가 맞다. 앞만 다른 detect는 \"탐지하다\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0587_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0587_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: reflect는 거울 등이 눈의 모습을 비춘다는 의미로 eyes를 목적어로 취할 수 있다. 눈을 목적어로 받으면 뜻이 통하지 않는다는 설명은 부정확하다.",
+          "response": "반영: reflect 해설을 \"햇빛으로부터 눈을 지킨다는 뜻이 안 된다\"로 고침"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "reflect 해설을 \"햇빛으로부터 눈을 지킨다는 뜻이 안 된다\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: reflect 해설의 \"눈을 목적어로 받으면 안 된다\" 단정을 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

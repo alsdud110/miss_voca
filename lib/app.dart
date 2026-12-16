@@ -124,7 +124,7 @@ class _HomeShellState extends State<HomeShell> {
       HomeScreen(content: widget.content, notes: _notes, stats: _stats),
       WrongNotesScreen(content: widget.content, notes: _notes, stats: _stats),
       ReportScreen(stats: _stats),
-      SettingsScreen(content: widget.content),
+      SettingsScreen(content: widget.content, notes: _notes, stats: _stats),
     ];
     return Scaffold(
       body: IndexedStack(index: homeTab.value, children: pages),

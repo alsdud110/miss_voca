@@ -1,0 +1,221 @@
+{
+  "id": "g_0788",
+  "title": "fabric (근간·천)",
+  "members": [
+    "w_fabric#s1",
+    "w_fabric#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"천, 직물\"로만 알기 쉽다. the fabric of society처럼 사회나 조직을 이루는 바탕 구조, 곧 \"근간\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_fabric#s1",
+      "point": "옷·가구에 쓰는 직물"
+    },
+    {
+      "member": "w_fabric#s2",
+      "point": "사회·조직을 이루는 바탕 구조 (the fabric of ~)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0788_m1",
+      "type": "meaning_choice",
+      "target": "w_fabric#s2",
+      "context": "Crime and poverty can tear apart the fabric of a community.",
+      "options": [
+        {
+          "id": "a",
+          "text": "근간",
+          "isAnswer": true,
+          "from": "w_fabric#s2",
+          "rationale": "정답. 범죄와 가난이 공동체의 바탕을 무너뜨릴 수 있다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "천",
+          "isAnswer": false,
+          "from": "w_fabric#s1",
+          "rationale": "아는 뜻 \"천\"에서 온 함정이다. tear apart(찢다)와 어울려 보이지만 공동체의 천은 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "공장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fabricate(제조하다)와 닮아 물건을 만드는 곳을 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "허구",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fabrication(날조)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "the fabric of a community는 공동체를 이루는 바탕, 곧 \"근간\"이다. tear apart는 천을 찢는 비유로 쓰였다. 옷감인 \"천\"과는 of 뒤의 말로 가른다.",
+      "example": {
+        "en": "Trust is part of the fabric of any healthy society.",
+        "ko": "신뢰는 건강한 사회라면 어디서나 그 근간을 이룬다.",
+        "surface": "fabric"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0788_m2",
+      "type": "meaning_choice",
+      "target": "w_fabric#s1",
+      "context": "This dress is made from a light cotton fabric.",
+      "options": [
+        {
+          "id": "a",
+          "text": "천",
+          "isAnswer": true,
+          "from": "w_fabric#s1",
+          "rationale": "정답. 드레스를 가벼운 면직물로 만들었다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "근간",
+          "isAnswer": false,
+          "from": "w_fabric#s2",
+          "rationale": "fabric의 다른 뜻이지만 사회·조직을 말할 때 쓴다. 드레스 재료로는 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "공장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "fabricate(제조하다)와 닮아 물건을 만드는 곳을 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "허구",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 fabrication(날조)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "dress와 cotton(면)이 단서다. 옷의 재료를 말할 때 fabric은 \"천\"이다. the fabric of society의 \"근간\"과는 문맥으로 가른다.",
+      "example": {
+        "en": "The sofa is covered in a soft blue fabric.",
+        "ko": "그 소파는 부드러운 파란 천으로 덮여 있다.",
+        "surface": "fabric"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A7"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0788_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: 3번 ‘공장’은 반도체 분야의 약어 fab을 알아야 혼동 근거가 생기며, 범죄와 빈곤이 공동체에 미치는 영향을 설명하는 문맥에서도 관련성이 낮다.",
+          "response": "일부: 공장 오답은 유지하고 혼동 근거를 fabricate로 고침(외관은 혼동 근거가 없음)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "c(공장) 해설을 fab 줄임말 대신 fabricate(제조하다) 연상으로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: c(공장) 해설을 fab 줄임말 대신 fabricate(제조하다) 연상으로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0788_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8: dress와 cotton이 모두 기본 의미 ‘천’을 직접 가리켜 advanced로는 쉽다. / W: ‘근간’, ‘공장’, ‘허구’ 모두 가벼운 면 소재로 드레스를 만들었다는 문맥에서 바로 소거된다.",
+          "response": "일부: X8 반영, 공장 해설 근거 수정. W는 뜻으로 지워지는 오답이라 미반영(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "c 해설 근거를 fabricate로, 난이도 intermediate"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: c 해설 근거를 fabricate로, 난이도 intermediate"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

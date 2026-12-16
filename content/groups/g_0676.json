@@ -1,0 +1,213 @@
+{
+  "id": "g_0676",
+  "title": "address / deliver",
+  "members": [
+    "w_address#s3",
+    "w_deliver#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"연설하다\"로 외우기 쉽다. address는 청중을 바로 목적어로 받아 \"~에게 연설하다\"(address the nation), deliver는 연설 자체를 목적어로 받아 \"(연설을) 하다\"(deliver a speech)이다.",
+  "comparison": [
+    {
+      "member": "w_address#s3",
+      "point": "청중에게 연설하다 (address the nation)"
+    },
+    {
+      "member": "w_deliver#s1",
+      "point": "연설을 하다 (deliver a speech)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0676_c1",
+      "type": "cloze_choice",
+      "target": "w_address#s3",
+      "stem": {
+        "en": "The president will ____ the nation on television tonight.",
+        "ko": "대통령은 오늘 밤 텔레비전으로 국민에게 연설할 것이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "address",
+          "isAnswer": true,
+          "from": "w_address#s3",
+          "rationale": "정답. address the nation은 \"국민에게 연설하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "deliver",
+          "isAnswer": false,
+          "from": "w_deliver#s1",
+          "rationale": "연설 자체(speech)를 목적어로 받아서 the nation과 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "voice",
+          "isAnswer": false,
+          "from": "w_voice#s1",
+          "rationale": "우려·의견을 \"표하다\"라서 the nation과 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "render",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(어떤 상태로) 만들다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "청중(the nation)을 바로 받아 \"~에게 연설하다\"는 address다. deliver는 speech를 목적어로 받는다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0676_c2",
+      "type": "cloze_choice",
+      "target": "w_deliver#s1",
+      "stem": {
+        "en": "She ____ a moving speech at the graduation ceremony.",
+        "ko": "그녀는 졸업식에서 감동적인 연설을 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "delivered",
+          "isAnswer": true,
+          "from": "w_deliver#s1",
+          "rationale": "정답. deliver a speech는 \"연설을 하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "addressed",
+          "isAnswer": false,
+          "from": "w_address#s3",
+          "rationale": "주로 청중을 목적어로 받는다(address the nation). address a speech to처럼 받는 대상을 밝히는 쓰임은 있지만, 연설을 \"했다\"는 이 문장에는 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "cast",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"던지다\"라서 speech와 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "struck",
+          "isAnswer": false,
+          "from": "w_strike#s1",
+          "rationale": "거래를 \"맺다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "연설을 \"했다\"는 deliver a speech다. address는 주로 청중을 목적어로 받는다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0676_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: render는 통상적인 상태 변화 용법에 필요한 목적격 보어도 없고 대통령의 방송 연설이라는 문맥과도 거리가 멀다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도(render는 뜻으로도 지워짐)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0676_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: address a speech to someone처럼 address가 speech를 직접 목적어로 받는 표준 용법이 있다. a speech와 짝이 맞지 않는다는 일반화는 부정확하다. / W: struck는 졸업식에서 연설하는 문맥에서 쉽게 탈락한다.",
+          "response": "일부: X4 address a speech to 쓰임을 인정하도록 해설 수정. W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "address 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: address 해설 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

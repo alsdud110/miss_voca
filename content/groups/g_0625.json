@@ -1,0 +1,210 @@
+{
+  "id": "g_0625",
+  "title": "revoke / invoke / evoke",
+  "members": [
+    "w_revoke#s1",
+    "w_invoke#s1",
+    "w_evoke#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-voke(부르다)는 같고 앞만 다르다. re-(도로) 불러들이면 revoke \"취소하다\", in-(~에) 대고 불러 호소하면 invoke \"(법을) 내세우다\", e-(밖으로) 불러내면 evoke \"떠올리게 하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_revoke#s1",
+      "point": "면허·허가를 거두어들이다 (re- 도로)"
+    },
+    {
+      "member": "w_invoke#s1",
+      "point": "법·권리를 근거로 내세우다 (in-)"
+    },
+    {
+      "member": "w_evoke#s1",
+      "point": "기억·감정을 불러일으키다 (e- 밖으로)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0625_m1",
+      "type": "meaning_choice",
+      "target": "w_revoke#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "(면허를) 취소하다",
+          "isAnswer": true,
+          "from": "w_revoke#s1",
+          "rationale": "정답. 내준 면허나 허가를 거두어들인다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "(기억을) 떠올리게 하다",
+          "isAnswer": false,
+          "from": "w_evoke#s1",
+          "rationale": "evoke의 뜻이다. -voke가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "(법·권리를) 내세우다",
+          "isAnswer": false,
+          "from": "w_invoke#s1",
+          "rationale": "invoke의 뜻이다. -voke가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "도발하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "provoke와 -voke가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "revoke는 \"(면허를) 취소하다\"다. 이미 내준 것을 도로(re-) 거두어들인다는 뜻이다. 앞만 다른 evoke는 \"떠올리게 하다\"다.",
+      "example": {
+        "en": "His driver's license was revoked after the crash.",
+        "ko": "그 사고 뒤 그의 운전면허가 취소되었다.",
+        "surface": "revoked"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0625_m2",
+      "type": "meaning_choice",
+      "target": "w_evoke#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "(기억을) 떠올리게 하다",
+          "isAnswer": true,
+          "from": "w_evoke#s1",
+          "rationale": "정답. 기억이나 감정을 불러일으킨다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "(면허를) 취소하다",
+          "isAnswer": false,
+          "from": "w_revoke#s1",
+          "rationale": "revoke의 뜻이다. 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "(법·권리를) 내세우다",
+          "isAnswer": false,
+          "from": "w_invoke#s1",
+          "rationale": "invoke의 뜻이다. -voke가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "도발하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "provoke와 -voke가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "evoke는 \"(기억을) 떠올리게 하다\"다. e-(밖으로) 불러낸다는 뜻이다. 한 글자 다른 revoke는 \"(면허를) 취소하다\"다.",
+      "example": {
+        "en": "The smell of the sea evokes memories of my childhood.",
+        "ko": "바다 냄새는 어린 시절의 기억을 떠올리게 한다.",
+        "surface": "evokes"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0625_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "혼동 이유의 invoke 어원(in-=~에 대고 부르다, invocare)을 바로잡음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 혼동 이유의 invoke 어원(in-=~에 대고 부르다, invocare)을 바로잡음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0625_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "혼동 이유의 invoke 어원(in-=~에 대고 부르다, invocare)을 바로잡음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 혼동 이유의 invoke 어원(in-=~에 대고 부르다, invocare)을 바로잡음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

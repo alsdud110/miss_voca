@@ -1,0 +1,205 @@
+{
+  "id": "g_0663",
+  "title": "attract / pay",
+  "members": [
+    "w_attract#s1",
+    "w_pay#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로 관심을 \"끌다\"와 주의를 \"기울이다\"는 모두 attention과 함께 쓴다. 남의 관심을 끄는 쪽은 attract, 내가 주의를 기울이는 쪽은 pay다.",
+  "comparison": [
+    {
+      "member": "w_attract#s1",
+      "point": "attract attention: (남의) 관심을 끌다"
+    },
+    {
+      "member": "w_pay#s2",
+      "point": "pay attention: (내가) 주의를 기울이다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0663_c1",
+      "type": "cloze_choice",
+      "target": "w_attract#s1",
+      "stem": {
+        "en": "The bright red car ____ a lot of attention on the street.",
+        "ko": "그 새빨간 차는 거리에서 많은 관심을 끌었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "attracted",
+          "isAnswer": true,
+          "from": "w_attract#s1",
+          "rationale": "정답. attract attention은 \"관심을 끌다\"다."
+        },
+        {
+          "id": "b",
+          "text": "paid",
+          "isAnswer": false,
+          "from": "w_pay#s2",
+          "rationale": "pay attention은 사람이 \"주의를 기울이다\"라서 차가 주어인 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "gave",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"주다\"라서 관심을 끈다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "made",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"하다\"를 make로 옮기기 쉽지만 make attention이라고는 하지 않는다."
+        }
+      ],
+      "explanation": "관심을 \"끌다\"는 attract attention이다. 주어 car가 남의 관심을 받는 쪽이라는 단서다. 내가 주의를 기울이는 것은 pay attention이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0663_c2",
+      "type": "cloze_choice",
+      "target": "w_pay#s2",
+      "stem": {
+        "en": "You need to ____ close attention to the road while driving.",
+        "ko": "운전할 때는 도로에 세심하게 주의를 기울여야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pay",
+          "isAnswer": true,
+          "from": "w_pay#s2",
+          "rationale": "정답. pay attention to는 \"~에 주의를 기울이다\"다."
+        },
+        {
+          "id": "b",
+          "text": "attract",
+          "isAnswer": false,
+          "from": "w_attract#s1",
+          "rationale": "남의 관심을 \"끌다\"라서 운전자가 도로에 주의한다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "make",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "make attention이라고는 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "take",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "take attention은 \"주의력이 필요하다\"는 뜻이라, 도로에 주의를 기울인다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "주의를 \"기울이다\"는 pay attention이다. 같은 attention이라도 남의 관심을 끄는 것은 attract attention이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0663_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0663_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: take attention은 This task takes attention처럼 주의력이 필요하다는 뜻으로 쓸 수 있다. take attention 자체가 불가능하다는 설명은 틀리다.",
+          "response": "반영: take 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "take 해설을 이 문형으로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: take 해설을 이 문형으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

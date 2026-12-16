@@ -1,0 +1,206 @@
+{
+  "id": "g_0775",
+  "title": "rapt / wrapped",
+  "members": [
+    "w_rapt#s1",
+    "w_wrap#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "rapt는 wrapped(wrap의 과거분사), rapped와 발음이 같다. rapt는 무언가에 '넋을 잃은', wrapped는 '포장된, 감싼'이다.",
+  "comparison": [
+    {
+      "member": "w_rapt#s1",
+      "point": "형용사: 넋을 잃은, 푹 빠진(rapt attention)"
+    },
+    {
+      "member": "w_wrap#s1",
+      "point": "동사: 포장하다, 감싸다(과거분사 wrapped)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0775_m1",
+      "type": "meaning_choice",
+      "target": "w_rapt#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "넋을 잃은",
+          "isAnswer": true,
+          "from": "w_rapt#s1",
+          "rationale": "정답. 어떤 것에 완전히 빠져 집중한 상태다."
+        },
+        {
+          "id": "b",
+          "text": "포장된",
+          "isAnswer": false,
+          "from": "w_wrap#s1",
+          "rationale": "발음이 같은 wrapped(포장된)의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "두드린",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 rapped(톡톡 두드린)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "재빠른",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 rapid(재빠른)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "rapt는 무언가에 '넋을 잃은'이다. 발음이 같은 wrapped는 '포장된, 감싼'이다.",
+      "example": {
+        "en": "The children listened in rapt silence as the story reached its end.",
+        "ko": "이야기가 끝을 향하자 아이들은 넋을 잃은 채 조용히 귀를 기울였다.",
+        "surface": "rapt"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0775_c1",
+      "type": "cloze_choice",
+      "target": "w_rapt#s1",
+      "stem": {
+        "en": "The audience watched with ____ attention as the dancer leaped across the stage.",
+        "ko": "무용수가 무대를 가로질러 도약하자 관객은 넋을 잃고 지켜보았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "rapt",
+          "isAnswer": true,
+          "from": "w_rapt#s1",
+          "rationale": "정답. rapt attention은 '넋을 잃은 듯한 집중'이다."
+        },
+        {
+          "id": "b",
+          "text": "wrapped",
+          "isAnswer": false,
+          "from": "w_wrap#s1",
+          "rationale": "발음이 같은 wrapped는 '포장된, 감싼'이다. 몰두했다는 뜻은 wrapped up in ~으로 쓰고, attention 앞에서 '넋을 잃은'을 나타내는 표준 표현은 rapt attention이다."
+        },
+        {
+          "id": "c",
+          "text": "rapped",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 rapped는 '톡톡 두드린'이라 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "rapid",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 rapid는 '빠른'이라 rapid attention은 '신속한 처리'를 뜻할 수는 있어도 공연에 넋을 잃은 상태를 나타내지 못한다."
+        }
+      ],
+      "explanation": "attention을 꾸며 '넋을 잃은 듯한 집중'을 나타내는 말은 rapt다. 발음이 같은 wrapped는 '포장된'이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0775_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0775_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: rapid attention은 신속한 대응이나 처리가 필요한 상황에서 requires rapid attention처럼 실제로 쓰인다. 표현 자체가 부자연스럽다는 단정은 부정확하다. / X4: wrapped에는 wrapped up in something처럼 무언가에 몰두한 상태를 나타내는 용법도 있다. ‘포장된’이라는 뜻만 제시하면 rapt와 혼동하는 의미상의 이유를 충분히 설명하지 못한다.",
+          "response": "반영: wrapped·rapid 해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "X4 rapid attention(신속한 처리) 쓰임과 wrapped up in(몰두) 쓰임을 인정하도록 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: X4 rapid attention(신속한 처리) 쓰임과 wrapped up in(몰두) 쓰임을 인정하도록 해설 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

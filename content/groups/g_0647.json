@@ -1,0 +1,219 @@
+{
+  "id": "g_0647",
+  "title": "look / see",
+  "members": [
+    "w_look#s2",
+    "w_see#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "\"피곤해 보이다\", \"안 보이다\"처럼 한국어로 둘 다 \"보이다\"다. 겉모습이 어떻게 보이는 것은 look tired, 눈에 무언가가 보이는 것은 see다.",
+  "comparison": [
+    {
+      "member": "w_look#s2",
+      "point": "look tired: (겉모습이) ~해 보이다"
+    },
+    {
+      "member": "w_see#s2",
+      "point": "see: 눈으로 보다, 보이다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0647_c1",
+      "type": "cloze_choice",
+      "target": "w_look#s2",
+      "stem": {
+        "en": "You ____ tired. Did you sleep well last night?",
+        "ko": "너 피곤해 보여. 어젯밤에 잘 잤어?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "look",
+          "isAnswer": true,
+          "from": "w_look#s2",
+          "rationale": "정답. 겉모습이 ~해 보이는 것은 look tired라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "see",
+          "isAnswer": false,
+          "from": "w_see#s2",
+          "rationale": "\"보이다\"에서 온 함정이다. see는 \"~해 보이다\"라는 뜻으로 형용사를 바로 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "watch",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보다\"에서 온 함정이다. watch tired라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "show",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보여 주다\"라서 피곤해 보인다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "\"~해 보이다\"는 look + 형용사(look tired)다. see는 눈으로 무언가를 볼 때 쓰고 \"~해 보이다\"의 뜻이 없다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0647_c2",
+      "type": "cloze_choice",
+      "target": "w_see#s2",
+      "stem": {
+        "en": "It's so dark in here that I can't ____ anything.",
+        "ko": "여기는 너무 어두워서 아무것도 안 보인다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "see",
+          "isAnswer": true,
+          "from": "w_see#s2",
+          "rationale": "정답. 눈에 보이는 것은 see다. can't see anything은 \"아무것도 안 보이다\"다."
+        },
+        {
+          "id": "b",
+          "text": "look",
+          "isAnswer": false,
+          "from": "w_look#s2",
+          "rationale": "\"보다\"에서 온 함정이다. look은 at 없이 anything을 목적어로 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "appear",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보이다(나타나다)\"에서 온 함정이다. appear는 목적어를 받지 않아 appear anything이라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "seem",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"~처럼 보이다\"라서 anything을 목적어로 받지 않는다."
+        }
+      ],
+      "explanation": "\"so dark\"가 단서다. 눈에 무언가 보이는 것은 see다. look은 look tired처럼 겉모습이 어떻게 보이는지 말할 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0647_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: see가 형용사와 짝을 짓지 않는다는 설명은 지나치게 넓다. see red, see straight, see someone happy처럼 형용사 형태가 뒤따르는 표현이나 목적격 보어 구문이 있다.",
+          "response": "반영: see 해설을 \"~해 보이다 뜻으로 형용사를 바로 받지 않는다\"로 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "see 해설·해설 한정(see red 등)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: see 해설·해설 한정(see red 등)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0647_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: It's so dark in here that I can't show anything은 너무 어두워서 아무것도 보여 줄 수 없다는 뜻으로 자연스럽다. show는 보여 주는 상대를 생략할 수 있다. / X4: show 해설은 번역과 뜻이 다르다는 점만 지적하며 영어 문장 자체에 들어갈 수 있다는 사실을 배제하지 못한다.",
+          "response": "반영: can't show anything이 성립해 show를 appear로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "show→appear 교체(show anything 성립)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: show→appear 교체(show anything 성립)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

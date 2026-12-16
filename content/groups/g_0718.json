@@ -1,0 +1,222 @@
+{
+  "id": "g_0718",
+  "title": "local / locale",
+  "members": [
+    "w_local#s1",
+    "w_locale#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [
+    "pos"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "e 하나 차이다. local은 형용사 \"지역의\", 명사로는 \"주민\"이고, locale은 명사 \"배경이 되는 장소\"(일이 벌어지는 곳)이다. 둘 다 명사로 쓸 수 있어 철자와 뜻으로 구별해야 한다. 강세도 locale은 뒤에 있다.",
+  "comparison": [
+    {
+      "member": "w_local#s1",
+      "point": "형용사: 지역의 (명사로는 \"주민\")"
+    },
+    {
+      "member": "w_locale#s1",
+      "point": "명사: 배경이 되는 장소, 무대 (끝에 e)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0718_c1",
+      "type": "cloze_choice",
+      "target": "w_locale#s1",
+      "stem": {
+        "en": "The director chose a quiet fishing village as the ____ for her new film.",
+        "ko": "감독은 조용한 어촌을 새 영화의 배경으로 골랐다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "locale",
+          "isAnswer": true,
+          "from": "w_locale#s1",
+          "rationale": "정답. 영화의 배경이 되는 \"장소\"를 가리키는 명사다."
+        },
+        {
+          "id": "b",
+          "text": "local",
+          "isAnswer": false,
+          "from": "w_local#s1",
+          "rationale": "형용사 \"지역의\"나 명사 \"주민\"이라 마을을 영화의 배경으로 고른다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "locket",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"로켓(사진을 넣는 목걸이)\"이라 마을이 그것이 될 수 없다."
+        },
+        {
+          "id": "d",
+          "text": "locker",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"사물함\"이라 마을을 영화의 그것으로 고를 수 없다."
+        }
+      ],
+      "explanation": "감독이 어촌을 영화의 \"배경이 되는 장소\"로 고른 문장이다. 이 뜻의 명사는 locale이고, local은 형용사 \"지역의\", 명사로는 \"주민\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0718_m1",
+      "type": "meaning_choice",
+      "target": "w_locale#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "배경이 되는 장소",
+          "isAnswer": true,
+          "from": "w_locale#s1",
+          "rationale": "정답. 일이 벌어지거나 이야기가 펼쳐지는 곳이다."
+        },
+        {
+          "id": "b",
+          "text": "지역의",
+          "isAnswer": false,
+          "from": "w_local#s1",
+          "rationale": "e가 없는 형용사 local의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "지역 주민",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "local을 명사로 쓸 때의 뜻(the locals)이다."
+        },
+        {
+          "id": "d",
+          "text": "위치하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 locate(위치하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "locale은 명사 \"배경이 되는 장소\"로, 사건이 벌어지거나 이야기가 펼쳐지는 곳이다. e가 없는 local은 형용사 \"지역의\", 명사로는 \"주민\"이다.",
+      "example": {
+        "en": "The locale of the novel is a small island off the coast of Scotland.",
+        "ko": "그 소설의 배경은 스코틀랜드 앞바다의 작은 섬이다.",
+        "surface": "locale"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0718_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7 번역 어색, X8 원인 spelling, W focal",
+          "response": "반영: 번역 수정, 원인 변경, focal(형용사)은 품사로 지워져 교체. 같은 이유로 locate도 교체(3차)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "번역 \"배경 장소\"를 \"배경\"으로. the ~ for 명사 자리에서 품사로 지워지던 locate(동사)·focal(형용사)을 명사 locket·locker로 교체(location·locus는 정답이 될 수 있어 피함). 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 번역 \"배경 장소\"를 \"배경\"으로. the ~ for 명사 자리에서 품사로 지워지던 locate(동사)·focal(형용사)을 명사 locket·locker로 교체(location·locus는 정답이 될 수 있어 피함). 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0718_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7 \"배경 장소\" 어색, X8 원인 spelling",
+          "response": "반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "정답 \"배경 장소\"를 \"배경이 되는 장소\"로, 예문 번역 수정, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 정답 \"배경 장소\"를 \"배경이 되는 장소\"로, 예문 번역 수정, 원인 pos→spelling(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

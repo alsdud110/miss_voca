@@ -1,0 +1,213 @@
+{
+  "id": "g_0672",
+  "title": "foot / incur",
+  "members": [
+    "w_foot#s1",
+    "w_incur#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 돈 부담과 짝지어 나와 \"(비용을) 물다\"로 뭉뚱그려 외우기 쉽다. foot은 계산서를 \"대다, 치르다\"(foot the bill), incur는 자기 행동 때문에 빚·비용을 \"떠안게 되다\"(incur debt)이다.",
+  "comparison": [
+    {
+      "member": "w_foot#s1",
+      "point": "비용을 대다, 계산을 치르다 (foot the bill)"
+    },
+    {
+      "member": "w_incur#s1",
+      "point": "빚·비용을 떠안게 되다 (incur debt)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0672_c1",
+      "type": "cloze_choice",
+      "target": "w_foot#s1",
+      "stem": {
+        "en": "Her brother ran up huge hotel charges, and their parents had to ____ the bill.",
+        "ko": "오빠가 호텔 비용을 잔뜩 쌓았고, 부모님이 그 비용을 대야 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "foot",
+          "isAnswer": true,
+          "from": "w_foot#s1",
+          "rationale": "정답. foot the bill은 \"비용을 대다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "incur",
+          "isAnswer": false,
+          "from": "w_incur#s1",
+          "rationale": "자기 행동 때문에 빚·비용을 \"떠안게 되다\"라서, 오빠가 이미 쌓은 비용을 부모님이 대신 치르는 이 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "levy",
+          "isAnswer": false,
+          "from": "w_levy#s1",
+          "rationale": "세금을 \"부과하다\"라서 bill과 짝이 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "bridge",
+          "isAnswer": false,
+          "from": "w_bridge#s1",
+          "rationale": "격차를 \"메우다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "남이 쌓은 비용을 대신 \"대다, 치르다\"는 foot the bill이다. incur는 costs·debt를 자기 행동으로 떠안게 될 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0672_c2",
+      "type": "cloze_choice",
+      "target": "w_incur#s1",
+      "stem": {
+        "en": "The city ____ a huge debt to build the new stadium.",
+        "ko": "시는 새 경기장을 짓느라 막대한 빚을 졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "incurred",
+          "isAnswer": true,
+          "from": "w_incur#s1",
+          "rationale": "정답. incur a debt는 \"빚을 지다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "footed",
+          "isAnswer": false,
+          "from": "w_foot#s1",
+          "rationale": "bill과 짝지어 \"비용을 대다\"라서 debt와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "harbored",
+          "isAnswer": false,
+          "from": "w_harbor#s1",
+          "rationale": "의심을 \"품다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "posed",
+          "isAnswer": false,
+          "from": "w_pose#s1",
+          "rationale": "위협이 \"되다\"라서 debt와 쓰지 않는다."
+        }
+      ],
+      "explanation": "debt와 짝지어 \"빚을 지다\"는 incur다. foot은 bill과 짝지어 남이나 자기가 계산을 치를 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0672_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: incur a bill은 청구액을 발생시키거나 지불 의무를 지게 된다는 실제 용법이다. 부모가 결혼식 비용에 대한 지불 의무를 맡겠다고 제안하는 의미로도 해석할 수 있다. / X4: incur는 자발적으로 다른 사람을 위한 비용을 부담하는 상황을 배제하지 않는다. / W: bridge는 결혼식 계산서를 부담하는 문맥에서 쉽게 탈락한다.",
+          "response": "반영: X3·X4 문장을 오빠가 쌓은 비용을 부모가 대신 치르는 상황으로 바꾸고 incur 해설 수정. bridge W는 뜻으로 지워져 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "문장 교체로 incur the bill 복수 정답 차단"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 문장 교체로 incur the bill 복수 정답 차단"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0672_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: harbored와 posed는 도시가 경기장 건설을 위해 빚을 지는 상황에서 쉽게 탈락한다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "g_0800",
+  "title": "avocation / vocation",
+  "members": [
+    "w_avocation#s1",
+    "w_vocation#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"부르다\"라는 라틴어 vocare에서 왔다. vocation은 부름을 받은 일, 곧 \"천직\"이고, a-(떨어져)가 붙은 avocation은 본업에서 떨어져 즐기는 \"취미\"다. 철자가 거의 같아 avocation도 직업으로 짐작하기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_avocation#s1",
+      "point": "a-: 본업 외에 즐겨 하는 일, 취미"
+    },
+    {
+      "member": "w_vocation#s1",
+      "point": "부름을 받은 일, 천직"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0800_m1",
+      "type": "meaning_choice",
+      "target": "w_avocation#s1",
+      "context": "Bird-watching is only an avocation for him; he works as an accountant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "취미",
+          "isAnswer": true,
+          "from": "w_avocation#s1",
+          "rationale": "정답. 본업 외에 즐겨 하는 일이다. 문장에서 본업은 회계사다."
+        },
+        {
+          "id": "b",
+          "text": "천직",
+          "isAnswer": false,
+          "from": "w_vocation#s1",
+          "rationale": "a-가 없는 vocation의 뜻이다. avocation도 드물게 \"직업\"의 뜻으로 쓰지만, 이 문장은 본업이 따로 있다고 말한다."
+        },
+        {
+          "id": "c",
+          "text": "휴가",
+          "isAnswer": false,
+          "from": "w_vacation#s1",
+          "rationale": "철자가 닮은 vacation의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "옹호",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 advocacy(옹호)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "avocation은 본업 외에 즐기는 \"취미\"다. a-가 없는 vocation은 \"천직\"이라 둘을 같은 말로 알기 쉽다.",
+      "example": {
+        "en": "Her avocation is restoring old furniture on weekends.",
+        "ko": "그녀의 취미는 주말마다 오래된 가구를 고치는 것이다.",
+        "surface": "avocation"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0800_m2",
+      "type": "meaning_choice",
+      "target": "w_vocation#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "천직",
+          "isAnswer": true,
+          "from": "w_vocation#s1",
+          "rationale": "정답. 부름을 받은 듯 평생 하고 싶은 일이다."
+        },
+        {
+          "id": "b",
+          "text": "취미",
+          "isAnswer": false,
+          "from": "w_avocation#s1",
+          "rationale": "a-가 붙은 avocation의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "휴가",
+          "isAnswer": false,
+          "from": "w_vacation#s1",
+          "rationale": "철자가 닮은 vacation의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "발성",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "voc-가 같은 vocal(목소리의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "vocation은 \"천직\"이다. 앞에 a-가 붙은 avocation은 본업 외의 \"취미\"다.",
+      "example": {
+        "en": "Teaching was not just a job for him; it was his vocation.",
+        "ko": "그에게 가르치는 일은 단순한 일자리가 아니라 천직이었다.",
+        "surface": "vocation"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A8"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0800_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W 옹호",
+          "response": "미반영: 뜻으로 지워지는 오답. 3차에서 avocation의 직업 뜻을 선택지 해설에 밝힘"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "avocation의 드문 \"직업\" 뜻을 선택지 해설에 밝힘(3차)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A8"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: avocation의 드문 \"직업\" 뜻을 선택지 해설에 밝힘(3차)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0800_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A8"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

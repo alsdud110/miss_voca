@@ -1,0 +1,202 @@
+{
+  "id": "g_0787",
+  "title": "reservation (의구심·예약)",
+  "members": [
+    "w_reservation#s1",
+    "w_reservation#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"예약\"으로만 알기 쉽다. have reservations about처럼 계획·생각에 대해 마음에 걸리는 \"의구심\"이라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_reservation#s1",
+      "point": "자리·방을 미리 잡아 둠"
+    },
+    {
+      "member": "w_reservation#s2",
+      "point": "계획·생각에 대해 마음에 걸리는 점 (have reservations about)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0787_m1",
+      "type": "meaning_choice",
+      "target": "w_reservation#s2",
+      "context": "Some parents have serious reservations about the new test.",
+      "options": [
+        {
+          "id": "a",
+          "text": "의구심",
+          "isAnswer": true,
+          "from": "w_reservation#s2",
+          "rationale": "정답. 새 시험에 대해 부모들이 걱정하며 미심쩍어한다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "예약",
+          "isAnswer": false,
+          "from": "w_reservation#s1",
+          "rationale": "아는 뜻 \"예약\"에서 온 함정이다. 시험에 대해(about) 심각한 예약을 한다는 것은 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "보존",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 preservation(보존)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "관찰",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 observation(관찰)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "have reservations about은 무엇에 대해 \"의구심\"을 품는다는 말이다. serious와 about이 단서다. 자리를 잡아 두는 \"예약\"과는 짝이 되는 말로 가른다.",
+      "example": {
+        "en": "I agreed to the plan, but with some reservations.",
+        "ko": "나는 약간의 의구심을 품은 채 그 계획에 동의했다.",
+        "surface": "reservations"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0787_m2",
+      "type": "meaning_choice",
+      "target": "w_reservation#s1",
+      "context": "I made a reservation for two at eight o'clock.",
+      "options": [
+        {
+          "id": "a",
+          "text": "예약",
+          "isAnswer": true,
+          "from": "w_reservation#s1",
+          "rationale": "정답. 8시에 두 사람 자리를 잡아 두었다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "의구심",
+          "isAnswer": false,
+          "from": "w_reservation#s2",
+          "rationale": "reservation의 다른 뜻이지만 make a reservation for two(두 사람 자리)와 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "보존",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 preservation(보존)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "관찰",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 observation(관찰)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "make a reservation for two는 두 사람 자리를 \"예약\"했다는 말이다. 인원과 시각이 단서다. have reservations about의 \"의구심\"과는 짝이 되는 동사로 가른다.",
+      "example": {
+        "en": "We have a dinner reservation at seven.",
+        "ko": "우리는 7시에 저녁 예약이 있다.",
+        "surface": "reservation"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A7"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0787_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0787_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8: make a reservation for two는 기본적인 식당 예약 표현이고 시각까지 제시되어 advanced로 보기 어렵다. / W: ‘보존’과 ‘관찰’은 두 사람의 자리를 잡는 상황에서 바로 소거된다.",
+          "response": "탈락(R08): 초급 표현"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R08): make a reservation for two(식당 예약)는 초급 표현이라 고급 다의어 문항으로 맞지 않는다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R08): make a reservation for two(식당 예약)는 초급 표현이라 고급 다의어 문항으로 맞지 않는다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

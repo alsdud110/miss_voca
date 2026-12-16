@@ -125,7 +125,7 @@ void main() {
     // 문제 공유: 미리보기에 문제와 선택지 4개만, 정답 표시는 없다.
     await tester.tap(find.byKey(const Key('share-question')));
     await tester.pumpAndSettle();
-    expect(find.text('이미지로 공유하기'), findsOneWidget);
+    expect(find.text('공유하기'), findsOneWidget);
     expect(find.textContaining(RegExp('^[①②③④]  ')), findsNWidgets(4));
     expect(find.byKey(const Key('verdict')), findsNothing);
     await tester.tap(find.text('정사각형 1:1'));
@@ -195,12 +195,62 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
+    expect(find.text('개인정보처리방침'), findsOneWidget);
+    // 버전은 학습 기록 초기화 아래로 밀려 있다.
+    await tester.scrollUntilVisible(find.text('0.0.0-sample'), 200);
     expect(find.text('0.0.0-sample'), findsOneWidget);
     expect(find.text('1.2.3 (4)'), findsOneWidget);
-    expect(find.text('개인정보처리방침'), findsOneWidget);
+    await tester.drag(find.byType(ListView).last, const Offset(0, 2000));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('오픈소스 라이선스'));
     await tester.pumpAndSettle();
     expect(find.byType(LicensePage), findsOneWidget);
+    await _drain(tester);
+  });
+
+  testWidgets('설정: 초기화는 팝업에서 확인해야 지운다', (tester) async {
+    SharedPreferences.setMockInitialValues({
+      'wrongNotes': '{"q_0005_c1":{"w":3,"s":0,"d":false}}',
+      'stats': '{"cause":{"spelling":[4,1]},"difficulty":{"basic":[4,1]},"days":["2026-12-16"]}',
+    });
+    await _boot(tester);
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text('설정'),
+      ),
+    );
+    await tester.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+
+    // 취소하면 그대로
+    await tester.tap(find.byKey(const Key('reset-notes')));
+    await tester.pumpAndSettle();
+    expect(find.text('오답노트를 초기화할까요?'), findsOneWidget);
+    await tester.tap(find.text('취소'));
+    await tester.pumpAndSettle();
+    expect(prefs.getString('wrongNotes'), isNotNull);
+
+    for (final (key, pref) in const [
+      ('reset-notes', 'wrongNotes'),
+      ('reset-stats', 'stats'),
+    ]) {
+      await tester.tap(find.byKey(Key(key)));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const Key('reset-confirm')));
+      await tester.pumpAndSettle();
+      expect(prefs.getString(pref), isNull);
+      await _drain(tester);
+    }
+
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text('오답노트'),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('오답노트가 비어 있어요'), findsOneWidget);
     await _drain(tester);
   });
 
@@ -251,14 +301,7 @@ void main() {
       await tester.tap(find.byKey(const Key('next-bar')));
       await tester.pumpAndSettle();
     }
-    // 점수 공유: 결과 카드 미리보기
-    await tester.scrollUntilVisible(
-      find.byKey(const Key('share-result')),
-      300,
-      scrollable: find.byType(Scrollable).first,
-    );
-    await tester.ensureVisible(find.byKey(const Key('share-result')));
-    await tester.pumpAndSettle();
+    // 점수 공유: 결과 카드 미리보기(버튼은 하단 고정이라 스크롤 없이 보인다)
     await tester.tap(find.byKey(const Key('share-result')));
     await tester.pumpAndSettle();
     expect(find.text('나도 풀어 보기 · 미스보카'), findsOneWidget);
@@ -266,13 +309,6 @@ void main() {
     await tester.pumpAndSettle();
     if (wrong > 0) {
       // 결과 화면에서 바로 오답노트 탭으로 간다.
-      await tester.scrollUntilVisible(
-        find.byKey(const Key('to-notes')),
-        300,
-        scrollable: find.byType(Scrollable).first,
-      );
-      await tester.ensureVisible(find.byKey(const Key('to-notes')));
-      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('to-notes')));
     } else {
       expect(find.byKey(const Key('to-notes')), findsNothing);

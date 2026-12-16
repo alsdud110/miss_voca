@@ -1,0 +1,207 @@
+{
+  "id": "g_0679",
+  "title": "lodge / pose",
+  "members": [
+    "w_lodge#s1",
+    "w_pose#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"제기하다\"로 옮겨진다. lodge는 항의·이의·항소를 공식 기관에 \"내다\"(lodge an appeal), pose는 질문·문제를 \"던지다\"(pose a question)이다.",
+  "comparison": [
+    {
+      "member": "w_lodge#s1",
+      "point": "항의·항소를 공식적으로 내다 (lodge an appeal)"
+    },
+    {
+      "member": "w_pose#s2",
+      "point": "질문을 던지다 (pose a question)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0679_c1",
+      "type": "cloze_choice",
+      "target": "w_lodge#s1",
+      "stem": {
+        "en": "The lawyer ____ an appeal against the court's ruling.",
+        "ko": "변호사는 법원 판결에 불복해 항소를 제기했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "lodged",
+          "isAnswer": true,
+          "from": "w_lodge#s1",
+          "rationale": "정답. lodge an appeal은 \"항소를 제기하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "posed",
+          "isAnswer": false,
+          "from": "w_pose#s2",
+          "rationale": "질문을 \"던지다\"라서 an appeal과 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "wielded",
+          "isAnswer": false,
+          "from": "w_wield#s1",
+          "rationale": "권력을 \"휘두르다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "allayed",
+          "isAnswer": false,
+          "from": "w_allay#s1",
+          "rationale": "불안을 \"가라앉히다\"라서 appeal과 쓰지 않는다."
+        }
+      ],
+      "explanation": "appeal과 짝지어 \"항소를 제기하다\"는 lodge다. pose는 question과 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0679_c2",
+      "type": "cloze_choice",
+      "target": "w_pose#s2",
+      "stem": {
+        "en": "The little girl ____ a question that none of the adults could answer.",
+        "ko": "그 어린 소녀는 어른 누구도 답하지 못하는 질문을 던졌다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "posed",
+          "isAnswer": true,
+          "from": "w_pose#s2",
+          "rationale": "정답. pose a question은 \"질문을 던지다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "lodged",
+          "isAnswer": false,
+          "from": "w_lodge#s1",
+          "rationale": "항의·항소를 기관에 \"내다\"라서 소녀가 질문하는 장면과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "wreaked",
+          "isAnswer": false,
+          "from": "w_wreak#s1",
+          "rationale": "혼란을 \"일으키다\"라서 question과 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "footed",
+          "isAnswer": false,
+          "from": "w_foot#s1",
+          "rationale": "비용을 \"대다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "question과 짝지어 \"질문을 던지다\"는 pose다. lodge는 complaint·appeal을 공식적으로 낼 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0679_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: wielded와 allayed는 법원 판결에 대한 항소 제기 문맥에서 쉽게 탈락한다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0679_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: wreaked와 footed는 어린 소녀가 질문하는 상황에서 의미상 관련성이 거의 없다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

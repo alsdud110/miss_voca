@@ -1,0 +1,220 @@
+{
+  "id": "g_0703",
+  "title": "manipulate / operate",
+  "members": [
+    "w_manipulate#s1",
+    "w_operate#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어 \"조작하다\"가 기계를 다룰 때와 사람·정보를 속일 때 모두 쓰여 헷갈린다. manipulate도 도구를 능숙하게 다룬다는 뜻이 있지만, manipulate someone into doing은 사람을 교묘하게 조종하는 것이다. 기계를 작동시키는 것은 보통 operate다.",
+  "comparison": [
+    {
+      "member": "w_manipulate#s1",
+      "point": "사람·정보를 자기 뜻대로 교묘하게 움직이다"
+    },
+    {
+      "member": "w_operate#s1",
+      "point": "기계·장치를 움직여 쓰다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0703_m1",
+      "type": "meaning_choice",
+      "target": "w_manipulate#s1",
+      "context": "Some apps are designed to manipulate users into staying online longer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "교묘하게 조종하다",
+          "isAnswer": true,
+          "from": "w_manipulate#s1",
+          "rationale": "정답. 사용자를 몰래 자기 뜻대로 움직인다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "작동시키다",
+          "isAnswer": false,
+          "from": "w_operate#s1",
+          "rationale": "operate의 뜻이다. 사람(users)을 작동시킨다는 해석은 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "규제하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 regulate의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "모의 실험하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 simulate의 뜻이다."
+        }
+      ],
+      "explanation": "manipulate는 사람이나 정보를 자기 뜻대로 몰래 움직이는 것으로, 대개 부정적인 뜻이다. 한국어 \"조작하다\"가 겹쳐 operate(작동시키다)와 헷갈리기 쉽다.",
+      "example": {
+        "en": "He manipulated his friends into lending him money.",
+        "ko": "그는 친구들을 교묘하게 조종해 자기에게 돈을 빌려주게 만들었다.",
+        "surface": "manipulated"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0703_c1",
+      "type": "cloze_choice",
+      "target": "w_manipulate#s1",
+      "stem": {
+        "en": "Clever ads can ____ viewers into buying things they don't need.",
+        "ko": "교묘한 광고는 시청자를 조종해 필요 없는 물건을 사게 만들 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "manipulate",
+          "isAnswer": true,
+          "from": "w_manipulate#s1",
+          "rationale": "정답. 사람에게 교묘하게 영향을 미쳐 특정 행동을 하게 만든다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "operate",
+          "isAnswer": false,
+          "from": "w_operate#s1",
+          "rationale": "기계를 작동시킨다는 뜻이라, 시청자를 물건 사게 만든다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "regulate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"규제하다\"라 광고가 시청자를 사게 만든다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "emulate",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 닮은 \"본받다\"라 문장 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "viewers into buying things they don't need가 단서다. 사람을 교묘하게 움직여 무언가를 하게 만드는 것은 manipulate다. operate는 기계를 움직이는 말이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0703_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: manipulate도 기계나 도구를 능숙하게 다루거나 조작한다는 뜻으로 쓰인다. 그룹의 혼동 이유에서 기계 조작을 operate에만 대응시키면 두 단어의 실제 의미 중첩을 놓친다.",
+          "response": "반영: 그룹 혼동 이유 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 그룹 혼동 이유에 manipulate의 도구·장치 조작 뜻을 넣음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 혼동 이유에 manipulate의 도구·장치 조작 뜻을 넣음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0703_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: 그룹 설명과 달리 manipulate도 기계나 장치를 조작한다는 뜻으로 쓸 수 있다.; X7: 필요 없는 물건을 사는 것과 원치 않는 행동을 하는 것은 다르다. manipulate도 상대가 원하지 않는 행동을 한다는 의미를 반드시 포함하지 않는다.; W: emulate는 viewers into buying과 결합할 수 없어 쉽게 제거된다.",
+          "response": "일부: X5·X7 반영. W(emulate)는 뜻으로도 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 정답 해설에서 \"원치 않는 행동\"을 빼고 그룹 혼동 이유 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 정답 해설에서 \"원치 않는 행동\"을 빼고 그룹 혼동 이유 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

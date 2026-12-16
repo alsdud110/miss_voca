@@ -1,0 +1,214 @@
+{
+  "id": "g_0742",
+  "title": "condone / condemn",
+  "members": [
+    "w_condone#s1",
+    "w_condemn#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "condemn(규탄하다)과 앞 철자가 같아 \"비난하다\"로 짐작하기 쉽다. 실제 condone은 반대로 \"(잘못을) 눈감아 주다, 용납하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_condone#s1",
+      "point": "잘못을 눈감아 주다"
+    },
+    {
+      "member": "w_condemn#s1",
+      "point": "잘못을 강하게 규탄하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0742_m1",
+      "type": "meaning_choice",
+      "target": "w_condone#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "눈감아 주다",
+          "isAnswer": true,
+          "from": "w_condone#s1",
+          "rationale": "정답. 잘못을 묵인하거나 용납한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "규탄하다",
+          "isAnswer": false,
+          "from": "w_condemn#s1",
+          "rationale": "앞 철자가 같은 condemn에서 짐작한 함정이다."
+        },
+        {
+          "id": "c",
+          "text": "애도하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 condole(애도하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기부하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "don 철자가 함께 들어 있는 donate(기부하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "condone은 \"눈감아 주다, 용납하다\"이다. condemn과 앞이 같아 \"비난하다\"로 읽으면 뜻이 반대가 된다.",
+      "example": {
+        "en": "The school will not condone cheating of any kind.",
+        "ko": "학교는 어떤 부정행위도 눈감아 주지 않을 것이다.",
+        "surface": "condone"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0742_c1",
+      "type": "cloze_choice",
+      "target": "w_condone#s1",
+      "stem": {
+        "en": "By staying silent about the bullying, the teachers seemed to ____ it.",
+        "ko": "교사들은 괴롭힘에 대해 침묵해서 그것을 눈감아 주는 것처럼 보였다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "condone",
+          "isAnswer": true,
+          "from": "w_condone#s1",
+          "rationale": "정답. 침묵해서 괴롭힘을 묵인한 셈이라는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "condemn",
+          "isAnswer": false,
+          "from": "w_condemn#s1",
+          "rationale": "\"규탄하다\"라서 침묵했다는 내용과 반대다."
+        },
+        {
+          "id": "c",
+          "text": "confront",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"맞서다\"라서 침묵했다는 내용과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "console",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"위로하다\"라서 괴롭힘(it)을 목적어로 두면 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "staying silent(침묵해서)가 단서다. 잘못을 눈감아 주는 것은 condone이고, condemn은 반대로 \"규탄하다\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0742_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: condone과 donate는 끝 철자가 각각 -done과 -nate로 닮지 않았다. 공통되는 철자는 단어 내부의 don이다.",
+          "response": "반영: \"끝이 닮은\"을 \"don 철자가 함께 들어 있는\"으로"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "오답 해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: donate 오답 해설의 철자 설명 수정(X4)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0742_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: console은 위로받을 사람을 목적어로 요구하는 의미여서 bullying을 가리키는 it과 결합하기 어렵다. 다른 선택지와 달리 목적어만 보고 쉽게 제거할 수 있다.",
+          "response": "미반영: console이 괴롭힘을 목적어로 받기 어려운 것은 뜻으로 지워지는 것이고, 품사·문형은 다른 선택지와 같다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

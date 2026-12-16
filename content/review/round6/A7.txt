@@ -1,0 +1,361 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0776 | sanction (승인하다·제재하다) | 원인 polysemy
+혼동 이유: 뉴스에서 자주 보는 "제재"로만 알기 쉽다. 동사 sanction은 공식적으로 "승인하다"라는 뜻으로도 쓴다.
+비교: sanction = 규칙을 어긴 쪽에 벌을 주다 (sanction A for B) / sanction = 계획·행동을 공식적으로 허락하다
+
+[q_0776_m1] 뜻 고르기 · advanced
+문제: sanction  (문맥: The city finally sanctioned the plan, so construction can begin next month.)
+  ★1. 승인하다 — 정답. 시가 허락했기 때문에 다음 달 공사를 시작할 수 있다는 문맥이다.
+   2. 제재하다 — 아는 뜻 "제재"에서 온 함정이다. 계획에 벌을 줬는데 공사를 시작한다는 것은 이 문맥과 맞지 않는다.
+   3. 철회하다 — 계획(plan)과 자주 어울리는 동사에서 떠올리기 쉽지만 sanction의 뜻이 아니다.
+   4. 신성시하다 — 철자가 닮은 sanctify(신성하게 하다)에서 떠올리기 쉬운 오답이다.
+해설: 뒤에 "그래서 다음 달 공사를 시작할 수 있다"가 이어진다. 이 문맥에서 sanction은 공식적으로 "승인하다"이다. 벌을 주는 "제재하다"와는 방향이 반대다.
+예문: The ministry has not yet sanctioned the use of the new drug. / 정부는 아직 그 신약의 사용을 승인하지 않았다.
+
+[q_0776_m2] 뜻 고르기 · advanced
+문제: sanction  (문맥: The league sanctioned the club for breaking its spending rules.)
+  ★1. 제재하다 — 정답. 지출 규정을 어긴 구단에 벌을 줬다는 문맥이다.
+   2. 승인하다 — sanction의 다른 뜻이지만 "규정을 어긴 것 때문에" 승인한다는 것은 이 문맥과 맞지 않는다.
+   3. 후원하다 — 리그·구단 문맥에서 떠올리기 쉽지만 sanction의 뜻이 아니다.
+   4. 신성시하다 — 철자가 닮은 sanctify(신성하게 하다)에서 떠올리기 쉬운 오답이다.
+해설: for breaking its spending rules(규정을 어겨서)가 이유로 붙었다. 이때 sanction은 벌을 주는 "제재하다"이다. 계획 등을 허락하는 "승인하다"와 문맥으로 가른다.
+예문: The federation sanctioned two players for cheating. / 연맹은 부정행위를 한 선수 두 명을 제재했다.
+--------------------------------------------------------------------
+그룹 g_0777 | qualify (자격을 얻다·단서를 달다) | 원인 polysemy
+혼동 이유: "자격을 얻다"로만 알기 쉽다. qualify는 말이나 주장에 조건을 붙여 범위를 좁히는 "단서를 달다"라는 뜻으로도 쓴다.
+비교: qualify = 시험·경기를 통과해 자격을 얻다 (qualify for) / qualify = 말·주장에 조건을 붙여 범위를 좁히다
+
+[q_0777_m1] 뜻 고르기 · advanced
+문제: qualify  (문맥: He praised the plan but qualified his support by saying the cost was too high.)
+  ★1. 단서를 달다 — 정답. 지지는 하되 "비용이 너무 높다"는 조건을 붙였다는 문맥이다.
+   2. 자격을 얻다 — 아는 뜻 "자격을 얻다"에서 온 함정이다. 지지(support)가 자격을 얻는다는 것은 이 문맥과 맞지 않는다.
+   3. 강조하다 — but 뒤에 비용 걱정이 이어지므로 지지를 강조했다고 보기 어렵다. qualify의 뜻도 아니다.
+   4. 수량화하다 — 철자가 닮은 quantify(수량화하다)에서 떠올리기 쉬운 오답이다.
+해설: 칭찬은 했지만(but) 비용이 높다는 말로 지지에 조건을 붙였다. 이때 qualify는 "단서를 달다"이다. qualify for처럼 시험·경기를 통과하는 "자격을 얻다"와 다르다.
+예문: She qualified her answer with "as far as I know." / 그녀는 "내가 아는 한"이라는 말로 대답에 단서를 달았다.
+
+[q_0777_m2] 뜻 고르기 · advanced
+문제: qualify  (문맥: Our team needs one more win to qualify for the World Cup.)
+  ★1. 자격을 얻다 — 정답. 한 번 더 이기면 월드컵 본선에 나갈 자격을 얻는다는 문맥이다.
+   2. 단서를 달다 — qualify의 다른 뜻이지만 말·주장에 조건을 붙일 때 쓴다. 이 문맥과 맞지 않는다.
+   3. 수량화하다 — 철자가 닮은 quantify(수량화하다)에서 떠올리기 쉬운 오답이다.
+   4. 품질을 높이다 — 철자가 닮은 quality(품질)에서 떠올리기 쉬운 오답이다.
+해설: qualify for + 대회는 경기를 통과해 그 대회에 나갈 "자격을 얻다"이다. 말에 조건을 붙이는 "단서를 달다"와는 목적어와 문맥이 다르다.
+예문: Only students with a B average qualify for the scholarship. / 평균 B 이상인 학생만 장학금을 받을 자격을 얻는다.
+--------------------------------------------------------------------
+그룹 g_0778 | champion (옹호하다·옹호자) | 원인 polysemy
+혼동 이유: "챔피언, 우승자"로만 알기 쉽다. champion은 동사로 "옹호하다", 명사로 어떤 주장을 앞장서 지지하는 "옹호자"라는 뜻으로도 쓴다.
+비교: champion = 경기의 우승자 / champion = 주장·집단을 앞장서 지지하다 (동사) / champion = 주장을 앞장서 지지하는 사람 (a champion of ~)
+
+[q_0778_m1] 뜻 고르기 · advanced
+문제: champion  (문맥: For years she has championed the rights of disabled workers, raising money for their cause.)
+  ★1. 옹호하다 — 정답. 장애인 노동자의 권리를 위해 돈을 모으며 앞장서 지지해 왔다는 문맥이다.
+   2. 우승하다 — 아는 뜻 "우승자"에서 온 함정이다. 권리(rights)를 목적어로 우승한다는 것은 이 문맥과 맞지 않는다.
+   3. 경쟁하다 — champion에서 경기를 떠올려 고르기 쉽지만 champion의 뜻이 아니다.
+   4. 무시하다 — 그들을 위해 돈을 모았다는 뒷부분과 맞지 않는다. champion의 뜻도 아니다.
+해설: 목적어가 rights(권리)이고 그들을 위해 돈을 모았다는 말이 이어진다. 동사 champion은 "옹호하다"이다. 아는 뜻 "우승자"와 달리 경기와 상관이 없다.
+예문: The mayor championed a plan to build more parks. / 시장은 공원을 더 짓자는 계획을 옹호했다.
+
+[q_0778_m2] 뜻 고르기 · advanced
+문제: champion  (문맥: As a lifelong champion of free speech, he defended even writers he disliked.)
+  ★1. 옹호자 — 정답. 표현의 자유를 지지해서 싫어하는 작가까지 감쌌다는 문맥이다.
+   2. 우승자 — 아는 뜻 "우승자"에서 온 함정이다. 표현의 자유의 우승자는 이 문맥과 맞지 않는다.
+   3. 비평가 — of 뒤 대상을 평가하는 사람으로 떠올리기 쉽지만, 싫어하는 작가까지 감쌌다는 뒷부분과 맞지 않는다.
+   4. 도전자 — champion에서 경기를 떠올려 고르기 쉬운 오답이다.
+해설: a champion of + 가치는 그 가치를 앞장서 지키는 "옹호자"이다. 싫어하는 작가까지 감쌌다는 말이 단서다. 경기의 "우승자"와는 문맥으로 가른다.
+예문: She became a strong champion of animal welfare. / 그녀는 동물 복지의 든든한 옹호자가 되었다.
+--------------------------------------------------------------------
+그룹 g_0779 | compromise (위태롭게 하다·타협하다) | 원인 polysemy
+혼동 이유: "타협하다"로만 알기 쉽다. compromise는 안전·명성·원칙을 "위태롭게 하다"라는 뜻으로도 자주 쓴다.
+비교: compromise = 서로 양보해 합의하다 (compromise on ~) / compromise = 안전·명성 등을 손상시키다 (목적어를 바로 받음)
+
+[q_0779_m1] 뜻 고르기 · advanced
+문제: compromise  (문맥: A single leaked password could compromise the security of the whole system.)
+  ★1. 위태롭게 하다 — 정답. 비밀번호 하나가 새면 시스템 전체의 보안이 무너질 수 있다는 문맥이다.
+   2. 타협하다 — 아는 뜻 "타협하다"에서 온 함정이다. 비밀번호가 보안과 타협한다는 것은 이 문맥과 맞지 않는다.
+   3. 구성하다 — 철자가 닮은 comprise(구성하다)에서 떠올리기 쉬운 오답이다.
+   4. 약속하다 — compromise 안에 든 promise(약속하다)에서 떠올리기 쉬운 오답이다.
+해설: 주어가 유출된 비밀번호이고 목적어가 security(보안)다. 이때 compromise는 "위태롭게 하다"이다. 사람끼리 양보하는 "타협하다"와는 주어와 목적어가 다르다.
+예문: Taking bribes would compromise his reputation as a judge. / 뇌물을 받으면 판사로서 그의 명성이 위태로워질 것이다.
+
+[q_0779_m2] 뜻 고르기 · advanced
+문제: compromise  (문맥: After hours of talks, both sides agreed to compromise on the price.)
+  ★1. 타협하다 — 정답. 몇 시간 협상 끝에 가격을 두고 서로 양보했다는 문맥이다.
+   2. 위태롭게 하다 — compromise의 다른 뜻이지만 양쪽이 합의한 협상 문맥과 맞지 않는다.
+   3. 구성하다 — 철자가 닮은 comprise(구성하다)에서 떠올리기 쉬운 오답이다.
+   4. 약속하다 — compromise 안에 든 promise(약속하다)에서 떠올리기 쉬운 오답이다.
+해설: both sides(양측)가 협상 끝에 compromise on the price 했다. 이때는 서로 양보하는 "타협하다"이다. 안전·명성을 목적어로 받는 "위태롭게 하다"와 문맥으로 가른다.
+예문: Neither of them was willing to compromise. / 둘 다 타협할 생각이 없었다.
+--------------------------------------------------------------------
+그룹 g_0780 | arrest (저지하다·정지) | 원인 polysemy
+혼동 이유: "체포하다"로만 알기 쉽다. arrest는 병·성장의 진행을 "저지하다", cardiac arrest처럼 기능의 "정지"라는 뜻으로도 쓴다.
+비교: arrest = 경찰이 사람을 체포하다 / arrest = 진행·성장을 멈추게 하다 (arrest the spread) / arrest = 기능의 정지 (cardiac arrest: 심장 정지)
+
+[q_0780_m1] 뜻 고르기 · advanced
+문제: arrest  (문맥: The new drug may help arrest the spread of the disease.)
+  ★1. 저지하다 — 정답. 신약이 병이 퍼지는 것을 막는다는 문맥이다.
+   2. 체포하다 — 아는 뜻 "체포하다"에서 온 함정이다. 목적어가 사람이 아니라 병의 확산이라 이 문맥과 맞지 않는다.
+   3. 유발하다 — 병(disease) 문맥에서 떠올리기 쉽지만 약이 확산을 돕는다는 말이 되고, arrest의 뜻도 아니다.
+   4. 쉬게 하다 — arrest 안에 든 rest(쉬다)에서 떠올리기 쉬운 오답이다.
+해설: 주어가 신약이고 목적어가 the spread of the disease(병의 확산)다. 이때 arrest는 진행을 멈추게 하는 "저지하다"이다. 사람을 목적어로 받는 "체포하다"와 다르다.
+예문: Early treatment can arrest the growth of the tumor. / 조기 치료는 종양의 성장을 저지할 수 있다.
+
+[q_0780_m2] 뜻 고르기 · advanced
+문제: arrest  (문맥: The runner collapsed from cardiac arrest during the race.)
+  ★1. 정지 — 정답. cardiac arrest는 심장이 멈추는 "심장 정지"다.
+   2. 체포 — 아는 뜻 "체포"에서 온 함정이다. 경기 중 쓰러진 원인으로는 이 문맥과 맞지 않는다.
+   3. 경련 — cardiac(심장의)과 어울리는 증상으로 떠올리기 쉽지만 arrest의 뜻이 아니다.
+   4. 휴식 — arrest 안에 든 rest(휴식)에서 떠올리기 쉬운 오답이다.
+해설: cardiac arrest는 심장이 멈추는 "심장 정지"다. 명사 arrest가 기능이 멈춘 상태를 뜻한다. 경찰의 "체포"와는 앞의 cardiac으로 가른다.
+예문: Quick CPR can save a person in cardiac arrest. / 빠른 심폐소생술은 심장 정지 상태인 사람을 살릴 수 있다.
+--------------------------------------------------------------------
+그룹 g_0781 | entertain (고려하다·즐겁게 하다) | 원인 polysemy
+혼동 이유: "즐겁게 하다"로만 알기 쉽다. entertain an idea처럼 생각·제안이 목적어면 받아들여 "고려하다"라는 뜻이다.
+비교: entertain = 사람을 즐겁게 하다 / entertain = 생각·제안을 받아들여 따져 보다 (entertain an idea/offer)
+
+[q_0781_m1] 뜻 고르기 · advanced
+문제: entertain  (문맥: She would not even entertain the idea of selling the family farm.)
+  ★1. 고려하다 — 정답. 농장을 판다는 생각은 따져 보지도 않았다는 문맥이다.
+   2. 즐겁게 하다 — 아는 뜻 "즐겁게 하다"에서 온 함정이다. 생각(idea)을 즐겁게 한다는 것은 이 문맥과 맞지 않는다.
+   3. 포함하다 — 끝이 같은 contain(포함하다)에서 떠올리기 쉬운 오답이다.
+   4. 획득하다 — 끝이 같은 obtain(획득하다)에서 떠올리기 쉬운 오답이다.
+해설: 목적어가 the idea(생각)다. 이때 entertain은 생각을 받아들여 "고려하다"이고, not even과 함께 "아예 생각도 안 하다"가 된다. 사람을 목적어로 받는 "즐겁게 하다"와 다르다.
+예문: The board refused to entertain any offers below ten million dollars. / 이사회는 천만 달러 미만의 제안은 아예 고려하지 않았다.
+
+[q_0781_m2] 뜻 고르기 · advanced
+문제: entertain  (문맥: The magician entertained the kids for an hour with card tricks.)
+  ★1. 즐겁게 하다 — 정답. 마술사가 카드 마술로 아이들을 즐겁게 했다는 문맥이다.
+   2. 고려하다 — entertain의 다른 뜻이지만 생각·제안을 목적어로 받을 때 쓴다. 이 문맥과 맞지 않는다.
+   3. 포함하다 — 끝이 같은 contain(포함하다)에서 떠올리기 쉬운 오답이다.
+   4. 획득하다 — 끝이 같은 obtain(획득하다)에서 떠올리기 쉬운 오답이다.
+해설: 주어가 마술사, 목적어가 아이들이고 카드 마술이 수단이다. 이때 entertain은 "즐겁게 하다"이다. 생각을 목적어로 받는 "고려하다"와 목적어로 가른다.
+예문: The comedian entertained the crowd with funny stories. / 그 코미디언은 재미있는 이야기로 관객을 즐겁게 했다.
+--------------------------------------------------------------------
+그룹 g_0782 | betray (드러내다·배신하다) | 원인 polysemy
+혼동 이유: "배신하다"로만 알기 쉽다. betray는 숨기려던 감정이나 사실을 무심코 "드러내다"라는 뜻으로도 쓴다.
+비교: betray = 믿음을 저버리다 (사람이 목적어) / betray = 숨기려던 감정·사실을 무심코 드러내다 (감정이 목적어)
+
+[q_0782_m1] 뜻 고르기 · advanced
+문제: betray  (문맥: She smiled calmly, but her shaking hands betrayed her fear.)
+  ★1. 드러내다 — 정답. 침착하게 웃었지만 떨리는 손이 두려움을 보여 줬다는 문맥이다.
+   2. 배신하다 — 아는 뜻 "배신하다"에서 온 함정이다. 손이 두려움을 배신한다는 것은 이 문맥과 맞지 않는다.
+   3. 숨기다 — 침착하게 웃었다는 앞부분에서 떠올리기 쉽지만 but과 맞지 않고, betray의 뜻도 아니다.
+   4. 진정시키다 — calmly(침착하게)에서 떠올리기 쉬운 오답이다. betray의 뜻이 아니다.
+해설: 겉으로는 침착했지만(but) 떨리는 손이 her fear(두려움)를 betray했다. 감정이 목적어면 betray는 무심코 "드러내다"이다. 사람을 저버리는 "배신하다"와 목적어로 가른다.
+예문: His voice betrayed his nervousness. / 그의 목소리가 긴장한 마음을 드러냈다.
+
+[q_0782_m2] 뜻 고르기 · advanced
+문제: betray  (문맥: He betrayed his best friend by selling her secrets to a reporter.)
+  ★1. 배신하다 — 정답. 친구의 비밀을 기자에게 팔아 믿음을 저버렸다는 문맥이다.
+   2. 드러내다 — betray의 다른 뜻이지만 감정·사실을 목적어로 받을 때 쓴다. 친구를 드러낸다는 것은 이 문맥과 맞지 않는다.
+   3. 보호하다 — 친구(best friend)에서 떠올리기 쉽지만 비밀을 팔았다는 뒷부분과 맞지 않는다.
+   4. 소개하다 — 친구를 목적어로 받는 동사로 떠올리기 쉽지만 betray의 뜻이 아니다.
+해설: 목적어가 친구이고, 그 친구의 비밀을 팔았다. 사람이 목적어면 betray는 "배신하다"이다. 감정을 무심코 "드러내다"와는 목적어로 가른다.
+예문: She felt betrayed when her partner lied to her. / 그녀는 동업자가 거짓말을 하자 배신당했다고 느꼈다.
+--------------------------------------------------------------------
+그룹 g_0783 | discharge (퇴원시키다·방출하다) | 원인 polysemy
+혼동 이유: "방출하다, 배출하다"로만 알기 쉽다. discharge는 환자를 병원에서 내보내는 "퇴원시키다"라는 뜻으로도 자주 쓴다.
+비교: discharge = 액체·가스를 내보내다 (discharge waste) / discharge = 환자를 병원에서 내보내다 (be discharged from hospital)
+
+[q_0783_m1] 뜻 고르기 · advanced
+문제: discharge  (문맥: The patient was discharged from the hospital after a week.)
+  ★1. 퇴원시키다 — 정답. 환자가 일주일 뒤 병원에서 나왔다는 문맥이다.
+   2. 방출하다 — 아는 뜻 "방출하다"에서 온 함정이다. 액체·가스를 내보낼 때 쓰는 말로, 환자가 주어인 이 문맥과 맞지 않는다.
+   3. 충전하다 — discharge 안에 든 charge(충전하다)에서 떠올리기 쉬운 오답이다.
+   4. 진찰하다 — 환자·병원 문맥에서 떠올리기 쉽지만 discharge의 뜻이 아니다.
+해설: 주어가 환자이고 from the hospital이 붙었다. 이때 discharge는 "퇴원시키다"이고 수동태로 "퇴원하다"가 된다. 폐수·가스를 내보내는 "방출하다"와 목적어로 가른다.
+예문: Doctors say she can be discharged tomorrow. / 의사들은 그녀가 내일 퇴원할 수 있다고 말한다.
+
+[q_0783_m2] 뜻 고르기 · advanced
+문제: discharge  (문맥: The factory was fined for discharging chemicals into the river.)
+  ★1. 방출하다 — 정답. 공장이 화학 물질을 강에 흘려보내 벌금을 받았다는 문맥이다.
+   2. 퇴원시키다 — discharge의 다른 뜻이지만 환자를 목적어로 받을 때 쓴다. 이 문맥과 맞지 않는다.
+   3. 충전하다 — discharge 안에 든 charge(충전하다)에서 떠올리기 쉬운 오답이다.
+   4. 보관하다 — 화학 물질 문맥에서 떠올리기 쉽지만 강으로(into the river)와 맞지 않는다.
+해설: 목적어가 chemicals(화학 물질)이고 into the river가 붙었다. 이때 discharge는 "방출하다"이다. 환자를 내보내는 "퇴원시키다"와 목적어로 가른다.
+예문: The pipe discharges waste water into the sea. / 그 관은 폐수를 바다로 방출한다.
+--------------------------------------------------------------------
+그룹 g_0784 | exploit (위업·착취하다) | 원인 polysemy
+혼동 이유: "착취하다, 이용하다"로만 알기 쉽다. 명사 exploit는 대담하고 놀라운 행동, 곧 "위업"이라는 뜻이다(주로 복수형).
+비교: exploit = 사람을 부당하게 부려 이익을 얻다 (동사) / exploit = 대담하고 놀라운 행동 (명사, 주로 exploits)
+
+[q_0784_m1] 뜻 고르기 · advanced
+문제: exploit  (문맥: Children love hearing about the brave exploits of the old sailor.)
+  ★1. 위업 — 정답. 늙은 선원이 해낸 용감한 일들을 듣기 좋아한다는 문맥이다.
+   2. 착취 — 아는 뜻 "착취하다"에서 온 함정이다. brave(용감한)와 함께 아이들이 듣고 싶어 하는 이야기로는 이 문맥과 맞지 않는다.
+   3. 수출 — 철자가 닮은 export(수출)에서 떠올리기 쉬운 오답이다.
+   4. 폭발 — 철자가 닮은 explosion(폭발)에서 떠올리기 쉬운 오답이다.
+해설: brave(용감한)가 꾸미는 복수 명사 exploits는 대담한 행동, 곧 "위업"이다. 동사로 쓰는 "착취하다"와 달리 칭찬하는 말이다.
+예문: He wrote a book about his exploits as a young pilot. / 그는 젊은 조종사 시절 자신의 위업을 책으로 썼다.
+
+[q_0784_m2] 뜻 고르기 · advanced
+문제: exploit  (문맥: The company exploited migrant workers, paying them almost nothing.)
+  ★1. 착취하다 — 정답. 이주 노동자에게 거의 돈을 주지 않고 부렸다는 문맥이다.
+   2. 위업을 이루다 — 명사 뜻 "위업"에서 온 함정이다. 노동자에게 거의 돈을 주지 않았다는 뒷부분과 맞지 않는다.
+   3. 수출하다 — 철자가 닮은 export(수출하다)에서 떠올리기 쉬운 오답이다.
+   4. 탐험하다 — 철자가 닮은 explore(탐험하다)에서 떠올리기 쉬운 오답이다.
+해설: 목적어가 노동자이고 돈을 거의 주지 않았다는 말이 이어진다. 이때 exploit는 "착취하다"이다. 명사 exploits(위업)와는 품사와 문맥으로 가른다.
+예문: Some landlords exploit students by charging very high rent. / 어떤 집주인들은 아주 비싼 집세를 받아 학생들을 착취한다.
+--------------------------------------------------------------------
+그룹 g_0785 | intimate (넌지시 알리다·친밀한) | 원인 polysemy
+혼동 이유: 형용사 "친밀한"으로만 알기 쉽다. 동사 intimate는 직접 말하지 않고 "넌지시 알리다"라는 뜻이다(intimate that ~).
+비교: intimate = 사이가 가까운 (형용사) / intimate = 직접 말하지 않고 암시하다 (동사, intimate that ~)
+
+[q_0785_m1] 뜻 고르기 · advanced
+문제: intimate  (문맥: In the meeting, the CEO intimated that job cuts might be coming.)
+  ★1. 넌지시 알리다 — 정답. 감원이 있을 수 있다고 대표가 돌려 말했다는 문맥이다.
+   2. 친해지다 — 아는 뜻 "친밀한"에서 온 함정이다. that절을 이끌며 내용을 전하는 자리라 이 문맥과 맞지 않는다.
+   3. 흉내 내다 — 철자가 닮은 imitate(흉내 내다)에서 떠올리기 쉬운 오답이다.
+   4. 위협하다 — 철자가 닮은 intimidate(위협하다)에서 떠올리기 쉬운 오답이다. intimate에는 이 뜻이 없다.
+해설: intimated 뒤에 that절이 와서 말의 내용을 전한다. 이때 intimate는 동사 "넌지시 알리다"이다. 형용사 "친밀한"과는 품사와 문장 구조로 가른다.
+예문: She intimated that she might leave the company soon. / 그녀는 곧 회사를 떠날지도 모른다고 넌지시 알렸다.
+
+[q_0785_m2] 뜻 고르기 · advanced
+문제: intimate  (문맥: They are intimate friends who share everything with each other.)
+  ★1. 친밀한 — 정답. 서로 모든 것을 나누는 가까운 친구라는 문맥이다.
+   2. 암시적인 — 동사 뜻 "넌지시 알리다"에서 온 함정이다. 친구를 꾸미는 말로는 이 문맥과 맞지 않는다.
+   3. 겁먹은 — 철자가 닮은 intimidated(겁먹은)에서 떠올리기 쉬운 오답이다.
+   4. 모방한 — 철자가 닮은 imitated(모방한)에서 떠올리기 쉬운 오답이다.
+해설: friends를 꾸미고 서로 모든 것을 나눈다는 말이 이어진다. 이때 intimate는 형용사 "친밀한"이다. 동사로 쓰면 "넌지시 알리다"가 되니 품사로 가른다.
+예문: He had an intimate friendship with the painter. / 그는 그 화가와 친밀한 우정을 나눴다.
+--------------------------------------------------------------------
+그룹 g_0786 | temper (누그러뜨리다·성질) | 원인 polysemy
+혼동 이유: 명사 "성질"로만 알기 쉽다. 동사 temper는 강한 것을 다른 것으로 "누그러뜨리다"라는 뜻이다(temper A with B).
+비교: temper = 쉽게 화를 내는 기질 (명사, lose one's temper) / temper = 강한 것을 완화하다 (동사, temper A with B)
+
+[q_0786_m1] 뜻 고르기 · advanced
+문제: temper  (문맥: She tempered her criticism with a few words of praise.)
+  ★1. 누그러뜨리다 — 정답. 칭찬 몇 마디를 섞어 비판의 강도를 낮췄다는 문맥이다.
+   2. 화를 내다 — 명사 뜻 "성질"에서 온 함정이다. 칭찬을 섞었다는 문맥과 맞지 않는다.
+   3. 함부로 손대다 — 철자가 닮은 tamper(함부로 손대다)에서 떠올리기 쉬운 오답이다.
+   4. 부풀리다 — 비판(criticism)과 어울리는 동사로 떠올리기 쉽지만 칭찬을 섞었다는 말과 맞지 않는다.
+해설: temper A with B는 A를 B로 "누그러뜨리다"이다. 비판에 칭찬을 섞어 강도를 낮췄다. 명사 temper의 "성질"과는 품사로 가른다.
+예문: His kind tone tempered the bad news. / 그의 다정한 말투가 나쁜 소식의 충격을 누그러뜨렸다.
+
+[q_0786_m2] 뜻 고르기 · advanced
+문제: temper  (문맥: He has a quick temper and often shouts at his staff.)
+  ★1. 성질 — 정답. 화를 쉽게 내서 직원들에게 자주 소리친다는 문맥이다.
+   2. 완화 — 동사 뜻 "누그러뜨리다"에서 온 함정이다. 소리친다는 뒷부분과 맞지 않는다.
+   3. 온도 — 철자가 닮은 temperature(온도)에서 떠올리기 쉬운 오답이다.
+   4. 박자 — 철자가 닮은 tempo(박자)에서 떠올리기 쉬운 오답이다.
+해설: a quick temper는 화를 쉽게 내는 "성질"이다. 자주 소리친다는 말이 단서다. 동사로 쓰면 "누그러뜨리다"가 되니 품사로 가른다.
+예문: Try not to lose your temper in front of the kids. / 아이들 앞에서는 성질을 부리지 않도록 해야 한다.
+--------------------------------------------------------------------
+그룹 g_0787 | reservation (의구심·예약) | 원인 polysemy
+혼동 이유: "예약"으로만 알기 쉽다. have reservations about처럼 계획·생각에 대해 마음에 걸리는 "의구심"이라는 뜻으로도 쓴다.
+비교: reservation = 자리·방을 미리 잡아 둠 / reservation = 계획·생각에 대해 마음에 걸리는 점 (have reservations about)
+
+[q_0787_m1] 뜻 고르기 · advanced
+문제: reservation  (문맥: Some parents have serious reservations about the new test.)
+  ★1. 의구심 — 정답. 새 시험에 대해 부모들이 걱정하며 미심쩍어한다는 문맥이다.
+   2. 예약 — 아는 뜻 "예약"에서 온 함정이다. 시험에 대해(about) 심각한 예약을 한다는 것은 이 문맥과 맞지 않는다.
+   3. 보존 — 끝이 닮은 preservation(보존)에서 떠올리기 쉬운 오답이다.
+   4. 관찰 — 끝이 닮은 observation(관찰)에서 떠올리기 쉬운 오답이다.
+해설: have reservations about은 무엇에 대해 "의구심"을 품는다는 말이다. serious와 about이 단서다. 자리를 잡아 두는 "예약"과는 짝이 되는 말로 가른다.
+예문: I agreed to the plan, but with some reservations. / 나는 약간의 의구심을 품은 채 그 계획에 동의했다.
+
+[q_0787_m2] 뜻 고르기 · advanced
+문제: reservation  (문맥: I made a reservation for two at eight o'clock.)
+  ★1. 예약 — 정답. 8시에 두 사람 자리를 잡아 두었다는 문맥이다.
+   2. 의구심 — reservation의 다른 뜻이지만 make a reservation for two(두 사람 자리)와 맞지 않는다.
+   3. 보존 — 끝이 닮은 preservation(보존)에서 떠올리기 쉬운 오답이다.
+   4. 관찰 — 끝이 닮은 observation(관찰)에서 떠올리기 쉬운 오답이다.
+해설: make a reservation for two는 두 사람 자리를 "예약"했다는 말이다. 인원과 시각이 단서다. have reservations about의 "의구심"과는 짝이 되는 동사로 가른다.
+예문: We have a dinner reservation at seven. / 우리는 7시에 저녁 예약이 있다.
+--------------------------------------------------------------------
+그룹 g_0788 | fabric (근간·천) | 원인 polysemy
+혼동 이유: "천, 직물"로만 알기 쉽다. the fabric of society처럼 사회나 조직을 이루는 바탕 구조, 곧 "근간"이라는 뜻으로도 쓴다.
+비교: fabric = 옷·가구에 쓰는 직물 / fabric = 사회·조직을 이루는 바탕 구조 (the fabric of ~)
+
+[q_0788_m1] 뜻 고르기 · advanced
+문제: fabric  (문맥: Crime and poverty can tear apart the fabric of a community.)
+  ★1. 근간 — 정답. 범죄와 가난이 공동체의 바탕을 무너뜨릴 수 있다는 문맥이다.
+   2. 천 — 아는 뜻 "천"에서 온 함정이다. tear apart(찢다)와 어울려 보이지만 공동체의 천은 이 문맥과 맞지 않는다.
+   3. 공장 — 반도체 공장을 뜻하는 줄임말 fab에서 떠올리기 쉬운 오답이다.
+   4. 허구 — 철자가 닮은 fabrication(날조)에서 떠올리기 쉬운 오답이다.
+해설: the fabric of a community는 공동체를 이루는 바탕, 곧 "근간"이다. tear apart는 천을 찢는 비유로 쓰였다. 옷감인 "천"과는 of 뒤의 말로 가른다.
+예문: Trust is part of the fabric of any healthy society. / 신뢰는 건강한 사회라면 어디서나 그 근간을 이룬다.
+
+[q_0788_m2] 뜻 고르기 · advanced
+문제: fabric  (문맥: This dress is made from a light cotton fabric.)
+  ★1. 천 — 정답. 드레스를 가벼운 면직물로 만들었다는 문맥이다.
+   2. 근간 — fabric의 다른 뜻이지만 사회·조직을 말할 때 쓴다. 드레스 재료로는 이 문맥과 맞지 않는다.
+   3. 공장 — 반도체 공장을 뜻하는 줄임말 fab에서 떠올리기 쉬운 오답이다.
+   4. 허구 — 철자가 닮은 fabrication(날조)에서 떠올리기 쉬운 오답이다.
+해설: dress와 cotton(면)이 단서다. 옷의 재료를 말할 때 fabric은 "천"이다. the fabric of society의 "근간"과는 문맥으로 가른다.
+예문: The sofa is covered in a soft blue fabric. / 그 소파는 부드러운 파란 천으로 덮여 있다.
+--------------------------------------------------------------------
+그룹 g_0789 | pedestrian (진부한·보행자) | 원인 polysemy
+혼동 이유: "보행자"로만 알기 쉽다. 형용사 pedestrian은 글·작품이 상상력 없이 밋밋한 "진부한"이라는 뜻으로도 쓴다.
+비교: pedestrian = 걸어 다니는 사람 (명사) / pedestrian = 상상력이 없고 밋밋한 (형용사, 글·작품 평가)
+
+[q_0789_m1] 뜻 고르기 · advanced
+문제: pedestrian  (문맥: Critics called the film's plot pedestrian and predictable.)
+  ★1. 진부한 — 정답. 줄거리가 밋밋하고 뻔하다는 평이다.
+   2. 보행자의 — 아는 뜻 "보행자"에서 온 함정이다. 영화 줄거리를 평가하는 말로는 이 문맥과 맞지 않는다.
+   3. 교육적인 — 앞부분이 닮은 pedagogical(교육적인)에서 떠올리기 쉬운 오답이다.
+   4. 독창적인 — 평론가의 평가에서 떠올리기 쉽지만 predictable(뻔한)과 함께 쓰기 어렵다.
+해설: 평론가가 줄거리를 pedestrian and predictable이라고 했다. 이때 pedestrian은 상상력 없이 밋밋한 "진부한"이다. 명사 "보행자"와는 품사와 문맥으로 가른다.
+예문: His writing is clear but rather pedestrian. / 그의 글은 명료하지만 좀 진부하다.
+
+[q_0789_m2] 뜻 고르기 · advanced
+문제: pedestrian  (문맥: A car hit a pedestrian at the crosswalk last night.)
+  ★1. 보행자 — 정답. 횡단보도에서 걷던 사람이 차에 치였다는 문맥이다.
+   2. 평범한 사람 — 형용사 뜻 "진부한, 평범한"에서 온 함정이다. 명사 pedestrian에는 이 뜻이 없다.
+   3. 소아과 의사 — 앞부분이 닮은 pediatrician(소아과 의사)에서 떠올리기 쉬운 오답이다.
+   4. 받침대 — 앞부분이 닮은 pedestal(받침대)에서 떠올리기 쉬운 오답이다.
+해설: crosswalk(횡단보도)가 단서다. 명사 pedestrian은 걸어 다니는 "보행자"이다. 글을 평가하는 형용사 "진부한"과는 품사로 가른다.
+예문: This street is open only to pedestrians on weekends. / 이 거리는 주말에 보행자에게만 개방된다.
+--------------------------------------------------------------------
+그룹 g_0790 | court (환심을 사다·법원) | 원인 polysemy
+혼동 이유: "법원, 코트"로만 알기 쉽다. 동사 court는 지지나 호감을 얻으려고 "환심을 사다"라는 뜻으로 쓴다(court voters, court investors).
+비교: court = 재판을 하는 곳 (명사) / court = 지지·호감을 얻으려 애쓰다 (동사, court voters)
+
+[q_0790_m1] 뜻 고르기 · advanced
+문제: court  (문맥: Both candidates are busy courting young voters online.)
+  ★1. 환심을 사다 — 정답. 두 후보가 젊은 유권자의 표를 얻으려 애쓴다는 문맥이다.
+   2. 고소하다 — 명사 뜻 "법원"에서 온 함정이다. court를 동사로 써도 고소한다는 뜻은 없다.
+   3. 세다 — 철자가 닮은 count(세다)에서 떠올리기 쉬운 오답이다.
+   4. 경고하다 — 후보와 유권자 문맥에서 떠올리기 쉽지만 court의 뜻이 아니다.
+해설: 주어가 후보, 목적어가 유권자다. 동사 court는 지지를 얻으려고 "환심을 사다"이다. 명사 "법원"과는 품사로 가른다.
+예문: The company has been courting investors from Asia. / 그 회사는 아시아 투자자들의 환심을 사려고 애써 왔다.
+
+[q_0790_m2] 뜻 고르기 · advanced
+문제: court  (문맥: The case will go to court next month.)
+  ★1. 법원 — 정답. 사건이 다음 달 재판에 넘어간다는 문맥이다.
+   2. 호감 — 동사 뜻 "환심을 사다"에서 온 함정이다. 사건(case)과 어울리지 않는다.
+   3. 비용 — 철자가 닮은 cost(비용)에서 떠올리기 쉬운 오답이다.
+   4. 강좌 — 소리가 닮은 course(강좌)에서 떠올리기 쉬운 오답이다.
+해설: case(사건)와 go to court가 단서다. 이때 court는 재판을 하는 "법원"이다. 동사로 쓰는 "환심을 사다"와는 품사로 가른다.
+예문: She had to appear in court as a witness. / 그녀는 증인으로 법원에 출석해야 했다.

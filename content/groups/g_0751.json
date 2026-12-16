@@ -1,0 +1,193 @@
+{
+  "id": "g_0751",
+  "title": "desiccate / desecrate",
+  "members": [
+    "w_desiccate#s1",
+    "w_desecrate#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "desiccate와 desecrate는 des-로 시작해 -cate/-crate로 끝나 철자가 닮았다. desiccate는 \"바싹 말리다\", desecrate는 신성한 것을 \"모독하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_desiccate#s1",
+      "point": "수분을 완전히 빼서 말리다"
+    },
+    {
+      "member": "w_desecrate#s1",
+      "point": "신성한 곳·물건을 더럽히다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0751_m1",
+      "type": "meaning_choice",
+      "target": "w_desecrate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "모독하다",
+          "isAnswer": true,
+          "from": "w_desecrate#s1",
+          "rationale": "정답. 신성한 것을 더럽힌다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "바싹 말리다",
+          "isAnswer": false,
+          "from": "w_desiccate#s1",
+          "rationale": "철자가 닮은 desiccate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "해부하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 dissect(해부하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "봉헌하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-secrate가 같은 consecrate(봉헌하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "desecrate는 무덤·성당처럼 신성한 것을 \"모독하다\"이다. 철자가 닮은 desiccate는 \"바싹 말리다\"이다.",
+      "example": {
+        "en": "Someone desecrated the old cemetery by spraying paint on the graves.",
+        "ko": "누군가 무덤에 페인트를 뿌려 오래된 묘지를 모독했다.",
+        "surface": "desecrated"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0751_m2",
+      "type": "meaning_choice",
+      "target": "w_desiccate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "바싹 말리다",
+          "isAnswer": true,
+          "from": "w_desiccate#s1",
+          "rationale": "정답. 수분을 완전히 빼서 말린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "모독하다",
+          "isAnswer": false,
+          "from": "w_desecrate#s1",
+          "rationale": "철자가 닮은 desecrate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "해부하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 dissect(해부하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "흩어지게 하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "dis-/des-가 닮은 dissipate(흩어지게 하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "desiccate는 수분을 빼서 \"바싹 말리다\"이다. 철자가 닮은 desecrate는 신성한 것을 \"모독하다\"이다.",
+      "example": {
+        "en": "Desiccated coconut is often used in baking cookies.",
+        "ko": "바싹 말린 코코넛은 쿠키를 구울 때 자주 쓰인다.",
+        "surface": "Desiccated"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0751_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0751_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "g_0687",
+  "title": "hone / cement",
+  "members": [
+    "w_hone#s1",
+    "w_cement#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"다지다\"로 옮겨진다. hone은 솜씨·기술을 \"갈고닦다\"(hone one's craft), cement는 관계·우정을 \"굳히다\"(cement a friendship)이다.",
+  "comparison": [
+    {
+      "member": "w_hone#s1",
+      "point": "솜씨·기술을 갈고닦다 (hone one's craft)"
+    },
+    {
+      "member": "w_cement#s1",
+      "point": "관계·우정을 굳히다 (cement a friendship)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0687_c1",
+      "type": "cloze_choice",
+      "target": "w_hone#s1",
+      "stem": {
+        "en": "Over the years, the chef ____ his craft in small kitchens across Europe.",
+        "ko": "그 요리사는 여러 해 동안 유럽 곳곳의 작은 주방에서 솜씨를 갈고닦았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "honed",
+          "isAnswer": true,
+          "from": "w_hone#s1",
+          "rationale": "정답. hone one's craft는 \"솜씨를 갈고닦다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "cemented",
+          "isAnswer": false,
+          "from": "w_cement#s1",
+          "rationale": "관계·우정을 \"굳히다\"라서 craft와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "staged",
+          "isAnswer": false,
+          "from": "w_stage#s1",
+          "rationale": "시위를 \"벌이다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "quelled",
+          "isAnswer": false,
+          "from": "w_quell#s1",
+          "rationale": "폭동을 \"진압하다\"라서 craft와 쓰지 않는다."
+        }
+      ],
+      "explanation": "craft와 짝지어 \"솜씨를 갈고닦다\"는 hone이다. cement는 friendship·relationship과 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0687_c2",
+      "type": "cloze_choice",
+      "target": "w_cement#s1",
+      "stem": {
+        "en": "The two leaders signed a new trade deal to ____ the friendship between their countries.",
+        "ko": "두 정상은 두 나라의 우호 관계를 굳히려고 새 무역 협정에 서명했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "cement",
+          "isAnswer": true,
+          "from": "w_cement#s1",
+          "rationale": "정답. cement the friendship은 \"우호 관계를 굳히다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "hone",
+          "isAnswer": false,
+          "from": "w_hone#s1",
+          "rationale": "솜씨·기술을 \"갈고닦다\"라서 friendship과 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "stem",
+          "isAnswer": false,
+          "from": "w_stem#s1",
+          "rationale": "흐름을 \"막다\"라서 무역 협정을 맺는 목적과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "waive",
+          "isAnswer": false,
+          "from": "w_waive#s2",
+          "rationale": "요금을 \"면제하다\"라서 friendship과 쓰지 않는다."
+        }
+      ],
+      "explanation": "friendship과 짝지어 \"굳히다\"는 cement다. hone은 skills·craft와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0687_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0687_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

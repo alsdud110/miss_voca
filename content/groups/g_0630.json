@@ -1,0 +1,205 @@
+{
+  "id": "g_0630",
+  "title": "make / do",
+  "members": [
+    "w_make#s1",
+    "w_do#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"하다\"라서 아무 쪽이나 쓰기 쉽다. 실수(mistake)는 make, 설거지(the dishes)는 do와 짝을 짓는다.",
+  "comparison": [
+    {
+      "member": "w_make#s1",
+      "point": "make a mistake: 실수를 하다"
+    },
+    {
+      "member": "w_do#s1",
+      "point": "do the dishes: 설거지를 하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0630_c1",
+      "type": "cloze_choice",
+      "target": "w_make#s1",
+      "stem": {
+        "en": "Try not to ____ the same mistake again.",
+        "ko": "같은 실수를 다시 하지 않도록 해."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "make",
+          "isAnswer": true,
+          "from": "w_make#s1",
+          "rationale": "정답. mistake(실수)는 make와 짝을 지어 make a mistake라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "do",
+          "isAnswer": false,
+          "from": "w_do#s1",
+          "rationale": "\"하다\"라서 떠올리기 쉽지만 do a mistake라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "have",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"하다·가지다\"로 떠올릴 수 있지만 have a mistake는 \"실수를 하다\"의 뜻으로 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "take",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"하다\"로 옮기는 take a walk 같은 표현에서 온 함정이다. take a mistake라고 하지 않는다."
+        }
+      ],
+      "explanation": "\"실수를 하다\"는 make a mistake로 굳어 있다. 한국어 \"하다\"만 보고 do를 고르기 쉽지만, do는 설거지·숙제 같은 일과 짝을 짓는다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0630_c2",
+      "type": "cloze_choice",
+      "target": "w_do#s1",
+      "stem": {
+        "en": "After dinner, it's my turn to ____ the dishes.",
+        "ko": "저녁 식사 후에는 내가 설거지할 차례다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "do",
+          "isAnswer": true,
+          "from": "w_do#s1",
+          "rationale": "정답. 설거지는 do the dishes라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "make",
+          "isAnswer": false,
+          "from": "w_make#s1",
+          "rationale": "\"하다\"라서 떠올리기 쉽지만 make the dishes는 요리를 만든다는 뜻이 될 뿐 설거지한다는 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "have",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"하다\"로 떠올릴 수 있지만 have the dishes는 설거지한다는 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "play",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"하다\"로 옮기는 play soccer에서 온 함정이다. 설거지에는 쓰지 않는다."
+        }
+      ],
+      "explanation": "설거지·빨래는 do와 짝을 짓는다(do the dishes, do the laundry). make는 실수·소음처럼 무언가를 만들어 내는 쪽에 쓴다. 다만 침대 정리는 make the bed다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0630_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0630_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: make the dishes는 요리들을 만들거나 그릇을 제작한다는 뜻으로 쓸 수 있다. 설거지한다는 뜻으로 쓰지 않는다고 한정해야 한다. / W: play는 설거지와 의미상 연결이 거의 없어 쉽게 제외된다.",
+          "response": "일부: make 해설을 \"요리를 만든다는 뜻일 뿐 설거지가 아니다\"로 한정. play W는 품사·문형 단서가 아니라 뜻으로 지워지는 오답은 출제 의도라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "make 해설 한정, 해설의 집안일 일반화를 설거지·빨래로 좁히고 make the bed 예외 명시"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: make 해설 한정, 해설의 집안일 일반화를 설거지·빨래로 좁히고 make the bed 예외 명시"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

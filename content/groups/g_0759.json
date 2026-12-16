@@ -1,0 +1,192 @@
+{
+  "id": "g_0759",
+  "title": "tenuous / tenacious",
+  "members": [
+    "w_tenuous#s1",
+    "w_tenacious#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "tenuous와 tenacious는 ten-으로 시작하고 -ous로 끝나 철자가 닮았다. tenuous는 근거나 연결이 \"빈약한\", tenacious는 쉽게 포기하지 않는 \"끈질긴\"이다.",
+  "comparison": [
+    {
+      "member": "w_tenuous#s1",
+      "point": "-uous: (근거·연결이) 빈약한, 약한"
+    },
+    {
+      "member": "w_tenacious#s1",
+      "point": "-acious: 끈질긴, 집요한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0759_c1",
+      "type": "cloze_choice",
+      "target": "w_tenuous#s1",
+      "stem": {
+        "en": "The link between the two crimes is ____ at best; the only thing they share is the same street.",
+        "ko": "두 범죄 사이의 연관성은 기껏해야 빈약하다. 공통점이라고는 같은 거리에서 일어났다는 것뿐이다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "tenuous",
+          "isAnswer": true,
+          "from": "w_tenuous#s1",
+          "rationale": "정답. 연관성이 약하고 빈약하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "tenacious",
+          "isAnswer": false,
+          "from": "w_tenacious#s1",
+          "rationale": "\"끈질긴\"이라서 연관성이 약하다는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "strenuous",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"몹시 힘든\"이라서 연관성을 꾸미는 말로 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "tempestuous",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"격렬한\"이라서 이 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "at best와 the only thing they share가 단서다. 공통점이 하나뿐이니 연관성이 빈약하다는 tenuous다. tenacious는 끈질긴 사람이나 태도에 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0759_m1",
+      "type": "meaning_choice",
+      "target": "w_tenacious#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "끈질긴",
+          "isAnswer": true,
+          "from": "w_tenacious#s1",
+          "rationale": "정답. 쉽게 포기하지 않고 버틴다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "빈약한",
+          "isAnswer": false,
+          "from": "w_tenuous#s1",
+          "rationale": "철자가 닮은 tenuous의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "긴장한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ten-으로 시작하는 tense(긴장한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "다정한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ten-으로 시작하는 tender(다정한)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "tenacious는 쉽게 포기하지 않는 \"끈질긴\"이다. 철자가 닮은 tenuous는 \"빈약한\"이다.",
+      "example": {
+        "en": "She is a tenacious reporter who never gives up on a story.",
+        "ko": "그녀는 한번 맡은 기사는 절대 포기하지 않는 끈질긴 기자다.",
+        "surface": "tenacious"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0759_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0759_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

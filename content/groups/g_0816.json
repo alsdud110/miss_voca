@@ -1,0 +1,206 @@
+{
+  "id": "g_0816",
+  "title": "mantel / mantle",
+  "members": [
+    "w_mantel#s1",
+    "w_mantle#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "mantel과 mantle은 발음이 같다. mantel은 '벽난로 선반', mantle은 '망토'이고 비유로 이어받는 '책임, 역할'에도 쓴다. 벽난로 선반을 mantle로 적는 변이 철자는 사전에 있지만, 망토·책임을 mantel로 적는 것은 틀린 철자다.",
+  "comparison": [
+    {
+      "member": "w_mantel#s1",
+      "point": "명사: 벽난로 선반"
+    },
+    {
+      "member": "w_mantle#s1",
+      "point": "명사: 망토, 비유로 이어받는 책임·역할(take up the mantle)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0816_m1",
+      "type": "meaning_choice",
+      "target": "w_mantel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "벽난로 선반",
+          "isAnswer": true,
+          "from": "w_mantel#s1",
+          "rationale": "정답. 벽난로 위에 붙은 선반으로, mantelpiece라고도 한다."
+        },
+        {
+          "id": "b",
+          "text": "망토",
+          "isAnswer": false,
+          "from": "w_mantle#s1",
+          "rationale": "발음이 같은 mantle의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "주문",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 mantra(주문)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "사마귀",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "mant-로 시작하는 mantis(사마귀)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "mantel은 벽난로 위에 붙은 '벽난로 선반'이다. 발음이 같은 mantle은 '망토'이고 비유로 '이어받는 책임'에도 쓴다.",
+      "example": {
+        "en": "She placed the family photos on the mantel above the fireplace.",
+        "ko": "그녀는 벽난로 위 선반에 가족사진을 올려 두었다.",
+        "surface": "mantel"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0816_c1",
+      "type": "cloze_choice",
+      "target": "w_mantle#s1",
+      "stem": {
+        "en": "After her mother retired, she took up the ____ of running the family bakery.",
+        "ko": "어머니가 은퇴한 뒤 그녀가 가족 빵집 운영을 이어받았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "mantle",
+          "isAnswer": true,
+          "from": "w_mantle#s1",
+          "rationale": "정답. take up the mantle은 남의 역할이나 책임을 '이어받다'다."
+        },
+        {
+          "id": "b",
+          "text": "mantel",
+          "isAnswer": false,
+          "from": "w_mantel#s1",
+          "rationale": "발음이 같은 mantel은 '벽난로 선반'이라 이어받는 책임이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "mantra",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 mantra는 '주문, 신조'라 빵집을 운영하는 일을 이어받는다는 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "mantis",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "mant-로 시작하는 mantis는 '사마귀'라 이 문장의 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "남의 역할이나 책임을 이어받는 것은 take up the mantle이다. 발음이 같은 mantel은 '벽난로 선반'이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 B1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0816_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": "mantel 망토 뜻은 현대 사전에 없어 정답 하나. 그룹 혼동 이유에 변이 철자 설명 추가"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 B1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0816_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7 번역 어색, W mantis",
+          "response": "일부: 번역 수정. W는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "번역 '집안 빵집을 운영하는 책임'을 자연스럽게(Codex X7). 그룹 혼동 이유에 변이 철자 설명"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 B1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 번역 '집안 빵집을 운영하는 책임'을 자연스럽게(Codex X7). 그룹 혼동 이유에 변이 철자 설명"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

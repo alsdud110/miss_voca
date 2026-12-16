@@ -1,0 +1,251 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0681 | exercise / waive | 원인 collocation
+혼동 이유: 둘 다 right(권리)와 함께 자주 보여서 헷갈린다. exercise는 주의·권리를 "기울이다, 행사하다"(exercise caution), waive는 요금·조건을 "면제하다"(waive a fee)이다.
+비교: exercise = 주의를 기울이다, 권리를 행사하다 (exercise caution) / waive = 요금·조건을 면제하다 (waive a fee)
+
+[q_0681_c1] 빈칸 · advanced
+문제: Hikers should ____ extreme caution when crossing the river after heavy rain.
+번역: 폭우 뒤에 강을 건널 때 등산객은 각별히 주의를 기울여야 한다.
+  ★1. exercise — 정답. exercise caution은 "주의를 기울이다"이다.
+   2. waive — 요금·조건을 "면제하다"라서 caution과 짝이 맞지 않는다.
+   3. garner — 지지·관심을 "얻다"라서 caution과 쓰지 않는다.
+   4. hone — 솜씨를 "갈고닦다"라서 문맥에 맞지 않는다.
+해설: caution과 짝지어 "주의를 기울이다"는 exercise다. waive는 fee·requirement와 짝을 이룬다.
+
+[q_0681_c2] 빈칸 · advanced
+문제: The hotel agreed to ____ the cancellation fee because of the storm.
+번역: 호텔은 폭풍 때문에 취소 수수료를 면제해 주기로 했다.
+  ★1. waive — 정답. waive a fee는 "요금을 면제하다"이다.
+   2. exercise — 주의·권리를 "기울이다, 행사하다"라서 fee와 짝이 맞지 않는다.
+   3. hone — 솜씨를 "갈고닦다"라서 문맥에 맞지 않는다.
+   4. sow — 불화를 "일으키다"라서 fee와 쓰지 않는다.
+해설: fee와 짝지어 "면제하다"는 waive다. exercise는 caution·right와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0682 | sow / reap | 원인 collocation
+혼동 이유: 둘 다 농사에서 온 말이라 헷갈린다. sow는 "씨를 뿌리다"에서 불화·의심을 "일으키다"(sow discord), reap은 "거두다"에서 이익·보상을 "거두다"(reap the benefits)이다.
+비교: sow = 불화·의심을 일으키다 (sow discord) / reap = 이익·보상을 거두다 (reap the benefits)
+
+[q_0682_c1] 빈칸 · advanced
+문제: The new manager was accused of trying to ____ discord among the staff.
+번역: 새 관리자는 직원들 사이에 불화를 일으키려 했다는 비난을 받았다.
+  ★1. sow — 정답. sow discord는 "불화를 일으키다"이다.
+   2. reap — 이익·보상을 "거두다"라서 discord와 짝이 맞지 않는다.
+   3. hone — 솜씨를 "갈고닦다"라서 문맥에 맞지 않는다.
+   4. waive — 요금을 "면제하다"라서 discord와 쓰지 않는다.
+해설: discord와 짝지어 "불화를 일으키다"는 sow다. reap은 benefits·rewards와 짝을 이룬다.
+
+[q_0682_c2] 빈칸 · advanced
+문제: Students who review a little every day will ____ the benefits at exam time.
+번역: 매일 조금씩 복습하는 학생은 시험 때 그 덕을 보게 된다.
+  ★1. reap — 정답. reap the benefits는 "이익을 거두다"이다.
+   2. sow — 불화·의심을 "일으키다"라서 benefits와 짝이 맞지 않는다.
+   3. cement — 관계를 "굳히다"라서 문맥에 맞지 않는다.
+   4. exercise — 주의·권리를 "기울이다, 행사하다"라서 benefits와 쓰지 않는다.
+해설: benefits와 짝지어 "이익을 거두다"는 reap이다. sow는 discord·doubt와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0683 | stem / avert | 원인 collocation
+혼동 이유: 한국어로 둘 다 "막다"로 옮겨진다. stem은 피·돈·사람이 흘러나가는 것을 "막다"(stem the flow), avert는 재난·위기가 일어나지 않게 "막다"(avert a disaster)이다.
+비교: stem = 흐름을 막다 (stem the flow) / avert = 재난·위기를 막다 (avert a disaster)
+
+[q_0683_c1] 빈칸 · advanced
+문제: The nurse pressed a towel on the cut to ____ the flow of blood.
+번역: 간호사는 피가 흐르는 것을 막으려고 상처에 수건을 눌렀다.
+  ★1. stem — 정답. stem the flow는 "흐름을 막다"이다.
+   2. avert — 재난·위기가 일어나지 않게 "막다"라서 the flow와 짝이 맞지 않는다.
+   3. garner — 지지·관심을 "얻다"라서 문맥에 맞지 않는다.
+   4. reap — 이익을 "거두다"라서 피의 흐름과 쓰지 않는다.
+해설: the flow of blood와 짝지어 "흐름을 막다"는 stem이다. avert는 disaster·crisis와 짝을 이룬다.
+
+[q_0683_c2] 빈칸 · advanced
+문제: The pilot's quick thinking narrowly ____ a disaster.
+번역: 조종사의 재빠른 판단 덕에 아슬아슬하게 참사를 막았다.
+  ★1. averted — 정답. avert a disaster는 "참사를 막다"이다.
+   2. stemmed — 피·돈 같은 흐름을 "막다"라서 a disaster와 짝이 맞지 않는다.
+   3. mounted — 캠페인을 "벌이다"라서 문맥에 맞지 않는다.
+   4. cemented — 관계를 "굳히다"라서 disaster와 쓰지 않는다.
+해설: disaster와 짝지어 "막다"는 avert다. stem은 the flow·the bleeding처럼 흐르는 것과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0684 | mount / garner | 원인 collocation
+혼동 이유: 캠페인을 벌여 지지를 얻는 일이라 한 문장에 함께 나와 헷갈린다. mount는 캠페인·공격을 "벌이다"(mount a campaign), garner는 지지·관심을 "얻다"(garner support)이다.
+비교: mount = 캠페인·공격을 벌이다 (mount a campaign) / garner = 지지·관심을 얻다 (garner support)
+
+[q_0684_c1] 빈칸 · advanced
+문제: Local residents ____ a campaign to save the old library from demolition.
+번역: 지역 주민들은 오래된 도서관이 철거되지 않게 지키려고 캠페인을 벌였다.
+  ★1. mounted — 정답. mount a campaign은 "캠페인을 벌이다"이다.
+   2. garnered — 지지·관심을 "얻다"라서 a campaign과 짝이 맞지 않는다.
+   3. tendered — 사표를 "내다"라서 문맥에 맞지 않는다.
+   4. honed — 솜씨를 "갈고닦다"라서 campaign과 쓰지 않는다.
+해설: campaign과 짝지어 "벌이다"는 mount다. garner는 support·attention과 짝을 이룬다.
+
+[q_0684_c2] 빈칸 · advanced
+문제: The proposal ____ strong support from both parents and teachers.
+번역: 그 제안은 학부모와 교사 양쪽에서 큰 지지를 얻었다.
+  ★1. garnered — 정답. garner support는 "지지를 얻다"이다.
+   2. mounted — 캠페인·공격을 "벌이다"라서 support와 짝이 맞지 않는다.
+   3. sowed — 불화·의심을 "일으키다"라서 문맥에 맞지 않는다.
+   4. averted — 위기를 "막다"라서 support와 쓰지 않는다.
+해설: support와 짝지어 "얻다"는 garner다. mount는 campaign·attack과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0685 | stage / tender | 원인 collocation
+혼동 이유: 한국어로 "(시위를) 하다", "(사표를) 내다"처럼 쉬운 말로 옮겨져 영어 짝을 놓치기 쉽다. stage는 시위·파업을 "벌이다"(stage a protest), tender는 사표를 "내다"(tender one's resignation)이다.
+비교: stage = 시위·파업을 벌이다 (stage a protest) / tender = 사표를 내다 (tender one's resignation)
+
+[q_0685_c1] 빈칸 · advanced
+문제: Thousands of workers ____ a protest outside the factory to demand higher pay.
+번역: 수천 명의 노동자가 임금 인상을 요구하며 공장 밖에서 시위를 벌였다.
+  ★1. staged — 정답. stage a protest는 "시위를 벌이다"이다.
+   2. tendered — 사표를 "내다"라서 공장 밖에서 벌이는 protest와 짝이 맞지 않는다.
+   3. garnered — 지지·관심을 "얻다"라서 문맥에 맞지 않는다.
+   4. honed — 솜씨를 "갈고닦다"라서 protest와 쓰지 않는다.
+해설: protest와 짝지어 "시위를 벌이다"는 stage다. tender는 resignation과 짝을 이룬다.
+
+[q_0685_c2] 빈칸 · advanced
+문제: After the scandal, the minister ____ his resignation to the prime minister.
+번역: 추문이 터지자 그 장관은 총리에게 사표를 냈다.
+  ★1. tendered — 정답. tender one's resignation은 "사표를 내다"이다.
+   2. staged — 시위·파업을 "벌이다"라서 resignation과 짝이 맞지 않는다.
+   3. waived — 요금을 "면제하다"라서 문맥에 맞지 않는다.
+   4. reaped — 이익을 "거두다"라서 resignation과 쓰지 않는다.
+해설: resignation과 짝지어 "사표를 내다"는 tender다. stage는 protest·strike와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0686 | grant / extend | 원인 collocation
+혼동 이유: 부탁을 받아 "~해 주다"로 옮겨지는 말이라 헷갈린다. grant는 요청·허가를 "들어주다, 허락하다"(grant a request), extend는 기한을 "연장하다"(extend the deadline)이다.
+비교: grant = 요청·허가를 허락하다 (grant a request) / extend = 기한을 연장하다 (extend the deadline)
+
+[q_0686_c1] 빈칸 · advanced
+문제: The judge ____ her request to delay the trial.
+번역: 판사는 재판을 미뤄 달라는 그녀의 요청을 들어주었다.
+  ★1. granted — 정답. grant a request는 "요청을 들어주다"이다.
+   2. extended — 기한을 "연장하다"라서 request와 짝이 맞지 않는다.
+   3. waived — 요금·조건을 "면제하다"라서 요청을 받아들인다는 뜻이 아니다.
+   4. garnered — 지지를 "얻다"라서 문맥에 맞지 않는다.
+해설: request와 짝지어 "요청을 들어주다"는 grant다. extend는 deadline·period와 짝을 이룬다.
+
+[q_0686_c2] 빈칸 · advanced
+문제: The library agreed to ____ the loan period by two weeks.
+번역: 도서관은 대출 기간을 2주 연장해 주기로 했다.
+  ★1. extend — 정답. extend the period by two weeks는 "기간을 2주 연장하다"이다.
+   2. grant — 요청·허가를 "들어주다"라서 by two weeks와 함께 쓰지 않는다.
+   3. waive — 요금을 "면제하다"라서 by two weeks와 맞지 않는다.
+   4. exercise — 주의·권리를 "기울이다, 행사하다"라서 문맥에 맞지 않는다.
+해설: loan period와 by two weeks가 있으니 "연장하다"인 extend다. grant는 request·permission과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0687 | hone / cement | 원인 collocation
+혼동 이유: 한국어로 둘 다 "다지다"로 옮겨진다. hone은 솜씨·기술을 "갈고닦다"(hone one's craft), cement는 관계·우정을 "굳히다"(cement a friendship)이다.
+비교: hone = 솜씨·기술을 갈고닦다 (hone one's craft) / cement = 관계·우정을 굳히다 (cement a friendship)
+
+[q_0687_c1] 빈칸 · advanced
+문제: Over the years, the chef ____ his craft in small kitchens across Europe.
+번역: 그 요리사는 여러 해 동안 유럽 곳곳의 작은 주방에서 솜씨를 갈고닦았다.
+  ★1. honed — 정답. hone one's craft는 "솜씨를 갈고닦다"이다.
+   2. cemented — 관계·우정을 "굳히다"라서 craft와 짝이 맞지 않는다.
+   3. staged — 시위를 "벌이다"라서 문맥에 맞지 않는다.
+   4. quelled — 폭동을 "진압하다"라서 craft와 쓰지 않는다.
+해설: craft와 짝지어 "솜씨를 갈고닦다"는 hone이다. cement는 friendship·relationship과 짝을 이룬다.
+
+[q_0687_c2] 빈칸 · advanced
+문제: The two leaders signed a new trade deal to ____ the friendship between their countries.
+번역: 두 정상은 두 나라의 우호 관계를 굳히려고 새 무역 협정에 서명했다.
+  ★1. cement — 정답. cement the friendship은 "우호 관계를 굳히다"이다.
+   2. hone — 솜씨·기술을 "갈고닦다"라서 friendship과 짝이 맞지 않는다.
+   3. stem — 흐름을 "막다"라서 무역 협정을 맺는 목적과 맞지 않는다.
+   4. waive — 요금을 "면제하다"라서 friendship과 쓰지 않는다.
+해설: friendship과 짝지어 "굳히다"는 cement다. hone은 skills·craft와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0688 | lay / place | 원인 collocation
+혼동 이유: 기본 뜻이 둘 다 "놓다"라서 헷갈린다. lay는 기초·토대를 "닦다"(lay the foundations), place는 주문을 "하다"(place an order)이다.
+비교: lay = 기초·토대를 닦다 (lay the foundations) / place = 주문을 하다 (place an order)
+
+[q_0688_c1] 빈칸 · advanced
+문제: These early experiments ____ the foundations of modern genetics.
+번역: 이 초기 실험들이 현대 유전학의 기초를 닦았다.
+  ★1. laid — 정답. lay the foundations는 "기초를 닦다"이다.
+   2. placed — 주문을 "하다"처럼 쓰여 the foundations와 짝을 이루지 않는다.
+   3. mounted — 캠페인을 "벌이다"라서 문맥에 맞지 않는다.
+   4. tendered — 사표를 "내다"라서 foundations와 쓰지 않는다.
+해설: foundations와 짝지어 "기초를 닦다"는 lay다. place는 an order와 짝을 이룬다.
+
+[q_0688_c2] 빈칸 · advanced
+문제: You can ____ an order online and pick it up at the store.
+번역: 온라인으로 주문하고 매장에서 찾아갈 수 있다.
+  ★1. place — 정답. place an order는 "주문을 하다"이다.
+   2. lay — 기초를 "닦다"처럼 쓰여 an order와 짝을 이루지 않는다.
+   3. stage — 시위를 "벌이다"라서 문맥에 맞지 않는다.
+   4. grant — 요청을 "들어주다"라서 손님이 주문하는 문맥과 맞지 않는다.
+해설: order와 짝지어 "주문을 하다"는 place다. lay는 the foundations와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0689 | spark / wane | 원인 collocation
+혼동 이유: 둘 다 interest(흥미·관심)와 자주 짝을 이뤄 헷갈린다. spark는 흥미를 "불러일으키다"(spark interest, 목적어를 받는다), wane은 관심이 "시들해지다"(interest wanes, 목적어 없이 쓴다)이다.
+비교: spark = 흥미를 불러일으키다 (spark interest) / wane = 관심이 시들해지다 (interest wanes)
+
+[q_0689_c1] 빈칸 · advanced
+문제: A school trip to the museum ____ his interest in dinosaurs.
+번역: 학교에서 간 박물관 견학이 공룡에 대한 그의 흥미를 불러일으켰다.
+  ★1. sparked — 정답. spark interest는 "흥미를 불러일으키다"이다.
+   2. waned — 관심이 "시들해지다"라서 목적어 his interest를 받지 않는다.
+   3. stemmed — 흐름을 "막다"라서 문맥에 맞지 않는다.
+   4. reaped — 이익을 "거두다"라서 interest와 쓰지 않는다.
+해설: 목적어 his interest와 짝지어 "불러일으키다"는 spark다. wane은 interest를 주어로 "시들해지다"이다.
+
+[q_0689_c2] 빈칸 · advanced
+문제: After a few weeks, public interest in the story began to ____.
+번역: 몇 주가 지나자 그 이야기에 대한 대중의 관심이 시들해지기 시작했다.
+  ★1. wane — 정답. interest wanes는 "관심이 시들해지다"이다.
+   2. spark — 흥미를 "불러일으키다"라서 interest를 주어로 쓰지 않는다.
+   3. tender — 사표를 "내다"라서 문맥에 맞지 않는다.
+   4. cement — 관계를 "굳히다"라서 목적어 없이 이 자리에 오지 않는다.
+해설: interest가 주어이고 뒤에 목적어가 없으니 "시들해지다"인 wane이다. spark는 interest를 목적어로 받는다.
+--------------------------------------------------------------------
+그룹 g_0690 | stoke / quell | 원인 collocation
+혼동 이유: 둘 다 fears·unrest 같은 말과 짝을 이루는데 뜻이 정반대라 헷갈린다. stoke는 불안·긴장을 "부추기다"(stoke fears), quell은 폭동·소요를 "진압하다"(quell riots)이다.
+비교: stoke = 불안·긴장을 부추기다 (stoke fears) / quell = 폭동·소요를 진압하다 (quell riots)
+
+[q_0690_c1] 빈칸 · advanced
+문제: Critics say the exaggerated news reports only ____ public fears about crime.
+번역: 비평가들은 과장된 뉴스 보도가 범죄에 대한 대중의 불안을 부추길 뿐이라고 말한다.
+  ★1. stoke — 정답. stoke fears는 "불안을 부추기다"이다.
+   2. quell — "가라앉히다, 진압하다"라서 과장된 보도를 비판하는 문맥과 반대다.
+   3. garner — 지지·관심을 "얻다"라서 fears와 짝이 맞지 않는다.
+   4. hone — 솜씨를 "갈고닦다"라서 문맥에 맞지 않는다.
+해설: 과장된 보도가 불안을 키운다는 비판이라 "부추기다"인 stoke다. quell은 riots·unrest를 "진압하다"로 반대 방향이다.
+
+[q_0690_c2] 빈칸 · advanced
+문제: Troops were sent in to ____ the riots in the capital.
+번역: 수도의 폭동을 진압하려고 군대가 투입됐다.
+  ★1. quell — 정답. quell riots는 "폭동을 진압하다"이다.
+   2. stoke — 불안·긴장을 "부추기다"라서 군대를 보낸 목적과 반대다.
+   3. reap — 이익을 "거두다"라서 문맥에 맞지 않는다.
+   4. hone — 솜씨를 "갈고닦다"라서 riots와 쓰지 않는다.
+해설: riots와 짝지어 "진압하다"는 quell이다. stoke는 fears·tensions를 "부추기다"로 반대 방향이다.

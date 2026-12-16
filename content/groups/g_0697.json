@@ -1,0 +1,220 @@
+{
+  "id": "g_0697",
+  "title": "frugal / stingy",
+  "members": [
+    "w_frugal#s1",
+    "w_stingy#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"돈을 아끼는\"으로 외우기 쉽다. frugal은 알뜰하다는 칭찬이고, stingy는 쓸 데도 안 쓴다는 흉이다.",
+  "comparison": [
+    {
+      "member": "w_frugal#s1",
+      "point": "낭비 없이 알뜰하게 사는 (좋은 뜻)"
+    },
+    {
+      "member": "w_stingy#s1",
+      "point": "써야 할 돈도 아까워하고 남에게 베풀지 않는 (나쁜 뜻)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0697_m1",
+      "type": "meaning_choice",
+      "target": "w_stingy#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "인색한",
+          "isAnswer": true,
+          "from": "w_stingy#s1",
+          "rationale": "정답. 쓸 수 있는데도 남에게 돈 쓰기를 아까워하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "검소한",
+          "isAnswer": false,
+          "from": "w_frugal#s1",
+          "rationale": "frugal의 뜻이다. stingy는 칭찬이 아니라 흉보는 말이다."
+        },
+        {
+          "id": "c",
+          "text": "탐욕스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈을 밝힌다는 점이 닮은 greedy의 뜻이다. stingy는 더 가지려는 것이 아니라 내주기를 아까워하는 것이다."
+        },
+        {
+          "id": "d",
+          "text": "끈적끈적한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sticky의 뜻이다."
+        }
+      ],
+      "explanation": "stingy는 쓸 수 있는데도 남에게 돈 쓰기를 아까워하는 것으로, 흉보는 말이다. 알뜰하게 아끼는 좋은 뜻은 frugal(검소한)이다.",
+      "example": {
+        "en": "He's too stingy to leave a tip, even after a great meal.",
+        "ko": "그는 너무 인색해서 훌륭한 식사를 하고도 팁을 남기지 않는다.",
+        "surface": "stingy"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0697_c1",
+      "type": "cloze_choice",
+      "target": "w_frugal#s1",
+      "stem": {
+        "en": "She lived a ____ life, spending little on herself but giving generously to others.",
+        "ko": "그녀는 자신에게는 돈을 거의 쓰지 않으면서 남에게는 아낌없이 베푸는 검소한 삶을 살았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "frugal",
+          "isAnswer": true,
+          "from": "w_frugal#s1",
+          "rationale": "정답. 자신에게는 아끼면서 남에게는 베푸는 알뜰한 삶이다."
+        },
+        {
+          "id": "b",
+          "text": "stingy",
+          "isAnswer": false,
+          "from": "w_stingy#s1",
+          "rationale": "쓸 돈도 아까워하며 베풀지 않는다는 흉이라, 남에게 아낌없이 베풀었다는 뒷말과 부딪친다."
+        },
+        {
+          "id": "c",
+          "text": "lavish",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"사치스러운\"이라 자신에게 거의 쓰지 않았다는 말과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "fragile",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 조금 닮은 \"부서지기 쉬운\"이라 돈 쓰는 방식을 설명하지 못한다."
+        }
+      ],
+      "explanation": "spending little on herself와 giving generously to others가 단서다. 자신에게는 아끼되 남에게는 베푸는 삶은 frugal이다. stingy는 베풀기를 아까워하는 흉이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0697_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: stingy에는 /ˈstɪŋi/로 발음하며 ‘따끔거리는, 쏘는 듯한’을 뜻하는 별도의 형용사 용법도 있다. 따라서 3번도 가능하다.; X4: 따끔거린다는 뜻을 stinging에만 연결해 철자 함정으로 처리했다.",
+          "response": "반영: 3번을 탐욕스러운(greedy)으로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: stingy에 \"쏘는 듯한\" 뜻(영국 구어)이 있어 오답 \"따끔거리는\"을 \"탐욕스러운\"(greedy)으로 교체, 그룹 비교 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: stingy에 \"쏘는 듯한\" 뜻(영국 구어)이 있어 오답 \"따끔거리는\"을 \"탐욕스러운\"(greedy)으로 교체, 그룹 비교 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0697_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: stingy는 남에게 돈 쓰기를 아까워하는 경우에만 쓰이지 않는다. stingy with oneself처럼 자신에게 인색한 경우에도 쓴다.; W: fragile은 소비 습관과 의미상 거리가 멀어 쉽게 제거된다.",
+          "response": "일부: X4 해설 수정. W(fragile)는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: stingy를 \"남에게만\" 아끼는 뜻으로 한정한 해설을 \"베풀기를 아까워하는 흉\"으로 고침, 그룹 비교 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: stingy를 \"남에게만\" 아끼는 뜻으로 한정한 해설을 \"베풀기를 아까워하는 흉\"으로 고침, 그룹 비교 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

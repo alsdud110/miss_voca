@@ -1,0 +1,220 @@
+{
+  "id": "g_0712",
+  "title": "procrastinate / hesitate",
+  "members": [
+    "w_procrastinate#s1",
+    "w_hesitate#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"선뜻 하지 않는\" 모습이라 헷갈린다. procrastinate는 해야 할 일을 자꾸 뒤로 미루는 것이고, hesitate는 확신이 없어 잠시 머뭇거리는 것이다.",
+  "comparison": [
+    {
+      "member": "w_procrastinate#s1",
+      "point": "해야 할 일을 쓸데없이 자꾸 뒤로 미루다"
+    },
+    {
+      "member": "w_hesitate#s1",
+      "point": "확신이 없어 잠시 머뭇거리다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0712_m1",
+      "type": "meaning_choice",
+      "target": "w_procrastinate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "미루다",
+          "isAnswer": true,
+          "from": "w_procrastinate#s1",
+          "rationale": "정답. 해야 할 일을 자꾸 뒤로 미루는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "망설이다",
+          "isAnswer": false,
+          "from": "w_hesitate#s1",
+          "rationale": "hesitate의 뜻이다. procrastinate는 잠깐 머뭇거리는 것이 아니라 해야 할 일을 자꾸 뒤로 미루는 것이다."
+        },
+        {
+          "id": "c",
+          "text": "선언하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 proclaim의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "번식하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 procreate의 뜻이다."
+        }
+      ],
+      "explanation": "procrastinate는 해야 할 일을 쓸데없이 자꾸 뒤로 미루는 것이다. 확신이 없어 잠깐 머뭇거리는 것은 hesitate다.",
+      "example": {
+        "en": "I always procrastinate and end up writing my essays the night before.",
+        "ko": "나는 늘 할 일을 미루다가 결국 마감 전날 밤에 에세이를 쓴다.",
+        "surface": "procrastinate"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0712_c1",
+      "type": "cloze_choice",
+      "target": "w_hesitate#s1",
+      "stem": {
+        "en": "She ____ for a moment before answering the question.",
+        "ko": "그녀는 질문에 대답하기 전에 잠시 망설였다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "hesitated",
+          "isAnswer": true,
+          "from": "w_hesitate#s1",
+          "rationale": "정답. 대답하기 전 잠깐 머뭇거린 것이다."
+        },
+        {
+          "id": "b",
+          "text": "procrastinated",
+          "isAnswer": false,
+          "from": "w_procrastinate#s1",
+          "rationale": "해야 할 일을 자꾸 뒤로 미룬다는 뜻이라, 대답하기 전 잠깐 머뭇거린 것을 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "hastened",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"서두르다\"라 for a moment before answering과 뜻이 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "heightened",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"높이다\"라 문장 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "for a moment before answering이 단서다. 대답 전에 잠깐 머뭇거리는 것은 hesitate다. procrastinate는 해야 할 일을 며칠씩 뒤로 미루는 것이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0712_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: procrastinate는 불확실성이나 결정에 대한 불안 때문에 일을 미루는 경우에도 쓴다. ‘확신이 없어서가 아니라 하기 싫어서’라는 단정은 부정확하다.; X5: 하기 싫다는 동기는 흔한 원인이지만 procrastinate의 필수 의미가 아니다.",
+          "response": "반영: 원인 단정 삭제"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: procrastinate의 원인을 \"하기 싫어서\"로 한정한 해설·그룹 비교 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: procrastinate의 원인을 \"하기 싫어서\"로 한정한 해설·그룹 비교 수정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0712_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: procrastinate를 배제하는 핵심 근거는 의미보다 동사 결합 방식이다. 표준적인 표현은 procrastinate about doing 또는 procrastinate on something이며 procrastinate to call은 자연스럽지 않다.; X5: 그룹 설명에서 procrastinate의 원인을 하기 싫은 마음으로 한정했다.; X8: Don't hesitate to는 고정적으로 익히는 기본 표현이며 문항의 실제 변별 요소도 nuance보다 collocation에 가깝다.; W: heighten은 이 문장에서 의미와 동사 결합 방식 모두 맞지 않아 쉽게 제거된다.",
+          "response": "반영: 두 동사가 모두 문법상 들어가는 문장으로 교체, 난이도 intermediate"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: procrastinate가 to부정사를 받지 않아 형태로 지워지던 Don't ____ to 문장을 두 동사 모두 문법상 들어가는 문장으로 교체, intermediate로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: procrastinate가 to부정사를 받지 않아 형태로 지워지던 Don't ____ to 문장을 두 동사 모두 문법상 들어가는 문장으로 교체, intermediate로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "g_0804",
+  "title": "indolent / insolent",
+  "members": [
+    "w_indolent#s1",
+    "w_insolent#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "indolent와 insolent는 세 번째 글자 d와 s만 다르다. indolent는 '게으른', insolent는 '무례한'이다.",
+  "comparison": [
+    {
+      "member": "w_indolent#s1",
+      "point": "형용사: 게으른, 나태한"
+    },
+    {
+      "member": "w_insolent#s1",
+      "point": "형용사: (윗사람에게) 무례한, 건방진"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0804_m1",
+      "type": "meaning_choice",
+      "target": "w_indolent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "게으른",
+          "isAnswer": true,
+          "from": "w_indolent#s1",
+          "rationale": "정답. 힘든 일을 피하고 빈둥거리는 성질이다."
+        },
+        {
+          "id": "b",
+          "text": "무례한",
+          "isAnswer": false,
+          "from": "w_insolent#s1",
+          "rationale": "d 대신 s가 들어간 insolent의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "관대한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 indulgent(관대한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "지급 불능의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 insolvent(지급 불능의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "indolent는 일하기 싫어하고 빈둥거리는 '게으른'이다. 세 번째 글자만 s로 바꾼 insolent는 '무례한'이다.",
+      "example": {
+        "en": "The indolent clerk let the unanswered letters pile up for weeks.",
+        "ko": "게으른 직원은 답장하지 않은 편지를 몇 주 동안 쌓아 두었다.",
+        "surface": "indolent"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0804_m2",
+      "type": "meaning_choice",
+      "target": "w_insolent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "무례한",
+          "isAnswer": true,
+          "from": "w_insolent#s1",
+          "rationale": "정답. 윗사람에게 건방지고 버릇없이 구는 태도다."
+        },
+        {
+          "id": "b",
+          "text": "게으른",
+          "isAnswer": false,
+          "from": "w_indolent#s1",
+          "rationale": "s 대신 d가 들어간 indolent의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "용해되지 않는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "insol-까지 철자가 같은 insoluble(용해되지 않는)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "지급 불능의",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "insol-까지 철자가 같은 insolvent(지급 불능의)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "insolent는 윗사람에게 건방지고 버릇없이 구는 '무례한'이다. s 대신 d가 들어간 indolent는 '게으른'이다.",
+      "example": {
+        "en": "The insolent student smirked and talked back to the principal.",
+        "ko": "그 무례한 학생은 히죽거리며 교장에게 말대꾸했다.",
+        "surface": "insolent"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 B1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0804_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 B1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0804_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 B1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

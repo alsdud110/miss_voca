@@ -1,0 +1,226 @@
+{
+  "id": "g_0610",
+  "title": "defer / confer / refer",
+  "members": [
+    "w_defer#s1",
+    "w_confer#s1",
+    "w_refer#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -fer(나르다)로 끝나고 앞만 다르다. con-(함께)이 붙은 confer는 \"수여하다, 협의하다\", re-가 붙은 refer는 \"언급하다\"이다. \"미루다\"의 defer는 철자와 달리 라틴어 differre(dis- + ferre, differ와 같은 뿌리)에서 왔고, de-가 붙은 deferre에서 온 것은 \"~의 뜻에 따르다\"의 defer다.",
+  "comparison": [
+    {
+      "member": "w_defer#s1",
+      "point": "뒤로 미루다, 연기하다 (defer to는 ~의 뜻에 따르다)"
+    },
+    {
+      "member": "w_confer#s1",
+      "point": "학위·상을 수여하다, 협의하다 (con-)"
+    },
+    {
+      "member": "w_refer#s1",
+      "point": "언급하다, 참조하다 (re-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0610_m1",
+      "type": "meaning_choice",
+      "target": "w_defer#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "미루다",
+          "isAnswer": true,
+          "from": "w_defer#s1",
+          "rationale": "정답. 일을 나중으로 연기한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "언급하다",
+          "isAnswer": false,
+          "from": "w_refer#s1",
+          "rationale": "refer의 뜻이다. -fer가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "수여하다",
+          "isAnswer": false,
+          "from": "w_confer#s1",
+          "rationale": "confer의 뜻이다. 역시 -fer로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "추론하다",
+          "isAnswer": false,
+          "from": "w_infer#s1",
+          "rationale": "infer의 뜻이다. -fer가 같아 떠올리기 쉽다."
+        }
+      ],
+      "explanation": "defer는 \"미루다, 연기하다\"다. defer to는 \"~의 뜻에 따르다\"로도 쓴다. 끝이 같은 refer는 \"언급하다\", confer는 \"수여하다\"다.",
+      "example": {
+        "en": "They decided to defer the meeting until next week.",
+        "ko": "그들은 회의를 다음 주로 미루기로 했다.",
+        "surface": "defer"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0610_m2",
+      "type": "meaning_choice",
+      "target": "w_confer#s1",
+      "context": "The university conferred an honorary degree on the scientist.",
+      "options": [
+        {
+          "id": "a",
+          "text": "수여하다",
+          "isAnswer": true,
+          "from": "w_confer#s1",
+          "rationale": "정답. 학위·상·권한 따위를 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "미루다",
+          "isAnswer": false,
+          "from": "w_defer#s1",
+          "rationale": "defer의 뜻이다. -fer가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "언급하다",
+          "isAnswer": false,
+          "from": "w_refer#s1",
+          "rationale": "refer의 뜻이다. 역시 -fer로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "선호하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "prefer와 -fer가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "confer A on B는 \"B에게 A를 수여하다\"다. 학위·상·권한 따위에 쓰고, 목적어 없이 쓰면 \"협의하다\"다. 끝이 같은 defer는 \"미루다\"다.",
+      "example": {
+        "en": "The king conferred the title of knight on him.",
+        "ko": "왕은 그에게 기사 작위를 수여했다.",
+        "surface": "conferred"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0610_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: ‘미루다’라는 뜻의 defer는 라틴어 differre에서 유래한다. de-가 붙은 라틴어 deferre에서 유래한 것은 ‘남의 판단에 따르다’라는 별개의 defer다. 두 어원을 혼동했다.",
+          "response": "반영: defer 두 어원 구분"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "\"미루다\" defer 어원을 differre(dis-+ferre)로 바로잡음(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: \"미루다\" defer 어원을 differre(dis-+ferre)로 바로잡음(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0610_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: 그룹 혼동 이유에서 ‘미루다’의 defer를 de-와 연결했지만 이 뜻의 어원은 라틴어 differre(dis- + ferre)다.",
+          "response": "반영: defer 두 어원 구분"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "\"미루다\" defer 어원을 differre(dis-+ferre)로 바로잡음(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: \"미루다\" defer 어원을 differre(dis-+ferre)로 바로잡음(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

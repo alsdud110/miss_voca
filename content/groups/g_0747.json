@@ -1,0 +1,221 @@
+{
+  "id": "g_0747",
+  "title": "ingenuous / disingenuous",
+  "members": [
+    "w_ingenuous#s1",
+    "w_disingenuous#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "ingenuous를 ingenious(기발한)와 같은 말로 보고 \"영리한, 교묘한\"으로 짐작하기 쉽다. 실제로는 \"순진한, 꾸밈없는\"이다. 거꾸로 disingenuous는 \"영리하지 못한\"이 아니라 \"솔직하지 못한\"으로, ingenuous의 반대말이다.",
+  "comparison": [
+    {
+      "member": "w_ingenuous#s1",
+      "point": "꾸밈없고 남을 잘 믿는, 순진한"
+    },
+    {
+      "member": "w_disingenuous#s1",
+      "point": "아는 것을 모르는 척하는, 솔직하지 못한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0747_m1",
+      "type": "meaning_choice",
+      "target": "w_ingenuous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "순진한",
+          "isAnswer": true,
+          "from": "w_ingenuous#s1",
+          "rationale": "정답. 꾸밈없이 솔직하고 남을 잘 믿는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "솔직하지 못한",
+          "isAnswer": false,
+          "from": "w_disingenuous#s1",
+          "rationale": "disingenuous의 뜻이다. 앞에 dis-가 붙느냐로 뜻이 반대가 된다."
+        },
+        {
+          "id": "c",
+          "text": "기발한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 한 글자 다른 ingenious(기발한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "진짜인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-genu-가 들어 있는 genuine(진짜인)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ingenuous는 \"순진한, 꾸밈없는\"이다. ingenious와 닮았다고 \"기발한, 영리한\"으로 읽으면 안 된다. ingenious는 재주와 창의성을, ingenuous는 솔직함과 순진함을 나타낸다. 앞에 dis-가 붙은 disingenuous는 \"솔직하지 못한\"이다.",
+      "example": {
+        "en": "It was ingenuous of her to believe every word the salesman said.",
+        "ko": "판매원의 말을 하나하나 다 믿다니 그녀는 순진했다.",
+        "surface": "ingenuous"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0747_m2",
+      "type": "meaning_choice",
+      "target": "w_disingenuous#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "솔직하지 못한",
+          "isAnswer": true,
+          "from": "w_disingenuous#s1",
+          "rationale": "정답. 알면서 모르는 척하거나 순수한 척한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "순진한",
+          "isAnswer": false,
+          "from": "w_ingenuous#s1",
+          "rationale": "ingenuous의 뜻이다. dis-가 붙어 뜻이 반대가 된다."
+        },
+        {
+          "id": "c",
+          "text": "독창성 없는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "ingenious(기발한)에 dis-를 붙인 말로 짐작해 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "서투른",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"영리하지 못한\"으로 짐작해 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "disingenuous는 \"솔직하지 못한, 모르는 척하는\"이다. ingenious와 엮어 \"독창성 없는\"으로 읽기 쉽지만, 실제로는 ingenuous(순진한)의 반대다.",
+      "example": {
+        "en": "His claim that he had never seen the email was disingenuous; he had replied to it.",
+        "ko": "그 이메일을 본 적이 없다는 그의 말은 솔직하지 못했다. 그는 답장까지 했다.",
+        "surface": "disingenuous"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0747_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: ingenuous의 ‘순진하고 솔직한’과 ingenious의 ‘기발하고 독창적인’은 반의 관계가 아니다. 순진하면서도 기발한 사람일 수 있으므로 ‘성격이 반대가 된다’는 설명이 부정확하다.",
+          "response": "반영: ingenious와 반대라는 설명을 빼고 서로 다른 성질로 고침(해설·그룹)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "해설 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: ingenious와의 반의 관계 설명 삭제(X5)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0747_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: 그룹 혼동 이유에서 ingenuous를 ingenious의 반대에 가까운 뜻으로 설명한 것은 부정확하다. 두 단어는 서로 다른 성질을 나타낸다.",
+          "response": "반영: 그룹 혼동 이유에서 \"반대에 가까운\" 삭제, ingenuous/disingenuous 대립만 남김"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 혼동 이유 수정(X5)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

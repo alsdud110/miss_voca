@@ -1,0 +1,222 @@
+{
+  "id": "g_0611",
+  "title": "assure / ensure",
+  "members": [
+    "w_assure#s1",
+    "w_ensure#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [
+    "nuance"
+  ],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 sure(확실한)에 접두사만 붙었다. as-가 붙은 assure는 사람에게 \"장담하다\"(assure you that), en-(~하게 만들다)이 붙은 ensure는 일이 반드시 되도록 \"확실히 하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_assure#s1",
+      "point": "사람에게 틀림없다고 말하다, 장담하다 (as-)"
+    },
+    {
+      "member": "w_ensure#s1",
+      "point": "일이 반드시 그렇게 되게 하다 (en-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0611_c1",
+      "type": "cloze_choice",
+      "target": "w_assure#s1",
+      "stem": {
+        "en": "I ____ you that your package will arrive by Friday.",
+        "ko": "소포가 금요일까지 꼭 도착한다고 장담합니다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "assure",
+          "isAnswer": true,
+          "from": "w_assure#s1",
+          "rationale": "정답. assure 사람 that은 \"~에게 …라고 장담하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "ensure",
+          "isAnswer": false,
+          "from": "w_ensure#s1",
+          "rationale": "\"확실히 하다\"라서 ensure that ~으로 쓴다. \"사람 + that절\"로 누구에게 장담한다는 짜임은 assure가 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "insure",
+          "isAnswer": false,
+          "from": "w_insure#s1",
+          "rationale": "\"보험에 들다\", 미국 영어에서는 \"확실히 하다\"로도 쓰지만 어느 뜻이든 \"사람 + that절\"로 장담한다는 뜻은 없다."
+        },
+        {
+          "id": "d",
+          "text": "measure",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"측정하다\"라서 문맥에 맞지 않는다. -sure 철자만 같다."
+        }
+      ],
+      "explanation": "빈칸 뒤에 사람(you)과 that절이 온다. 사람에게 틀림없다고 말하는 것은 assure다. ensure는 일이 그렇게 되도록 하는 것이라 보통 ensure that ~으로 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0611_m1",
+      "type": "meaning_choice",
+      "target": "w_ensure#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "확실히 하다",
+          "isAnswer": true,
+          "from": "w_ensure#s1",
+          "rationale": "정답. 일이 반드시 그렇게 되도록 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "장담하다",
+          "isAnswer": false,
+          "from": "w_assure#s1",
+          "rationale": "assure의 뜻이다. assure는 사람에게 말로 확신을 주는 쪽이다."
+        },
+        {
+          "id": "c",
+          "text": "견디다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "endure와 en-, -ure가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "측정하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "measure와 -sure가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "ensure는 일이 반드시 그렇게 되도록 \"확실히 하다\"다. en-이 \"~하게 만들다\"를 나타낸다. 철자가 닮은 assure는 사람에게 \"장담하다\"다.",
+      "example": {
+        "en": "Please ensure that all the windows are closed.",
+        "ko": "창문이 모두 닫혀 있도록 해 주세요.",
+        "surface": "ensure"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0611_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: 해설의 ‘ensure는 사람 없이 쓴다’는 단정은 부정확하다. ensure someone a fair trial처럼 사람을 간접목적어로 취할 수 있다. 이 문항에서는 사람 뒤에 that절이 이어지는 구조가 핵심이다. / X4: insure에는 특히 미국 영어에서 ensure와 같은 ‘확실히 하다’라는 뜻도 있어 ‘보험에 들다’만으로 배제하는 설명은 불충분하다. / W: measure는 의미와 발음 모두 핵심 혼동쌍에서 멀어 쉽게 제거된다.",
+          "response": "일부: ensure·insure 해설 수정. measure W는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "ensure·insure 오답 해설 단정 완화(사람+that절 짜임 중심)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: ensure·insure 오답 해설 단정 완화(사람+that절 짜임 중심)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0611_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: 4번 ‘측정하다’는 measure의 뜻으로, -sure 철자 외에는 ensure와 발음이나 의미의 관련성이 낮아 쉽게 제거된다.",
+          "response": "미반영: measure는 -sure 철자 함정, 뜻으로 지워지는 오답은 출제 의도. reassure \"안심시키다\"는 assure와 겹침. 3번은 3차 검수에서 별도 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "보험에 들다(insure)→견디다(endure) 교체: ensure가 미국 영어에서 insure 뜻으로도 쓰여 복수 정답 위험(g_0304 기준)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 보험에 들다(insure)→견디다(endure) 교체: ensure가 미국 영어에서 insure 뜻으로도 쓰여 복수 정답 위험(g_0304 기준)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

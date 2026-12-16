@@ -1,0 +1,206 @@
+{
+  "id": "g_0594",
+  "title": "succeed / exceed",
+  "members": [
+    "w_succeed#s1",
+    "w_exceed#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "둘 다 -ceed로 끝나고 앞만 다르다. ex-(밖으로, 넘어)가 붙은 exceed는 \"초과하다\", suc-(sub-, 뒤에)가 붙은 succeed는 원래 \"뒤를 잇다\"에서 \"성공하다\"로 뜻이 넓어졌다.",
+  "comparison": [
+    {
+      "member": "w_succeed#s1",
+      "point": "성공하다 (뒤를 잇다 뜻도 있다, suc-)"
+    },
+    {
+      "member": "w_exceed#s1",
+      "point": "한도·기대를 넘다, 초과하다 (ex-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0594_m1",
+      "type": "meaning_choice",
+      "target": "w_exceed#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "초과하다",
+          "isAnswer": true,
+          "from": "w_exceed#s1",
+          "rationale": "정답. 정해진 양이나 한도를 넘는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "성공하다",
+          "isAnswer": false,
+          "from": "w_succeed#s1",
+          "rationale": "succeed의 뜻이다. 끝 -ceed가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "진행하다",
+          "isAnswer": false,
+          "from": "w_proceed#s1",
+          "rationale": "proceed의 뜻이다. 역시 -ceed로 끝나 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "양보하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "concede와 -cede가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "exceed는 \"초과하다, 넘다\"다. ex-가 \"밖으로, 넘어서\"를 나타낸다. 끝이 같은 succeed는 \"성공하다\"다.",
+      "example": {
+        "en": "The cost of the repairs exceeded our budget.",
+        "ko": "수리비가 우리 예산을 넘어섰다.",
+        "surface": "exceeded"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0594_c1",
+      "type": "cloze_choice",
+      "target": "w_succeed#s1",
+      "stem": {
+        "en": "After three failed attempts, he finally ____ in passing the driving test.",
+        "ko": "세 번 떨어진 끝에 그는 마침내 운전면허 시험에 합격했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "succeeded",
+          "isAnswer": true,
+          "from": "w_succeed#s1",
+          "rationale": "정답. succeed in ~ing는 \"~하는 데 성공하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "exceeded",
+          "isAnswer": false,
+          "from": "w_exceed#s1",
+          "rationale": "\"초과하다\"라서 실패 끝에 해냈다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "proceeded",
+          "isAnswer": false,
+          "from": "w_proceed#s1",
+          "rationale": "\"진행하다\"라서 시험에 합격하는 데 성공했다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "preceded",
+          "isAnswer": false,
+          "from": "w_precede#s1",
+          "rationale": "\"앞서다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "세 번 실패한 끝에 해냈다는 흐름이고, succeed in ~ing가 \"~하는 데 성공하다\"다. 끝이 같은 exceed는 \"넘다, 초과하다\"라서 맞지 않는다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0594_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0594_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: 3번 해설의 ‘시험에 붙는 데 해냈다는 문맥’은 한국어 문장 구성이 어색하다.",
+          "response": "반영: 3번 해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "3번 해설 문장 다듬기"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 3번 해설 문장 다듬기"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

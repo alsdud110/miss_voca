@@ -1,5 +1,42 @@
 [
   {
+    "id": "w_abide",
+    "lemma": "abide",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(규칙을) 지키다",
+        "note": "abide by ~ 형태로 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_abjure",
+    "lemma": "abjure",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(신념을) 버리다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_able",
     "lemma": "able",
     "senses": [
@@ -118,6 +155,44 @@
     "refs": []
   },
   {
+    "id": "w_achieve",
+    "lemma": "achieve",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(성공을) 이루다",
+        "note": "achieve success"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_acquisition",
+    "lemma": "acquisition",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "인수",
+        "note": "회사를 사들여 소유하는 것"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_across",
     "lemma": "across",
     "senses": [
@@ -204,6 +279,42 @@
     "refs": []
   },
   {
+    "id": "w_adjure",
+    "lemma": "adjure",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "간청하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_admit",
+    "lemma": "admit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "인정하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_adopt",
     "lemma": "adopt",
     "senses": [
@@ -212,6 +323,25 @@
         "pos": "v",
         "ko": "채택하다",
         "note": "방법·안을 골라 받아들이다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_adverse",
+    "lemma": "adverse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "불리한",
+        "note": "해롭거나 일이 잘되지 않게 하는"
       }
     ],
     "ipa": {
@@ -261,6 +391,25 @@
     "refs": []
   },
   {
+    "id": "w_aesthetic",
+    "lemma": "aesthetic",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "미적인",
+        "note": "아름다움과 관련된"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_affect",
     "lemma": "affect",
     "senses": [
@@ -268,6 +417,62 @@
         "id": "s1",
         "pos": "v",
         "ko": "영향을 주다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_afflict",
+    "lemma": "afflict",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "괴롭히다",
+        "note": "병·문제가 사람을 시달리게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_affluent",
+    "lemma": "affluent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "부유한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_aggressive",
+    "lemma": "aggressive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "공격적인",
+        "note": "남을 공격하거나 해치려 드는"
       }
     ],
     "ipa": {
@@ -306,6 +511,44 @@
         "pos": "adj",
         "ko": "살아 있는",
         "note": "주로 서술적으로 쓴다(be alive)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_allay",
+    "lemma": "allay",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(불안을) 가라앉히다",
+        "note": "allay fears/concerns"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_allude",
+    "lemma": "allude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "넌지시 언급하다",
+        "note": "allude to ~ 형태로 쓴다"
       }
     ],
     "ipa": {
@@ -399,6 +642,12 @@
         "pos": "v",
         "ko": "바꾸다",
         "note": "일부를 고쳐 바꾸다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "수선하다",
+        "note": "옷의 치수·모양을 고치다"
       }
     ],
     "ipa": {
@@ -447,6 +696,25 @@
     "refs": []
   },
   {
+    "id": "w_ambivalent",
+    "lemma": "ambivalent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "감정이 엇갈리는",
+        "note": "좋기도 하고 싫기도 한 상반된 마음"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_among",
     "lemma": "among",
     "senses": [
@@ -455,6 +723,24 @@
         "pos": "prep",
         "ko": "~ 사이에",
         "note": "셋 이상의 무리 속에서"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_amused",
+    "lemma": "amused",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "재미있어하는"
       }
     ],
     "ipa": {
@@ -633,6 +919,25 @@
     "refs": []
   },
   {
+    "id": "w_appeal",
+    "lemma": "appeal",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "항소하다",
+        "note": "판결에 불복해 상급 법원에 다시 재판을 청하다. 영국식은 appeal against"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_apply",
     "lemma": "apply",
     "senses": [
@@ -669,6 +974,25 @@
         "pos": "n",
         "ko": "만날 약속",
         "note": "병원·상담처럼 시간을 정한 약속"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_apposite",
+    "lemma": "apposite",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "적절한",
+        "note": "상황이나 말에 딱 들어맞는"
       }
     ],
     "ipa": {
@@ -746,6 +1070,43 @@
     "refs": []
   },
   {
+    "id": "w_ardent",
+    "lemma": "ardent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "열렬한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_arduous",
+    "lemma": "arduous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "고된",
+        "note": "많은 노력과 인내가 필요한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_arguable",
     "lemma": "arguable",
     "senses": [
@@ -772,6 +1133,36 @@
         "id": "s1",
         "pos": "adj",
         "ko": "논쟁을 좋아하는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_arrest",
+    "lemma": "arrest",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "체포하다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "저지하다",
+        "note": "진행·성장을 멈추게 하다"
+      },
+      {
+        "id": "s3",
+        "pos": "n",
+        "ko": "정지",
+        "note": "cardiac arrest(심장 정지)"
       }
     ],
     "ipa": {
@@ -838,6 +1229,42 @@
     "refs": []
   },
   {
+    "id": "w_ascetic",
+    "lemma": "ascetic",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "금욕적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_ascribe",
+    "lemma": "ascribe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(원인을) ~에 돌리다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_ashamed",
     "lemma": "ashamed",
     "senses": [
@@ -875,6 +1302,25 @@
     "refs": []
   },
   {
+    "id": "w_aspire",
+    "lemma": "aspire",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "열망하다",
+        "note": "aspire to: ~을 꿈꾸다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_assent",
     "lemma": "assent",
     "senses": [
@@ -882,6 +1328,30 @@
         "id": "s1",
         "pos": "n",
         "ko": "동의"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "동의하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_assertive",
+    "lemma": "assertive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "자기주장이 분명한",
+        "note": "자기 생각·요구를 자신 있게 분명히 밝히는"
       }
     ],
     "ipa": {
@@ -900,6 +1370,44 @@
         "id": "s1",
         "pos": "v",
         "ko": "평가하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_assume",
+    "lemma": "assume",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "가정하다",
+        "note": "사실이라고 여기다. (책임을) 맡다 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_assure",
+    "lemma": "assure",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "장담하다",
+        "note": "assure 사람 that: ~에게 틀림없다고 말하다"
       }
     ],
     "ipa": {
@@ -979,6 +1487,25 @@
     "refs": []
   },
   {
+    "id": "w_attract",
+    "lemma": "attract",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(관심을) 끌다",
+        "note": "attract attention"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_audible",
     "lemma": "audible",
     "senses": [
@@ -1034,6 +1561,82 @@
     "refs": []
   },
   {
+    "id": "w_auger",
+    "lemma": "auger",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "나사송곳",
+        "note": "구멍을 뚫는 큰 송곳"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_augur",
+    "lemma": "augur",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "징조가 되다",
+        "note": "augur well/ill 형태로 좋은·나쁜 징조가 되다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_aural",
+    "lemma": "aural",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "청각의",
+        "note": "귀로 듣는 것과 관련된"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_auspicious",
+    "lemma": "auspicious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "조짐이 좋은",
+        "note": "앞일이 잘될 것 같은, 상서로운"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_autograph",
     "lemma": "autograph",
     "senses": [
@@ -1041,6 +1644,80 @@
         "id": "s1",
         "pos": "n",
         "ko": "유명인의 사인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_averse",
+    "lemma": "averse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "싫어하는",
+        "note": "be averse to ~ 형태로 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_aversion",
+    "lemma": "aversion",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "혐오"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_avert",
+    "lemma": "avert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(위험을) 막다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_avocation",
+    "lemma": "avocation",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "취미",
+        "note": "본업 외에 즐겨 하는 일"
       }
     ],
     "ipa": {
@@ -1217,6 +1894,25 @@
     "refs": []
   },
   {
+    "id": "w_bargain",
+    "lemma": "bargain",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "합의",
+        "note": "strike a bargain: 합의를 보다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_bath",
     "lemma": "bath",
     "senses": [
@@ -1291,6 +1987,12 @@
         "pos": "v",
         "ko": "지니다",
         "note": "표시·흔적을 지니고 있다"
+      },
+      {
+        "id": "s4",
+        "pos": "v",
+        "ko": "(열매를) 맺다",
+        "note": "bear fruit: 결실을 맺다"
       }
     ],
     "ipa": {
@@ -1310,6 +2012,37 @@
         "pos": "v",
         "ko": "이기다",
         "note": "상대를 이기다(beat the team)"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(달걀을) 풀다",
+        "note": "beat eggs"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(심장이) 뛰다",
+        "note": "My heart is beating."
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_become",
+    "lemma": "become",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(~이) 되다",
+        "note": "become a doctor"
       }
     ],
     "ipa": {
@@ -1347,6 +2080,25 @@
         "pos": "v",
         "ko": "믿다",
         "note": "말·사실을 참이라고 믿다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_bemused",
+    "lemma": "bemused",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "어리둥절한",
+        "note": "어찌 된 일인지 몰라 멍한"
       }
     ],
     "ipa": {
@@ -1431,6 +2183,30 @@
     "refs": []
   },
   {
+    "id": "w_betray",
+    "lemma": "betray",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "배신하다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "드러내다",
+        "note": "숨기려던 감정·사실을 무심코 드러내다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_between",
     "lemma": "between",
     "senses": [
@@ -1439,6 +2215,25 @@
         "pos": "prep",
         "ko": "~ 사이에",
         "note": "둘 사이에, between A and B"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_big",
+    "lemma": "big",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "(형·언니가) 손위의",
+        "note": "big brother, big sister"
       }
     ],
     "ipa": {
@@ -1467,6 +2262,25 @@
         "id": "s3",
         "pos": "n",
         "ko": "지폐"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_bitter",
+    "lemma": "bitter",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "(적대감이) 극심한",
+        "note": "bitter enemies"
       }
     ],
     "ipa": {
@@ -1842,6 +2656,18 @@
         "pos": "n",
         "ko": "휴식",
         "note": "잠깐 쉬는 시간"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(법을) 어기다",
+        "note": "break the law"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(달걀을) 깨다",
+        "note": "break an egg"
       }
     ],
     "ipa": {
@@ -1945,6 +2771,25 @@
     "refs": []
   },
   {
+    "id": "w_bridge",
+    "lemma": "bridge",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(격차를) 메우다",
+        "note": "bridge the gap"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_bring",
     "lemma": "bring",
     "senses": [
@@ -1971,6 +2816,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "빗자루"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_brush",
+    "lemma": "brush",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(이를) 닦다",
+        "note": "brush your teeth"
       }
     ],
     "ipa": {
@@ -2083,6 +2947,25 @@
     "refs": []
   },
   {
+    "id": "w_carry",
+    "lemma": "carry",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(짐을) 나르다",
+        "note": "carry boxes"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_carve",
     "lemma": "carve",
     "senses": [
@@ -2120,6 +3003,18 @@
         "id": "s3",
         "pos": "v",
         "ko": "던지다"
+      },
+      {
+        "id": "s4",
+        "pos": "v",
+        "ko": "(의문을) 던지다",
+        "note": "cast doubt on ~"
+      },
+      {
+        "id": "s5",
+        "pos": "v",
+        "ko": "(표를) 던지다",
+        "note": "cast a vote"
       }
     ],
     "ipa": {
@@ -2157,6 +3052,25 @@
         "pos": "adj",
         "ko": "격식 없는",
         "note": "평상시의, 편안한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_catch",
+    "lemma": "catch",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(감기에) 걸리다",
+        "note": "catch a cold"
       }
     ],
     "ipa": {
@@ -2235,6 +3149,25 @@
     "refs": []
   },
   {
+    "id": "w_cement",
+    "lemma": "cement",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(관계를) 굳히다",
+        "note": "cement a friendship, cement a relationship"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_censor",
     "lemma": "censor",
     "senses": [
@@ -2261,6 +3194,36 @@
         "pos": "n",
         "ko": "시리얼",
         "note": "곡물로 만든 아침 식사용 식품"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_champion",
+    "lemma": "champion",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "우승자"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "옹호하다",
+        "note": "어떤 주장·집단을 앞장서 지지하다"
+      },
+      {
+        "id": "s3",
+        "pos": "n",
+        "ko": "옹호자",
+        "note": "a champion of ~"
       }
     ],
     "ipa": {
@@ -2589,6 +3552,25 @@
     "refs": []
   },
   {
+    "id": "w_climactic",
+    "lemma": "climactic",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "절정의",
+        "note": "climax(절정)의 형용사"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_climate",
     "lemma": "climate",
     "senses": [
@@ -2608,6 +3590,25 @@
     "refs": []
   },
   {
+    "id": "w_climatic",
+    "lemma": "climatic",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "기후의",
+        "note": "climate(기후)의 형용사"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_close",
     "lemma": "close",
     "senses": [
@@ -2615,6 +3616,12 @@
         "id": "s1",
         "pos": "adj",
         "ko": "가까운"
+      },
+      {
+        "id": "s2",
+        "pos": "adj",
+        "ko": "(사이가) 친한",
+        "note": "a close friend"
       }
     ],
     "ipa": {
@@ -2797,6 +3804,24 @@
     "refs": []
   },
   {
+    "id": "w_collaborate",
+    "lemma": "collaborate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "협력하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_collect",
     "lemma": "collect",
     "senses": [
@@ -2804,6 +3829,62 @@
         "id": "s1",
         "pos": "v",
         "ko": "모으다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_collision",
+    "lemma": "collision",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "충돌"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_collude",
+    "lemma": "collude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "공모하다",
+        "note": "몰래 짜고 부정한 일을 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_collusion",
+    "lemma": "collusion",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "공모",
+        "note": "부정한 목적의 비밀 협력"
       }
     ],
     "ipa": {
@@ -2933,6 +4014,25 @@
     "refs": []
   },
   {
+    "id": "w_commit",
+    "lemma": "commit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(범죄를) 저지르다",
+        "note": "commit a crime"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_company",
     "lemma": "company",
     "senses": [
@@ -3019,6 +4119,25 @@
     "refs": []
   },
   {
+    "id": "w_compensate",
+    "lemma": "compensate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "손실을 보상하다",
+        "note": "손해·피해나 일한 수고에 맞먹는 대가를 치르다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_compile",
     "lemma": "compile",
     "senses": [
@@ -3027,6 +4146,25 @@
         "pos": "v",
         "ko": "모아 엮다",
         "note": "자료를 모아 목록·책·보고서로 만들다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_complacent",
+    "lemma": "complacent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "현실에 안주하는",
+        "note": "지금 상태에 만족해 긴장을 늦춘"
       }
     ],
     "ipa": {
@@ -3076,6 +4214,25 @@
     "refs": []
   },
   {
+    "id": "w_complaisant",
+    "lemma": "complaisant",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "고분고분한",
+        "note": "남의 뜻이나 부탁을 기꺼이 따르는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_complement",
     "lemma": "complement",
     "senses": [
@@ -3084,6 +4241,24 @@
         "pos": "v",
         "ko": "보완하다",
         "note": "서로 모자란 점을 채워 더 낫게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_complicate",
+    "lemma": "complicate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "복잡하게 하다"
       }
     ],
     "ipa": {
@@ -3177,6 +4352,12 @@
         "pos": "v",
         "ko": "타협하다",
         "note": "서로 조금씩 양보해 합의하다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "위태롭게 하다",
+        "note": "안전·명성·원칙을 손상시키다"
       }
     ],
     "ipa": {
@@ -3225,6 +4406,62 @@
     "refs": []
   },
   {
+    "id": "w_conceit",
+    "lemma": "conceit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "자만심",
+        "note": "문학에서는 \"기발한 착상\"의 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_conceive",
+    "lemma": "conceive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "구상하다",
+        "note": "생각·계획을 처음 만들어 내다. 임신하다 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_condemn",
+    "lemma": "condemn",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "규탄하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_conditioner",
     "lemma": "conditioner",
     "senses": [
@@ -3233,6 +4470,25 @@
         "pos": "n",
         "ko": "린스",
         "note": "머릿결을 부드럽게 하는 제품. 한국어 \"린스\""
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_condone",
+    "lemma": "condone",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "눈감아 주다",
+        "note": "잘못인 줄 알면서 문제 삼지 않다"
       }
     ],
     "ipa": {
@@ -3263,6 +4519,63 @@
         "pos": "v",
         "ko": "지휘하다",
         "note": "악단을 지휘하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_confer",
+    "lemma": "confer",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "수여하다",
+        "note": "confer A on B. 협의하다 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_confess",
+    "lemma": "confess",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "자백하다",
+        "note": "잘못이나 죄를 인정하고 말하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_confide",
+    "lemma": "confide",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "믿고 털어놓다",
+        "note": "믿는 사람에게 비밀·고민을 말하다"
       }
     ],
     "ipa": {
@@ -3337,6 +4650,24 @@
         "pos": "v",
         "ko": "순응하다",
         "note": "conform to ~: 규칙·관습을 따르다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_confuse",
+    "lemma": "confuse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "혼란스럽게 하다"
       }
     ],
     "ipa": {
@@ -3535,6 +4866,42 @@
     "refs": []
   },
   {
+    "id": "w_conspire",
+    "lemma": "conspire",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "공모하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_consume",
+    "lemma": "consume",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "소비하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_contact",
     "lemma": "contact",
     "senses": [
@@ -3580,6 +4947,25 @@
         "pos": "adj",
         "ko": "경멸하는",
         "note": "사람·태도가 남을 깔봄"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_contend",
+    "lemma": "contend",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "주장하다",
+        "note": "contend with는 \"겨루다, 대처하다\", contend for는 \"놓고 겨루다\""
       }
     ],
     "ipa": {
@@ -3641,6 +5027,43 @@
         "pos": "adj",
         "ko": "편리한",
         "note": "쓰기·시간상 편한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_convert",
+    "lemma": "convert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "전환하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_cook",
+    "lemma": "cook",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(고기를) 익히다",
+        "note": "cook pork"
       }
     ],
     "ipa": {
@@ -3782,6 +5205,25 @@
     "refs": []
   },
   {
+    "id": "w_corroborate",
+    "lemma": "corroborate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "뒷받침하다",
+        "note": "증거·증언으로 사실임을 확인해 주다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_cost",
     "lemma": "cost",
     "senses": [
@@ -3911,6 +5353,30 @@
     "refs": []
   },
   {
+    "id": "w_court",
+    "lemma": "court",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "법원"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "환심을 사다",
+        "note": "지지·호감을 얻으려 애쓰다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_cover",
     "lemma": "cover",
     "senses": [
@@ -3959,6 +5425,24 @@
     "refs": []
   },
   {
+    "id": "w_credible",
+    "lemma": "credible",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "믿을 만한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_credit",
     "lemma": "credit",
     "senses": [
@@ -3978,6 +5462,44 @@
         "id": "s3",
         "pos": "n",
         "ko": "학점"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_creditable",
+    "lemma": "creditable",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "칭찬할 만한",
+        "note": "충분히 잘해서 인정받을 만한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_credulous",
+    "lemma": "credulous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "잘 믿는",
+        "note": "남의 말을 쉽게 믿어 잘 속는"
       }
     ],
     "ipa": {
@@ -4095,6 +5617,25 @@
         "pos": "adj",
         "ko": "교활한",
         "note": "꾀를 써서 남을 속이는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_curb",
+    "lemma": "curb",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(지출을) 억제하다",
+        "note": "curb spending/inflation"
       }
     ],
     "ipa": {
@@ -4266,6 +5807,31 @@
     "refs": []
   },
   {
+    "id": "w_dash",
+    "lemma": "dash",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "서둘러 가다",
+        "note": "I have to dash: 급히 가 봐야 해"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "꺾다",
+        "note": "dash one's hopes: 희망을 꺾다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_dead",
     "lemma": "dead",
     "senses": [
@@ -4418,6 +5984,61 @@
     "refs": []
   },
   {
+    "id": "w_decrease",
+    "lemma": "decrease",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "감소하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_deduce",
+    "lemma": "deduce",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "추론하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_deep",
+    "lemma": "deep",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "(숨이) 깊은",
+        "note": "a deep breath"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_defensible",
     "lemma": "defensible",
     "senses": [
@@ -4444,6 +6065,25 @@
         "id": "s1",
         "pos": "adj",
         "ko": "방어적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_defer",
+    "lemma": "defer",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "미루다",
+        "note": "연기하다. defer to는 ~의 뜻에 따르다"
       }
     ],
     "ipa": {
@@ -4522,6 +6162,44 @@
     "refs": []
   },
   {
+    "id": "w_deliver",
+    "lemma": "deliver",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(연설을) 하다",
+        "note": "deliver a speech"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_delude",
+    "lemma": "delude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "속이다",
+        "note": "잘못 믿게 하다. delude oneself는 착각하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_deny",
     "lemma": "deny",
     "senses": [
@@ -4566,6 +6244,42 @@
         "pos": "adj",
         "ko": "의존하는",
         "note": "dependent on"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_depreciate",
+    "lemma": "depreciate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "가치가 떨어지다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_depress",
+    "lemma": "depress",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "우울하게 하다"
       }
     ],
     "ipa": {
@@ -4664,6 +6378,25 @@
     "refs": []
   },
   {
+    "id": "w_desecrate",
+    "lemma": "desecrate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "모독하다",
+        "note": "신성한 것을 더럽히다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_desert",
     "lemma": "desert",
     "senses": [
@@ -4671,6 +6404,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "사막"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_desiccate",
+    "lemma": "desiccate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "바싹 말리다",
+        "note": "수분을 완전히 빼다"
       }
     ],
     "ipa": {
@@ -4727,6 +6479,62 @@
         "pos": "n",
         "ko": "후식",
         "note": "식사 끝에 먹는 단 음식"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_detain",
+    "lemma": "detain",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "구금하다",
+        "note": "사람을 붙잡아 두다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_detect",
+    "lemma": "detect",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "탐지하다",
+        "note": "알아내다, 감지하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_detract",
+    "lemma": "detract",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(가치를) 떨어뜨리다"
       }
     ],
     "ipa": {
@@ -4811,6 +6619,50 @@
     "refs": []
   },
   {
+    "id": "w_diffuse",
+    "lemma": "diffuse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "확산시키다",
+        "note": "빛·열·정보를 널리 퍼뜨리다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_discharge",
+    "lemma": "discharge",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "방출하다",
+        "note": "액체·가스를 내보내다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "퇴원시키다",
+        "note": "병원에서 내보내다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_discipline",
     "lemma": "discipline",
     "senses": [
@@ -4841,6 +6693,63 @@
         "id": "s1",
         "pos": "v",
         "ko": "발견하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_discreet",
+    "lemma": "discreet",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "신중한",
+        "note": "남의 눈에 띄거나 곤란하게 하지 않도록 말·행동을 조심함"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_discrete",
+    "lemma": "discrete",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "별개의",
+        "note": "서로 떨어져 따로따로인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_disingenuous",
+    "lemma": "disingenuous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "솔직하지 못한",
+        "note": "모르는 척, 순수한 척하는"
       }
     ],
     "ipa": {
@@ -4890,6 +6799,24 @@
     "refs": []
   },
   {
+    "id": "w_dispel",
+    "lemma": "dispel",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(걱정·의심을) 없애다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_dispensable",
     "lemma": "dispensable",
     "senses": [
@@ -4916,6 +6843,11 @@
         "pos": "n",
         "ko": "반대 의견",
         "note": "다수 의견에 맞서는 뜻"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "이의를 제기하다"
       }
     ],
     "ipa": {
@@ -4954,6 +6886,73 @@
         "pos": "adj",
         "ko": "독특한",
         "note": "그것만의 특징을 지닌"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_distract",
+    "lemma": "distract",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "주의를 딴 데로 돌리다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_divert",
+    "lemma": "divert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "우회시키다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_do",
+    "lemma": "do",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(설거지를) 하다",
+        "note": "do the dishes"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(요가를) 하다",
+        "note": "do yoga"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(숙제를) 하다",
+        "note": "do homework"
       }
     ],
     "ipa": {
@@ -5020,6 +7019,18 @@
         "id": "s3",
         "pos": "n",
         "ko": "무승부"
+      },
+      {
+        "id": "s4",
+        "pos": "v",
+        "ko": "(제비를) 뽑다",
+        "note": "draw lots"
+      },
+      {
+        "id": "s5",
+        "pos": "v",
+        "ko": "(결론을) 내리다",
+        "note": "draw a conclusion"
       }
     ],
     "ipa": {
@@ -5045,6 +7056,25 @@
         "pos": "v",
         "ko": "옷을 입히다",
         "note": "dress + 사람"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_drive",
+    "lemma": "drive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(차를) 운전하다",
+        "note": "drive a car, drive a taxi"
       }
     ],
     "ipa": {
@@ -5170,6 +7200,25 @@
         "pos": "v",
         "ko": "염색하다",
         "note": "머리카락·천에 색을 들이다. 명사로 \"염료\""
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_early",
+    "lemma": "early",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "이른",
+        "note": "early morning"
       }
     ],
     "ipa": {
@@ -5320,6 +7369,44 @@
         "pos": "adj",
         "ko": "효율적인",
         "note": "낭비 없이 일을 해내는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_effluent",
+    "lemma": "effluent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "폐수",
+        "note": "공장·하수 처리장에서 흘러나오는 물"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_eject",
+    "lemma": "eject",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "내쫓다",
+        "note": "밖으로 튕겨 내보내다"
       }
     ],
     "ipa": {
@@ -5499,6 +7586,25 @@
     "refs": []
   },
   {
+    "id": "w_elude",
+    "lemma": "elude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "교묘히 피하다",
+        "note": "잡히거나 붙들리지 않고 빠져나가다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_embarrassed",
     "lemma": "embarrassed",
     "senses": [
@@ -5574,6 +7680,25 @@
     "refs": []
   },
   {
+    "id": "w_emigrate",
+    "lemma": "emigrate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "이민 가다",
+        "note": "자기 나라를 떠나 다른 나라로 옮겨 살다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_emphasis",
     "lemma": "emphasis",
     "senses": [
@@ -5617,6 +7742,25 @@
         "id": "s1",
         "pos": "v",
         "ko": "가능하게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_endorse",
+    "lemma": "endorse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "지지하다",
+        "note": "공개적으로 찬성하고 밀어주다"
       }
     ],
     "ipa": {
@@ -5721,6 +7865,30 @@
     "refs": []
   },
   {
+    "id": "w_entertain",
+    "lemma": "entertain",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "즐겁게 하다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "고려하다",
+        "note": "생각·제안을 받아들여 따져 보다(entertain an idea)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_enthusiast",
     "lemma": "enthusiast",
     "senses": [
@@ -5804,6 +7972,43 @@
         "pos": "adj",
         "ko": "부러워하는",
         "note": "사람이 부러움을 느낌"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_epitaph",
+    "lemma": "epitaph",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "묘비명"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_epithet",
+    "lemma": "epithet",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "별칭",
+        "note": "사람·사물의 특징을 나타내는 수식어. 모욕적인 호칭을 가리키기도 한다"
       }
     ],
     "ipa": {
@@ -5955,6 +8160,43 @@
     "refs": []
   },
   {
+    "id": "w_evoke",
+    "lemma": "evoke",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(기억을) 떠올리게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_evolve",
+    "lemma": "evolve",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "진화하다",
+        "note": "서서히 발전하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_exaggerate",
     "lemma": "exaggerate",
     "senses": [
@@ -6011,6 +8253,43 @@
     "refs": []
   },
   {
+    "id": "w_exceptionable",
+    "lemma": "exceptionable",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "문제 삼을 만한",
+        "note": "이의를 제기할 만한, 불쾌한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exceptional",
+    "lemma": "exceptional",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "뛰어난"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_excess",
     "lemma": "excess",
     "senses": [
@@ -6019,6 +8298,43 @@
         "pos": "n",
         "ko": "과잉",
         "note": "필요한 양보다 많음"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exclude",
+    "lemma": "exclude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "제외하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exculpate",
+    "lemma": "exculpate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "혐의를 벗겨 주다",
+        "note": "죄가 없음을 밝히다"
       }
     ],
     "ipa": {
@@ -6044,6 +8360,62 @@
         "pos": "v",
         "ko": "처형하다",
         "note": "사형을 집행하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exercise",
+    "lemma": "exercise",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(주의를) 기울이다",
+        "note": "exercise caution, exercise one's right"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exert",
+    "lemma": "exert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(압력을) 가하다",
+        "note": "exert pressure/influence"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exhale",
+    "lemma": "exhale",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "숨을 내쉬다"
       }
     ],
     "ipa": {
@@ -6091,6 +8463,24 @@
     "refs": []
   },
   {
+    "id": "w_exhibit",
+    "lemma": "exhibit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "전시하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_expand",
     "lemma": "expand",
     "senses": [
@@ -6098,6 +8488,25 @@
         "id": "s1",
         "pos": "v",
         "ko": "확장하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_expatiate",
+    "lemma": "expatiate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "장황하게 늘어놓다",
+        "note": "expatiate on ~ 형태로 어떤 주제를 길게 말하거나 쓰다"
       }
     ],
     "ipa": {
@@ -6117,6 +8526,24 @@
         "pos": "v",
         "ko": "예상하다",
         "note": "일어날 것이라고 생각하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_expel",
+    "lemma": "expel",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(학교·단체에서) 내쫓다"
       }
     ],
     "ipa": {
@@ -6166,6 +8593,159 @@
     "refs": []
   },
   {
+    "id": "w_expiate",
+    "lemma": "expiate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "속죄하다",
+        "note": "잘못의 대가를 치러 죄를 씻다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_expire",
+    "lemma": "expire",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "만료되다",
+        "note": "기한이 다하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_explicate",
+    "lemma": "explicate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(뜻을) 풀어 설명하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_explicit",
+    "lemma": "explicit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "명시적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_exploit",
+    "lemma": "exploit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "착취하다"
+      },
+      {
+        "id": "s2",
+        "pos": "n",
+        "ko": "위업",
+        "note": "대담하고 놀라운 행동(주로 복수)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_export",
+    "lemma": "export",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "수출하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_expose",
+    "lemma": "expose",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "노출시키다",
+        "note": "드러내다, 위험 따위에 내놓다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_expound",
+    "lemma": "expound",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "상세히 설명하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_express",
     "lemma": "express",
     "senses": [
@@ -6183,6 +8763,25 @@
         "id": "s3",
         "pos": "adj",
         "ko": "명시적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_extant",
+    "lemma": "extant",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "현존하는",
+        "note": "(문서·건물 등이) 지금까지 남아 있는"
       }
     ],
     "ipa": {
@@ -6232,6 +8831,122 @@
     "refs": []
   },
   {
+    "id": "w_exterior",
+    "lemma": "exterior",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "외부",
+        "note": "건물·물건의 바깥 부분"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_external",
+    "lemma": "external",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "외부의"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_extinct",
+    "lemma": "extinct",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "멸종한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_extract",
+    "lemma": "extract",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "추출하다",
+        "note": "뽑아내다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_extrude",
+    "lemma": "extrude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "압출하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_fabric",
+    "lemma": "fabric",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "천"
+      },
+      {
+        "id": "s2",
+        "pos": "n",
+        "ko": "근간",
+        "note": "사회·조직을 이루는 바탕 구조"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_face",
     "lemma": "face",
     "senses": [
@@ -6269,6 +8984,24 @@
         "id": "s1",
         "pos": "n",
         "ko": "파벌"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_faint",
+    "lemma": "faint",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "기절하다"
       }
     ],
     "ipa": {
@@ -6367,6 +9100,12 @@
         "pos": "adv",
         "ko": "단단히",
         "note": "stuck fast, hold fast"
+      },
+      {
+        "id": "s4",
+        "pos": "adv",
+        "ko": "빨리",
+        "note": "talk fast"
       }
     ],
     "ipa": {
@@ -6491,6 +9230,25 @@
     "refs": []
   },
   {
+    "id": "w_feint",
+    "lemma": "feint",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "헛동작",
+        "note": "운동·싸움에서 상대를 속이는 동작"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_fell",
     "lemma": "fell",
     "senses": [
@@ -6565,6 +9323,31 @@
         "id": "s3",
         "pos": "n",
         "ko": "몸매"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_file",
+    "lemma": "file",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(소송을) 제기하다",
+        "note": "file a lawsuit"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(신고서를) 제출하다",
+        "note": "file a tax return"
       }
     ],
     "ipa": {
@@ -6817,6 +9600,25 @@
     "refs": []
   },
   {
+    "id": "w_flounder",
+    "lemma": "flounder",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "허우적거리다",
+        "note": "물·진흙 속에서 버둥거리다. 어찌할 바를 몰라 쩔쩔매다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_flour",
     "lemma": "flour",
     "senses": [
@@ -6872,6 +9674,25 @@
     "refs": []
   },
   {
+    "id": "w_foot",
+    "lemma": "foot",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(비용을) 대다",
+        "note": "foot the bill 형태로 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_for",
     "lemma": "for",
     "senses": [
@@ -6880,6 +9701,25 @@
         "pos": "prep",
         "ko": "~ 동안",
         "note": "기간의 길이 앞에 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_force",
+    "lemma": "force",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "효력",
+        "note": "come into force: 효력이 생기다(시행되다)"
       }
     ],
     "ipa": {
@@ -6916,6 +9756,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "서문"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_forget",
+    "lemma": "forget",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "잊다",
+        "note": "forget my umbrella"
       }
     ],
     "ipa": {
@@ -7008,6 +9867,30 @@
         "id": "s1",
         "pos": "v",
         "ko": "설립하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_founder",
+    "lemma": "founder",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "설립자"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "침몰하다",
+        "note": "(배가) 가라앉다. (계획이) 실패하다"
       }
     ],
     "ipa": {
@@ -7192,6 +10075,25 @@
     "refs": []
   },
   {
+    "id": "w_frugal",
+    "lemma": "frugal",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "검소한",
+        "note": "돈을 아껴 꼭 필요한 데만 쓰는(좋은 뜻)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_fry",
     "lemma": "fry",
     "senses": [
@@ -7200,6 +10102,25 @@
         "pos": "v",
         "ko": "튀기다",
         "note": "기름에 익히다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_fulfill",
+    "lemma": "fulfill",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(요건을) 충족하다",
+        "note": "fulfill requirements/a duty"
       }
     ],
     "ipa": {
@@ -7238,6 +10159,31 @@
         "pos": "v",
         "ko": "얻다",
         "note": "체중·경험 등이 점점 늘다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(경험을) 쌓다",
+        "note": "gain experience"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_garner",
+    "lemma": "garner",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(지지를) 얻다",
+        "note": "garner support, garner attention"
       }
     ],
     "ipa": {
@@ -7256,6 +10202,68 @@
         "id": "s1",
         "pos": "v",
         "ko": "응시하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_generous",
+    "lemma": "generous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "아낌없이 베푸는",
+        "note": "돈·시간·마음을 아끼지 않고 내주는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_gilt",
+    "lemma": "gilt",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "금박을 입힌"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_give",
+    "lemma": "give",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(연설을) 하다",
+        "note": "give a speech"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(시험을) 내다",
+        "note": "give a test"
       }
     ],
     "ipa": {
@@ -7348,6 +10356,31 @@
         "id": "s1",
         "pos": "n",
         "ko": "접착제"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_go",
+    "lemma": "go",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(낚시하러) 가다",
+        "note": "go fishing"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(잘못) 되다",
+        "note": "go wrong"
       }
     ],
     "ipa": {
@@ -7610,6 +10643,43 @@
     "refs": []
   },
   {
+    "id": "w_guesthouse",
+    "lemma": "guesthouse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "민박",
+        "note": "가정집처럼 운영하는 작은 숙소"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_guilt",
+    "lemma": "guilt",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "죄책감"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_gym",
     "lemma": "gym",
     "senses": [
@@ -7738,6 +10808,25 @@
     "refs": []
   },
   {
+    "id": "w_harbor",
+    "lemma": "harbor",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(의심을) 품다",
+        "note": "harbor doubts/a grudge"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_hard",
     "lemma": "hard",
     "senses": [
@@ -7746,6 +10835,12 @@
         "pos": "adv",
         "ko": "열심히",
         "note": "힘을 들여"
+      },
+      {
+        "id": "s2",
+        "pos": "adj",
+        "ko": "(일이) 고된",
+        "note": "hard work"
       }
     ],
     "ipa": {
@@ -7764,6 +10859,43 @@
         "id": "s1",
         "pos": "adv",
         "ko": "거의 ~않다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_hardy",
+    "lemma": "hardy",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "강인한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_have",
+    "lemma": "have",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(파티를) 열다",
+        "note": "have a party"
       }
     ],
     "ipa": {
@@ -7868,6 +11000,50 @@
     "refs": []
   },
   {
+    "id": "w_heavy",
+    "lemma": "heavy",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "(비가) 많이 오는",
+        "note": "heavy rain"
+      },
+      {
+        "id": "s2",
+        "pos": "adj",
+        "ko": "(담배를) 많이 피우는",
+        "note": "a heavy smoker"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_heed",
+    "lemma": "heed",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(경고를) 귀담아듣다",
+        "note": "heed a warning/advice"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_heel",
     "lemma": "heel",
     "senses": [
@@ -7875,6 +11051,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "발뒤꿈치"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_hesitate",
+    "lemma": "hesitate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "망설이다",
+        "note": "확신이 없어 선뜻 하지 못하다"
       }
     ],
     "ipa": {
@@ -7900,6 +11095,25 @@
         "pos": "adv",
         "ko": "높이",
         "note": "위쪽 높은 곳으로(fly high)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_highlight",
+    "lemma": "highlight",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "강조하다",
+        "note": "눈에 띄게 드러내다"
       }
     ],
     "ipa": {
@@ -7967,6 +11181,18 @@
         "pos": "v",
         "ko": "수용하다",
         "note": "사람·물건을 담을 수 있다"
+      },
+      {
+        "id": "s4",
+        "pos": "v",
+        "ko": "(숨을) 참다",
+        "note": "hold your breath"
+      },
+      {
+        "id": "s5",
+        "pos": "v",
+        "ko": "(기록을) 보유하다",
+        "note": "hold a record"
       }
     ],
     "ipa": {
@@ -8003,6 +11229,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "웹사이트의 첫 화면"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_hone",
+    "lemma": "hone",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(솜씨를) 갈고닦다",
+        "note": "hone one's skills, hone one's craft"
       }
     ],
     "ipa": {
@@ -8255,6 +11500,25 @@
     "refs": []
   },
   {
+    "id": "w_ignorant",
+    "lemma": "ignorant",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "무식한",
+        "note": "배워서 알아야 할 것을 모르는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_ignore",
     "lemma": "ignore",
     "senses": [
@@ -8299,6 +11563,44 @@
         "id": "s1",
         "pos": "n",
         "ko": "착각"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_illustrative",
+    "lemma": "illustrative",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "예시가 되는",
+        "note": "설명을 돕는 예로 드는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_illustrious",
+    "lemma": "illustrious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "저명한",
+        "note": "업적으로 이름이 높은"
       }
     ],
     "ipa": {
@@ -8384,6 +11686,44 @@
     "refs": []
   },
   {
+    "id": "w_immigrate",
+    "lemma": "immigrate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "이민 오다",
+        "note": "다른 나라에서 들어와 살다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_immure",
+    "lemma": "immure",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "가두다",
+        "note": "벽 안에 가두다, 감금하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_impassioned",
     "lemma": "impassioned",
     "senses": [
@@ -8391,6 +11731,25 @@
         "id": "s1",
         "pos": "adj",
         "ko": "열정적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_impassive",
+    "lemma": "impassive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "무표정한",
+        "note": "감정을 겉으로 드러내지 않는"
       }
     ],
     "ipa": {
@@ -8458,6 +11817,61 @@
     "refs": []
   },
   {
+    "id": "w_implement",
+    "lemma": "implement",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "시행하다",
+        "note": "계획·정책을 실제로 실행하다. 명사로는 도구"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_implicate",
+    "lemma": "implicate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "연루시키다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_implicit",
+    "lemma": "implicit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "암묵적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_imply",
     "lemma": "imply",
     "senses": [
@@ -8466,6 +11880,61 @@
         "pos": "v",
         "ko": "암시하다",
         "note": "직접 말하지 않고 넌지시 뜻하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_import",
+    "lemma": "import",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "수입하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_impose",
+    "lemma": "impose",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "부과하다",
+        "note": "세금·규칙·벌을 지우다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_impound",
+    "lemma": "impound",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "압수하다"
       }
     ],
     "ipa": {
@@ -8495,6 +11964,63 @@
     "refs": []
   },
   {
+    "id": "w_impress",
+    "lemma": "impress",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "감명을 주다",
+        "note": "깊은 인상을 남기다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_imprudent",
+    "lemma": "imprudent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "경솔한",
+        "note": "앞일을 생각하지 않아 현명하지 못한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_impudent",
+    "lemma": "impudent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "뻔뻔한",
+        "note": "부끄러움 없이 무례하게 구는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_incite",
     "lemma": "incite",
     "senses": [
@@ -8503,6 +12029,61 @@
         "pos": "v",
         "ko": "선동하다",
         "note": "폭력·소동을 부추기다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_include",
+    "lemma": "include",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "포함하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_income",
+    "lemma": "income",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "소득",
+        "note": "일해서 들어오는 돈"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_increase",
+    "lemma": "increase",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "증가하다"
       }
     ],
     "ipa": {
@@ -8552,6 +12133,81 @@
     "refs": []
   },
   {
+    "id": "w_inculpate",
+    "lemma": "inculpate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "유죄로 보이게 하다",
+        "note": "죄가 있다고 연루시키다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_incur",
+    "lemma": "incur",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(빚을) 지다",
+        "note": "incur debt/costs: 자기 행동 때문에 떠안다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_indescribable",
+    "lemma": "indescribable",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "형언할 수 없는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_indifferent",
+    "lemma": "indifferent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "무관심한",
+        "note": "좋지도 싫지도 않고 신경 쓰지 않는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_indispensable",
     "lemma": "indispensable",
     "senses": [
@@ -8559,6 +12215,43 @@
         "id": "s1",
         "pos": "adj",
         "ko": "없어서는 안 될"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_indolent",
+    "lemma": "indolent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "게으른",
+        "note": "일하기 싫어하고 빈둥거리는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_induce",
+    "lemma": "induce",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "유발하다"
       }
     ],
     "ipa": {
@@ -8665,6 +12358,25 @@
     "refs": []
   },
   {
+    "id": "w_inflict",
+    "lemma": "inflict",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "가하다",
+        "note": "피해·고통을 입히다(inflict A on B)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_inform",
     "lemma": "inform",
     "senses": [
@@ -8722,6 +12434,44 @@
     "refs": []
   },
   {
+    "id": "w_infuse",
+    "lemma": "infuse",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "불어넣다",
+        "note": "생각·느낌을 스며들게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_ingenuous",
+    "lemma": "ingenuous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "순진한",
+        "note": "꾸밈없이 솔직하고 남을 잘 믿는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_inhabitable",
     "lemma": "inhabitable",
     "senses": [
@@ -8730,6 +12480,24 @@
         "pos": "adj",
         "ko": "살 수 있는",
         "note": "사람이 살기에 알맞은"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inhale",
+    "lemma": "inhale",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "숨을 들이쉬다"
       }
     ],
     "ipa": {
@@ -8778,6 +12546,79 @@
     "refs": []
   },
   {
+    "id": "w_inhibit",
+    "lemma": "inhibit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "억제하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inject",
+    "lemma": "inject",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "주입하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inscribe",
+    "lemma": "inscribe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(글자를) 새기다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_insidious",
+    "lemma": "insidious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "은밀히 해로운",
+        "note": "눈에 띄지 않게 조금씩 해를 끼치는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_insight",
     "lemma": "insight",
     "senses": [
@@ -8785,6 +12626,80 @@
         "id": "s1",
         "pos": "n",
         "ko": "통찰력"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_insist",
+    "lemma": "insist",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "주장하다",
+        "note": "강하게 우기다. insist on은 고집하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_insolent",
+    "lemma": "insolent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "무례한",
+        "note": "윗사람에게 건방지고 버릇없는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inspect",
+    "lemma": "inspect",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "검사하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inspire",
+    "lemma": "inspire",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "영감을 주다"
       }
     ],
     "ipa": {
@@ -9010,6 +12925,42 @@
     "refs": []
   },
   {
+    "id": "w_internal",
+    "lemma": "internal",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "내부의"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_interview",
+    "lemma": "interview",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "면접하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_intimate",
     "lemma": "intimate",
     "senses": [
@@ -9017,6 +12968,67 @@
         "id": "s1",
         "pos": "adj",
         "ko": "친밀한"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "넌지시 알리다",
+        "note": "직접 말하지 않고 암시하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_introduce",
+    "lemma": "introduce",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "소개하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_intrude",
+    "lemma": "intrude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "침범하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inure",
+    "lemma": "inure",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "익숙해지게 하다",
+        "note": "be inured to ~ 형태로, 괴로운 것에 무뎌지게 하다"
       }
     ],
     "ipa": {
@@ -9047,6 +13059,44 @@
     "refs": []
   },
   {
+    "id": "w_inveigh",
+    "lemma": "inveigh",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "맹렬히 비난하다",
+        "note": "inveigh against ~ 형태로 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_inveigle",
+    "lemma": "inveigle",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "감언이설로 꾀다",
+        "note": "달콤한 말이나 속임수로 꾀어 무엇을 하게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_invent",
     "lemma": "invent",
     "senses": [
@@ -9065,6 +13115,43 @@
     "refs": []
   },
   {
+    "id": "w_invert",
+    "lemma": "invert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "위아래를 뒤집다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_invidious",
+    "lemma": "invidious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "불공평한",
+        "note": "차별적이어서 남의 반감을 사는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_invoice",
     "lemma": "invoice",
     "senses": [
@@ -9072,6 +13159,43 @@
         "id": "s1",
         "pos": "n",
         "ko": "청구서"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_invoke",
+    "lemma": "invoke",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(법·권리를) 내세우다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_involve",
+    "lemma": "involve",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "수반하다",
+        "note": "필요한 부분으로 포함하다, 관련시키다"
       }
     ],
     "ipa": {
@@ -9206,6 +13330,31 @@
     "refs": []
   },
   {
+    "id": "w_keep",
+    "lemma": "keep",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(약속을) 지키다",
+        "note": "keep a promise"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(일기를) 쓰다",
+        "note": "keep a diary"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_kernel",
     "lemma": "kernel",
     "senses": [
@@ -9214,6 +13363,25 @@
         "pos": "n",
         "ko": "알맹이",
         "note": "곡식의 낟알, 핵심"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_kickback",
+    "lemma": "kickback",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "뒷돈",
+        "note": "일을 따 준 대가로 몰래 주고받는 돈"
       }
     ],
     "ipa": {
@@ -9336,6 +13504,12 @@
         "id": "s1",
         "pos": "adj",
         "ko": "큰"
+      },
+      {
+        "id": "s2",
+        "pos": "adj",
+        "ko": "(옷이) 라지 사이즈인",
+        "note": "in a large"
       }
     ],
     "ipa": {
@@ -9551,6 +13725,31 @@
         "pos": "v",
         "ko": "놓다",
         "note": "타동사. 과거형 laid"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(기초를) 닦다",
+        "note": "lay the foundation(s)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_leave",
+    "lemma": "leave",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(물건을) 두고 오다",
+        "note": "leave my umbrella on the bus"
       }
     ],
     "ipa": {
@@ -9570,6 +13769,25 @@
         "pos": "v",
         "ko": "빌려주다",
         "note": "내 것을 남에게 잠시 쓰게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_lenient",
+    "lemma": "lenient",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "너그럽게 봐주는",
+        "note": "잘못·규칙 위반을 엄하게 다루지 않는"
       }
     ],
     "ipa": {
@@ -9606,6 +13824,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "교훈"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_levy",
+    "lemma": "levy",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(세금을) 부과하다",
+        "note": "levy a tax"
       }
     ],
     "ipa": {
@@ -9899,6 +14136,80 @@
     "refs": []
   },
   {
+    "id": "w_loath",
+    "lemma": "loath",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "꺼리는",
+        "note": "be loath to ~ 형태로 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_loathe",
+    "lemma": "loathe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "몹시 싫어하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_local",
+    "lemma": "local",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "지역의"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_locale",
+    "lemma": "locale",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "배경이 되는 장소",
+        "note": "일이 벌어지는 곳, 이야기의 무대"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_lock",
     "lemma": "lock",
     "senses": [
@@ -9906,6 +14217,25 @@
         "id": "s1",
         "pos": "v",
         "ko": "잠그다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_lodge",
+    "lemma": "lodge",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(이의를) 제기하다",
+        "note": "lodge a complaint/an appeal"
       }
     ],
     "ipa": {
@@ -9968,6 +14298,31 @@
         "pos": "v",
         "ko": "갈망하다",
         "note": "long for ~"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_look",
+    "lemma": "look",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(at과 함께) 보다",
+        "note": "look at"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(~해) 보이다",
+        "note": "look tired"
       }
     ],
     "ipa": {
@@ -10097,6 +14452,44 @@
     "refs": []
   },
   {
+    "id": "w_luxuriant",
+    "lemma": "luxuriant",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "무성한",
+        "note": "식물·머리숱이 빽빽하고 풍성하게 자란"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_luxurious",
+    "lemma": "luxurious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "호화로운",
+        "note": "값비싸고 편안한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_magic",
     "lemma": "magic",
     "senses": [
@@ -10123,6 +14516,31 @@
         "pos": "n",
         "ko": "우편",
         "note": "편지·소포 등 우편물"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_make",
+    "lemma": "make",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(실수를) 하다",
+        "note": "make a mistake"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(커피를) 타다",
+        "note": "make coffee"
       }
     ],
     "ipa": {
@@ -10215,6 +14633,63 @@
     "refs": []
   },
   {
+    "id": "w_manipulate",
+    "lemma": "manipulate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "교묘하게 조종하다",
+        "note": "사람·정보를 자기 뜻대로 몰래 움직이다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_manner",
+    "lemma": "manner",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "방식",
+        "note": "in a ~ manner: ~한 방식으로"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_manners",
+    "lemma": "manners",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "예절",
+        "note": "늘 복수형. 한국어 \"매너\""
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_mansion",
     "lemma": "mansion",
     "senses": [
@@ -10223,6 +14698,44 @@
         "pos": "n",
         "ko": "대저택",
         "note": "방이 아주 많은 크고 호화로운 집"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_mantel",
+    "lemma": "mantel",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "벽난로 선반",
+        "note": "벽난로 위에 붙은 선반(mantelpiece)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_mantle",
+    "lemma": "mantle",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "망토",
+        "note": "비유적으로 이어받는 책임·역할(take up the mantle)"
       }
     ],
     "ipa": {
@@ -10272,6 +14785,25 @@
     "refs": []
   },
   {
+    "id": "w_marshal",
+    "lemma": "marshal",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "모아 정리하다",
+        "note": "사람·자원·근거를 체계적으로 모으다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_martial",
     "lemma": "martial",
     "senses": [
@@ -10280,6 +14812,24 @@
         "pos": "adj",
         "ko": "전쟁의",
         "note": "martial arts 무술, martial law 계엄령"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_matador",
+    "lemma": "matador",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "투우사"
       }
     ],
     "ipa": {
@@ -10569,6 +15119,18 @@
         "id": "s1",
         "pos": "v",
         "ko": "만나다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(마감을) 지키다",
+        "note": "meet a deadline"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(기대에) 부응하다",
+        "note": "meet expectations"
       }
     ],
     "ipa": {
@@ -10635,6 +15197,100 @@
     "refs": []
   },
   {
+    "id": "w_mendacious",
+    "lemma": "mendacious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "거짓된",
+        "note": "거짓말을 하는, 사실이 아닌"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_mendicant",
+    "lemma": "mendicant",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "구걸하는",
+        "note": "구걸해서 먹고사는. 명사로 '탁발 수도승'도 된다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_meretricious",
+    "lemma": "meretricious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "겉만 번지르르한",
+        "note": "화려해 보이지만 실속이 없는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_merger",
+    "lemma": "merger",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "합병",
+        "note": "두 회사가 하나로 합쳐지는 것"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_meritorious",
+    "lemma": "meritorious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "칭찬할 만한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_metal",
     "lemma": "metal",
     "senses": [
@@ -10660,6 +15316,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "주행 거리"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_militate",
+    "lemma": "militate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "불리하게 작용하다",
+        "note": "주로 militate against로, 어떤 일이 일어나기 어렵게 작용하다"
       }
     ],
     "ipa": {
@@ -10844,6 +15519,44 @@
     "refs": []
   },
   {
+    "id": "w_mitigate",
+    "lemma": "mitigate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "완화하다",
+        "note": "피해·고통 등을 덜다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_moderate",
+    "lemma": "moderate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "지나치지 않은",
+        "note": "정도가 알맞은"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_momentary",
     "lemma": "momentary",
     "senses": [
@@ -10889,6 +15602,25 @@
         "id": "s1",
         "pos": "adj",
         "ko": "도덕적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_morale",
+    "lemma": "morale",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "사기(士氣)",
+        "note": "집단의 의욕과 자신감"
       }
     ],
     "ipa": {
@@ -10964,6 +15696,25 @@
         "pos": "adv",
         "ko": "주로",
         "note": "대체로, 대개"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_mount",
+    "lemma": "mount",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(캠페인을) 벌이다",
+        "note": "mount a campaign, mount an attack"
       }
     ],
     "ipa": {
@@ -11238,6 +15989,62 @@
     "refs": []
   },
   {
+    "id": "w_noisome",
+    "lemma": "noisome",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "악취가 나는",
+        "note": "냄새가 고약하고 불쾌한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_noisy",
+    "lemma": "noisy",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "시끄러운"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_nondescript",
+    "lemma": "nondescript",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "특징 없는",
+        "note": "눈에 띄지 않고 평범한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_nonflammable",
     "lemma": "nonflammable",
     "senses": [
@@ -11245,6 +16052,43 @@
         "id": "s1",
         "pos": "adj",
         "ko": "불에 타지 않는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_nonplussed",
+    "lemma": "nonplussed",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "어리둥절한",
+        "note": "뜻밖의 일에 어떻게 할지 몰라 당황한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_notable",
+    "lemma": "notable",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "주목할 만한"
       }
     ],
     "ipa": {
@@ -11283,6 +16127,25 @@
         "pos": "n",
         "ko": "공책",
         "note": "종이를 묶은 필기용 책"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_notorious",
+    "lemma": "notorious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "악명 높은",
+        "note": "대개 좋지 않은 일로 널리 알려진"
       }
     ],
     "ipa": {
@@ -11385,6 +16248,25 @@
     "refs": []
   },
   {
+    "id": "w_oblivious",
+    "lemma": "oblivious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "알아차리지 못하는",
+        "note": "주변에서 벌어지는 일을 모르는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_observe",
     "lemma": "observe",
     "senses": [
@@ -11423,6 +16305,24 @@
         "pos": "adj",
         "ko": "구식의",
         "note": "더 이상 쓰이지 않게 된"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_obtain",
+    "lemma": "obtain",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "얻다"
       }
     ],
     "ipa": {
@@ -11549,6 +16449,99 @@
     "refs": []
   },
   {
+    "id": "w_open",
+    "lemma": "open",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(입을) 벌리다",
+        "note": "open your mouth"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_operate",
+    "lemma": "operate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "작동시키다",
+        "note": "기계를 움직여 쓰다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_oppose",
+    "lemma": "oppose",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "반대하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_opposite",
+    "lemma": "opposite",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "정반대의"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_oral",
+    "lemma": "oral",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "구두의",
+        "note": "글이 아니라 말로 하는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_order",
     "lemma": "order",
     "senses": [
@@ -11601,6 +16594,25 @@
     "refs": []
   },
   {
+    "id": "w_ordinance",
+    "lemma": "ordinance",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "조례",
+        "note": "지방 자치 단체 등이 정한 규정, 법령"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_ordinary",
     "lemma": "ordinary",
     "senses": [
@@ -11609,6 +16621,81 @@
         "pos": "adj",
         "ko": "평범한",
         "note": "특별할 것 없는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_ordnance",
+    "lemma": "ordnance",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "무기와 탄약",
+        "note": "대포·폭탄·탄약 같은 군수품"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_ostensible",
+    "lemma": "ostensible",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "표면상의",
+        "note": "겉으로 내세운, 실제와 다를 수 있는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_ostentatious",
+    "lemma": "ostentatious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "과시하는",
+        "note": "부나 지위를 일부러 드러내 보이는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_outcome",
+    "lemma": "outcome",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "결과"
       }
     ],
     "ipa": {
@@ -11749,6 +16836,101 @@
     "refs": []
   },
   {
+    "id": "w_palatable",
+    "lemma": "palatable",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "입맛에 맞는",
+        "note": "맛이 좋은. (생각·제안이) 받아들일 만한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_palate",
+    "lemma": "palate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "미각",
+        "note": "맛을 가려내는 감각. 원래 뜻은 입천장"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_palette",
+    "lemma": "palette",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "팔레트",
+        "note": "그림물감을 섞는 판"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_palpable",
+    "lemma": "palpable",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "뚜렷한",
+        "note": "손에 잡힐 듯 분명하게 느껴지는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_paraphrase",
+    "lemma": "paraphrase",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "바꿔 말하다",
+        "note": "같은 뜻을 다른 표현으로 말하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_partial",
     "lemma": "partial",
     "senses": [
@@ -11874,6 +17056,31 @@
     "refs": []
   },
   {
+    "id": "w_pay",
+    "lemma": "pay",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(방문을) 하다",
+        "note": "pay a visit"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(주의를) 기울이다",
+        "note": "pay attention"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_peace",
     "lemma": "peace",
     "senses": [
@@ -11986,6 +17193,30 @@
     "refs": []
   },
   {
+    "id": "w_pedestrian",
+    "lemma": "pedestrian",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "보행자"
+      },
+      {
+        "id": "s2",
+        "pos": "adj",
+        "ko": "진부한",
+        "note": "상상력이 없고 밋밋한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_peek",
     "lemma": "peek",
     "senses": [
@@ -12023,6 +17254,118 @@
     "refs": []
   },
   {
+    "id": "w_pension",
+    "lemma": "pension",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "연금",
+        "note": "퇴직 후 받는 돈"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_perceive",
+    "lemma": "perceive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "인지하다",
+        "note": "보거나 느껴서 알아차리다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_permit",
+    "lemma": "permit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "허락하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_perpetrate",
+    "lemma": "perpetrate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "저지르다",
+        "note": "범죄·잘못을 저지르다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_perpetuate",
+    "lemma": "perpetuate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "영속시키다",
+        "note": "(주로 나쁜 것을) 계속 이어지게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_persecute",
+    "lemma": "persecute",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "박해하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_persevere",
     "lemma": "persevere",
     "senses": [
@@ -12031,6 +17374,25 @@
         "pos": "v",
         "ko": "인내하다",
         "note": "어려워도 포기하지 않고 계속하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_persist",
+    "lemma": "persist",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "지속되다",
+        "note": "끈질기게 계속되다"
       }
     ],
     "ipa": {
@@ -12068,6 +17430,63 @@
         "id": "s1",
         "pos": "adj",
         "ko": "개인적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_personnel",
+    "lemma": "personnel",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "직원",
+        "note": "조직의 인원 전체를 가리키며 \"인사부\"의 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_perspective",
+    "lemma": "perspective",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "관점",
+        "note": "사물을 보는 시각"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_picket",
+    "lemma": "picket",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "시위대",
+        "note": "파업 때 일터 앞에서 항의하거나 동참을 호소하는 사람들. picket line"
       }
     ],
     "ipa": {
@@ -12141,6 +17560,44 @@
         "pos": "v",
         "ko": "호기심을 돋우다",
         "note": "pique one's curiosity/interest"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_placard",
+    "lemma": "placard",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "손팻말",
+        "note": "시위 때 들고 다니는 글씨 쓴 판"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_place",
+    "lemma": "place",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(주문을) 하다",
+        "note": "place an order"
       }
     ],
     "ipa": {
@@ -12279,6 +17736,62 @@
     "refs": []
   },
   {
+    "id": "w_play",
+    "lemma": "play",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(악기를) 연주하다",
+        "note": "play the piano"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_plea",
+    "lemma": "plea",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "간청",
+        "note": "법정에서 유무죄 \"답변\"의 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_plead",
+    "lemma": "plead",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "간청하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_pleasant",
     "lemma": "pleasant",
     "senses": [
@@ -12354,6 +17867,80 @@
     "refs": []
   },
   {
+    "id": "w_politic",
+    "lemma": "politic",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "현명한",
+        "note": "처신이 신중하고 현명한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_political",
+    "lemma": "political",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "정치적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_populace",
+    "lemma": "populace",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "대중",
+        "note": "한 나라나 지역의 일반 사람들"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_populous",
+    "lemma": "populous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "인구가 많은"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_pore",
     "lemma": "pore",
     "senses": [
@@ -12367,6 +17954,31 @@
         "pos": "v",
         "ko": "자세히 보다",
         "note": "pore over: 꼼꼼히 들여다보다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_pose",
+    "lemma": "pose",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(위협이) 되다",
+        "note": "pose a threat/risk"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(질문을) 던지다",
+        "note": "pose a question"
       }
     ],
     "ipa": {
@@ -12434,6 +18046,81 @@
     "refs": []
   },
   {
+    "id": "w_precedence",
+    "lemma": "precedence",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "우선함",
+        "note": "take precedence over ~ 형태로 '~보다 우선하다'"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_precedent",
+    "lemma": "precedent",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "선례",
+        "note": "뒤의 일에 기준이 되는 앞선 사례"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_prescribe",
+    "lemma": "prescribe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "처방하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_presence",
+    "lemma": "presence",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "존재감",
+        "note": "stage presence: 무대 위 존재감"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_present",
     "lemma": "present",
     "senses": [
@@ -12485,6 +18172,24 @@
     "refs": []
   },
   {
+    "id": "w_pretend",
+    "lemma": "pretend",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "~인 척하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_prevent",
     "lemma": "prevent",
     "senses": [
@@ -12493,6 +18198,24 @@
         "pos": "v",
         "ko": "막다",
         "note": "일어나지 못하게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_preview",
+    "lemma": "preview",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "미리 보다"
       }
     ],
     "ipa": {
@@ -12622,6 +18345,62 @@
     "refs": []
   },
   {
+    "id": "w_procrastinate",
+    "lemma": "procrastinate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "미루다",
+        "note": "해야 할 일을 자꾸 뒤로 미루다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_prodigy",
+    "lemma": "prodigy",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "신동",
+        "note": "놀라운 재능을 지닌 아이·젊은이"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_produce",
+    "lemma": "produce",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "생산하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_profit",
     "lemma": "profit",
     "senses": [
@@ -12629,6 +18408,42 @@
         "id": "s1",
         "pos": "n",
         "ko": "수익"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_progeny",
+    "lemma": "progeny",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "자손"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_prohibit",
+    "lemma": "prohibit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "금지하다"
       }
     ],
     "ipa": {
@@ -12696,6 +18511,24 @@
     "refs": []
   },
   {
+    "id": "w_propel",
+    "lemma": "propel",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "추진하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_prophecy",
     "lemma": "prophecy",
     "senses": [
@@ -12752,6 +18585,78 @@
     "refs": []
   },
   {
+    "id": "w_propose",
+    "lemma": "propose",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "제안하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_propound",
+    "lemma": "propound",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(이론을) 제기하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_proscribe",
+    "lemma": "proscribe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "금지하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_prosecute",
+    "lemma": "prosecute",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "기소하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_prospect",
     "lemma": "prospect",
     "senses": [
@@ -12760,6 +18665,25 @@
         "pos": "n",
         "ko": "전망",
         "note": "앞으로 잘될 가능성"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_prospective",
+    "lemma": "prospective",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "장래의",
+        "note": "앞으로 ~이 될, 예비의"
       }
     ],
     "ipa": {
@@ -12807,6 +18731,24 @@
     "refs": []
   },
   {
+    "id": "w_protrude",
+    "lemma": "protrude",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "튀어나오다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_prove",
     "lemma": "prove",
     "senses": [
@@ -12833,6 +18775,43 @@
         "pos": "v",
         "ko": "제공하다",
         "note": "provide A with B"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_punctilious",
+    "lemma": "punctilious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "꼼꼼한",
+        "note": "예절·규칙·세부 사항을 빈틈없이 지키는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_punctual",
+    "lemma": "punctual",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "시간을 잘 지키는"
       }
     ],
     "ipa": {
@@ -12903,6 +18882,25 @@
     "refs": []
   },
   {
+    "id": "w_put",
+    "lemma": "put",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(아이를) 재우다",
+        "note": "put the baby to bed"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_qualification",
     "lemma": "qualification",
     "senses": [
@@ -12922,6 +18920,50 @@
     "refs": []
   },
   {
+    "id": "w_qualify",
+    "lemma": "qualify",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "자격을 얻다",
+        "note": "qualify for"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "단서를 달다",
+        "note": "말·주장의 범위를 좁히거나 누그러뜨리다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_quell",
+    "lemma": "quell",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(폭동을) 진압하다",
+        "note": "quell riots, quell unrest"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_queue",
     "lemma": "queue",
     "senses": [
@@ -12930,6 +18972,25 @@
         "pos": "n",
         "ko": "대기 줄",
         "note": "차례를 기다리는 줄(주로 영국)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_quick",
+    "lemma": "quick",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "잠깐의",
+        "note": "a quick question"
       }
     ],
     "ipa": {
@@ -13033,6 +19094,31 @@
         "pos": "v",
         "ko": "올리다",
         "note": "타동사"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(손을) 들다",
+        "note": "raise your hand"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_rapt",
+    "lemma": "rapt",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "넋을 잃은",
+        "note": "어떤 것에 완전히 빠져 집중한"
       }
     ],
     "ipa": {
@@ -13062,6 +19148,43 @@
     "refs": []
   },
   {
+    "id": "w_rational",
+    "lemma": "rational",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "합리적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_rationale",
+    "lemma": "rationale",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "근거",
+        "note": "어떤 결정이나 행동의 이유"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_raw",
     "lemma": "raw",
     "senses": [
@@ -13070,6 +19193,44 @@
         "pos": "adj",
         "ko": "날것의",
         "note": "익히지 않은"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_raze",
+    "lemma": "raze",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "완전히 허물다",
+        "note": "건물·마을을 무너뜨려 없애다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reach",
+    "lemma": "reach",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(수치에) 이르다",
+        "note": "reach 35°C"
       }
     ],
     "ipa": {
@@ -13118,6 +19279,25 @@
     "refs": []
   },
   {
+    "id": "w_reap",
+    "lemma": "reap",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(이익을) 거두다",
+        "note": "reap the benefits, reap the rewards"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_rear",
     "lemma": "rear",
     "senses": [
@@ -13126,6 +19306,25 @@
         "pos": "adj",
         "ko": "뒤쪽의",
         "note": "명사 뒤쪽, 동사 기르다로도 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_rebate",
+    "lemma": "rebate",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "환급금",
+        "note": "낸 돈의 일부를 돌려받는 돈"
       }
     ],
     "ipa": {
@@ -13210,6 +19409,62 @@
     "refs": []
   },
   {
+    "id": "w_reduce",
+    "lemma": "reduce",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "줄이다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reek",
+    "lemma": "reek",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "악취를 풍기다",
+        "note": "reek of ~ 형태로 자주 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_refer",
+    "lemma": "refer",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "언급하다",
+        "note": "refer to: ~을 가리키다, 참조하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_reflect",
     "lemma": "reflect",
     "senses": [
@@ -13228,6 +19483,24 @@
         "id": "s3",
         "pos": "v",
         "ko": "반영하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reform",
+    "lemma": "reform",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "개혁하다"
       }
     ],
     "ipa": {
@@ -13321,6 +19594,25 @@
         "id": "s1",
         "pos": "n",
         "ko": "고삐"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reject",
+    "lemma": "reject",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "거부하다",
+        "note": "제안·사람 따위를 받아들이지 않다"
       }
     ],
     "ipa": {
@@ -13487,6 +19779,43 @@
     "refs": []
   },
   {
+    "id": "w_renowned",
+    "lemma": "renowned",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "명성 높은",
+        "note": "좋은 일로 이름난"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_repel",
+    "lemma": "repel",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "물리치다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_reply",
     "lemma": "reply",
     "senses": [
@@ -13495,6 +19824,62 @@
         "pos": "v",
         "ko": "답장하다",
         "note": "reply to처럼 to가 필요하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_report",
+    "lemma": "report",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "보고하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reprieve",
+    "lemma": "reprieve",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "유예",
+        "note": "처벌이나 고통을 잠시 미룸. 사형 집행 유예"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reprove",
+    "lemma": "reprove",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "꾸짖다",
+        "note": "잘못을 나무라다(scold보다 격식 있는 말)"
       }
     ],
     "ipa": {
@@ -13532,6 +19917,106 @@
         "pos": "n",
         "ko": "예약",
         "note": "좌석·방·식당 자리"
+      },
+      {
+        "id": "s2",
+        "pos": "n",
+        "ko": "의구심",
+        "note": "have reservations about ~"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_resign",
+    "lemma": "resign",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "사직하다",
+        "note": "스스로 직책·회사를 그만두다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_resilient",
+    "lemma": "resilient",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "회복력이 강한",
+        "note": "어려움을 겪어도 금방 다시 일어서는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_resist",
+    "lemma": "resist",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "저항하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_resistant",
+    "lemma": "resistant",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "저항하는",
+        "note": "변화·요구 등에 반대하는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_respect",
+    "lemma": "respect",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "존경하다",
+        "note": "존중하다"
       }
     ],
     "ipa": {
@@ -13722,6 +20207,231 @@
         "pos": "adj",
         "ko": "안절부절못하는",
         "note": "가만히 있지 못하고 들썩이는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_resume",
+    "lemma": "resume",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "재개하다",
+        "note": "멈췄던 일을 다시 시작하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_retain",
+    "lemma": "retain",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "보유하다",
+        "note": "잃지 않고 계속 지니다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_retire",
+    "lemma": "retire",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "은퇴하다",
+        "note": "나이 등으로 일을 완전히 그만두다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_retract",
+    "lemma": "retract",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(말을) 철회하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_retrospective",
+    "lemma": "retrospective",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "회고하는",
+        "note": "지난 일을 돌아보는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_revenue",
+    "lemma": "revenue",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "매출",
+        "note": "비용을 빼기 전에 들어온 돈 전체"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_revert",
+    "lemma": "revert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "되돌아가다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_review",
+    "lemma": "review",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "복습하다",
+        "note": "다시 살펴보다, 검토하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_revoke",
+    "lemma": "revoke",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(면허를) 취소하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_revolve",
+    "lemma": "revolve",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "회전하다",
+        "note": "~을 중심으로 돌다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_reward",
+    "lemma": "reward",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "상을 주다",
+        "note": "잘한 일에 대가로 무언가를 주다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_ride",
+    "lemma": "ride",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(자전거를) 타다",
+        "note": "ride a bike"
       }
     ],
     "ipa": {
@@ -14034,6 +20744,18 @@
         "pos": "v",
         "ko": "출마하다",
         "note": "run for ~"
+      },
+      {
+        "id": "s4",
+        "pos": "v",
+        "ko": "(목욕물을) 받다",
+        "note": "run a bath"
+      },
+      {
+        "id": "s5",
+        "pos": "v",
+        "ko": "(콧물이) 흐르다",
+        "note": "My nose is running."
       }
     ],
     "ipa": {
@@ -14144,6 +20866,37 @@
         "pos": "n",
         "ko": "판매",
         "note": "할인 판매(on sale)도 포함"
+      },
+      {
+        "id": "s2",
+        "pos": "n",
+        "ko": "할인 판매",
+        "note": "a winter sale, on sale"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_sanction",
+    "lemma": "sanction",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "제재하다",
+        "note": "국가·단체가 규칙 위반에 벌을 주다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "승인하다",
+        "note": "공식적으로 허락하다"
       }
     ],
     "ipa": {
@@ -14316,6 +21069,49 @@
         "pos": "v",
         "ko": "양념하다",
         "note": "소금 등으로 간을 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_seduce",
+    "lemma": "seduce",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "유혹하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_see",
+    "lemma": "see",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(의사에게) 진찰받다",
+        "note": "see a doctor"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(눈으로) 보다",
+        "note": "see the stars"
       }
     ],
     "ipa": {
@@ -14542,6 +21338,12 @@
         "pos": "n",
         "ko": "한 벌",
         "note": "함께 쓰는 물건 묶음"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(기록을) 세우다",
+        "note": "set a record"
       }
     ],
     "ipa": {
@@ -14955,6 +21757,25 @@
     "refs": []
   },
   {
+    "id": "w_sleep",
+    "lemma": "sleep",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(잠을) 자다",
+        "note": "sleep well"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_sleepy",
     "lemma": "sleepy",
     "senses": [
@@ -14962,6 +21783,43 @@
         "id": "s1",
         "pos": "adj",
         "ko": "졸린"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_sleight",
+    "lemma": "sleight",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "교묘한 솜씨",
+        "note": "sleight of hand(손재주, 눈속임) 형태로 주로 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_slight",
+    "lemma": "slight",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "약간의"
       }
     ],
     "ipa": {
@@ -14981,6 +21839,25 @@
         "pos": "n",
         "ko": "실내화",
         "note": "주로 복수형 slippers"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_smear",
+    "lemma": "smear",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "비방",
+        "note": "smear campaign: 흑색선전"
       }
     ],
     "ipa": {
@@ -15199,6 +22076,12 @@
         "id": "s1",
         "pos": "v",
         "ko": "씨를 뿌리다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(불화를) 일으키다",
+        "note": "sow discord, sow doubt"
       }
     ],
     "ipa": {
@@ -15229,6 +22112,44 @@
         "pos": "v",
         "ko": "피해를 주지 않다",
         "note": "해치지 않고 남겨 두다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_spark",
+    "lemma": "spark",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(흥미를) 불러일으키다",
+        "note": "spark interest, spark a debate"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_speak",
+    "lemma": "speak",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(언어를) 하다",
+        "note": "speak English"
       }
     ],
     "ipa": {
@@ -15370,6 +22291,25 @@
         "id": "s1",
         "pos": "adj",
         "ko": "안정된"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_stage",
+    "lemma": "stage",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(시위를) 벌이다",
+        "note": "stage a protest, stage a strike"
       }
     ],
     "ipa": {
@@ -15615,6 +22555,25 @@
     "refs": []
   },
   {
+    "id": "w_stem",
+    "lemma": "stem",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(흐름을) 막다",
+        "note": "stem the flow, stem the bleeding"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_still",
     "lemma": "still",
     "senses": [
@@ -15633,6 +22592,44 @@
         "pos": "adv",
         "ko": "그럼에도",
         "note": "문장 앞에서"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_stingy",
+    "lemma": "stingy",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "인색한",
+        "note": "돈 쓰기·베풀기를 지나치게 아까워하는(나쁜 뜻)"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_stoke",
+    "lemma": "stoke",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(불안을) 부추기다",
+        "note": "stoke fears, stoke tensions"
       }
     ],
     "ipa": {
@@ -15692,6 +22689,87 @@
     "refs": []
   },
   {
+    "id": "w_strife",
+    "lemma": "strife",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "갈등"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_strike",
+    "lemma": "strike",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(거래를) 맺다",
+        "note": "strike a deal"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(공포를) 불러일으키다",
+        "note": "strike fear into ~"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_strive",
+    "lemma": "strive",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "애쓰다",
+        "note": "드물게 \"맞서 싸우다\"의 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_strong",
+    "lemma": "strong",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "(커피가) 진한",
+        "note": "strong coffee"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_subject",
     "lemma": "subject",
     "senses": [
@@ -15710,6 +22788,60 @@
         "id": "s3",
         "pos": "n",
         "ko": "피실험자"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_submit",
+    "lemma": "submit",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "제출하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_subtract",
+    "lemma": "subtract",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(수를) 빼다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_subvert",
+    "lemma": "subvert",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(체제를) 전복하다"
       }
     ],
     "ipa": {
@@ -15844,6 +22976,44 @@
     "refs": []
   },
   {
+    "id": "w_summarize",
+    "lemma": "summarize",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "요약하다",
+        "note": "핵심만 추려 짧게 줄이다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_supplement",
+    "lemma": "supplement",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "보충하다",
+        "note": "모자란 것을 덧붙여 채우다. 명사로는 보충제"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_support",
     "lemma": "support",
     "senses": [
@@ -15851,6 +23021,25 @@
         "id": "s1",
         "pos": "v",
         "ko": "지지하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_suppose",
+    "lemma": "suppose",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "가정하다",
+        "note": "그렇다고 치다, 추측하다"
       }
     ],
     "ipa": {
@@ -15870,6 +23059,43 @@
         "pos": "v",
         "ko": "의심하다",
         "note": "\"그럴 것\"이라고 생각하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_suspicious",
+    "lemma": "suspicious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "의심스러운"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_sustain",
+    "lemma": "sustain",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(부상을) 입다",
+        "note": "sustain injuries/damage"
       }
     ],
     "ipa": {
@@ -16017,6 +23243,18 @@
         "pos": "v",
         "ko": "가져가다",
         "note": "다른 곳으로"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(시험을) 보다",
+        "note": "take a test"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(조치를) 취하다",
+        "note": "take action"
       }
     ],
     "ipa": {
@@ -16146,6 +23384,31 @@
         "pos": "v",
         "ko": "말해 주다",
         "note": "듣는 사람을 목적어로"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(이야기를) 들려주다",
+        "note": "tell a story"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_temerity",
+    "lemma": "temerity",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "무모함",
+        "note": "뻔뻔할 만큼 대담함"
       }
     ],
     "ipa": {
@@ -16165,6 +23428,12 @@
         "pos": "n",
         "ko": "성질",
         "note": "쉽게 화를 내는 기질(lose one's temper)"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "누그러뜨리다",
+        "note": "temper A with B: A를 B로 완화하다"
       }
     ],
     "ipa": {
@@ -16237,6 +23506,62 @@
     "refs": []
   },
   {
+    "id": "w_tenacious",
+    "lemma": "tenacious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "끈질긴"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_tender",
+    "lemma": "tender",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(사표를) 내다",
+        "note": "tender one's resignation"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_tenor",
+    "lemma": "tenor",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "취지",
+        "note": "말·글의 대체적인 흐름. 노래의 테너라는 뜻도 있다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_tension",
     "lemma": "tension",
     "senses": [
@@ -16244,6 +23569,44 @@
         "id": "s1",
         "pos": "n",
         "ko": "긴장"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_tenuous",
+    "lemma": "tenuous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "빈약한",
+        "note": "근거·연결이 약한"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_tenure",
+    "lemma": "tenure",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "재임 기간",
+        "note": "직위를 맡은 기간. 교수의 종신 재직권"
       }
     ],
     "ipa": {
@@ -16433,6 +23796,43 @@
     "refs": []
   },
   {
+    "id": "w_tie",
+    "lemma": "tie",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(끈을) 매다",
+        "note": "tie shoelaces"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_timidity",
+    "lemma": "timidity",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "소심함"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_tip",
     "lemma": "tip",
     "senses": [
@@ -16539,6 +23939,44 @@
     "refs": []
   },
   {
+    "id": "w_tortuous",
+    "lemma": "tortuous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "구불구불한",
+        "note": "길·강이 꼬불꼬불한, 과정이 복잡하게 꼬인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_torturous",
+    "lemma": "torturous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "고통스러운",
+        "note": "고문(torture)처럼 몹시 괴로운"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_touch",
     "lemma": "touch",
     "senses": [
@@ -16631,6 +24069,43 @@
     "refs": []
   },
   {
+    "id": "w_transcribe",
+    "lemma": "transcribe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(말을) 받아 적다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_transform",
+    "lemma": "transform",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "변형시키다",
+        "note": "모양·성질을 완전히 바꾸다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_travel",
     "lemma": "travel",
     "senses": [
@@ -16712,6 +24187,25 @@
     "refs": []
   },
   {
+    "id": "w_trigger",
+    "lemma": "trigger",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(위기를) 촉발하다",
+        "note": "어떤 일이 갑자기 시작되게 하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_trip",
     "lemma": "trip",
     "senses": [
@@ -16731,6 +24225,44 @@
     "refs": []
   },
   {
+    "id": "w_troop",
+    "lemma": "troop",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "부대",
+        "note": "복수형 troops는 군대, 병력"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_troupe",
+    "lemma": "troupe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "공연단",
+        "note": "배우·무용수·곡예사 등의 무리"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_trust",
     "lemma": "trust",
     "senses": [
@@ -16739,6 +24271,25 @@
         "pos": "v",
         "ko": "신뢰하다",
         "note": "사람·대상을 믿고 맡기다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_turn",
+    "lemma": "turn",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(소리를) 줄이다",
+        "note": "turn down the TV"
       }
     ],
     "ipa": {
@@ -16872,6 +24423,25 @@
         "pos": "adj",
         "ko": "평범한",
         "note": "특별할 것 없는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_unfazed",
+    "lemma": "unfazed",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "태연한",
+        "note": "당황하거나 동요하지 않는"
       }
     ],
     "ipa": {
@@ -17123,6 +24693,62 @@
     "refs": []
   },
   {
+    "id": "w_venal",
+    "lemma": "venal",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "돈에 매수되는",
+        "note": "뇌물을 받고 움직이는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_venial",
+    "lemma": "venial",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "용서할 만한",
+        "note": "죄·잘못이 가벼운"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_veracity",
+    "lemma": "veracity",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "진실성"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_verbal",
     "lemma": "verbal",
     "senses": [
@@ -17150,6 +24776,25 @@
         "pos": "adj",
         "ko": "장황한",
         "note": "필요 이상으로 말이 많은"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_verdict",
+    "lemma": "verdict",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "평결",
+        "note": "배심원단 등이 사건에 내리는 판단(유죄·무죄 등)"
       }
     ],
     "ipa": {
@@ -17198,6 +24843,63 @@
         "pos": "n",
         "ko": "혈관",
         "note": "blood vessel"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_vial",
+    "lemma": "vial",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "작은 유리병",
+        "note": "약·향수를 담는 작은 병"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_vicious",
+    "lemma": "vicious",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "사나운",
+        "note": "악의적이고 공격적인"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_vile",
+    "lemma": "vile",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "비열한",
+        "note": "도덕적으로 몹시 나쁜. 지독히 불쾌한"
       }
     ],
     "ipa": {
@@ -17279,6 +24981,25 @@
         "id": "s1",
         "pos": "adj",
         "ko": "덕이 있는"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_viscous",
+    "lemma": "viscous",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "adj",
+        "ko": "끈적한",
+        "note": "(액체가) 점성이 높은"
       }
     ],
     "ipa": {
@@ -17382,6 +25103,25 @@
     "refs": []
   },
   {
+    "id": "w_voice",
+    "lemma": "voice",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(우려를) 표하다",
+        "note": "voice concerns/opinions"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_vomit",
     "lemma": "vomit",
     "senses": [
@@ -17389,6 +25129,25 @@
         "id": "s1",
         "pos": "v",
         "ko": "토하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_voracity",
+    "lemma": "voracity",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "왕성한 식욕",
+        "note": "게걸스럽게 먹거나 탐내는 성질"
       }
     ],
     "ipa": {
@@ -17408,6 +25167,12 @@
         "pos": "n",
         "ko": "임금",
         "note": "시간·일·주 단위로 받는 품삯"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(전쟁을) 벌이다",
+        "note": "wage war, wage a campaign"
       }
     ],
     "ipa": {
@@ -17464,6 +25229,12 @@
         "pos": "v",
         "ko": "포기하다",
         "note": "권리를 포기하다, 요금을 면제하다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(요금을) 면제하다",
+        "note": "waive a fee, waive a requirement"
       }
     ],
     "ipa": {
@@ -17483,6 +25254,25 @@
         "pos": "v",
         "ko": "돌아다니다",
         "note": "목적 없이 거닐다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_wane",
+    "lemma": "wane",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(관심이) 시들해지다",
+        "note": "interest wanes, the moon wanes"
       }
     ],
     "ipa": {
@@ -17531,6 +25321,25 @@
     "refs": []
   },
   {
+    "id": "w_wash",
+    "lemma": "wash",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(얼굴을) 씻다",
+        "note": "wash your face"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_waste",
     "lemma": "waste",
     "senses": [
@@ -17538,6 +25347,25 @@
         "id": "s1",
         "pos": "v",
         "ko": "낭비하다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_watch",
+    "lemma": "watch",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(TV를) 보다",
+        "note": "watch TV"
       }
     ],
     "ipa": {
@@ -17593,6 +25421,18 @@
         "pos": "v",
         "ko": "입고 있다",
         "note": "옷·모자·안경 등을 몸에 걸치고 있다"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(안경을) 쓰다",
+        "note": "wear glasses"
+      },
+      {
+        "id": "s3",
+        "pos": "v",
+        "ko": "(넥타이를) 매다",
+        "note": "wear a tie"
       }
     ],
     "ipa": {
@@ -17813,6 +25653,25 @@
     "refs": []
   },
   {
+    "id": "w_wield",
+    "lemma": "wield",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(권력을) 휘두르다",
+        "note": "wield power"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
     "id": "w_will",
     "lemma": "will",
     "senses": [
@@ -17850,6 +25709,12 @@
         "pos": "v",
         "ko": "이기다",
         "note": "경기·대회·상을 이기다/따다(win the game)"
+      },
+      {
+        "id": "s2",
+        "pos": "v",
+        "ko": "(복권에) 당첨되다",
+        "note": "win the lottery"
       }
     ],
     "ipa": {
@@ -17997,6 +25862,81 @@
         "pos": "adj",
         "ko": "~을 받을 만한",
         "note": "worthy of + 명사"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_wrap",
+    "lemma": "wrap",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "포장하다",
+        "note": "감싸다. 과거분사는 wrapped"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_wreak",
+    "lemma": "wreak",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "(혼란·피해를) 일으키다",
+        "note": "wreak havoc, wreak revenge처럼 쓴다"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_wreath",
+    "lemma": "wreath",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "n",
+        "ko": "화환"
+      }
+    ],
+    "ipa": {
+      "us": null,
+      "uk": null,
+      "source": null
+    },
+    "levelHint": null,
+    "refs": []
+  },
+  {
+    "id": "w_wreathe",
+    "lemma": "wreathe",
+    "senses": [
+      {
+        "id": "s1",
+        "pos": "v",
+        "ko": "휘감다",
+        "note": "be wreathed in ~ 형태로 자주 쓴다"
       }
     ],
     "ipa": {

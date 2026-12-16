@@ -1,0 +1,205 @@
+{
+  "id": "g_0664",
+  "title": "beat / break",
+  "members": [
+    "w_beat#s2",
+    "w_break#s3"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로 달걀을 \"풀다\"와 \"깨다\"는 다른 일인데 영어 짝을 모르면 둘 다 break로 쓰기 쉽다. 껍데기를 깨는 것은 break, 깬 달걀을 휘저어 푸는 것은 beat다.",
+  "comparison": [
+    {
+      "member": "w_beat#s2",
+      "point": "beat eggs: 달걀을 풀다(휘젓다)"
+    },
+    {
+      "member": "w_break#s3",
+      "point": "break an egg: 달걀을 깨다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0664_c1",
+      "type": "cloze_choice",
+      "target": "w_beat#s2",
+      "stem": {
+        "en": "Use a fork to ____ the eggs until they are smooth.",
+        "ko": "포크로 달걀을 골고루 섞일 때까지 풀어라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "beat",
+          "isAnswer": true,
+          "from": "w_beat#s2",
+          "rationale": "정답. beat eggs는 달걀을 휘저어 \"풀다\"다."
+        },
+        {
+          "id": "b",
+          "text": "break",
+          "isAnswer": false,
+          "from": "w_break#s3",
+          "rationale": "껍데기를 \"깨다\"라서 골고루 섞일 때까지 젓는다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "crack",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "껍데기에 금을 내 \"깨다\"라서 until they are smooth와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"치다\"로 떠올리기 쉽지만 달걀을 푼다는 뜻으로는 쓰지 않는다."
+        }
+      ],
+      "explanation": "달걀을 휘저어 \"풀다\"는 beat다. until they are smooth가 젓는다는 단서다. 껍데기를 깨는 것은 break다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0664_c2",
+      "type": "cloze_choice",
+      "target": "w_break#s3",
+      "stem": {
+        "en": "Carefully ____ an egg into the pan so the yolk stays whole.",
+        "ko": "노른자가 터지지 않게 팬에 달걀을 조심해서 깨 넣어라."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "break",
+          "isAnswer": true,
+          "from": "w_break#s3",
+          "rationale": "정답. break an egg into는 달걀을 \"깨서 넣다\"다."
+        },
+        {
+          "id": "b",
+          "text": "beat",
+          "isAnswer": false,
+          "from": "w_beat#s2",
+          "rationale": "달걀을 \"풀다\"라서 노른자를 그대로 두라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "stir",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"젓다\"라서 노른자를 그대로 두라는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"치다\"라서 달걀을 깨 넣는다는 뜻으로는 쓰지 않는다."
+        }
+      ],
+      "explanation": "달걀을 \"깨다\"는 break다. 노른자를 그대로 둔다는 말이 휘젓지 않는다는 단서다. 휘저어 푸는 것은 beat다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0664_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: 달걀을 ‘매끄러워질 때까지’ 푼다는 번역은 한국어 조리 문맥에서 어색하다. smooth는 여기서 달걀물이 덩어리 없이 균일하게 섞인 상태를 가리킨다.",
+          "response": "반영: 번역 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "번역을 \"골고루 섞일 때까지\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 번역을 \"골고루 섞일 때까지\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0664_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

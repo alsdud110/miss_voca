@@ -84,7 +84,7 @@ class _QuizScreenState extends State<QuizScreen> {
   Future<void> _next() async {
     if (_i + 1 >= widget.deck.length) {
       widget.onFinished?.call();
-      await Ads.onQuizFinished(); // 3번에 1번 결과 직전 전면 광고(D33)
+      await Ads.onQuizFinished(); // 2번에 1번 결과 직전 전면 광고(D33·D37)
       if (!mounted) return;
       Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
@@ -170,6 +170,8 @@ class _QuizScreenState extends State<QuizScreen> {
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            // 배너는 선택지·하단 버튼과 먼 맨 위에 둔다(실수 클릭은 AdMob 정책 위반, D36).
+            const Center(child: AdBanner()),
             AnswerStrip(
               count: widget.deck.length,
               current: _i,

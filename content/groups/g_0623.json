@@ -1,0 +1,212 @@
+{
+  "id": "g_0623",
+  "title": "implicate / explicate / complicate",
+  "members": [
+    "w_implicate#s1",
+    "w_explicate#s1",
+    "w_complicate#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-plicate(접다)는 같고 앞만 다르다. 안(im-)으로 말려 들게 하면 implicate \"연루시키다\", 밖(ex-)으로 펼치면 explicate \"풀어 설명하다\", 함께(com-) 접어 얽으면 complicate \"복잡하게 하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_implicate#s1",
+      "point": "범죄·사건에 관련이 있음을 보여 주다 (im-)"
+    },
+    {
+      "member": "w_explicate#s1",
+      "point": "어려운 글·생각을 풀어 설명하다 (ex-)"
+    },
+    {
+      "member": "w_complicate#s1",
+      "point": "일을 얽히게 하다 (com-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0623_m1",
+      "type": "meaning_choice",
+      "target": "w_implicate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "연루시키다",
+          "isAnswer": true,
+          "from": "w_implicate#s1",
+          "rationale": "정답. 범죄나 사건에 관련이 있음을 드러낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "(뜻을) 풀어 설명하다",
+          "isAnswer": false,
+          "from": "w_explicate#s1",
+          "rationale": "explicate의 뜻이다. -plicate가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "복잡하게 하다",
+          "isAnswer": false,
+          "from": "w_complicate#s1",
+          "rationale": "complicate의 뜻이다. -plicate가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "모방하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "imitate와 im-이 같고 끝이 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "implicate는 \"연루시키다\"다. 증거나 진술이 누군가가 사건에 관련됐음을 보여 줄 때 쓴다. 앞만 다른 explicate는 \"풀어 설명하다\"다.",
+      "example": {
+        "en": "The documents implicated two senior officials in the scandal.",
+        "ko": "그 문서들은 고위 관리 두 명이 스캔들에 연루됐음을 보여 주었다.",
+        "surface": "implicated"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0623_m2",
+      "type": "meaning_choice",
+      "target": "w_explicate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "(뜻을) 풀어 설명하다",
+          "isAnswer": true,
+          "from": "w_explicate#s1",
+          "rationale": "정답. 어려운 글이나 생각의 뜻을 풀어서 설명한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "연루시키다",
+          "isAnswer": false,
+          "from": "w_implicate#s1",
+          "rationale": "implicate의 뜻이다. -plicate가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "복잡하게 하다",
+          "isAnswer": false,
+          "from": "w_complicate#s1",
+          "rationale": "complicate의 뜻이다. -plicate가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "빼내다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "extricate와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "explicate는 \"(뜻을) 풀어 설명하다\"다. 접힌 것을 밖(ex-)으로 펼친다는 느낌이다. 앞만 다른 implicate는 \"연루시키다\"다.",
+      "example": {
+        "en": "The teacher explicated each line of the poem.",
+        "ko": "선생님은 그 시를 한 줄씩 풀어 설명했다.",
+        "surface": "explicated"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0623_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: 문서가 주어인 예문에서 implicated는 두 관리가 이미 사건에 관련되어 있음을 문서가 보여 주었다는 의미다. ‘그 문서들로 ... 연루되었다’는 문서 때문에 사건에 관련되었다는 의미로 읽힐 수 있다. 정답 해설의 ‘관련이 있게 만든다’도 같은 문제가 있다.",
+          "response": "반영: 예문 번역·정답 해설·해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "예문 번역과 해설을 \"관련됐음을 드러내다\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 예문 번역과 해설을 \"관련됐음을 드러내다\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0623_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

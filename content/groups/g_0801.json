@@ -1,0 +1,201 @@
+{
+  "id": "g_0801",
+  "title": "affluent / effluent",
+  "members": [
+    "w_affluent#s1",
+    "w_effluent#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"흐르다\"라는 라틴어 fluere에서 왔고 앞만 af-/ef-로 다르다. af-(ad-, ~쪽으로)가 붙은 affluent는 \"부유한\", ef-(ex-, 밖으로)가 붙은 effluent는 밖으로 흘러나오는 \"폐수\"다.",
+  "comparison": [
+    {
+      "member": "w_affluent#s1",
+      "point": "af-: 재산이 넉넉한, 부유한"
+    },
+    {
+      "member": "w_effluent#s1",
+      "point": "ef-: 공장 등에서 흘러나오는 폐수"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0801_m1",
+      "type": "meaning_choice",
+      "target": "w_effluent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "폐수",
+          "isAnswer": true,
+          "from": "w_effluent#s1",
+          "rationale": "정답. 공장이나 하수 처리장에서 흘러나오는 물이다."
+        },
+        {
+          "id": "b",
+          "text": "부유층",
+          "isAnswer": false,
+          "from": "w_affluent#s1",
+          "rationale": "앞만 다른 affluent(부유한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "c",
+          "text": "유창함",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-fluent가 같은 fluent(유창한)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "영향력",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-flu-가 같은 influence(영향력)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "effluent는 공장 등에서 흘러나오는 \"폐수\"다. ef-(밖으로)가 붙었다. 앞만 다른 affluent는 \"부유한\"이다.",
+      "example": {
+        "en": "The factory was fined for dumping effluent into the river.",
+        "ko": "그 공장은 강에 폐수를 버려 벌금을 물었다.",
+        "surface": "effluent"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0801_m2",
+      "type": "meaning_choice",
+      "target": "w_affluent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "부유한",
+          "isAnswer": true,
+          "from": "w_affluent#s1",
+          "rationale": "정답. 재산이 넉넉하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "오염된",
+          "isAnswer": false,
+          "from": "w_effluent#s1",
+          "rationale": "앞만 다른 effluent(폐수)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "c",
+          "text": "유창한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-fluent가 같은 fluent의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "영향력 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-flu-가 같은 influential(영향력 있는)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "affluent는 \"부유한\"이다. 앞만 다른 effluent는 \"폐수\"이고, 끝이 같은 fluent는 \"유창한\"이다.",
+      "example": {
+        "en": "They grew up in an affluent neighborhood with large houses.",
+        "ko": "그들은 큰 집이 늘어선 부유한 동네에서 자랐다.",
+        "surface": "affluent"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A8"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0801_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A8"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0801_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8 오염된 오답 변별력 약함",
+          "response": "미반영: 제안한 흘러나오는은 affluent의 사전 뜻(풍부하게 흐르는)과 겹쳐 X3 위험. affluent는 초급 어휘가 아니라 난이도 유지"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A8"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "g_0705",
+  "title": "compensate / reward",
+  "members": [
+    "w_compensate#s1",
+    "w_reward#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"보상하다\"라 헷갈린다. compensate는 입은 손해나 들인 수고에 맞먹는 대가를 치르는 것이고, reward는 잘한 일에 상을 주는 것이다.",
+  "comparison": [
+    {
+      "member": "w_compensate#s1",
+      "point": "손해·피해나 일한 수고를 돈 등으로 메워 주다"
+    },
+    {
+      "member": "w_reward#s1",
+      "point": "잘한 일·노력에 상을 주다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0705_m1",
+      "type": "meaning_choice",
+      "target": "w_compensate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "손실을 보상하다",
+          "isAnswer": true,
+          "from": "w_compensate#s1",
+          "rationale": "정답. 입은 손해에 맞먹는 대가를 치러 주는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "상을 주다",
+          "isAnswer": false,
+          "from": "w_reward#s1",
+          "rationale": "reward의 뜻이다. compensate는 잘한 일에 상을 주는 것이 아니라 손해나 수고에 맞먹는 대가를 치르는 것이다."
+        },
+        {
+          "id": "c",
+          "text": "경쟁하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 compete의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "칭찬하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 compliment의 뜻이다."
+        }
+      ],
+      "explanation": "compensate는 손해·피해에 맞먹는 돈이나 대가를 치러 주는 것이다. 일한 대가(보수)를 줄 때도 쓴다. 한국어로 둘 다 \"보상하다\"지만, 잘한 일에 상을 주는 것은 reward다.",
+      "example": {
+        "en": "The airline compensated passengers for the long delay.",
+        "ko": "항공사는 긴 지연으로 손해를 본 승객들에게 보상했다.",
+        "surface": "compensated"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0705_c1",
+      "type": "cloze_choice",
+      "target": "w_reward#s1",
+      "stem": {
+        "en": "The teacher ____ her students with stickers for good behavior.",
+        "ko": "그 선생님은 착하게 행동한 학생들에게 스티커로 상을 준다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "rewards",
+          "isAnswer": true,
+          "from": "w_reward#s1",
+          "rationale": "정답. 착하게 행동한 것에 대한 상으로 스티커를 준다."
+        },
+        {
+          "id": "b",
+          "text": "compensates",
+          "isAnswer": false,
+          "from": "w_compensate#s1",
+          "rationale": "손해나 일한 수고를 메워 주는 것이라, 착한 행동에 상을 준다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "regards",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"여기다\"라 with stickers와 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "refunds",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"환불하다\"라 학생에게 스티커를 준다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "for good behavior가 단서다. 잘한 일에 상을 주는 것은 reward다. compensate는 손해나 수고에 맞먹는 대가를 치를 때 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0705_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: 2번 해설의 ‘긴 지연’은 문제에 제시되지 않고 예문에만 등장하므로 문맥 없는 뜻 문제의 오답 근거가 되지 않는다.; X5: compensate에는 노동이나 서비스에 대한 대가를 지급한다는 뜻도 있다. 손해를 메우는 경우로만 구분하면 reward와의 실제 의미 중첩을 놓친다.",
+          "response": "반영: 오답 해설 수정, 보수 지급 용법 추가"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 예문에만 있는 \"긴 지연\"을 오답 해설에서 빼고, compensate의 보수 지급 뜻을 해설·그룹에 넣음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 예문에만 있는 \"긴 지연\"을 오답 해설에서 빼고, compensate의 보수 지급 뜻을 해설·그룹에 넣음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0705_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: compensate someone with something은 어떤 기여나 수고에 대한 대가를 제공하는 경우에도 쓴다. 단골 고객의 지속적인 이용에 커피로 보답한다는 의미로 compensates도 해석할 수 있다. rewards가 더 관용적이다.; X4: 손해가 없다는 이유만으로 compensates를 배제할 수 없다.; X5: 그룹 설명에서 compensate의 대가 지급 의미를 누락했다.; W: reforms는 단골 고객에게 커피를 제공하는 상황과 의미상 거리가 멀다.",
+          "response": "반영: 문장 교체(착한 행동에는 compensate 불가), 그룹 설명에 보수 지급 뜻 추가"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 단골 이용에 대한 compensate도 성립할 여지가 있어 착한 행동에 스티커를 주는 문장으로 교체, reforms를 refunds로, 쉬운 정답이라 intermediate로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 단골 이용에 대한 compensate도 성립할 여지가 있어 착한 행동에 스티커를 주는 문장으로 교체, reforms를 refunds로, 쉬운 정답이라 intermediate로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

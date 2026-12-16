@@ -1,0 +1,222 @@
+{
+  "id": "g_0725",
+  "title": "content / contend",
+  "members": [
+    "w_content#s2",
+    "w_contend#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "intent/intend, extent/extend처럼 t와 d 한 글자 차이다. content는 형용사 \"만족하는\"(명사로는 \"내용\"), contend는 동사 \"주장하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_content#s2",
+      "point": "형용사: 만족하는 (명사로는 \"내용\", 동사로는 \"만족시키다\")"
+    },
+    {
+      "member": "w_contend#s1",
+      "point": "동사: 주장하다 (contend with는 \"겨루다, 대처하다\", contend for는 \"놓고 겨루다\")"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0725_c1",
+      "type": "cloze_choice",
+      "target": "w_contend#s1",
+      "stem": {
+        "en": "Some scientists ____ that the drug does more harm than good.",
+        "ko": "일부 과학자들은 그 약이 득보다 실이 많다고 주장한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "contend",
+          "isAnswer": true,
+          "from": "w_contend#s1",
+          "rationale": "정답. 주어 뒤 동사 자리이고 contend that ~은 \"~라고 주장하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "content",
+          "isAnswer": false,
+          "from": "w_content#s2",
+          "rationale": "형용사 \"만족하는\", 명사 \"내용\", 동사 \"만족시키다\"로 쓰여 that절을 받아 \"주장하다\"의 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "contort",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"비틀다\"라서 that절을 받아 과학자의 의견을 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "contain",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"포함하다\"라서 that절을 받아 과학자의 의견을 나타내지 못한다."
+        }
+      ],
+      "explanation": "주어 Some scientists 뒤 동사 자리이고, that절은 과학자들의 의견이다. \"주장하다\"는 d로 끝나는 contend이고, content는 \"만족하는, 내용\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0725_m1",
+      "type": "meaning_choice",
+      "target": "w_contend#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "주장하다",
+          "isAnswer": true,
+          "from": "w_contend#s1",
+          "rationale": "정답. contend that ~은 \"~라고 주장하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "만족하는",
+          "isAnswer": false,
+          "from": "w_content#s2",
+          "rationale": "t로 끝나는 형용사 content의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "경멸",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 contempt(경멸)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "포함하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 contain(포함하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "contend는 동사 \"주장하다\"이다. contend with는 \"~와 겨루다, ~에 대처하다\", contend for는 \"~을 놓고 겨루다\"이다. t로 끝나는 content는 형용사 \"만족하는\", 명사로는 \"내용\"이다.",
+      "example": {
+        "en": "The lawyer contended that her client was innocent.",
+        "ko": "변호사는 의뢰인이 무죄라고 주장했다.",
+        "surface": "contended"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0725_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4 content 동사 용법 누락",
+          "response": "반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "content의 동사 용법을 해설에 넣음. 명사라 동사 자리에서 품사로 지워지던 contempt를 동사 contort로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: content의 동사 용법을 해설에 넣음. 명사라 동사 자리에서 품사로 지워지던 contempt를 동사 contort로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0725_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4 contend with 대처하다 누락",
+          "response": "반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "contend with/for 설명을 \"with는 겨루다·대처하다, for는 놓고 겨루다\"로 고침(해설·그룹 비교)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: contend with/for 설명을 \"with는 겨루다·대처하다, for는 놓고 겨루다\"로 고침(해설·그룹 비교)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

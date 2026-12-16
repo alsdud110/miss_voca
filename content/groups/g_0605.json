@@ -1,0 +1,198 @@
+{
+  "id": "g_0605",
+  "title": "evolve / revolve / involve",
+  "members": [
+    "w_evolve#s1",
+    "w_revolve#s1",
+    "w_involve#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -volve(굴리다)로 끝나고 앞만 다르다. e-(밖으로)가 붙은 evolve는 \"진화하다\", re-(되돌아)가 붙은 revolve는 \"회전하다\", in-(안으로)이 붙은 involve는 \"수반하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_evolve#s1",
+      "point": "서서히 발전하다, 진화하다 (e-)"
+    },
+    {
+      "member": "w_revolve#s1",
+      "point": "돌다, 회전하다 (re-)"
+    },
+    {
+      "member": "w_involve#s1",
+      "point": "안에 포함하다, 수반하다 (in-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0605_m1",
+      "type": "meaning_choice",
+      "target": "w_evolve#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "진화하다",
+          "isAnswer": true,
+          "from": "w_evolve#s1",
+          "rationale": "정답. 오랜 시간에 걸쳐 서서히 변하고 발전한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "회전하다",
+          "isAnswer": false,
+          "from": "w_revolve#s1",
+          "rationale": "revolve의 뜻이다. -volve가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "수반하다",
+          "isAnswer": false,
+          "from": "w_involve#s1",
+          "rationale": "involve의 뜻이다. 역시 -volve로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "해결하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "resolve와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "evolve는 \"진화하다, 서서히 발전하다\"다. e-가 \"밖으로\"를 나타내 \"펼쳐져 나오다\"에서 뜻이 왔다. 끝이 같은 revolve는 \"회전하다\"다.",
+      "example": {
+        "en": "Birds evolved from small dinosaurs.",
+        "ko": "새는 작은 공룡에서 진화했다.",
+        "surface": "evolved"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0605_m2",
+      "type": "meaning_choice",
+      "target": "w_revolve#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "회전하다",
+          "isAnswer": true,
+          "from": "w_revolve#s1",
+          "rationale": "정답. 어떤 것을 중심으로 빙빙 돈다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "진화하다",
+          "isAnswer": false,
+          "from": "w_evolve#s1",
+          "rationale": "evolve의 뜻이다. -volve가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "수반하다",
+          "isAnswer": false,
+          "from": "w_involve#s1",
+          "rationale": "involve의 뜻이다. 역시 -volve로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "반란을 일으키다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "revolt와 앞 철자가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "revolve는 \"회전하다, ~을 중심으로 돌다\"다. revolve around는 \"~을 중심으로 돌아가다\"로도 쓴다. 끝이 같은 evolve는 \"진화하다\"다.",
+      "example": {
+        "en": "The Earth revolves around the Sun.",
+        "ko": "지구는 태양 주위를 돈다.",
+        "surface": "revolves"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0605_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0605_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

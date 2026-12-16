@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미스보카 - 헷갈리는 영단어 퀴즈</title>
+<meta name="description" content="알고 있는 줄 알았던 영단어, 정말 알고 있나요? 헷갈리는 영단어 4지선다 퀴즈.">
+<meta property="og:title" content="미스보카 - 헷갈리는 영단어 퀴즈">
+<meta property="og:description" content="알고 있는 줄 알았던 영단어, 정말 알고 있나요? 너도 풀어 봐!">
+<meta property="og:type" content="website">
+<style>
+  :root { --paper:#F8F5EB; --ink:#252525; --red:#BD4036; --faded:#6B6760; --rule:#CFC8B6; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { max-width:420px; margin:0 auto; padding:56px 16px; text-align:center; }
+  h1 { font-size:26px; margin:0 0 8px; border-top:3px double var(--ink); border-bottom:3px double var(--ink); padding:12px 0; }
+  p { color:var(--faded); line-height:1.6; margin:16px 0 32px; }
+  a.btn { display:block; padding:16px; margin:12px 0; border:1.5px solid var(--ink); color:var(--ink); text-decoration:none; font-weight:600; }
+  a.btn.main { background:var(--red); border-color:var(--red); color:#fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>미스보카</h1>
+  <p>알고 있는 줄 알았던 영단어,<br>정말 알고 있나요? 너도 풀어 봐!</p>
+  <a class="btn" id="ios" href="https://apps.apple.com/app/id6846686943">App Store에서 받기 (iPhone·iPad)</a>
+  <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.missvoca.app">Google Play에서 받기 (Android)</a>
+</main>
+<script>
+  // 받는 사람 기기에 맞는 스토어로 바로 보낸다. PC 등은 버튼 두 개를 그대로 보여 준다.
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1); // iPadOS는 Mac으로 보인다
+  var target = ios ? 'ios' : /Android/.test(ua) ? 'android' : null;
+  if (target) {
+    var a = document.getElementById(target);
+    a.className += ' main';
+    location.replace(a.href);
+  }
+</script>
+</body>
+</html>

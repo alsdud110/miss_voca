@@ -1,0 +1,194 @@
+{
+  "id": "g_0739",
+  "title": "temerity / timidity",
+  "members": [
+    "w_temerity#s1",
+    "w_timidity#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "temerity는 timid(소심한)와 생김새가 닮아 \"소심함\"으로 짐작하기 쉽다. 실제로는 반대로 \"무모함, 겁 없는 대담함\"이다.",
+  "comparison": [
+    {
+      "member": "w_temerity#s1",
+      "point": "겁 없이 함부로 나서는 무모함"
+    },
+    {
+      "member": "w_timidity#s1",
+      "point": "겁이 많은 소심함"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0739_m1",
+      "type": "meaning_choice",
+      "target": "w_temerity#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "무모함",
+          "isAnswer": true,
+          "from": "w_temerity#s1",
+          "rationale": "정답. 겁 없이 함부로 나서는 대담함을 말한다."
+        },
+        {
+          "id": "b",
+          "text": "소심함",
+          "isAnswer": false,
+          "from": "w_timidity#s1",
+          "rationale": "timid와 닮은 생김새에서 짐작한 함정이다. timidity의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "절제",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 temperance(절제)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "기질",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 temper·temperament(기질)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "temerity는 \"무모함, 뻔뻔한 대담함\"이다. have the temerity to ~(무모하게도 ~하다)로 자주 쓴다. timid와 닮았다고 \"소심함\"으로 읽으면 반대가 된다.",
+      "example": {
+        "en": "He had the temerity to call the boss's plan foolish in front of everyone.",
+        "ko": "그는 무모하게도 모두가 보는 앞에서 상사의 계획이 어리석다고 말했다.",
+        "surface": "temerity"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    },
+    {
+      "id": "q_0739_c1",
+      "type": "cloze_choice",
+      "target": "w_temerity#s1",
+      "stem": {
+        "en": "No one could believe she had the ____ to walk out in the middle of the principal's speech.",
+        "ko": "그녀가 무모하게도 교장 선생님 연설 도중에 나가 버렸다는 것을 아무도 믿지 못했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "temerity",
+          "isAnswer": true,
+          "from": "w_temerity#s1",
+          "rationale": "정답. 연설 도중에 나가 버리는 겁 없는 행동이다."
+        },
+        {
+          "id": "b",
+          "text": "timidity",
+          "isAnswer": false,
+          "from": "w_timidity#s1",
+          "rationale": "\"소심함\"이라 연설 도중에 나가 버리는 행동과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "modesty",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"겸손함\"이라 도중에 나가 버리는 행동과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "patience",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"인내심\"이라 도중에 나가 버렸다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "연설 도중에 나가 버린 것을 아무도 믿지 못했다는 내용이 단서다. 겁 없는 대담함은 temerity이고, timidity는 반대로 \"소심함\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "rejected",
+  "history": {
+    "q_0739_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "g_0761과 중복"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R09): A5 g_0761(temerity/timidity)과 같은 단어 조합 중복"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0739_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "g_0761과 중복"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R09): A5 g_0761(temerity/timidity)과 같은 단어 조합 중복"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

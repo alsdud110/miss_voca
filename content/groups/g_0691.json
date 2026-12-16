@@ -1,0 +1,191 @@
+{
+  "id": "g_0691",
+  "title": "wear / write",
+  "members": [
+    "w_wear#s2",
+    "w_write#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "한국어로는 둘 다 \"쓰다\"라서 헷갈린다. 안경·모자를 \"쓰는\" 것은 wear, 글을 \"쓰는\" 것은 write다.",
+  "comparison": [
+    {
+      "member": "w_wear#s2",
+      "point": "wear glasses: 안경을 쓰다"
+    },
+    {
+      "member": "w_write#s1",
+      "point": "write in a diary: 일기를 쓰다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0691_c1",
+      "type": "cloze_choice",
+      "target": "w_wear#s2",
+      "stem": {
+        "en": "My grandpa ____ glasses when he reads the newspaper.",
+        "ko": "할아버지는 신문을 읽을 때 안경을 쓰신다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "wears",
+          "isAnswer": true,
+          "from": "w_wear#s2",
+          "rationale": "정답. 안경을 쓰고 있는 것은 wear glasses라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "writes",
+          "isAnswer": false,
+          "from": "w_write#s1",
+          "rationale": "\"쓰다\"를 글 쓰기로 옮긴 함정이다. 안경을 쓴다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "spends",
+          "isAnswer": false,
+          "from": "w_spend#s1",
+          "rationale": "\"(돈을) 쓰다\"에서 온 함정이다. spend는 돈·시간을 쓸 때 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "puts",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"(몸에) 걸치다\"에서 떠올릴 수 있지만, 안경을 쓰는 동작은 put on glasses처럼 on이 함께 와야 한다."
+        }
+      ],
+      "explanation": "안경·모자를 쓰고 있는 것은 wear로 말한다. 한국어 \"쓰다\"가 같아도 write는 글을, spend는 돈·시간을 쓸 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0691_c2",
+      "type": "cloze_choice",
+      "target": "w_write#s1",
+      "stem": {
+        "en": "I ____ in my diary every night before bed.",
+        "ko": "나는 매일 밤 자기 전에 일기를 쓴다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "write",
+          "isAnswer": true,
+          "from": "w_write#s1",
+          "rationale": "정답. 일기장에 글을 쓰는 것은 write in my diary라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "wear",
+          "isAnswer": false,
+          "from": "w_wear#s2",
+          "rationale": "\"(안경을) 쓰다\"의 wear에서 온 함정이다. 글을 쓴다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "keep",
+          "isAnswer": false,
+          "from": "w_keep#s2",
+          "rationale": "\"일기를 쓰다 = keep a diary\"에서 온 함정이다. keep은 a diary를 목적어로 받을 때 쓰고, 이 문장처럼 in my diary 앞에서 글을 쓴다는 뜻으로는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "spend",
+          "isAnswer": false,
+          "from": "w_spend#s1",
+          "rationale": "\"(돈을) 쓰다\"에서 온 함정이다. 글을 쓴다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "일기장 안에 글을 쓰는 것은 write in my diary다. 일기를 꾸준히 쓰는 습관은 keep a diary로도 말하지만 in my diary와는 짝이 맞지 않는다. wear는 안경·모자를 쓸 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0691_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1b"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0691_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1b"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

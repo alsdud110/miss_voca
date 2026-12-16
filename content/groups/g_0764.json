@@ -1,0 +1,206 @@
+{
+  "id": "g_0764",
+  "title": "allude / elude",
+  "members": [
+    "w_allude#s1",
+    "w_elude#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "allude와 elude는 첫소리만 조금 다르고 나머지 발음이 같다. allude는 '넌지시 언급하다'(allude to), elude는 '교묘히 피하다'다.",
+  "comparison": [
+    {
+      "member": "w_allude#s1",
+      "point": "동사: (allude to) 넌지시 언급하다"
+    },
+    {
+      "member": "w_elude#s1",
+      "point": "동사: 붙잡히지 않고 교묘히 피하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0764_m1",
+      "type": "meaning_choice",
+      "target": "w_elude#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "교묘히 피하다",
+          "isAnswer": true,
+          "from": "w_elude#s1",
+          "rationale": "정답. 추적이나 붙잡힘에서 요리조리 빠져나가는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "넌지시 언급하다",
+          "isAnswer": false,
+          "from": "w_allude#s1",
+          "rationale": "발음이 닮은 allude의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "속이다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 delude(속이다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "밝히다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 elucidate(밝히다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "elude는 붙잡히지 않게 '교묘히 피하다'이다. 발음이 닮은 allude는 '넌지시 언급하다'로, 뒤에 to가 온다.",
+      "example": {
+        "en": "The thief managed to elude the police for three weeks.",
+        "ko": "그 도둑은 3주 동안 경찰을 교묘히 피해 다녔다.",
+        "surface": "elude"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0764_c1",
+      "type": "cloze_choice",
+      "target": "w_allude#s1",
+      "stem": {
+        "en": "In her speech, she ____ to her hard childhood but gave no details.",
+        "ko": "그녀는 연설에서 힘들었던 어린 시절을 넌지시 언급했지만 자세히 말하지는 않았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "alluded",
+          "isAnswer": true,
+          "from": "w_allude#s1",
+          "rationale": "정답. 자세히 말하지 않고 넌지시 언급했다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "eluded",
+          "isAnswer": false,
+          "from": "w_elude#s1",
+          "rationale": "발음이 닮은 elude는 '교묘히 피하다'라서 어린 시절을 언급했다는 이 문장의 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "deluded",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 delude는 '속이다'라서 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "adhered",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 adhere to는 '(규칙·약속을) 고수하다'라서 어린 시절을 넌지시 꺼냈다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "'자세히 말하지 않았다'는 단서가 '넌지시 언급하다'인 allude를 가리킨다. 발음이 닮은 elude는 '교묘히 피하다'다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0764_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0764_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: ④ concluded는 concluded to her hard childhood라는 연결 자체가 부자연스러워 쉽게 제거된다.",
+          "response": "반영: concluded를 to와 쓰이는 adhered로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "W to와 못 쓰여 형태로 지워지던 concluded를 adhered(adhere to)로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: W to와 못 쓰여 형태로 지워지던 concluded를 adhered(adhere to)로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}
