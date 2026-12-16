@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../ads/ads.dart';
 import '../data/content.dart';
+import '../data/models.dart';
 import '../theme/tokens.dart';
 import 'paper.dart';
 import 'nav.dart';
@@ -25,6 +26,14 @@ class ResultScreen extends StatelessWidget {
     1 => '알고 있는 줄 알았던 단어를 하나 찾았어요',
     _ => '알고 있는 줄 알았던 단어를 $wrong개 찾았어요',
   };
+
+  /// 틀린 단어의 한국어 뜻. 빈칸형은 정답이 영단어라 정답 대신 목표 뜻을 쓴다.
+  String _meaning(Question q) {
+    final [wordId, senseId] = q.target.split('#');
+    final senses = content.words[wordId]?.senses ?? const [];
+    return senses.where((s) => s.id == senseId).firstOrNull?.ko ??
+        q.answer.text;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -80,9 +89,9 @@ class ResultScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(width: Gap.s),
-                    Flexible(
+                    Expanded(
                       child: Text(
-                        a.dealt.question.answer.text,
+                        _meaning(a.dealt.question),
                         textAlign: TextAlign.right,
                         style: AppText.body,
                       ),
@@ -91,52 +100,57 @@ class ResultScreen extends StatelessWidget {
                 ),
               ),
           ],
-          const SizedBox(height: Gap.l),
-          Row(
-            children: [
-              if (wrong.isNotEmpty) ...[
-                Expanded(
-                  child: OutlinedButton(
-                    key: const Key('to-notes'),
-                    onPressed: () {
-                      homeTab.value = 1; // 오답노트 탭
-                      Navigator.of(context).popUntil((r) => r.isFirst);
-                    },
-                    child: const Text('오답노트로'),
-                  ),
-                ),
-                const SizedBox(width: Gap.s),
-              ],
-              Expanded(
-                child: OutlinedButton(
-                  key: const Key('share-result'),
-                  onPressed: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) => ShareImageScreen(
-                        title: '점수 공유',
-                        fileName: 'missvoca_score_$score.png',
-                        card: ResultShareCard(
-                          title: title,
-                          score: score,
-                          right: right,
-                          total: answers.length,
-                          comment: _comment(wrong.length),
-                          date: DateTime.now(),
-                        ),
-                      ),
-                    ),
-                  ),
-                  child: const Text('점수 공유'),
-                ),
-              ),
-            ],
-          ),
         ],
       ),
       bottomNavigationBar: SafeArea(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
+            // 오답노트·공유는 스크롤 없이 보이도록 홈으로 위에 고정한다.
+            Padding(
+              padding: const EdgeInsets.fromLTRB(Gap.m, Gap.m, Gap.m, 0),
+              child: Row(
+                children: [
+                  if (wrong.isNotEmpty) ...[
+                    Expanded(
+                      child: OutlinedButton(
+                        key: const Key('to-notes'),
+                        onPressed: () {
+                          homeTab.value = 1; // 오답노트 탭
+                          Navigator.of(context).popUntil((r) => r.isFirst);
+                        },
+                        child: const Text('오답노트'),
+                      ),
+                    ),
+                    const SizedBox(width: Gap.s),
+                  ],
+                  Expanded(
+                    child: OutlinedButton(
+                      key: const Key('share-result'),
+                      onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => ShareImageScreen(
+                            title: '점수 공유',
+                            fileName: 'missvoca_score_$score.png',
+                            text:
+                                '미스보카 영어 영역 $score점! 헷갈리는 영단어, 너는 몇 점? 같이 풀어 보자\n$installLink',
+                            card: ResultShareCard(
+                              title: title,
+                              score: score,
+                              right: right,
+                              total: answers.length,
+                              comment: _comment(wrong.length),
+                              date: DateTime.now(),
+                            ),
+                          ),
+                        ),
+                      ),
+                      child: const Text('점수 공유'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
             Padding(
               padding: const EdgeInsets.all(Gap.m),
               child: SizedBox(
@@ -147,7 +161,7 @@ class ResultScreen extends StatelessWidget {
                 ),
               ),
             ),
-            const ResultBanner(),
+            const AdBanner(),
           ],
         ),
       ),

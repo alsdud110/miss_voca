@@ -1,0 +1,198 @@
+{
+  "id": "g_0627",
+  "title": "deduce / induce / seduce",
+  "members": [
+    "w_deduce#s1",
+    "w_induce#s1",
+    "w_seduce#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-duce(이끌다)는 같고 앞만 다르다. de-(~에서) 결론을 끌어내면 deduce \"추론하다\", in-(안으로) 이끌어 일으키면 induce \"유발하다\", se-(따로) 꾀어 데려가면 seduce \"유혹하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_deduce#s1",
+      "point": "단서에서 결론을 끌어내다 (de-)"
+    },
+    {
+      "member": "w_induce#s1",
+      "point": "어떤 상태·반응을 일으키다 (in-)"
+    },
+    {
+      "member": "w_seduce#s1",
+      "point": "꾀어서 마음을 끌다 (se-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0627_m1",
+      "type": "meaning_choice",
+      "target": "w_deduce#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "추론하다",
+          "isAnswer": true,
+          "from": "w_deduce#s1",
+          "rationale": "정답. 주어진 단서에서 결론을 끌어낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "유발하다",
+          "isAnswer": false,
+          "from": "w_induce#s1",
+          "rationale": "induce의 뜻이다. -duce가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "유혹하다",
+          "isAnswer": false,
+          "from": "w_seduce#s1",
+          "rationale": "seduce의 뜻이다. -duce가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "줄이다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "reduce와 -duce가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "deduce는 \"추론하다\"다. 단서에서(de-) 결론을 끌어낸다는 뜻이다. 앞만 다른 induce는 \"유발하다\"다.",
+      "example": {
+        "en": "From the mud on his boots, she deduced that he had been in the garden.",
+        "ko": "그의 장화에 묻은 진흙을 보고 그녀는 그가 정원에 있었다고 추론했다.",
+        "surface": "deduced"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0627_m2",
+      "type": "meaning_choice",
+      "target": "w_seduce#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "유혹하다",
+          "isAnswer": true,
+          "from": "w_seduce#s1",
+          "rationale": "정답. 꾀어서 마음을 끈다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "추론하다",
+          "isAnswer": false,
+          "from": "w_deduce#s1",
+          "rationale": "deduce의 뜻이다. -duce가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "유발하다",
+          "isAnswer": false,
+          "from": "w_induce#s1",
+          "rationale": "induce의 뜻이다. -duce가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "줄이다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "reduce와 -duce가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "seduce는 \"유혹하다\"다. 광고가 소비자를 꾈 때처럼 사람 아닌 것에도 쓴다. 앞만 다른 deduce는 \"추론하다\"다.",
+      "example": {
+        "en": "Many shoppers are seduced by \"buy one, get one free\" offers.",
+        "ko": "많은 쇼핑객이 \"하나 사면 하나 공짜\" 행사에 유혹된다.",
+        "surface": "seduced"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0627_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0627_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

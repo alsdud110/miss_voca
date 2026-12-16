@@ -1,0 +1,427 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0612 | prescribe / proscribe | 원인 prefix
+혼동 이유: -scribe(쓰다)는 같고 앞만 pre-/pro-로 다르다. prescribe는 pre-(미리) 써 주는 것이라 "처방하다", proscribe는 반대로 "금지하다"이다.
+비교: prescribe = 약·치료법을 정해 주다, 처방하다 (pre-) / proscribe = 어떤 행위를 금지하다 (pro-)
+
+[q_0612_m1] 뜻 고르기 · advanced
+문제: prescribe
+  ★1. 처방하다 — 정답. 의사가 약이나 치료를 정해 준다는 뜻이다.
+   2. 금지하다 — proscribe의 뜻이다. 한 글자 차이라 섞이기 쉽다.
+   3. 묘사하다 — describe와 -scribe가 같아 떠올리기 쉬운 오답이다.
+   4. 구독하다 — subscribe와 -scribe가 같아 떠올리기 쉬운 오답이다.
+해설: prescribe는 "처방하다"다. pre-(미리)가 붙어 무엇을 할지 미리 정해 준다는 뜻이 된다. 한 글자 다른 proscribe는 "금지하다"다.
+예문: The doctor prescribed a mild painkiller for my headache. / 의사는 두통에 순한 진통제를 처방했다.
+
+[q_0612_m2] 뜻 고르기 · advanced
+문제: proscribe
+  ★1. 금지하다 — 정답. 법이나 규칙으로 어떤 행위를 금한다는 뜻이다.
+   2. 처방하다 — prescribe의 뜻이다. pre-와 pro-가 한 글자 차이라 섞이기 쉽다.
+   3. 묘사하다 — describe와 -scribe가 같아 떠올리기 쉬운 오답이다.
+   4. (글자를) 새기다 — inscribe의 뜻이다. -scribe가 같아 떠올리기 쉽다.
+해설: proscribe는 "금지하다"다. 주로 법이나 규칙이 어떤 행위를 막을 때 쓴다. 철자가 거의 같은 prescribe는 "처방하다"다.
+예문: The club rules proscribe smoking anywhere on the grounds. / 클럽 규칙은 구내 어디서든 흡연을 금지한다.
+--------------------------------------------------------------------
+그룹 g_0613 | ascribe / inscribe / transcribe | 원인 prefix
+혼동 이유: 모두 -scribe(쓰다)로 끝나고 앞만 다르다. a-(~에) 원인을 갖다 붙이면 ascribe, in-(위에) 새기면 inscribe, trans-(옮겨) 적으면 transcribe이다.
+비교: ascribe = 원인·공을 ~에 돌리다 (a- ~에) / inscribe = 돌·금속 등에 글자를 새기다 (in- 위에) / transcribe = 말·녹음을 글로 옮겨 적다 (trans- 옮겨)
+
+[q_0613_m1] 뜻 고르기 · advanced
+문제: ascribe
+  ★1. (원인을) ~에 돌리다 — 정답. ascribe A to B는 "A를 B의 탓(덕)으로 돌리다"이다.
+   2. (글자를) 새기다 — inscribe의 뜻이다. -scribe가 같아 섞이기 쉽다.
+   3. (말을) 받아 적다 — transcribe의 뜻이다. -scribe가 같아 섞이기 쉽다.
+   4. 처방하다 — prescribe의 뜻이다. -scribe가 같아 떠올리기 쉽다.
+해설: ascribe는 원인이나 공을 무엇에 "돌리다"다. a-가 "~에"를 나타내 원인을 어디에 갖다 붙이는 느낌이다. inscribe는 "새기다", transcribe는 "받아 적다"다.
+예문: He ascribed his success to hard work and a bit of luck. / 그는 자신의 성공을 노력과 약간의 운 덕으로 돌렸다.
+
+[q_0613_m2] 뜻 고르기 · advanced
+문제: inscribe
+  ★1. (글자를) 새기다 — 정답. 돌이나 금속 같은 표면에 글자를 새긴다는 뜻이다.
+   2. (원인을) ~에 돌리다 — ascribe의 뜻이다. -scribe가 같아 섞이기 쉽다.
+   3. (말을) 받아 적다 — transcribe의 뜻이다. 둘 다 "쓰는" 일이라 섞이기 쉽다.
+   4. 구독하다 — subscribe와 -scribe가 같아 떠올리기 쉬운 오답이다.
+해설: inscribe는 "(글자를) 새기다"다. in-이 "위에, 안에"를 나타낸다. 말을 글로 옮겨 적는 transcribe와 다르다.
+예문: Their names were inscribed on the stone wall. / 그들의 이름이 돌벽에 새겨졌다.
+--------------------------------------------------------------------
+그룹 g_0614 | persecute / prosecute | 원인 prefix
+혼동 이유: -secute(따라가다)는 같고 앞만 per-/pro-로 다르다. per-(끝까지) 쫓아다니며 괴롭히면 persecute "박해하다", pro-(앞으로) 소송을 밀고 나가면 prosecute "기소하다"이다.
+비교: persecute = 종교·인종 등을 이유로 괴롭히다, 박해하다 (per-) / prosecute = 범죄 혐의로 재판에 넘기다, 기소하다 (pro-)
+
+[q_0614_m1] 뜻 고르기 · advanced
+문제: persecute
+  ★1. 박해하다 — 정답. 믿음이나 출신을 이유로 계속 괴롭힌다는 뜻이다.
+   2. 기소하다 — prosecute의 뜻이다. per-와 pro-가 한 글자 차이라 섞이기 쉽다.
+   3. 처형하다 — execute와 -ecute가 같아 떠올리기 쉬운 오답이다.
+   4. 인내하다 — persevere와 per-가 같아 떠올리기 쉬운 오답이다.
+해설: persecute는 "박해하다"다. per-(끝까지) 쫓아다니며 괴롭힌다는 데서 왔다. 철자가 닮은 prosecute는 "기소하다"다.
+예문: The group was persecuted for its religious beliefs. / 그 집단은 종교적 신념 때문에 박해를 받았다.
+
+[q_0614_m2] 뜻 고르기 · advanced
+문제: prosecute
+  ★1. 기소하다 — 정답. 범죄 혐의로 재판에 넘긴다는 뜻이다.
+   2. 박해하다 — persecute의 뜻이다. 철자가 거의 같아 섞이기 쉽다.
+   3. 처형하다 — execute와 -ecute가 같아 떠올리기 쉬운 오답이다.
+   4. 번영하다 — prosper와 pros-가 같아 떠올리기 쉬운 오답이다.
+해설: prosecute는 "기소하다"다. 검사(prosecutor)도 같은 말에서 나왔다. 철자가 닮은 persecute는 "박해하다"다.
+예문: The company was prosecuted for dumping waste into the river. / 그 회사는 강에 폐기물을 버린 혐의로 기소되었다.
+--------------------------------------------------------------------
+그룹 g_0615 | avert / divert / revert | 원인 prefix
+혼동 이유: -vert(돌리다)는 같고 앞만 다르다. a-(떨어져) 비켜 가게 하면 avert "막다", di-(다른 쪽으로) 돌리면 divert "우회시키다", re-(도로) 돌아가면 revert "되돌아가다"이다.
+비교: avert = 위험·사고가 일어나지 않게 막다 (a- 떨어져) / divert = 길·흐름을 다른 쪽으로 돌리다 (di- 다른 쪽) / revert = 예전 상태로 되돌아가다 (re- 도로)
+
+[q_0615_m1] 뜻 고르기 · advanced
+문제: avert
+  ★1. (위험을) 막다 — 정답. 위험이나 사고가 일어나지 않게 막는다는 뜻이다.
+   2. 우회시키다 — divert의 뜻이다. -vert가 같아 섞이기 쉽다.
+   3. 되돌아가다 — revert의 뜻이다. -vert가 같아 섞이기 쉽다.
+   4. (체제를) 전복하다 — subvert의 뜻이다. -vert가 같아 떠올리기 쉽다.
+해설: avert는 "(위험을) 막다"다. 위기를 비켜 가게 한다는 느낌이다. 길이나 흐름을 다른 쪽으로 돌리는 divert와 다르다.
+예문: Quick action by the pilot averted a disaster. / 조종사가 재빨리 대처해 참사를 막았다.
+
+[q_0615_m2] 뜻 고르기 · advanced
+문제: divert
+  ★1. 우회시키다 — 정답. 차량이나 물길 같은 흐름을 다른 길로 돌린다는 뜻이다.
+   2. (위험을) 막다 — avert의 뜻이다. 한 글자 차이라 섞이기 쉽다.
+   3. 되돌아가다 — revert의 뜻이다. -vert가 같아 섞이기 쉽다.
+   4. 위아래를 뒤집다 — invert의 뜻이다. -vert가 같아 떠올리기 쉽다.
+해설: divert는 "우회시키다", 곧 다른 길로 돌리다다. di-가 "다른 쪽으로"를 나타낸다. 한 글자 다른 avert는 "(위험을) 막다"다.
+예문: Traffic was diverted because of the accident on the bridge. / 다리 위 사고 때문에 차량이 우회했다.
+--------------------------------------------------------------------
+그룹 g_0616 | subvert / invert / convert | 원인 prefix
+혼동 이유: -vert(돌리다)는 같고 앞만 다르다. sub-(아래에서) 뒤엎으면 subvert "전복하다", in-(안쪽으로) 뒤집으면 invert "뒤집다", con-(완전히) 바꾸면 convert "전환하다"이다.
+비교: subvert = 체제·권위를 몰래 무너뜨리다 (sub- 아래에서) / invert = 위아래나 순서를 거꾸로 하다 (in-) / convert = 다른 형태·용도로 바꾸다 (con-)
+
+[q_0616_m1] 뜻 고르기 · advanced
+문제: subvert
+  ★1. (체제를) 전복하다 — 정답. 정부나 체제를 밑에서부터 무너뜨린다는 뜻이다.
+   2. 위아래를 뒤집다 — invert의 뜻이다. 둘 다 "뒤엎는" 느낌이라 섞이기 쉽다.
+   3. 전환하다 — convert의 뜻이다. -vert가 같아 섞이기 쉽다.
+   4. 되돌아가다 — revert의 뜻이다. -vert가 같아 떠올리기 쉽다.
+해설: subvert는 "(체제를) 전복하다"다. sub-(아래에서) 흔들어 무너뜨린다는 느낌이다. 물건의 위아래를 뒤집는 invert와 다르다.
+예문: The rebels tried to subvert the government. / 반군은 정부를 전복하려 했다.
+
+[q_0616_m2] 뜻 고르기 · advanced
+문제: invert
+  ★1. 위아래를 뒤집다 — 정답. 위아래나 순서를 거꾸로 한다는 뜻이다.
+   2. (체제를) 전복하다 — subvert의 뜻이다. 둘 다 "뒤엎는" 느낌이라 섞이기 쉽다.
+   3. 전환하다 — convert의 뜻이다. -vert가 같아 섞이기 쉽다.
+   4. 우회시키다 — divert의 뜻이다. -vert가 같아 떠올리기 쉽다.
+해설: invert는 "위아래를 뒤집다"다. 물건이나 순서를 거꾸로 할 때 쓴다. 체제를 무너뜨리는 subvert, 다른 것으로 바꾸는 convert와 다르다.
+예문: Invert the cake onto a plate and let it cool. / 케이크를 접시 위에 뒤집어 놓고 식혀라.
+--------------------------------------------------------------------
+그룹 g_0617 | appreciate / depreciate | 원인 prefix
+혼동 이유: -preciate(값)는 같고 앞만 ap-/de-로 다르다. ap-(~쪽으로) 값이 붙으면 appreciate "가치가 오르다", de-(아래로) 내려가면 depreciate "가치가 떨어지다"이다. appreciate를 "감사하다"로만 알면 헷갈린다.
+비교: appreciate = 값이 오르다 (ap- ~쪽으로) / depreciate = 값이 떨어지다 (de- 아래로)
+
+[q_0617_m1] 뜻 고르기 · advanced
+문제: depreciate
+  ★1. 가치가 떨어지다 — 정답. 시간이 지나며 값이 내려간다는 뜻이다.
+   2. 가치가 오르다 — appreciate의 뜻이다. -preciate가 같아 섞이기 쉽다.
+   3. 감사하다 — appreciate의 대표 뜻이다. 철자가 닮아 떠올리기 쉽다.
+   4. 평가하다 — appraise와 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: depreciate는 "가치가 떨어지다"다. de-가 "아래로"를 나타낸다. 앞만 다른 appreciate는 "가치가 오르다"다.
+예문: A new car depreciates quickly in its first few years. / 새 차는 처음 몇 년 동안 가치가 빠르게 떨어진다.
+
+[q_0617_c1] 빈칸 · advanced
+문제: Home prices in the area ____ sharply, so owners who bought early made a big profit.
+번역: 그 지역 집값이 크게 올라서 일찍 산 사람들은 큰 이익을 보았다.
+  ★1. appreciated — 정답. 일찍 산 사람들이 큰 이익을 봤으니 값이 오른 것이다.
+   2. depreciated — "값이 떨어졌다"라서 큰 이익을 봤다는 뒷말과 맞지 않는다.
+   3. appropriated — "(돈을) 전용했다"라서 목적어가 필요하고 문맥에도 맞지 않는다.
+   4. approximated — "근사치를 냈다"라서 집값이 주어인 이 문장과 맞지 않는다.
+해설: 일찍 산 사람들이 이익을 봤으니 집값이 오른 것이다. "가치가 오르다"는 appreciate다. de-가 붙은 depreciate는 반대로 "떨어지다"다.
+--------------------------------------------------------------------
+그룹 g_0618 | expel / dispel | 원인 prefix
+혼동 이유: -pel(몰다)은 같고 앞만 ex-/dis-로 다르다. ex-(밖으로) 몰아내면 expel "내쫓다", dis-(흩어) 몰아 없애면 dispel "(걱정을) 없애다"이다.
+비교: expel = 사람을 학교·단체·나라에서 내쫓다 (ex- 밖으로) / dispel = 걱정·의심·소문을 흩어 없애다 (dis- 흩어)
+
+[q_0618_m1] 뜻 고르기 · advanced
+문제: expel
+  ★1. (학교·단체에서) 내쫓다 — 정답. 학교나 단체에서 사람을 쫓아낸다는 뜻이다.
+   2. (걱정·의심을) 없애다 — dispel의 뜻이다. -pel이 같아 섞이기 쉽다.
+   3. 추진하다 — propel의 뜻이다. -pel이 같아 떠올리기 쉽다.
+   4. 강요하다 — compel의 뜻이다. -pel이 같아 떠올리기 쉽다.
+해설: expel은 "(학교·단체에서) 내쫓다"다. ex-(밖으로) 몰아낸다는 뜻이다. 앞만 다른 dispel은 걱정이나 의심을 "없애다"다.
+예문: He was expelled from school for cheating on exams. / 그는 시험 부정행위로 퇴학당했다.
+
+[q_0618_m2] 뜻 고르기 · advanced
+문제: dispel
+  ★1. (걱정·의심을) 없애다 — 정답. 걱정이나 의심, 소문을 흩어 없앤다는 뜻이다.
+   2. (학교·단체에서) 내쫓다 — expel의 뜻이다. -pel이 같아 섞이기 쉽다.
+   3. 추진하다 — propel의 뜻이다. -pel이 같아 떠올리기 쉽다.
+   4. 강요하다 — compel의 뜻이다. -pel이 같아 떠올리기 쉽다.
+해설: dispel은 "(걱정·의심을) 없애다"다. 주로 fears, doubts, rumors와 함께 쓴다. 사람을 내쫓는 expel과 다르다.
+예문: The test results dispelled any doubts about her ability. / 시험 결과가 그녀의 실력에 대한 의심을 모두 없앴다.
+--------------------------------------------------------------------
+그룹 g_0619 | repel / propel / compel | 원인 prefix
+혼동 이유: -pel(몰다)은 같고 앞만 다르다. re-(뒤로) 몰면 repel "물리치다", pro-(앞으로) 몰면 propel "추진하다", com-(강하게) 몰아붙이면 compel "강요하다"이다.
+비교: repel = 공격·벌레 등을 뒤로 밀어내다 (re- 뒤로) / propel = 앞으로 나아가게 하다 (pro- 앞으로) / compel = 억지로 하게 만들다 (com-)
+
+[q_0619_m1] 뜻 고르기 · advanced
+문제: repel
+  ★1. 물리치다 — 정답. 공격이나 벌레를 뒤로 밀어낸다는 뜻이다.
+   2. 추진하다 — propel의 뜻이다. -pel이 같아 섞이기 쉽다.
+   3. 강요하다 — compel의 뜻이다. -pel이 같아 섞이기 쉽다.
+   4. 폐지하다 — repeal과 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: repel은 "물리치다"다. re-(뒤로) 밀어낸다는 뜻이다. pro-가 붙은 propel은 반대로 앞으로 "추진하다"다.
+예문: This spray repels mosquitoes for up to eight hours. / 이 스프레이는 모기를 최대 여덟 시간 동안 쫓아 준다.
+
+[q_0619_m2] 뜻 고르기 · advanced
+문제: propel
+  ★1. 추진하다 — 정답. 힘을 가해 앞으로 나아가게 한다는 뜻이다.
+   2. 물리치다 — repel의 뜻이다. -pel이 같아 섞이기 쉽다.
+   3. 강요하다 — compel의 뜻이다. -pel이 같아 섞이기 쉽다.
+   4. 제안하다 — propose와 pro-가 같아 떠올리기 쉬운 오답이다.
+해설: propel은 "추진하다", 곧 앞으로 밀고 나가게 하다다. 프로펠러(propeller)가 같은 말에서 왔다. re-가 붙은 repel은 "물리치다"다.
+예문: The boat is propelled by a small electric motor. / 그 배는 작은 전기 모터로 움직인다.
+--------------------------------------------------------------------
+그룹 g_0620 | expound / impound / propound | 원인 prefix
+혼동 이유: -pound로 끝나는 모양이 같고 앞만 다르다. ex-(밖으로) 풀어 놓으면 expound "상세히 설명하다", im-(안에) 가두면 impound "압수하다", pro-(앞으로) 내놓으면 propound "제기하다"이다.
+비교: expound = 생각·이론을 자세히 풀어 설명하다 (ex-) / impound = 경찰·관청이 물건·차를 거두어 가두다 (im-) / propound = 이론·문제를 내놓아 검토하게 하다 (pro-)
+
+[q_0620_m1] 뜻 고르기 · advanced
+문제: expound
+  ★1. 상세히 설명하다 — 정답. 생각이나 이론을 자세히 풀어 설명한다는 뜻이다.
+   2. 압수하다 — impound의 뜻이다. -pound가 같아 섞이기 쉽다.
+   3. 악화시키다 — compound(동사)와 -pound가 같아 떠올리기 쉬운 오답이다.
+   4. 확대하다 — expand와 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: expound는 "상세히 설명하다"다. 주로 이론이나 견해를 길게 풀어 말할 때 쓴다. 앞만 다른 impound는 "압수하다"다.
+예문: The professor expounded his theory for over an hour. / 교수는 한 시간 넘게 자기 이론을 상세히 설명했다.
+
+[q_0620_m2] 뜻 고르기 · advanced
+문제: impound
+  ★1. 압수하다 — 정답. 경찰이나 관청이 물건을 거두어 보관한다는 뜻이다.
+   2. 상세히 설명하다 — expound의 뜻이다. -pound가 같아 섞이기 쉽다.
+   3. (이론을) 제기하다 — propound의 뜻이다. -pound가 같아 섞이기 쉽다.
+   4. 악화시키다 — compound(동사)와 -pound가 같아 떠올리기 쉬운 오답이다.
+해설: impound는 "압수하다"다. 불법 주차한 차를 견인해 가둘 때 흔히 쓴다. 앞만 다른 expound는 "상세히 설명하다"다.
+예문: The police impounded his car for illegal parking. / 경찰은 불법 주차를 이유로 그의 차를 압수했다.
+--------------------------------------------------------------------
+그룹 g_0621 | inhibit / prohibit / exhibit | 원인 prefix
+혼동 이유: -hibit(붙잡다)은 같고 앞만 다르다. in-(안에) 붙잡아 두면 inhibit "억제하다", pro-(앞에서) 막으면 prohibit "금지하다", ex-(밖으로) 내놓으면 exhibit "전시하다"이다.
+비교: inhibit = 성장·활동을 억누르다 (in-) / prohibit = 법·규칙으로 하지 못하게 하다 (pro-) / exhibit = 작품 등을 밖에 내놓아 보이다 (ex-)
+
+[q_0621_m1] 뜻 고르기 · advanced
+문제: inhibit
+  ★1. 억제하다 — 정답. 성장이나 활동을 억누른다는 뜻이다.
+   2. 전시하다 — exhibit의 뜻이다. -hibit이 같아 섞이기 쉽다.
+   3. 거주하다 — inhabit과 철자가 닮아 떠올리기 쉬운 오답이다.
+   4. 물려받다 — inherit과 in-이 같고 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: inhibit은 "억제하다"다. 성장, 반응, 행동을 억누를 때 쓴다. 앞만 다른 exhibit은 "전시하다", prohibit은 "금지하다"다.
+예문: Cold weather inhibits the growth of these plants. / 추운 날씨는 이 식물들의 성장을 억제한다.
+
+[q_0621_m2] 뜻 고르기 · advanced
+문제: prohibit
+  ★1. 금지하다 — 정답. 법이나 규칙으로 하지 못하게 한다는 뜻이다.
+   2. 억제하다 — inhibit의 뜻이다. -hibit이 같아 섞이기 쉽다.
+   3. 전시하다 — exhibit의 뜻이다. -hibit이 같아 섞이기 쉽다.
+   4. 거주하다 — inhabit과 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: prohibit은 "금지하다"다. 주로 법이나 규칙이 주어로 온다. 앞만 다른 inhibit은 "억제하다"다.
+예문: The law prohibits selling alcohol to anyone under 19. / 법은 19세 미만에게 술을 파는 것을 금지한다.
+--------------------------------------------------------------------
+그룹 g_0622 | implicit / explicit | 원인 prefix
+혼동 이유: -plicit(접힌)은 같고 앞만 im-/ex-로 다르다. 안(im-)에 접혀 드러나지 않으면 implicit "암묵적인", 밖(ex-)으로 펼쳐 드러나면 explicit "명시적인"이다.
+비교: implicit = 말하지 않아도 담겨 있는, 암묵적인 (im- 안) / explicit = 분명히 말로 밝힌, 명시적인 (ex- 밖)
+
+[q_0622_m1] 뜻 고르기 · advanced
+문제: implicit
+  ★1. 암묵적인 — 정답. 직접 말하지 않았지만 담겨 있다는 뜻이다.
+   2. 명시적인 — explicit의 뜻이다. 앞만 다른 반대말이라 섞이기 쉽다.
+   3. 공모한 — complicit과 -plicit이 같아 떠올리기 쉬운 오답이다.
+   4. 충동적인 — impulsive와 im-이 같아 떠올리기 쉬운 오답이다.
+해설: implicit은 "암묵적인"이다. 말로 하지 않아도 안에 담긴 것을 가리킨다. 앞만 다른 explicit은 "명시적인"이다.
+예문: There was an implicit agreement that no one would mention the accident. / 아무도 그 사고를 꺼내지 않기로 하는 암묵적인 합의가 있었다.
+
+[q_0622_c1] 빈칸 · advanced
+문제: The sign was ____: "No photos inside the museum." Nobody could miss it.
+번역: 표지판은 명확했다. "박물관 안 사진 촬영 금지." 아무도 모를 수 없었다.
+  ★1. explicit — 정답. 금지 내용을 글로 분명히 적었으니 "명시적인"이다.
+   2. implicit — "암묵적인"이라서 문구를 그대로 적은 표지판과 맞지 않는다.
+   3. complicit — "공모한"이라서 표지판을 설명하는 말로 맞지 않는다.
+   4. implicated — "연루된"이라서 표지판을 설명하는 말로 맞지 않는다.
+해설: 금지 문구를 그대로 적어 아무도 모를 수 없었으니 "명시적인" explicit이다. im-이 붙은 implicit은 말하지 않고 담긴 "암묵적인"이다.
+--------------------------------------------------------------------
+그룹 g_0623 | implicate / explicate / complicate | 원인 prefix
+혼동 이유: -plicate(접다)는 같고 앞만 다르다. 안(im-)으로 말려 들게 하면 implicate "연루시키다", 밖(ex-)으로 펼치면 explicate "풀어 설명하다", 함께(com-) 접어 얽으면 complicate "복잡하게 하다"이다.
+비교: implicate = 범죄·사건에 관련이 있음을 보여 주다 (im-) / explicate = 어려운 글·생각을 풀어 설명하다 (ex-) / complicate = 일을 얽히게 하다 (com-)
+
+[q_0623_m1] 뜻 고르기 · advanced
+문제: implicate
+  ★1. 연루시키다 — 정답. 범죄나 사건에 관련이 있게 만든다는 뜻이다.
+   2. (뜻을) 풀어 설명하다 — explicate의 뜻이다. -plicate가 같아 섞이기 쉽다.
+   3. 복잡하게 하다 — complicate의 뜻이다. -plicate가 같아 섞이기 쉽다.
+   4. 모방하다 — imitate와 im-이 같고 끝이 닮아 떠올리기 쉬운 오답이다.
+해설: implicate는 "연루시키다"다. 증거나 진술이 누군가를 사건에 끌어들일 때 쓴다. 앞만 다른 explicate는 "풀어 설명하다"다.
+예문: The documents implicated two senior officials in the scandal. / 그 문서들로 고위 관리 두 명이 스캔들에 연루되었다.
+
+[q_0623_m2] 뜻 고르기 · advanced
+문제: explicate
+  ★1. (뜻을) 풀어 설명하다 — 정답. 어려운 글이나 생각의 뜻을 풀어서 설명한다는 뜻이다.
+   2. 연루시키다 — implicate의 뜻이다. -plicate가 같아 섞이기 쉽다.
+   3. 복잡하게 하다 — complicate의 뜻이다. -plicate가 같아 섞이기 쉽다.
+   4. 빼내다 — extricate와 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: explicate는 "(뜻을) 풀어 설명하다"다. 접힌 것을 밖(ex-)으로 펼친다는 느낌이다. 앞만 다른 implicate는 "연루시키다"다.
+예문: The teacher explicated each line of the poem. / 선생님은 그 시를 한 줄씩 풀어 설명했다.
+--------------------------------------------------------------------
+그룹 g_0624 | intrude / protrude / extrude | 원인 prefix
+혼동 이유: -trude(밀다)는 같고 앞만 다르다. 안(in-)으로 밀고 들어가면 intrude "침범하다", 앞(pro-)으로 밀려 나오면 protrude "튀어나오다", 밖(ex-)으로 밀어내면 extrude "압출하다"이다.
+비교: intrude = 허락 없이 남의 공간·일에 들어가다 (in-) / protrude = 표면 밖으로 불쑥 나와 있다 (pro-) / extrude = 재료를 틀 밖으로 눌러 밀어내다 (ex-)
+
+[q_0624_m1] 뜻 고르기 · advanced
+문제: protrude
+  ★1. 튀어나오다 — 정답. 표면 밖으로 불쑥 나와 있다는 뜻이다.
+   2. 침범하다 — intrude의 뜻이다. -trude가 같아 섞이기 쉽다.
+   3. 압출하다 — extrude의 뜻이다. -trude가 같아 섞이기 쉽다.
+   4. 보호하다 — protect와 pro-가 같아 떠올리기 쉬운 오답이다.
+해설: protrude는 "튀어나오다"다. 못이나 바위처럼 무언가가 밖으로 불거져 있을 때 쓴다. 앞만 다른 intrude는 "침범하다"다.
+예문: A rusty nail was protruding from the wall. / 녹슨 못이 벽에서 튀어나와 있었다.
+
+[q_0624_m2] 뜻 고르기 · advanced
+문제: intrude
+  ★1. 침범하다 — 정답. 허락 없이 남의 공간이나 일에 들어간다는 뜻이다.
+   2. 튀어나오다 — protrude의 뜻이다. -trude가 같아 섞이기 쉽다.
+   3. 압출하다 — extrude의 뜻이다. -trude가 같아 섞이기 쉽다.
+   4. 도입하다 — introduce와 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: intrude는 "침범하다"다. 남의 사생활이나 공간에 함부로 들어갈 때 쓴다. 앞만 다른 protrude는 "튀어나오다"다.
+예문: I hope I'm not intruding on your private time. / 당신의 개인 시간을 방해하는 게 아니면 좋겠어요.
+--------------------------------------------------------------------
+그룹 g_0625 | revoke / invoke / evoke | 원인 prefix
+혼동 이유: -voke(부르다)는 같고 앞만 다르다. re-(도로) 불러들이면 revoke "취소하다", in-(안으로) 불러들이면 invoke "(법을) 내세우다", e-(밖으로) 불러내면 evoke "떠올리게 하다"이다.
+비교: revoke = 면허·허가를 거두어들이다 (re- 도로) / invoke = 법·권리를 근거로 내세우다 (in-) / evoke = 기억·감정을 불러일으키다 (e- 밖으로)
+
+[q_0625_m1] 뜻 고르기 · advanced
+문제: revoke
+  ★1. (면허를) 취소하다 — 정답. 내준 면허나 허가를 거두어들인다는 뜻이다.
+   2. (기억을) 떠올리게 하다 — evoke의 뜻이다. -voke가 같아 섞이기 쉽다.
+   3. (법·권리를) 내세우다 — invoke의 뜻이다. -voke가 같아 섞이기 쉽다.
+   4. 도발하다 — provoke와 -voke가 같아 떠올리기 쉬운 오답이다.
+해설: revoke는 "(면허를) 취소하다"다. 이미 내준 것을 도로(re-) 거두어들인다는 뜻이다. 앞만 다른 evoke는 "떠올리게 하다"다.
+예문: His driver's license was revoked after the crash. / 그 사고 뒤 그의 운전면허가 취소되었다.
+
+[q_0625_m2] 뜻 고르기 · advanced
+문제: evoke
+  ★1. (기억을) 떠올리게 하다 — 정답. 기억이나 감정을 불러일으킨다는 뜻이다.
+   2. (면허를) 취소하다 — revoke의 뜻이다. 한 글자 차이라 섞이기 쉽다.
+   3. (법·권리를) 내세우다 — invoke의 뜻이다. -voke가 같아 섞이기 쉽다.
+   4. 도발하다 — provoke와 -voke가 같아 떠올리기 쉬운 오답이다.
+해설: evoke는 "(기억을) 떠올리게 하다"다. e-(밖으로) 불러낸다는 뜻이다. 한 글자 다른 revoke는 "(면허를) 취소하다"다.
+예문: The smell of the sea evokes memories of my childhood. / 바다 냄새는 어린 시절의 기억을 떠올리게 한다.
+--------------------------------------------------------------------
+그룹 g_0626 | dissent / assent | 원인 prefix
+혼동 이유: -sent(느끼다)는 같고 앞만 dis-/as-로 다르다. dis-(떨어져) 다르게 느끼면 dissent "이의를 제기하다", as-(~쪽으로) 같은 쪽으로 느끼면 assent "동의하다"이다.
+비교: dissent = 다수·공식 의견에 반대하다 (dis-) / assent = 제안·요청을 받아들이다 (as-)
+
+[q_0626_m1] 뜻 고르기 · advanced
+문제: dissent
+  ★1. 이의를 제기하다 — 정답. 다수나 공식 의견에 반대 의사를 밝힌다는 뜻이다.
+   2. 동의하다 — assent의 뜻이다. 앞만 다른 반대말이라 섞이기 쉽다.
+   3. 분개하다 — resent와 -sent가 같아 떠올리기 쉬운 오답이다.
+   4. 내려가다 — descend와 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: dissent는 동사로 "이의를 제기하다"다. dis-가 "떨어져, 다르게"를 나타낸다. 앞만 다른 assent는 "동의하다"다.
+예문: Two of the nine judges dissented from the decision. / 판사 아홉 명 중 두 명이 그 판결에 이의를 제기했다.
+
+[q_0626_m2] 뜻 고르기 · advanced
+문제: assent
+  ★1. 동의하다 — 정답. 제안이나 요청을 받아들인다는 뜻이다.
+   2. 이의를 제기하다 — dissent의 뜻이다. 앞만 다른 반대말이라 섞이기 쉽다.
+   3. 분개하다 — resent와 -sent가 같아 떠올리기 쉬운 오답이다.
+   4. 오르다 — ascend와 소리가 닮아 떠올리기 쉬운 오답이다.
+해설: assent는 동사로 "동의하다"다. 주로 assent to 형태로 쓴다. 앞만 다른 dissent는 "이의를 제기하다"다.
+예문: The manager finally assented to our request for more staff. / 매니저는 결국 직원을 늘려 달라는 우리 요청에 동의했다.
+--------------------------------------------------------------------
+그룹 g_0627 | deduce / induce / seduce | 원인 prefix
+혼동 이유: -duce(이끌다)는 같고 앞만 다르다. de-(~에서) 결론을 끌어내면 deduce "추론하다", in-(안으로) 이끌어 일으키면 induce "유발하다", se-(따로) 꾀어 데려가면 seduce "유혹하다"이다.
+비교: deduce = 단서에서 결론을 끌어내다 (de-) / induce = 어떤 상태·반응을 일으키다 (in-) / seduce = 꾀어서 마음을 끌다 (se-)
+
+[q_0627_m1] 뜻 고르기 · advanced
+문제: deduce
+  ★1. 추론하다 — 정답. 주어진 단서에서 결론을 끌어낸다는 뜻이다.
+   2. 유발하다 — induce의 뜻이다. -duce가 같아 섞이기 쉽다.
+   3. 유혹하다 — seduce의 뜻이다. -duce가 같아 섞이기 쉽다.
+   4. 줄이다 — reduce와 -duce가 같아 떠올리기 쉬운 오답이다.
+해설: deduce는 "추론하다"다. 단서에서(de-) 결론을 끌어낸다는 뜻이다. 앞만 다른 induce는 "유발하다"다.
+예문: From the mud on his boots, she deduced that he had been in the garden. / 그의 장화에 묻은 진흙을 보고 그녀는 그가 정원에 있었다고 추론했다.
+
+[q_0627_m2] 뜻 고르기 · advanced
+문제: seduce
+  ★1. 유혹하다 — 정답. 꾀어서 마음을 끈다는 뜻이다.
+   2. 추론하다 — deduce의 뜻이다. -duce가 같아 섞이기 쉽다.
+   3. 유발하다 — induce의 뜻이다. -duce가 같아 섞이기 쉽다.
+   4. 줄이다 — reduce와 -duce가 같아 떠올리기 쉬운 오답이다.
+해설: seduce는 "유혹하다"다. 광고가 소비자를 꾈 때처럼 사람 아닌 것에도 쓴다. 앞만 다른 deduce는 "추론하다"다.
+예문: Many shoppers are seduced by "buy one, get one free" offers. / 많은 쇼핑객이 "하나 사면 하나 공짜" 행사에 유혹된다.
+--------------------------------------------------------------------
+그룹 g_0628 | detract / retract | 원인 prefix
+혼동 이유: -tract(끌다)는 같고 앞만 de-/re-로 다르다. de-(떼어) 끌어내리면 detract "(가치를) 떨어뜨리다", re-(뒤로) 끌어당기면 retract "(말을) 철회하다"이다.
+비교: detract = detract from: 가치·즐거움을 깎아내리다 (de-) / retract = 한 말·약속을 거두어들이다 (re-)
+
+[q_0628_m1] 뜻 고르기 · advanced
+문제: detract
+  ★1. (가치를) 떨어뜨리다 — 정답. detract from 형태로 가치나 즐거움을 깎는다는 뜻이다.
+   2. (말을) 철회하다 — retract의 뜻이다. -tract가 같아 섞이기 쉽다.
+   3. 끌어들이다 — attract와 -tract가 같아 떠올리기 쉬운 오답이다.
+   4. 계약하다 — contract와 -tract가 같아 떠올리기 쉬운 오답이다.
+해설: detract는 "(가치를) 떨어뜨리다"다. 주로 detract from 형태로 쓴다. 앞만 다른 retract는 "(말을) 철회하다"다.
+예문: The ugly fence detracts from the beauty of the garden. / 보기 흉한 울타리가 정원의 아름다움을 떨어뜨린다.
+
+[q_0628_m2] 뜻 고르기 · advanced
+문제: retract
+  ★1. (말을) 철회하다 — 정답. 한 말이나 진술을 거두어들인다는 뜻이다.
+   2. (가치를) 떨어뜨리다 — detract의 뜻이다. -tract가 같아 섞이기 쉽다.
+   3. 끌어들이다 — attract와 -tract가 같아 떠올리기 쉬운 오답이다.
+   4. 되짚어 가다 — retrace와 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: retract는 "(말을) 철회하다"다. re-(뒤로) 도로 끌어들인다는 뜻이다. 앞만 다른 detract는 "(가치를) 떨어뜨리다"다.
+예문: The newspaper retracted the story and apologized. / 그 신문은 기사를 철회하고 사과했다.
+--------------------------------------------------------------------
+그룹 g_0629 | abjure / adjure | 원인 prefix
+혼동 이유: -jure(맹세하다)는 같고 앞만 ab-/ad-로 다르다. ab-(떨어져) 맹세하고 떠나면 abjure "(신념을) 버리다", ad-(~에게) 맹세로 호소하면 adjure "간청하다"이다. b와 d 한 글자 차이다.
+비교: abjure = 신념·주장을 공식적으로 버리다 (ab- 떨어져) / adjure = 엄숙하게 간청하다 (ad- ~에게)
+
+[q_0629_m1] 뜻 고르기 · advanced
+문제: abjure
+  ★1. (신념을) 버리다 — 정답. 신념이나 주장을 공식적으로 버린다는 뜻이다.
+   2. 간청하다 — adjure의 뜻이다. b와 d 한 글자 차이라 섞이기 쉽다.
+   3. 위증하다 — perjure와 -jure가 같아 떠올리기 쉬운 오답이다.
+   4. (마술로) 불러내다 — conjure와 -jure가 같아 떠올리기 쉬운 오답이다.
+해설: abjure는 "(신념을) 버리다"다. ab-(떨어져) 맹세하고 떠난다는 뜻이다. 한 글자 다른 adjure는 "간청하다"다.
+예문: He was forced to abjure his political beliefs. / 그는 정치적 신념을 버리도록 강요받았다.
+
+[q_0629_m2] 뜻 고르기 · advanced
+문제: adjure
+  ★1. 간청하다 — 정답. 엄숙하게 간청한다는 뜻이다.
+   2. (신념을) 버리다 — abjure의 뜻이다. b와 d 한 글자 차이라 섞이기 쉽다.
+   3. 위증하다 — perjure와 -jure가 같아 떠올리기 쉬운 오답이다.
+   4. 판결을 내리다 — adjudicate와 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: adjure는 "간청하다"다. 엄숙하게 무엇을 해 달라고 할 때 쓰는 격식 있는 말이다. 한 글자 다른 abjure는 "(신념을) 버리다"다.
+예문: She adjured him to tell the truth. / 그녀는 그에게 진실을 말해 달라고 간청했다.

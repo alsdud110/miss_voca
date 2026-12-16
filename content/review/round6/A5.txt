@@ -1,0 +1,361 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0748 | perpetrate / perpetuate | 원인 spelling
+혼동 이유: perpetrate와 perpetuate는 perpet-까지 철자가 같고 뒤만 조금 다르다. perpetrate는 범죄를 "저지르다", perpetuate는 어떤 상태를 "영속시키다"이다.
+비교: perpetrate = 범죄·잘못을 저지르다 / perpetuate = (편견·관행 등을) 계속 이어지게 하다
+
+[q_0748_m1] 뜻 고르기 · advanced
+문제: perpetrate
+  ★1. 저지르다 — 정답. 범죄나 잘못을 저지른다는 뜻이다.
+   2. 영속시키다 — 철자가 닮은 perpetuate의 뜻이다.
+   3. 꿰뚫다 — -trate로 끝나는 penetrate(꿰뚫다)에서 떠올리기 쉬운 오답이다.
+   4. 퍼뜨리다 — pr-와 -ate가 닮은 propagate(퍼뜨리다)에서 떠올리기 쉬운 오답이다.
+해설: perpetrate는 범죄나 잘못을 "저지르다"이다. 철자가 닮은 perpetuate는 무언가를 "영속시키다"이다.
+예문: The police are still looking for whoever perpetrated the robbery. / 경찰은 아직 그 강도 사건을 저지른 사람을 찾고 있다.
+
+[q_0748_c1] 빈칸 · advanced
+문제: Parents who pass old stereotypes on to their children help ____ them for another generation.
+번역: 낡은 고정관념을 자녀에게 물려주는 부모는 그 고정관념이 한 세대 더 이어지게 만든다.
+  ★1. perpetuate — 정답. 고정관념이 다음 세대까지 계속 이어지게 한다는 뜻이다.
+   2. perpetrate — 범죄나 잘못을 저지른다는 뜻이라 고정관념을 다음 세대로 잇는다는 문장과 맞지 않는다.
+   3. penetrate — "꿰뚫다, 침투하다"라서 이 문장 뜻과 맞지 않는다.
+   4. perforate — "구멍을 뚫다"라서 이 문장 뜻과 맞지 않는다.
+해설: pass on to their children과 for another generation이 단서다. 무언가를 다음 세대까지 이어지게 하는 것은 perpetuate다. perpetrate는 범죄를 저지를 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0749 | mitigate / militate | 원인 spelling
+혼동 이유: mitigate와 militate는 mi-로 시작해 -tate/-gate로 끝나 철자가 닮았다. mitigate는 피해를 "완화하다", militate는 주로 against와 함께 "불리하게 작용하다"이다. 원어민도 mitigate against라고 잘못 쓰는 일이 있다.
+비교: mitigate = 피해·고통을 덜다(목적어를 바로 받는다) / militate = 주로 militate against: 불리하게 작용하다
+
+[q_0749_m1] 뜻 고르기 · advanced
+문제: militate  (문맥: Poor weather may militate against holding the festival outdoors.)
+  ★1. 불리하게 작용하다 — 정답. 어떤 일이 일어나기 어렵게 작용한다는 뜻이다.
+   2. 완화하다 — 철자가 닮은 mitigate의 뜻이다.
+   3. 군사화하다 — milit-이 같은 militarize(군사화하다)에서 떠올리기 쉬운 오답이다.
+   4. 명상하다 — -itate로 끝나는 meditate(명상하다)에서 떠올리기 쉬운 오답이다.
+해설: militate는 주로 against와 함께 "불리하게 작용하다"이다. 철자가 닮은 mitigate는 피해를 "완화하다"이다.
+예문: His lack of experience may militate against him in the job interview. / 경험이 부족하다는 점이 면접에서 그에게 불리하게 작용할 수 있다.
+
+[q_0749_c1] 빈칸 · advanced
+문제: Planting trees along the river can help ____ the damage from floods.
+번역: 강을 따라 나무를 심으면 홍수 피해를 줄이는 데 도움이 된다.
+  ★1. mitigate — 정답. 홍수 피해를 덜어 준다는 뜻이다.
+   2. militate — 주로 militate against로 "불리하게 작용하다"라는 뜻이라 피해를 덜어 준다는 문장과 맞지 않는다.
+   3. migrate — "이주하다"라서 이 문장 뜻과 맞지 않는다.
+   4. meditate — "명상하다"라서 이 문장 뜻과 맞지 않는다.
+해설: help와 the damage from floods가 단서다. 피해를 줄이는 것은 mitigate다. militate는 주로 against와 함께 불리하게 작용한다는 뜻이다.
+--------------------------------------------------------------------
+그룹 g_0750 | collusion / collision | 원인 spelling
+혼동 이유: collusion과 collision은 u와 i 한 글자만 다르다. collusion은 몰래 짜고 하는 "공모", collision은 부딪치는 "충돌"이다.
+비교: collusion = u: 부정한 목적의 비밀 공모 / collision = i: 부딪침, 충돌
+
+[q_0750_m1] 뜻 고르기 · advanced
+문제: collusion
+  ★1. 공모 — 정답. 부정한 목적으로 몰래 짜고 협력한다는 뜻이다.
+   2. 충돌 — 한 글자 다른 collision의 뜻이다.
+   3. 결론 — -clusion으로 끝나는 conclusion(결론)에서 떠올리기 쉬운 오답이다.
+   4. 착각 — -lusion으로 끝나는 illusion(착각)에서 떠올리기 쉬운 오답이다.
+해설: collusion은 부정한 목적의 "공모"이다. 한 글자 다른 collision은 "충돌"이다.
+예문: The two firms were accused of collusion to keep prices high. / 두 회사는 가격을 높게 유지하려고 공모했다는 혐의를 받았다.
+
+[q_0750_c1] 빈칸 · advanced
+문제: Thick fog was blamed for the ____ between the two ships near the harbor.
+번역: 짙은 안개가 항구 근처에서 일어난 두 배의 충돌 원인으로 지목되었다.
+  ★1. collision — 정답. 안개 때문에 두 배가 부딪쳤다는 뜻이다.
+   2. collusion — "공모"라서 안개 탓으로 돌릴 수 있는 사고와 맞지 않는다.
+   3. collection — "수집, 모음"이라서 이 문장 뜻과 맞지 않는다.
+   4. coalition — "연합"이라서 안개 탓으로 돌릴 일이 아니다.
+해설: Thick fog was blamed가 단서다. 안개 탓으로 돌릴 만한 일은 배끼리 부딪친 collision이다. collusion은 사람끼리 몰래 짜는 공모다.
+--------------------------------------------------------------------
+그룹 g_0751 | desiccate / desecrate | 원인 spelling
+혼동 이유: desiccate와 desecrate는 des-로 시작해 -cate/-crate로 끝나 철자가 닮았다. desiccate는 "바싹 말리다", desecrate는 신성한 것을 "모독하다"이다.
+비교: desiccate = 수분을 완전히 빼서 말리다 / desecrate = 신성한 곳·물건을 더럽히다
+
+[q_0751_m1] 뜻 고르기 · advanced
+문제: desecrate
+  ★1. 모독하다 — 정답. 신성한 것을 더럽힌다는 뜻이다.
+   2. 바싹 말리다 — 철자가 닮은 desiccate의 뜻이다.
+   3. 해부하다 — 철자가 닮은 dissect(해부하다)에서 떠올리기 쉬운 오답이다.
+   4. 봉헌하다 — -secrate가 같은 consecrate(봉헌하다)에서 떠올리기 쉬운 오답이다.
+해설: desecrate는 무덤·성당처럼 신성한 것을 "모독하다"이다. 철자가 닮은 desiccate는 "바싹 말리다"이다.
+예문: Someone desecrated the old cemetery by spraying paint on the graves. / 누군가 무덤에 페인트를 뿌려 오래된 묘지를 모독했다.
+
+[q_0751_m2] 뜻 고르기 · advanced
+문제: desiccate
+  ★1. 바싹 말리다 — 정답. 수분을 완전히 빼서 말린다는 뜻이다.
+   2. 모독하다 — 철자가 닮은 desecrate의 뜻이다.
+   3. 해부하다 — 철자가 닮은 dissect(해부하다)에서 떠올리기 쉬운 오답이다.
+   4. 흩어지게 하다 — dis-/des-가 닮은 dissipate(흩어지게 하다)에서 떠올리기 쉬운 오답이다.
+해설: desiccate는 수분을 빼서 "바싹 말리다"이다. 철자가 닮은 desecrate는 신성한 것을 "모독하다"이다.
+예문: Desiccated coconut is often used in baking cookies. / 바싹 말린 코코넛은 쿠키를 구울 때 자주 쓰인다.
+--------------------------------------------------------------------
+그룹 g_0752 | extant / extinct | 원인 spelling
+혼동 이유: extant와 extinct는 ext-로 시작하고 길이가 비슷해 철자가 닮았다. 뜻은 정반대에 가깝다. extant는 지금까지 남아 있는 "현존하는", extinct는 사라진 "멸종한"이다.
+비교: extant = 지금까지 남아 있는 / extinct = 사라져서 더는 없는
+
+[q_0752_m1] 뜻 고르기 · advanced
+문제: extant
+  ★1. 현존하는 — 정답. 지금까지 사라지지 않고 남아 있다는 뜻이다.
+   2. 멸종한 — 철자가 닮은 extinct의 뜻이다. 뜻은 오히려 반대다.
+   3. 광범위한 — ext-로 시작하는 extensive(광범위한)에서 떠올리기 쉬운 오답이다.
+   4. 외부의 — ext-로 시작하는 external(외부의)에서 떠올리기 쉬운 오답이다.
+해설: extant는 지금까지 남아 있는 "현존하는"이다. 철자가 닮은 extinct는 "멸종한"이라 뜻이 거의 반대다.
+예문: This is the oldest extant copy of the poem. / 이것은 그 시의 현존하는 가장 오래된 사본이다.
+
+[q_0752_c1] 빈칸 · advanced
+문제: No living ones have been seen for a century, so experts now consider the bird ____.
+번역: 백 년 동안 살아 있는 개체가 발견되지 않아서, 전문가들은 이제 그 새를 멸종한 것으로 본다.
+  ★1. extinct — 정답. 살아 있는 개체가 없어 멸종했다는 뜻이다.
+   2. extant — "현존하는"이라서 살아 있는 개체가 백 년간 없었다는 앞 내용과 반대다.
+   3. extensive — "광범위한"이라서 새 한 종을 두고 하는 말로 맞지 않는다.
+   4. external — "외부의"라서 이 문장 뜻과 맞지 않는다.
+해설: No living ones have been seen for a century가 단서다. 살아 있는 개체가 없으면 extinct다. extant는 반대로 지금까지 남아 있다는 뜻이다.
+--------------------------------------------------------------------
+그룹 g_0753 | epitaph / epithet | 원인 spelling
+혼동 이유: epitaph와 epithet는 epit-까지 철자가 같고 끝만 다르다. epitaph는 무덤에 새기는 "묘비명", epithet는 사람에게 붙는 "별칭"이다.
+비교: epitaph = -taph: 묘비에 새긴 글 / epithet = -thet: 특징을 나타내는 별칭·수식어
+
+[q_0753_m1] 뜻 고르기 · advanced
+문제: epithet
+  ★1. 별칭 — 정답. 사람의 특징을 담아 붙인 이름이나 수식어라는 뜻이다.
+   2. 묘비명 — 철자가 닮은 epitaph의 뜻이다.
+   3. 맺음말 — epi-로 시작하는 epilogue(맺음말)에서 떠올리기 쉬운 오답이다.
+   4. 전형 — epit-까지 같은 epitome(전형)에서 떠올리기 쉬운 오답이다.
+해설: epithet는 사람의 특징을 담아 붙인 "별칭"이다. 철자가 닮은 epitaph는 무덤에 새기는 "묘비명"이다.
+예문: The king earned the epithet "the Brave" after the war. / 왕은 전쟁이 끝난 뒤 '용감한 왕'이라는 별칭을 얻었다.
+
+[q_0753_m2] 뜻 고르기 · advanced
+문제: epitaph
+  ★1. 묘비명 — 정답. 무덤의 비석에 새긴 글이라는 뜻이다.
+   2. 별칭 — 철자가 닮은 epithet의 뜻이다.
+   3. 서사시 — ep-로 시작하는 epic(서사시)에서 떠올리기 쉬운 오답이다.
+   4. 일화 — ep-로 시작하는 episode(일화)에서 떠올리기 쉬운 오답이다.
+해설: epitaph는 비석에 새기는 "묘비명"이다. 철자가 닮은 epithet는 사람에게 붙는 "별칭"이다.
+예문: His epitaph reads simply, "He loved the sea." / 그의 묘비명에는 '그는 바다를 사랑했다'라고만 적혀 있다.
+--------------------------------------------------------------------
+그룹 g_0754 | vicious / viscous | 원인 spelling
+혼동 이유: vicious와 viscous는 s 한 글자가 더 있고 없고의 차이라 철자가 닮았다. vicious는 "사나운, 악의적인", viscous는 액체가 "끈적한"이다.
+비교: vicious = 사나운, 악의적인 / viscous = s가 더 있다: (액체가) 끈적한
+
+[q_0754_m1] 뜻 고르기 · advanced
+문제: viscous
+  ★1. 끈적한 — 정답. 액체가 점성이 높아 끈적하다는 뜻이다.
+   2. 사나운 — 철자가 닮은 vicious의 뜻이다.
+   3. 생생한 — vi-로 시작하는 vivid(생생한)에서 떠올리기 쉬운 오답이다.
+   4. 눈에 보이는 — vis-로 시작하는 visible(눈에 보이는)에서 떠올리기 쉬운 오답이다.
+해설: viscous는 액체가 "끈적한"이다. s가 하나 빠진 vicious는 "사나운, 악의적인"이다.
+예문: Honey is more viscous than water, so it pours slowly. / 꿀은 물보다 끈적해서 천천히 흘러내린다.
+
+[q_0754_c1] 빈칸 · advanced
+문제: The dog looked friendly, but it gave the mail carrier a ____ bite on the leg.
+번역: 그 개는 순해 보였지만 집배원의 다리를 사납게 물었다.
+  ★1. vicious — 정답. 개가 사납게 물었다는 뜻이다.
+   2. viscous — 액체가 "끈적한"이라서 개가 문 것을 꾸미는 말로 맞지 않는다.
+   3. vivid — "생생한"이라서 개가 문 것을 꾸미는 말로 맞지 않는다.
+   4. virtuous — "덕이 있는"이라서 이 문장 뜻과 맞지 않는다.
+해설: looked friendly, but과 bite가 단서다. 순해 보였는데 사납게 물었다는 흐름이라 vicious다. viscous는 꿀처럼 끈적한 액체에 쓴다.
+--------------------------------------------------------------------
+그룹 g_0755 | prodigy / progeny | 원인 spelling
+혼동 이유: prodigy와 progeny는 pro-로 시작하고 -gy/-geny로 끝나 철자가 닮았다. prodigy는 재능이 뛰어난 "신동", progeny는 "자손"이다.
+비교: prodigy = -digy: 놀라운 재능을 지닌 아이 / progeny = -geny: 자손, 후손
+
+[q_0755_m1] 뜻 고르기 · advanced
+문제: progeny
+  ★1. 자손 — 정답. 사람이나 동식물의 후손이라는 뜻이다.
+   2. 신동 — 철자가 닮은 prodigy의 뜻이다.
+   3. 진보 — prog-로 시작하는 progress(진보)에서 떠올리기 쉬운 오답이다.
+   4. 예후 — prog-로 시작하는 prognosis(예후)에서 떠올리기 쉬운 오답이다.
+해설: progeny는 "자손"이다. 철자가 닮은 prodigy는 재능이 뛰어난 "신동"이다.
+예문: The farmer kept careful records of each cow and its progeny. / 농부는 소마다 그 자손까지 꼼꼼히 기록해 두었다.
+
+[q_0755_m2] 뜻 고르기 · advanced
+문제: prodigy
+  ★1. 신동 — 정답. 어린 나이에 놀라운 재능을 보이는 사람이라는 뜻이다.
+   2. 자손 — 철자가 닮은 progeny의 뜻이다.
+   3. 탕아 — prodig-까지 같은 prodigal(방탕한)에서 떠올리기 쉬운 오답이다.
+   4. 생산물 — prod-로 시작하는 product(생산물)에서 떠올리기 쉬운 오답이다.
+해설: prodigy는 어린 나이에 재능이 뛰어난 "신동"이다. 철자가 닮은 progeny는 "자손"이다.
+예문: A chess prodigy, she beat adult players at the age of eight. / 체스 신동인 그녀는 여덟 살에 어른 선수들을 이겼다.
+--------------------------------------------------------------------
+그룹 g_0756 | corroborate / collaborate | 원인 spelling
+혼동 이유: corroborate와 collaborate는 co-로 시작해 -orate로 끝나고 r과 l 자리가 엇갈려 철자가 닮았다. corroborate는 증거로 "뒷받침하다", collaborate는 함께 일하는 "협력하다"이다.
+비교: corroborate = r: 증거·증언으로 사실임을 뒷받침하다 / collaborate = l: 함께 일하다, 협력하다
+
+[q_0756_m1] 뜻 고르기 · advanced
+문제: corroborate
+  ★1. 뒷받침하다 — 정답. 증거나 증언으로 사실임을 확인해 준다는 뜻이다.
+   2. 협력하다 — 철자가 닮은 collaborate의 뜻이다.
+   3. 부식시키다 — corro-까지 같은 corrode(부식시키다)에서 떠올리기 쉬운 오답이다.
+   4. 상세히 말하다 — -borate가 닮은 elaborate(상세히 말하다)에서 떠올리기 쉬운 오답이다.
+해설: corroborate는 증거나 증언으로 "뒷받침하다"이다. 철자가 닮은 collaborate는 "협력하다"이다.
+예문: Two witnesses corroborated her account of the accident. / 두 목격자가 사고에 대한 그녀의 진술을 뒷받침했다.
+
+[q_0756_c1] 빈칸 · advanced
+문제: The X-ray ____ the doctor's first guess: the bone really was broken.
+번역: 엑스레이가 의사의 첫 짐작을 뒷받침했다. 뼈는 정말 부러져 있었다.
+  ★1. corroborated — 정답. 엑스레이가 의사의 짐작이 맞다고 확인해 주었다는 뜻이다.
+   2. collaborated — "협력했다"라서 엑스레이가 짐작을 확인해 준다는 문장과 맞지 않는다.
+   3. corroded — "부식시켰다"라서 이 문장 뜻과 맞지 않는다.
+   4. celebrated — "축하했다"라서 이 문장 뜻과 맞지 않는다.
+해설: 콜론 뒤의 the bone really was broken이 단서다. 검사 결과가 짐작이 맞다고 확인해 준 것이라 corroborated다. collaborate는 사람끼리 협력할 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0757 | veracity / voracity | 원인 spelling
+혼동 이유: veracity와 voracity는 e와 o 한 글자만 다르다. veracity는 "진실성", voracity는 게걸스러운 "왕성한 식욕"이다.
+비교: veracity = e: 진실성, 정확성 / voracity = o: 왕성한 식욕, 탐욕
+
+[q_0757_m1] 뜻 고르기 · advanced
+문제: veracity
+  ★1. 진실성 — 정답. 말이나 정보가 사실에 맞는 성질이라는 뜻이다.
+   2. 왕성한 식욕 — 한 글자 다른 voracity의 뜻이다.
+   3. 다재다능함 — ver-로 시작하는 versatility(다재다능함)에서 떠올리기 쉬운 오답이다.
+   4. 속도 — -ity로 끝나고 철자가 닮은 velocity(속도)에서 떠올리기 쉬운 오답이다.
+해설: veracity는 "진실성"이다. 한 글자 다른 voracity는 "왕성한 식욕"이다.
+예문: Reporters checked the veracity of the claim before printing it. / 기자들은 그 주장을 기사로 내기 전에 진실성을 확인했다.
+
+[q_0757_m2] 뜻 고르기 · advanced
+문제: voracity
+  ★1. 왕성한 식욕 — 정답. 게걸스럽게 먹는 성질이라는 뜻이다.
+   2. 진실성 — 한 글자 다른 veracity의 뜻이다.
+   3. 속도 — -ity로 끝나고 철자가 닮은 velocity(속도)에서 떠올리기 쉬운 오답이다.
+   4. 다재다능함 — 철자가 닮은 versatility(다재다능함)에서 떠올리기 쉬운 오답이다.
+해설: voracity는 게걸스러운 "왕성한 식욕"이다. 한 글자 다른 veracity는 "진실성"이다.
+예문: The voracity of the young birds kept their parents busy all day. / 새끼 새들의 왕성한 식욕 때문에 어미 새들은 하루 종일 바빴다.
+--------------------------------------------------------------------
+그룹 g_0758 | mendacious / mendicant | 원인 spelling
+혼동 이유: mendacious와 mendicant는 mend-로 시작해 철자가 닮았다. mendacious는 "거짓된", mendicant는 "구걸하는"이다. 둘 다 고급 어휘라 뜻을 섞어 기억하기 쉽다.
+비교: mendacious = -acious: 거짓된, 거짓말하는 / mendicant = -icant: 구걸하는, 탁발하는
+
+[q_0758_m1] 뜻 고르기 · advanced
+문제: mendacious
+  ★1. 거짓된 — 정답. 거짓말을 하거나 사실이 아니라는 뜻이다.
+   2. 구걸하는 — 철자가 닮은 mendicant의 뜻이다.
+   3. 수선하는 — mend(수선하다)에서 떠올리기 쉬운 오답이다.
+   4. 위협적인 — men-으로 시작하는 menacing(위협적인)에서 떠올리기 쉬운 오답이다.
+해설: mendacious는 "거짓된, 거짓말하는"이다. 철자가 닮은 mendicant는 "구걸하는"이다.
+예문: The report was full of mendacious claims about the product. / 그 보고서는 제품에 관한 거짓된 주장으로 가득했다.
+
+[q_0758_m2] 뜻 고르기 · advanced
+문제: mendicant
+  ★1. 구걸하는 — 정답. 남에게 얻어 먹고산다는 뜻이다.
+   2. 거짓된 — 철자가 닮은 mendacious의 뜻이다.
+   3. 의무적인 — 철자가 닮은 mandatory(의무적인)에서 떠올리기 쉬운 오답이다.
+   4. 약효가 있는 — 철자가 닮은 medicinal(약효가 있는)에서 떠올리기 쉬운 오답이다.
+해설: mendicant는 "구걸하는"이다. 철자가 닮은 mendacious는 "거짓된"이다.
+예문: Mendicant monks traveled from village to village, living on food that people gave them. / 구걸하는 수도승들은 마을을 떠돌며 사람들이 준 음식으로 살았다.
+--------------------------------------------------------------------
+그룹 g_0759 | tenuous / tenacious | 원인 spelling
+혼동 이유: tenuous와 tenacious는 ten-으로 시작하고 -ous로 끝나 철자가 닮았다. tenuous는 근거나 연결이 "빈약한", tenacious는 쉽게 포기하지 않는 "끈질긴"이다.
+비교: tenuous = -uous: (근거·연결이) 빈약한, 약한 / tenacious = -acious: 끈질긴, 집요한
+
+[q_0759_c1] 빈칸 · advanced
+문제: The link between the two crimes is ____ at best; the only thing they share is the same street.
+번역: 두 범죄 사이의 연관성은 기껏해야 빈약하다. 공통점이라고는 같은 거리에서 일어났다는 것뿐이다.
+  ★1. tenuous — 정답. 연관성이 약하고 빈약하다는 뜻이다.
+   2. tenacious — "끈질긴"이라서 연관성이 약하다는 문장과 맞지 않는다.
+   3. strenuous — "몹시 힘든"이라서 연관성을 꾸미는 말로 맞지 않는다.
+   4. tempestuous — "격렬한"이라서 이 문장 뜻과 맞지 않는다.
+해설: at best와 the only thing they share가 단서다. 공통점이 하나뿐이니 연관성이 빈약하다는 tenuous다. tenacious는 끈질긴 사람이나 태도에 쓴다.
+
+[q_0759_m1] 뜻 고르기 · advanced
+문제: tenacious
+  ★1. 끈질긴 — 정답. 쉽게 포기하지 않고 버틴다는 뜻이다.
+   2. 빈약한 — 철자가 닮은 tenuous의 뜻이다.
+   3. 긴장한 — ten-으로 시작하는 tense(긴장한)에서 떠올리기 쉬운 오답이다.
+   4. 다정한 — ten-으로 시작하는 tender(다정한)에서 떠올리기 쉬운 오답이다.
+해설: tenacious는 쉽게 포기하지 않는 "끈질긴"이다. 철자가 닮은 tenuous는 "빈약한"이다.
+예문: She is a tenacious reporter who never gives up on a story. / 그녀는 한번 맡은 기사는 절대 포기하지 않는 끈질긴 기자다.
+--------------------------------------------------------------------
+그룹 g_0760 | ardent / arduous | 원인 spelling
+혼동 이유: ardent와 arduous는 ard-까지 철자가 같다. ardent는 마음이 "열렬한", arduous는 일이 "고된"이다.
+비교: ardent = -ent: (마음·태도가) 열렬한 / arduous = -uous: (일·과정이) 고된
+
+[q_0760_m1] 뜻 고르기 · advanced
+문제: arduous
+  ★1. 고된 — 정답. 많은 노력과 인내가 필요하다는 뜻이다.
+   2. 열렬한 — 철자가 닮은 ardent의 뜻이다.
+   3. 건조한 — ar-로 시작하는 arid(건조한)에서 떠올리기 쉬운 오답이다.
+   4. 대담한 — -ous로 끝나고 a로 시작하는 audacious(대담한)에서 떠올리기 쉬운 오답이다.
+해설: arduous는 일이나 과정이 "고된"이다. 철자가 닮은 ardent는 "열렬한"이다.
+예문: Climbing the mountain in winter was an arduous journey. / 겨울에 그 산을 오르는 일은 고된 여정이었다.
+
+[q_0760_c1] 빈칸 · advanced
+문제: As an ____ fan of the team, he has not missed a home game in ten years.
+번역: 그 팀의 열렬한 팬인 그는 10년 동안 홈 경기를 한 번도 놓치지 않았다.
+  ★1. ardent — 정답. 팀을 열렬히 좋아하는 팬이라는 뜻이다.
+   2. arduous — "고된"이라서 팬을 꾸미는 말로 맞지 않는다.
+   3. arid — "건조한"이라서 팬을 꾸미는 말로 맞지 않는다.
+   4. absent — "결석한, 없는"이라서 10년 동안 경기를 놓치지 않았다는 내용과 반대다.
+해설: has not missed a home game in ten years가 단서다. 10년 동안 한 경기도 빠지지 않는 팬은 열렬한 ardent 팬이다. arduous는 일이 고될 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0761 | temerity / timidity | 원인 spelling
+혼동 이유: temerity와 timidity는 t-m-으로 시작하고 -ity로 끝나 철자가 닮았다. 뜻은 반대에 가깝다. temerity는 뻔뻔할 만큼 대담한 "무모함", timidity는 겁이 많은 "소심함"이다.
+비교: temerity = te-: 뻔뻔할 만큼 대담함, 무모함 / timidity = ti-: 겁이 많음, 소심함
+
+[q_0761_m1] 뜻 고르기 · advanced
+문제: temerity
+  ★1. 무모함 — 정답. 뻔뻔할 만큼 대담하게 군다는 뜻이다.
+   2. 소심함 — 철자가 닮은 timidity의 뜻이다. 뜻은 오히려 반대다.
+   3. 절제 — tem-으로 시작하는 temperance(절제)에서 떠올리기 쉬운 오답이다.
+   4. 성미 — tem-으로 시작하는 temper(성미)에서 떠올리기 쉬운 오답이다.
+해설: temerity는 뻔뻔할 만큼 대담한 "무모함"이다. 철자가 닮은 timidity는 "소심함"이라 뜻이 거의 반대다.
+예문: He had the temerity to ask for a raise on his first day. / 그는 출근 첫날 월급을 올려 달라고 할 만큼 무모했다.
+
+[q_0761_c1] 빈칸 · advanced
+문제: Her ____ kept her from speaking up in meetings, even when she knew the answer.
+번역: 그녀는 소심해서 답을 알 때도 회의에서 말을 꺼내지 못했다.
+  ★1. timidity — 정답. 소심해서 말을 꺼내지 못했다는 뜻이다.
+   2. temerity — "무모함"이라서 말을 꺼내지 못하게 막았다는 문장과 반대다.
+   3. humidity — "습도"라서 이 문장 뜻과 맞지 않는다.
+   4. liquidity — "유동성"이라서 이 문장 뜻과 맞지 않는다.
+해설: kept her from speaking up이 단서다. 말을 꺼내지 못하게 막은 것은 소심함 timidity다. temerity는 오히려 겁 없이 나서는 무모함이다.
+--------------------------------------------------------------------
+그룹 g_0762 | ascetic / aesthetic | 원인 spelling
+혼동 이유: ascetic와 aesthetic는 a로 시작해 -etic로 끝나 철자가 닮았다. ascetic는 즐거움을 멀리하는 "금욕적인", aesthetic는 아름다움과 관련된 "미적인"이다.
+비교: ascetic = asc-: 즐거움을 멀리하는, 금욕적인 / aesthetic = aesth-: 아름다움과 관련된, 미적인
+
+[q_0762_m1] 뜻 고르기 · advanced
+문제: ascetic
+  ★1. 금욕적인 — 정답. 편안함과 즐거움을 스스로 멀리한다는 뜻이다.
+   2. 미적인 — 철자가 닮은 aesthetic의 뜻이다.
+   3. 산성의 — 철자가 닮은 acidic(산성의)에서 떠올리기 쉬운 오답이다.
+   4. 무균의 — a-로 시작해 -tic로 끝나는 aseptic(무균의)에서 떠올리기 쉬운 오답이다.
+해설: ascetic는 즐거움을 멀리하는 "금욕적인"이다. 철자가 닮은 aesthetic는 "미적인"이다.
+예문: The monk lived an ascetic life with no comforts at all. / 그 수도승은 편안함이라고는 전혀 없는 금욕적인 삶을 살았다.
+
+[q_0762_c1] 빈칸 · advanced
+문제: We chose the blue tiles for purely ____ reasons; they cost more and are harder to clean.
+번역: 우리는 순전히 미적인 이유로 파란 타일을 골랐다. 값도 더 비싸고 청소하기도 더 어렵다.
+  ★1. aesthetic — 정답. 보기 좋아서 골랐다는 뜻이다.
+   2. ascetic — "금욕적인"이라서 더 비싼 타일을 고른 이유로 맞지 않는다.
+   3. athletic — "운동의"라서 타일을 고른 이유로 맞지 않는다.
+   4. anesthetic — "마취의"라서 이 문장 뜻과 맞지 않는다.
+해설: cost more and are harder to clean이 단서다. 비싸고 불편해도 고른 것은 보기 좋아서이므로 aesthetic이다. ascetic는 즐거움을 멀리하는 금욕적인 태도다.

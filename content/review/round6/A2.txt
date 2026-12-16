@@ -1,0 +1,295 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0714 | loath / loathe | 원인 pos
+혼동 이유: e 하나 차이다. loath는 형용사 "꺼리는"(be loath to ~), loathe는 동사 "몹시 싫어하다"이다. 끝소리도 loath는 [θ], loathe는 [ð]로 다르다.
+비교: loath = 형용사: 꺼리는 (be loath to ~) / loathe = 동사: 몹시 싫어하다 (끝에 e)
+
+[q_0714_c1] 빈칸 · advanced
+문제: My brothers ____ spiders so much that they won't even look at a picture of one.
+번역: 남동생들은 거미를 몹시 싫어해서 거미 사진조차 보려 하지 않는다.
+  ★1. loathe — 정답. 주어 My brothers 뒤 동사 자리이고 "몹시 싫어하다"이다.
+   2. loath — 형용사 "꺼리는"이라 be동사 없이 목적어 spiders를 받는 동사 자리에 맞지 않는다.
+   3. soothe — 끝이 -othe로 같은 "달래다"라서 사진조차 안 본다는 내용과 이어지지 않는다.
+   4. load — 철자가 닮은 "싣다"라서 거미 사진을 안 본다는 내용과 맞지 않는다.
+해설: 주어 뒤 동사 자리이고, 사진조차 보지 않을 만큼 싫어한다는 내용이 단서다. 동사 "몹시 싫어하다"는 e로 끝나는 loathe이고, loath는 형용사 "꺼리는"이다.
+
+[q_0714_m1] 뜻 고르기 · advanced
+문제: loath
+  ★1. 꺼리는 — 정답. be loath to ~ 형태로 "~하기를 꺼리다"가 된다.
+   2. 몹시 싫어하다 — e가 붙은 동사 loathe의 뜻이다.
+   3. 혐오스러운 — loathe에서 나온 loathsome(혐오스러운)에서 떠올리기 쉬운 오답이다.
+   4. 게으른 — 철자가 닮은 sloth(나태)에서 떠올리기 쉬운 오답이다.
+해설: loath는 형용사 "꺼리는"으로, 주로 be loath to ~ 형태로 쓴다. e가 붙은 loathe는 동사 "몹시 싫어하다"이다.
+예문: He was loath to admit that he had made a mistake. / 그는 자기가 실수했다고 인정하기를 꺼렸다.
+--------------------------------------------------------------------
+그룹 g_0715 | averse / aversion | 원인 pos
+혼동 이유: averse는 형용사 "싫어하는"(be averse to ~), aversion은 명사 "혐오"(an aversion to ~)이다. 둘 다 to와 함께 써서 품사를 놓치기 쉽다.
+비교: averse = 형용사: 싫어하는 (be averse to ~) / aversion = 명사: 혐오 (have an aversion to ~)
+
+[q_0715_c1] 빈칸 · advanced
+문제: She is not ____ to hard work, but she hates pointless meetings.
+번역: 그녀는 힘든 일을 싫어하지 않지만, 쓸데없는 회의는 질색한다.
+  ★1. averse — 정답. be동사 뒤 보어 자리의 형용사이고 be averse to ~는 "~을 싫어하다"이다.
+   2. aversion — 명사 "혐오"라 is not 뒤에서 주어를 설명하는 형용사 자리에 맞지 않는다.
+   3. diverse — 철자가 닮은 "다양한"이라 to hard work와 이어지지 않는다.
+   4. inverse — 철자가 닮은 "반대의"라서 사람이 일을 대하는 태도를 나타내지 못한다.
+해설: is not 뒤 형용사 자리이고, but 뒤의 hates와 대비되는 "싫어하지 않는다"가 와야 한다. 형용사는 averse, 명사 "혐오"는 aversion이다.
+
+[q_0715_m1] 뜻 고르기 · advanced
+문제: aversion
+  ★1. 혐오 — 정답. have an aversion to ~는 "~을 몹시 싫어하다"이다.
+   2. 싫어하는 — 형용사 averse의 뜻이다.
+   3. 역경 — 철자가 닮은 adversity(역경)에서 떠올리기 쉬운 오답이다.
+   4. 기분 전환 — -version으로 끝이 같은 diversion(기분 전환)에서 떠올리기 쉬운 오답이다.
+해설: aversion은 명사 "혐오"이다. 형용사 "싫어하는"은 averse로, 둘 다 뒤에 to를 쓴다.
+예문: Many children have a strong aversion to bitter vegetables. / 많은 아이들이 쓴 채소에 강한 혐오를 보인다.
+--------------------------------------------------------------------
+그룹 g_0716 | moral / morale | 원인 pos
+혼동 이유: e 하나 차이다. moral은 형용사 "도덕적인"(명사로는 "교훈"), morale은 명사 "사기(士氣)"이다. 강세도 moral은 앞, morale은 뒤에 있다.
+비교: moral = 형용사: 도덕적인 (명사로는 "교훈") / morale = 명사: 사기(士氣), 집단의 의욕 (끝에 e)
+
+[q_0716_c1] 빈칸 · advanced
+문제: After three losses in a row, the team's ____ was at an all-time low.
+번역: 세 번 연속 진 뒤 팀의 사기는 역대 최저였다.
+  ★1. morale — 정답. 연패 뒤 떨어진 팀의 "사기"이다.
+   2. moral — 형용사 "도덕적인"이나 명사 "교훈"이라 연패로 떨어진 팀의 상태가 되지 않는다.
+   3. mortal — 철자가 닮은 "죽을 운명인"이라 team's 뒤 명사 자리에 맞지 않는다.
+   4. mural — 철자가 닮은 "벽화"라서 연패로 낮아질 수 있는 것이 아니다.
+해설: 연패 뒤 바닥으로 떨어진 것은 팀의 의욕, 곧 "사기"이다. 명사 "사기"는 e로 끝나는 morale이고, moral은 "도덕적인"이다.
+
+[q_0716_m1] 뜻 고르기 · advanced
+문제: morale
+  ★1. 사기(士氣) — 정답. 집단이 가진 의욕과 자신감이다.
+   2. 도덕적인 — e가 없는 형용사 moral의 뜻이다.
+   3. 교훈 — moral을 명사로 쓸 때의 뜻(the moral of the story)이다.
+   4. 벽화 — 철자가 닮은 mural(벽화)에서 떠올리기 쉬운 오답이다.
+해설: morale은 명사 "사기(士氣)"로, 집단의 의욕과 자신감을 말한다. e가 없는 moral은 "도덕적인", 명사로는 "교훈"이다.
+예문: The coach's speech lifted the players' morale. / 감독의 연설이 선수들의 사기를 높였다.
+--------------------------------------------------------------------
+그룹 g_0717 | rational / rationale | 원인 pos
+혼동 이유: e 하나 차이다. rational은 형용사 "합리적인", rationale은 명사 "근거"(결정이나 행동의 이유)이다.
+비교: rational = 형용사: 합리적인 / rationale = 명사: 근거, 이유 (끝에 e)
+
+[q_0717_c1] 빈칸 · advanced
+문제: It is not ____ to spend all your savings on lottery tickets.
+번역: 저축한 돈을 전부 복권에 쓰는 것은 합리적이지 않다.
+  ★1. rational — 정답. is not 뒤 형용사 자리이고 "합리적인"이다.
+   2. rationale — 명사 "근거"라서 It is not 뒤에서 행동을 평가하는 형용사 자리에 맞지 않는다.
+   3. national — 철자가 닮은 "국가의"라서 돈 쓰는 방식을 평가하는 말이 되지 않는다.
+   4. ration — 철자가 닮은 명사 "배급량"이라 형용사 자리에 맞지 않는다.
+해설: 저축을 전부 복권에 쓰는 행동을 평가하는 형용사 자리다. "합리적인"은 rational이고, e가 붙은 rationale은 명사 "근거"이다.
+
+[q_0717_m1] 뜻 고르기 · advanced
+문제: rationale
+  ★1. 근거 — 정답. 어떤 결정이나 행동을 뒷받침하는 이유다.
+   2. 합리적인 — e가 없는 형용사 rational의 뜻이다.
+   3. 배급량 — 철자가 닮은 ration(배급량)에서 떠올리기 쉬운 오답이다.
+   4. 비율 — 철자가 닮은 ratio(비율)에서 떠올리기 쉬운 오답이다.
+해설: rationale은 명사 "근거"로, the rationale for ~(~의 근거)처럼 쓴다. e가 없는 rational은 형용사 "합리적인"이다.
+예문: I don't understand the rationale for closing the library on weekends. / 주말에 도서관을 닫는 근거를 이해할 수 없다.
+--------------------------------------------------------------------
+그룹 g_0718 | local / locale | 원인 pos
+혼동 이유: e 하나 차이다. local은 형용사 "지역의"(명사로는 "주민"), locale은 명사 "배경 장소"(일이 벌어지는 곳)이다. 강세도 locale은 뒤에 있다.
+비교: local = 형용사: 지역의 (명사로는 "주민") / locale = 명사: 배경 장소, 무대 (끝에 e)
+
+[q_0718_c1] 빈칸 · advanced
+문제: The director chose a quiet fishing village as the ____ for her new film.
+번역: 감독은 조용한 어촌을 새 영화의 배경 장소로 골랐다.
+  ★1. locale — 정답. 영화의 배경이 되는 "장소"를 가리키는 명사다.
+   2. local — 형용사 "지역의"나 명사 "주민"이라 마을을 영화의 배경 장소로 고른다는 뜻이 되지 않는다.
+   3. locate — 동사 "위치를 찾다"라서 the 뒤 명사 자리에 맞지 않는다.
+   4. focal — 철자가 닮은 형용사 "초점의"라서 the ~ for 사이 명사 자리에 맞지 않는다.
+해설: 감독이 어촌을 영화의 "배경 장소"로 고른 문장이다. 이 뜻의 명사는 locale이고, local은 형용사 "지역의"이다.
+
+[q_0718_m1] 뜻 고르기 · advanced
+문제: locale
+  ★1. 배경 장소 — 정답. 일이 벌어지거나 이야기가 펼쳐지는 곳이다.
+   2. 지역의 — e가 없는 형용사 local의 뜻이다.
+   3. 지역 주민 — local을 명사로 쓸 때의 뜻(the locals)이다.
+   4. 위치하다 — 철자가 닮은 locate(위치하다)에서 떠올리기 쉬운 오답이다.
+해설: locale은 명사 "배경 장소"로, 사건이 벌어지거나 이야기가 펼쳐지는 곳이다. e가 없는 local은 형용사 "지역의", 명사로는 "주민"이다.
+예문: The locale of the novel is a small island off the coast of Scotland. / 그 소설의 배경 장소는 스코틀랜드 앞바다의 작은 섬이다.
+--------------------------------------------------------------------
+그룹 g_0719 | personal / personnel | 원인 pos
+혼동 이유: personal은 형용사 "개인적인", personnel은 명사 "직원"(조직의 인원 전체)이다. 철자가 비슷하지만 personnel은 n이 둘이고 끝에 강세가 있다.
+비교: personal = 형용사: 개인적인 / personnel = 명사: 직원, 인원 (n 두 개, -nel)
+
+[q_0719_c1] 빈칸 · advanced
+문제: Only authorized ____ may enter this area.
+번역: 허가받은 직원만 이 구역에 들어올 수 있다.
+  ★1. personnel — 정답. authorized의 꾸밈을 받는 명사 "직원"이고 들어오는 주체다.
+   2. personal — 형용사 "개인적인"이라 may enter의 주어가 될 명사 자리에 맞지 않는다.
+   3. personality — "성격"이라 구역에 들어오는 주체가 되지 않는다.
+   4. personable — 형용사 "호감 가는"이라 주어가 될 명사 자리에 맞지 않는다.
+해설: authorized 뒤에서 구역에 들어오는 사람들, 곧 명사 "직원"이 와야 한다. 이 뜻은 personnel이고, personal은 형용사 "개인적인"이다.
+
+[q_0719_m1] 뜻 고르기 · advanced
+문제: personnel
+  ★1. 직원 — 정답. 조직에 속한 인원 전체를 가리킨다.
+   2. 개인적인 — 철자가 닮은 형용사 personal의 뜻이다.
+   3. 성격 — 철자가 닮은 personality(성격)에서 떠올리기 쉬운 오답이다.
+   4. 호감 가는 — 철자가 닮은 personable(호감 가는)에서 떠올리기 쉬운 오답이다.
+해설: personnel은 명사 "직원"으로, 조직의 인원 전체를 가리킨다. 철자가 닮은 personal은 형용사 "개인적인"이다.
+예문: All personnel must wear their ID badges at work. / 모든 직원은 근무 중에 신분증을 달아야 한다.
+--------------------------------------------------------------------
+그룹 g_0720 | wreath / wreathe | 원인 pos
+혼동 이유: breath/breathe처럼 e 하나로 품사가 갈린다. wreath는 명사 "화환", wreathe는 동사 "휘감다"이다.
+비교: wreath = 명사: 화환 / wreathe = 동사: 휘감다, 뒤덮다 (끝에 e)
+
+[q_0720_c1] 빈칸 · advanced
+문제: As night fell, mist began to ____ the tops of the mountains.
+번역: 밤이 되자 안개가 산꼭대기를 휘감기 시작했다.
+  ★1. wreathe — 정답. began to 뒤 동사 자리이고 안개가 산을 "휘감다"이다.
+   2. wreath — 명사 "화환"이라 began to 뒤 동사 자리에 맞지 않는다.
+   3. writhe — 철자가 닮은 "몸부림치다"라서 산꼭대기를 목적어로 받는 뜻이 되지 않는다.
+   4. breathe — 끝이 같은 "숨 쉬다"라서 안개가 산꼭대기를 어떻게 했는지 나타내지 못한다.
+해설: began to 뒤 동사 자리이고, 안개가 산꼭대기를 둘러싸는 장면이다. 동사 "휘감다"는 e로 끝나는 wreathe이고, wreath는 명사 "화환"이다.
+
+[q_0720_m1] 뜻 고르기 · advanced
+문제: wreath
+  ★1. 화환 — 정답. 꽃이나 잎을 둥글게 엮은 것이다.
+   2. 휘감다 — e가 붙은 동사 wreathe의 뜻이다.
+   3. 분노 — 철자가 닮은 wrath(분노)에서 떠올리기 쉬운 오답이다.
+   4. 숨 — 끝이 같은 breath(숨)에서 떠올리기 쉬운 오답이다.
+해설: wreath는 명사 "화환"이다. e가 붙은 wreathe는 동사 "휘감다"로, breath(숨)와 breathe(숨 쉬다)와 같은 짝이다.
+예문: She hung a wreath of pine branches on the front door. / 그녀는 현관문에 솔가지로 엮은 화환을 걸었다.
+--------------------------------------------------------------------
+그룹 g_0721 | strife / strive | 원인 pos
+혼동 이유: f와 v 한 글자 차이다. strife는 명사 "갈등", strive는 동사 "애쓰다"이다. belief/believe와 달리 둘의 뜻이 서로 이어지지 않는다.
+비교: strife = 명사: 갈등, 다툼 (f) / strive = 동사: 애쓰다 (v)
+
+[q_0721_c1] 빈칸 · advanced
+문제: We should always ____ to improve, even when things are going well.
+번역: 일이 잘 풀릴 때도 우리는 늘 나아지려고 애써야 한다.
+  ★1. strive — 정답. should 뒤 동사 자리이고 strive to ~는 "~하려고 애쓰다"이다.
+   2. strife — 명사 "갈등"이라 should 뒤 동사 자리에 맞지 않는다.
+   3. thrive — 끝이 같은 "번창하다"라서 to improve와 이어져 "나아지려고 애쓰다"의 뜻이 되지 않는다.
+   4. strike — 철자가 닮은 "치다, 파업하다"라서 to improve와 뜻이 이어지지 않는다.
+해설: should 뒤 동사 자리이고, to improve(나아지려고)와 이어지는 "애쓰다"가 와야 한다. 동사는 v의 strive, f의 strife는 명사 "갈등"이다.
+
+[q_0721_m1] 뜻 고르기 · advanced
+문제: strife
+  ★1. 갈등 — 정답. 사람이나 집단 사이의 격한 다툼이다.
+   2. 애쓰다 — v로 쓰는 동사 strive의 뜻이다.
+   3. 보폭 — 철자가 닮은 stride(보폭)에서 떠올리기 쉬운 오답이다.
+   4. 줄무늬 — 철자가 닮은 stripe(줄무늬)에서 떠올리기 쉬운 오답이다.
+해설: strife는 명사 "갈등"으로, 집단 사이의 격한 다툼을 말한다. v로 쓰는 strive는 동사 "애쓰다"이다.
+예문: Years of political strife left the country deeply divided. / 수년간의 정치적 갈등으로 그 나라는 깊이 분열되었다.
+--------------------------------------------------------------------
+그룹 g_0722 | conceit / conceive | 원인 pos
+혼동 이유: deceive/deceit처럼 conceive(구상하다)의 명사가 conceit라고 짐작하기 쉽다. 하지만 conceit의 대표 뜻은 "자만심"이고, conceive의 명사는 보통 conception(구상)이다.
+비교: conceit = 명사: 자만심 (문학에서는 "기발한 착상") / conceive = 동사: 구상하다, 상상하다
+
+[q_0722_c1] 빈칸 · advanced
+문제: His ____ made him believe he was smarter than everyone in the room.
+번역: 그는 자만심 때문에 자기가 방 안의 누구보다 똑똑하다고 믿었다.
+  ★1. conceit — 정답. His 뒤 명사 자리이고, 남보다 똑똑하다고 믿게 만든 "자만심"이다.
+   2. conceive — 동사 "구상하다"라서 His 뒤 주어가 될 명사 자리에 맞지 않는다.
+   3. concept — 철자가 닮은 "개념"이라 남보다 똑똑하다고 믿게 만든 원인이 되지 않는다.
+   4. consent — 철자가 닮은 "동의"라서 이 문장의 뜻과 맞지 않는다.
+해설: His 뒤 명사 자리이고, 자기가 누구보다 똑똑하다고 믿게 만든 성질이 와야 한다. 이 뜻은 conceit(자만심)이고, conceive는 동사 "구상하다"이다.
+
+[q_0722_m1] 뜻 고르기 · advanced
+문제: conceit
+  ★1. 자만심 — 정답. 자기를 지나치게 높이 보는 마음이다.
+   2. 구상하다 — 철자가 닮은 동사 conceive의 뜻이다.
+   3. 속임수 — deceive/deceit 짝에서 떠올리기 쉬운 deceit(속임수)의 뜻이다.
+   4. 동의 — 철자가 닮은 consent(동의)에서 떠올리기 쉬운 오답이다.
+해설: conceit의 대표 뜻은 명사 "자만심"이다. deceive/deceit 짝에 기대어 conceive(구상하다)의 명사로 짐작하기 쉽지만, conceive의 명사는 보통 conception이다.
+예문: Her conceit made it hard for her to accept any criticism. / 자만심 때문에 그녀는 어떤 비판도 받아들이기 어려웠다.
+--------------------------------------------------------------------
+그룹 g_0723 | plea / plead | 원인 pos
+혼동 이유: d 하나 차이다. plea는 명사 "간청", plead는 동사 "간청하다"이다. 끝 글자 하나로 품사가 갈린다.
+비교: plea = 명사: 간청 (법정에서는 유무죄 답변) / plead = 동사: 간청하다 (끝에 d)
+
+[q_0723_c1] 빈칸 · advanced
+문제: The prisoner's family went to court to ____ for mercy.
+번역: 죄수의 가족은 선처를 간청하려고 법원에 갔다.
+  ★1. plead — 정답. to 뒤 동사 자리이고 plead for ~는 "~을 간청하다"이다.
+   2. plea — 명사 "간청"이라 to 뒤 동사 자리에 맞지 않는다.
+   3. please — 철자가 닮은 "기쁘게 하다"라서 for mercy와 이어지지 않는다.
+   4. pledge — 철자가 닮은 "서약하다"라서 선처를 비는 뜻이 되지 않는다.
+해설: to 뒤 동사 자리이고, for mercy(선처를)와 이어지는 "간청하다"가 와야 한다. 동사는 d가 붙은 plead이고, plea는 명사 "간청"이다.
+
+[q_0723_m1] 뜻 고르기 · advanced
+문제: plea
+  ★1. 간청 — 정답. 무언가를 간절히 바라는 요청이다.
+   2. 간청하다 — d가 붙은 동사 plead의 뜻이다.
+   3. 서약 — 철자가 닮은 pledge(서약)에서 떠올리기 쉬운 오답이다.
+   4. 기쁨 — 철자가 닮은 pleasure(기쁨)에서 떠올리기 쉬운 오답이다.
+해설: plea는 명사 "간청"이다. d가 붙은 plead는 동사 "간청하다"로, plead for mercy처럼 쓴다.
+예문: Despite her tearful plea, the officer still gave her a ticket. / 그녀가 눈물로 간청했는데도 경찰관은 딱지를 뗐다.
+--------------------------------------------------------------------
+그룹 g_0724 | hardy / hardly | 원인 pos
+혼동 이유: l 하나 차이다. hardy는 형용사 "강인한"(추위나 고생을 잘 견디는), hardly는 부사 "거의 ~않다"이다. hard에 -y가 붙었다고 부사로 짐작하기 쉽다.
+비교: hardy = 형용사: 강인한, 잘 견디는 / hardly = 부사: 거의 ~않다 (-ly)
+
+[q_0724_c1] 빈칸 · advanced
+문제: Only the most ____ plants can survive the freezing winters here.
+번역: 이곳의 혹독한 겨울은 가장 강인한 식물만 견딜 수 있다.
+  ★1. hardy — 정답. the most와 plants 사이 형용사 자리이고 "강인한, 잘 견디는"이다.
+   2. hardly — 부사 "거의 ~않다"라서 plants를 꾸미는 형용사 자리에 맞지 않는다.
+   3. handy — 철자가 닮은 "편리한"이라 추위를 견디는 식물의 성질이 아니다.
+   4. hasty — 철자가 닮은 "성급한"이라 식물이 겨울을 견디는 까닭이 되지 않는다.
+해설: 명사 plants를 꾸미는 형용사 자리이고, 혹독한 겨울을 견딘다는 내용이 단서다. "강인한"은 hardy이고, hardly는 부사 "거의 ~않다"이다.
+
+[q_0724_m1] 뜻 고르기 · advanced
+문제: hardy
+  ★1. 강인한 — 정답. 추위나 고생을 잘 견디는 성질이다.
+   2. 거의 ~않다 — l이 들어간 부사 hardly의 뜻이다.
+   3. 편리한 — 철자가 닮은 handy(편리한)에서 떠올리기 쉬운 오답이다.
+   4. 다정한 — 철자가 닮은 hearty(다정한)에서 떠올리기 쉬운 오답이다.
+해설: hardy는 형용사 "강인한"으로, 추위나 고생을 잘 견딘다는 뜻이다. l이 들어간 hardly는 부사 "거의 ~않다"이다.
+예문: Goats are hardy animals that can live on very little food. / 염소는 아주 적은 먹이로도 살 수 있는 강인한 동물이다.
+--------------------------------------------------------------------
+그룹 g_0725 | content / contend | 원인 pos
+혼동 이유: intent/intend, extent/extend처럼 t와 d 한 글자 차이다. content는 형용사 "만족하는"(명사로는 "내용"), contend는 동사 "주장하다"이다.
+비교: content = 형용사: 만족하는 (명사로는 "내용") / contend = 동사: 주장하다 (with/for와 쓰면 "겨루다")
+
+[q_0725_c1] 빈칸 · advanced
+문제: Some scientists ____ that the drug does more harm than good.
+번역: 일부 과학자들은 그 약이 득보다 실이 많다고 주장한다.
+  ★1. contend — 정답. 주어 뒤 동사 자리이고 contend that ~은 "~라고 주장하다"이다.
+   2. content — 형용사 "만족하는"이나 명사 "내용"이라 that절을 받아 "주장하다"의 뜻이 되지 않는다.
+   3. contempt — 철자가 닮은 명사 "경멸"이라 주어 뒤 동사 자리에 맞지 않는다.
+   4. contain — 철자가 닮은 "포함하다"라서 that절을 받아 과학자의 의견을 나타내지 못한다.
+해설: 주어 Some scientists 뒤 동사 자리이고, that절은 과학자들의 의견이다. "주장하다"는 d로 끝나는 contend이고, content는 "만족하는, 내용"이다.
+
+[q_0725_m1] 뜻 고르기 · advanced
+문제: contend
+  ★1. 주장하다 — 정답. contend that ~은 "~라고 주장하다"이다.
+   2. 만족하는 — t로 끝나는 형용사 content의 뜻이다.
+   3. 경멸 — 철자가 닮은 contempt(경멸)에서 떠올리기 쉬운 오답이다.
+   4. 포함하다 — 철자가 닮은 contain(포함하다)에서 떠올리기 쉬운 오답이다.
+해설: contend는 동사 "주장하다"이다. contend with/for로 쓰면 "겨루다"가 된다. t로 끝나는 content는 형용사 "만족하는", 명사로는 "내용"이다.
+예문: The lawyer contended that her client was innocent. / 변호사는 의뢰인이 무죄라고 주장했다.

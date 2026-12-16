@@ -1,0 +1,193 @@
+{
+  "id": "g_0701",
+  "title": "resilient / resistant",
+  "members": [
+    "w_resilient#s1",
+    "w_resistant#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 re-로 시작하고 \"버티는\"으로 외우기 쉽다. resilient는 꺾여도 다시 일어서는 것이고, resistant는 맞서서 받아들이지 않는 것이다.",
+  "comparison": [
+    {
+      "member": "w_resilient#s1",
+      "point": "충격을 받아도 빨리 원래대로 돌아오는"
+    },
+    {
+      "member": "w_resistant#s1",
+      "point": "변화나 요구에 맞서 받아들이지 않는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0701_m1",
+      "type": "meaning_choice",
+      "target": "w_resilient#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "회복력이 강한",
+          "isAnswer": true,
+          "from": "w_resilient#s1",
+          "rationale": "정답. 어려움을 겪어도 빨리 원래대로 돌아오는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "저항하는",
+          "isAnswer": false,
+          "from": "w_resistant#s1",
+          "rationale": "resistant의 뜻이다. resilient에는 반대하고 맞선다는 뜻이 없다."
+        },
+        {
+          "id": "c",
+          "text": "단호한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 resolute의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "남아 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 residual의 뜻이다."
+        }
+      ],
+      "explanation": "resilient는 충격이나 어려움을 겪은 뒤 빨리 원래대로 돌아오는 것이다. 변화나 요구에 맞서 반대하는 것은 resistant다.",
+      "example": {
+        "en": "Children are often resilient and bounce back quickly from setbacks.",
+        "ko": "아이들은 회복력이 강해 좌절을 겪어도 금세 털고 일어나는 경우가 많다.",
+        "surface": "resilient"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0701_m2",
+      "type": "meaning_choice",
+      "target": "w_resistant#s1",
+      "context": "Many residents are resistant to the plan to build a new airport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "저항하는",
+          "isAnswer": true,
+          "from": "w_resistant#s1",
+          "rationale": "정답. 변화나 계획에 맞서 받아들이지 않는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "회복력이 강한",
+          "isAnswer": false,
+          "from": "w_resilient#s1",
+          "rationale": "resilient의 뜻이다. 새 공항 계획에 대한 주민의 태도를 나타내지 못한다."
+        },
+        {
+          "id": "c",
+          "text": "관련 있는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 relevant의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "거주하는",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "문장 속 residents와 철자가 닮은 resident의 뜻이다."
+        }
+      ],
+      "explanation": "문장에서 resistant to the plan은 계획에 반대하며 받아들이지 않는다는 뜻이다. 어려움을 겪고 다시 일어서는 것은 resilient다.",
+      "example": {
+        "en": "Some employees are resistant to any change in their routine.",
+        "ko": "일부 직원은 일과가 조금이라도 바뀌는 것에 저항한다.",
+        "surface": "resistant"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0701_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0701_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

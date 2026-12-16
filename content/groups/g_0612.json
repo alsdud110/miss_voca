@@ -1,0 +1,205 @@
+{
+  "id": "g_0612",
+  "title": "prescribe / proscribe",
+  "members": [
+    "w_prescribe#s1",
+    "w_proscribe#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-scribe(쓰다)는 같고 앞만 pre-/pro-로 다르다. pre-(미리) 써 주면 prescribe \"처방하다\", pro-(앞에) 써 내걸어 금하면 proscribe \"금지하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_prescribe#s1",
+      "point": "약·치료법을 정해 주다, 처방하다 (pre-)"
+    },
+    {
+      "member": "w_proscribe#s1",
+      "point": "어떤 행위를 금지하다 (pro-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0612_m1",
+      "type": "meaning_choice",
+      "target": "w_prescribe#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "처방하다",
+          "isAnswer": true,
+          "from": "w_prescribe#s1",
+          "rationale": "정답. 의사가 약이나 치료를 정해 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "금지하다",
+          "isAnswer": false,
+          "from": "w_proscribe#s1",
+          "rationale": "proscribe의 뜻이다. 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "묘사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "describe와 -scribe가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "구독하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "subscribe와 -scribe가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "prescribe는 \"처방하다\"다. pre-(미리)가 붙어 무엇을 할지 미리 정해 준다는 뜻이 된다. 한 글자 다른 proscribe는 \"금지하다\"다.",
+      "example": {
+        "en": "The doctor prescribed a mild painkiller for my headache.",
+        "ko": "의사는 두통에 순한 진통제를 처방했다.",
+        "surface": "prescribed"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0612_m2",
+      "type": "meaning_choice",
+      "target": "w_proscribe#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "금지하다",
+          "isAnswer": true,
+          "from": "w_proscribe#s1",
+          "rationale": "정답. 법이나 규칙으로 어떤 행위를 금한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "처방하다",
+          "isAnswer": false,
+          "from": "w_prescribe#s1",
+          "rationale": "prescribe의 뜻이다. pre-와 pro-가 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "묘사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "describe와 -scribe가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "(글자를) 새기다",
+          "isAnswer": false,
+          "from": "w_inscribe#s1",
+          "rationale": "inscribe의 뜻이다. -scribe가 같아 떠올리기 쉽다."
+        }
+      ],
+      "explanation": "proscribe는 \"금지하다\"다. 주로 법이나 규칙이 어떤 행위를 막을 때 쓴다. 철자가 거의 같은 prescribe는 \"처방하다\"다.",
+      "example": {
+        "en": "The club rules proscribe smoking anywhere on the grounds.",
+        "ko": "클럽 규칙은 구내 어디서든 흡연을 금지한다.",
+        "surface": "proscribe"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0612_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "혼동 이유의 \"proscribe는 반대로\" 표현을 pro-(앞에) 써 내건다는 어원으로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 혼동 이유의 \"proscribe는 반대로\" 표현을 pro-(앞에) 써 내건다는 어원으로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0612_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "혼동 이유의 \"proscribe는 반대로\" 표현을 pro-(앞에) 써 내건다는 어원으로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 혼동 이유의 \"proscribe는 반대로\" 표현을 pro-(앞에) 써 내건다는 어원으로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

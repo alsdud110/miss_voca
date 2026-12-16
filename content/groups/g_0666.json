@@ -1,0 +1,213 @@
+{
+  "id": "g_0666",
+  "title": "wreak / sustain",
+  "members": [
+    "w_wreak#s1",
+    "w_sustain#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 피해·부상 이야기에 나와 \"입히다\"와 \"입다\"가 섞이기 쉽다. wreak는 남에게 혼란·피해·복수를 가하는 쪽(wreak havoc, wreak revenge), sustain은 부상·피해를 당하는 쪽(sustain injuries)이다.",
+  "comparison": [
+    {
+      "member": "w_wreak#s1",
+      "point": "혼란·피해·복수를 가하다 (wreak havoc/revenge)"
+    },
+    {
+      "member": "w_sustain#s1",
+      "point": "부상·피해를 입다, 당하다 (sustain injuries)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0666_c1",
+      "type": "cloze_choice",
+      "target": "w_wreak#s1",
+      "stem": {
+        "en": "He swore he would ____ revenge on the men who burned his village.",
+        "ko": "그는 마을을 불태운 자들에게 복수하겠다고 맹세했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "wreak",
+          "isAnswer": true,
+          "from": "w_wreak#s1",
+          "rationale": "정답. wreak revenge on은 \"~에게 복수하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "sustain",
+          "isAnswer": false,
+          "from": "w_sustain#s1",
+          "rationale": "부상·피해를 \"입는\" 쪽이라 revenge on과 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "wage",
+          "isAnswer": false,
+          "from": "w_wage#s2",
+          "rationale": "war·campaign과 짝지어 \"벌이다\"라서 revenge와는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "levy",
+          "isAnswer": false,
+          "from": "w_levy#s1",
+          "rationale": "세금을 \"부과하다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "revenge on과 짝지어 \"복수하다\"가 되는 동사는 wreak다. 피해를 \"입는\" 쪽인 sustain과 방향이 반대다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0666_c2",
+      "type": "cloze_choice",
+      "target": "w_sustain#s1",
+      "stem": {
+        "en": "Two firefighters ____ minor injuries while fighting the blaze.",
+        "ko": "소방관 두 명이 불을 끄다가 가벼운 부상을 입었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sustained",
+          "isAnswer": true,
+          "from": "w_sustain#s1",
+          "rationale": "정답. sustain injuries는 \"부상을 입다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "wreaked",
+          "isAnswer": false,
+          "from": "w_wreak#s1",
+          "rationale": "남에게 피해를 \"입히는\" 쪽이라 injuries와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "harbored",
+          "isAnswer": false,
+          "from": "w_harbor#s1",
+          "rationale": "의심·원한(또는 병균)을 \"품다\"라서 부상을 입는다는 뜻으로는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "posed",
+          "isAnswer": false,
+          "from": "w_pose#s1",
+          "rationale": "위협이 \"되다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "부상을 \"입다\"는 sustain injuries다. 남에게 피해를 입히는 wreak와 헷갈리지 않는다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0666_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: levy는 세금·부담금 부과와 관련된 동사로 복수를 맹세하는 문맥에서 쉽게 탈락한다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0666_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: harbor는 감정 외에도 질병이나 병원체 등을 몸속에 지니다라는 뜻이 있으므로 의심·원한을 품는다는 설명만으로 용법을 한정하기 어렵다. / W: posed는 소방관이 가벼운 부상을 입는 장면에서 쉽게 탈락한다.",
+          "response": "일부: X4 harbor 해설에 병균을 품다 뜻을 넣고 부상에는 안 쓴다고 고침. W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "harbor 해설 보완"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: harbor 해설 보완"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

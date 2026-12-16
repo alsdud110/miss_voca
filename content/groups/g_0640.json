@@ -1,0 +1,205 @@
+{
+  "id": "g_0640",
+  "title": "become / go",
+  "members": [
+    "w_become#s1",
+    "w_go#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"되다\"로 옮겨진다. 직업·신분이 되는 것은 become, 일이 \"잘못되다\"는 go wrong으로 짝을 짓는다.",
+  "comparison": [
+    {
+      "member": "w_become#s1",
+      "point": "become a doctor: 의사가 되다"
+    },
+    {
+      "member": "w_go#s2",
+      "point": "go wrong: 일이 잘못되다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0640_c1",
+      "type": "cloze_choice",
+      "target": "w_become#s1",
+      "stem": {
+        "en": "She wants to ____ a doctor when she grows up.",
+        "ko": "그녀는 커서 의사가 되고 싶어 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "become",
+          "isAnswer": true,
+          "from": "w_become#s1",
+          "rationale": "정답. 직업을 갖게 되는 것은 become a doctor라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "go",
+          "isAnswer": false,
+          "from": "w_go#s2",
+          "rationale": "\"되다\"로 옮기는 go wrong에서 온 함정이다. go a doctor라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "turn",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"변하다\"에서 온 함정이다. turn은 a doctor처럼 관사 붙은 직업 명사를 바로 받지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "come",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"오다\"라서 의사가 된다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "커서 어떤 직업을 갖게 되는 것은 become이다. go도 \"되다\"로 옮겨지지만 go wrong처럼 상태 변화에 쓰고 직업 명사와 짝을 짓지 않는다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0640_c2",
+      "type": "cloze_choice",
+      "target": "w_go#s2",
+      "stem": {
+        "en": "Everything ____ wrong on my first day at the new school.",
+        "ko": "새 학교 첫날에 모든 게 잘못됐다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "went",
+          "isAnswer": true,
+          "from": "w_go#s2",
+          "rationale": "정답. 일이 잘못되는 것은 go wrong이라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "became",
+          "isAnswer": false,
+          "from": "w_become#s1",
+          "rationale": "\"되다\"에서 온 함정이다. 일이 계획대로 안 풀린다는 뜻으로는 become wrong이라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "got",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"되다\"로 옮기는 get angry에서 온 함정이다. 일이 잘못된다는 뜻으로 get wrong이라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "turned",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"변하다\"에서 온 함정이다. 일이 잘못된다는 뜻으로는 turn wrong이라고 하지 않는다."
+        }
+      ],
+      "explanation": "일이 \"잘못되다(계획대로 안 풀리다)\"는 go wrong으로 굳어 있다. become은 a doctor처럼 직업·신분이 될 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0640_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0640_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: become wrong은 이전에 옳았던 것이 틀리거나 부적절하게 되는 뜻으로 쓸 수 있다. turn wrong도 잘못된 방향으로 변한다는 용례가 있다. 두 표현 자체를 부정하면 안 된다.",
+          "response": "반영: become/turn wrong 해설을 \"일이 잘못된다는 뜻으로는\"으로 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "became·turned 해설과 해설을 \"일이 계획대로 안 풀린다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: became·turned 해설과 해설을 \"일이 계획대로 안 풀린다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

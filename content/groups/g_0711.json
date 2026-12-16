@@ -1,0 +1,206 @@
+{
+  "id": "g_0711",
+  "title": "resign / retire",
+  "members": [
+    "w_resign#s1",
+    "w_retire#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"그만두다\"라 헷갈린다. resign은 지금 자리를 스스로 내놓는 것이고, retire는 나이 등으로 일하는 생활을 마치는 것이다.",
+  "comparison": [
+    {
+      "member": "w_resign#s1",
+      "point": "지금 맡은 자리·회사를 스스로 그만두다"
+    },
+    {
+      "member": "w_retire#s1",
+      "point": "나이 등으로 일하는 생활을 마치다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0711_m1",
+      "type": "meaning_choice",
+      "target": "w_resign#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "사직하다",
+          "isAnswer": true,
+          "from": "w_resign#s1",
+          "rationale": "정답. 맡은 자리나 회사를 스스로 그만두는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "은퇴하다",
+          "isAnswer": false,
+          "from": "w_retire#s1",
+          "rationale": "retire의 뜻이다. resign은 일을 아예 끝낸다는 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "지정하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 assign의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "설계하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 design의 뜻이다."
+        }
+      ],
+      "explanation": "resign은 맡은 자리나 회사를 스스로 내놓고 나오는 것으로, 그 뒤 다른 곳에서 일할 수도 있다. 나이 등으로 일하는 생활을 마치는 것은 retire다.",
+      "example": {
+        "en": "She resigned after a disagreement with the board.",
+        "ko": "그녀는 이사회와 의견이 맞지 않아 사직했다.",
+        "surface": "resigned"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0711_c1",
+      "type": "cloze_choice",
+      "target": "w_resign#s1",
+      "stem": {
+        "en": "At 32, he ____ from the company after a fight with his boss and joined a rival firm a week later.",
+        "ko": "서른두 살에 그는 상사와 다툰 뒤 회사를 사직했고, 일주일 뒤 경쟁사에 들어갔다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "resigned",
+          "isAnswer": true,
+          "from": "w_resign#s1",
+          "rationale": "정답. 다툰 뒤 스스로 회사를 그만둔 것이다."
+        },
+        {
+          "id": "b",
+          "text": "retired",
+          "isAnswer": false,
+          "from": "w_retire#s1",
+          "rationale": "나이 등으로 일하는 생활을 마친다는 뜻이라, 서른두 살에 다툰 뒤 일주일 만에 경쟁사로 옮긴 상황과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "assigned",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"배정하다\"라 from the company와 뜻이 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "designed",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"설계하다\"라 문장 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "after a fight with his boss와 joined a rival firm이 단서다. 다툰 뒤 회사를 스스로 그만두고 다른 곳으로 옮기는 것은 resign이다. retire는 보통 나이 등으로 일하는 생활을 마치는 것이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0711_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0711_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: retire from the company는 특정 회사에서 퇴직한다는 뜻으로도 쓰이며 이후 다른 회사에 재취업할 수 있다. 일주일 뒤 경쟁사에 들어간다는 내용과 논리적으로 양립한다.; X4: retire가 이후의 모든 경제활동 종료를 필수적으로 뜻하는 것처럼 설명했다.",
+          "response": "반영: 나이 단서 추가, 해설 완화"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: retire를 배제하기 쉽게 \"At 32\"를 넣고 retire 해설의 단정을 \"보통\"으로 완화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: retire를 배제하기 쉽게 \"At 32\"를 넣고 retire 해설의 단정을 \"보통\"으로 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": "g_0621",
+  "title": "inhibit / prohibit / exhibit",
+  "members": [
+    "w_inhibit#s1",
+    "w_prohibit#s1",
+    "w_exhibit#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-hibit(붙잡다)은 같고 앞만 다르다. in-(안에) 붙잡아 두면 inhibit \"억제하다\", pro-(앞에서) 막으면 prohibit \"금지하다\", ex-(밖으로) 내놓으면 exhibit \"전시하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_inhibit#s1",
+      "point": "성장·활동을 억누르다 (in-)"
+    },
+    {
+      "member": "w_prohibit#s1",
+      "point": "법·규칙으로 하지 못하게 하다 (pro-)"
+    },
+    {
+      "member": "w_exhibit#s1",
+      "point": "작품 등을 밖에 내놓아 보이다 (ex-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0621_m1",
+      "type": "meaning_choice",
+      "target": "w_inhibit#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "억제하다",
+          "isAnswer": true,
+          "from": "w_inhibit#s1",
+          "rationale": "정답. 성장이나 활동을 억누른다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "전시하다",
+          "isAnswer": false,
+          "from": "w_exhibit#s1",
+          "rationale": "exhibit의 뜻이다. -hibit이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "거주하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "inhabit과 철자가 닮아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "물려받다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "inherit과 in-이 같고 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "inhibit은 \"억제하다\"다. 성장, 반응, 행동을 억누를 때 쓴다. 앞만 다른 exhibit은 \"전시하다\", prohibit은 \"금지하다\"다.",
+      "example": {
+        "en": "Cold weather inhibits the growth of these plants.",
+        "ko": "추운 날씨는 이 식물들의 성장을 억제한다.",
+        "surface": "inhibits"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0621_m2",
+      "type": "meaning_choice",
+      "target": "w_prohibit#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "금지하다",
+          "isAnswer": true,
+          "from": "w_prohibit#s1",
+          "rationale": "정답. 법이나 규칙으로 하지 못하게 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "(감정·행동을) 억누르다",
+          "isAnswer": false,
+          "from": "w_inhibit#s1",
+          "rationale": "inhibit의 뜻이다. -hibit이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "전시하다",
+          "isAnswer": false,
+          "from": "w_exhibit#s1",
+          "rationale": "exhibit의 뜻이다. -hibit이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "거주하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "inhabit과 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "prohibit은 \"금지하다\"다. 주로 법이나 규칙이 주어로 온다. 앞만 다른 inhibit은 \"억제하다\"다.",
+      "example": {
+        "en": "The law prohibits selling alcohol to anyone under 19.",
+        "ko": "법은 19세 미만에게 술을 파는 것을 금지한다.",
+        "surface": "prohibits"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0621_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0621_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: prohibit에는 법적으로 금지하는 뜻 외에 어떤 일을 막거나 저해한다는 뜻도 있다. prohibit the growth of bacteria처럼 성장을 억제한다는 의미로 쓰일 수 있어 2번과 겹친다.",
+          "response": "반영: 오답을 \"(감정·행동을) 억누르다\"로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "prohibit의 \"막다·저해하다\" 뜻과 겹쳐 inhibit 오답을 \"(감정·행동을) 억누르다\"로 바꿈"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: prohibit의 \"막다·저해하다\" 뜻과 겹쳐 inhibit 오답을 \"(감정·행동을) 억누르다\"로 바꿈"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "id": "g_0653",
+  "title": "raise / carry",
+  "members": [
+    "w_raise#s2",
+    "w_carry#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로는 \"손을 들다\", \"짐을 들다\"가 모두 \"들다\"다. 영어는 손을 위로 올리는 것은 raise, 물건을 들고 옮기는 것은 carry로 갈린다.",
+  "comparison": [
+    {
+      "member": "w_raise#s2",
+      "point": "raise your hand: 손을 들다(위로 올리다)"
+    },
+    {
+      "member": "w_carry#s1",
+      "point": "carry a box: 짐을 들고 나르다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0653_c1",
+      "type": "cloze_choice",
+      "target": "w_raise#s2",
+      "stem": {
+        "en": "If you know the answer, please ____ your hand.",
+        "ko": "답을 알면 손을 들어 주세요."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "raise",
+          "isAnswer": true,
+          "from": "w_raise#s2",
+          "rationale": "정답. raise your hand는 \"손을 들다\"다."
+        },
+        {
+          "id": "b",
+          "text": "carry",
+          "isAnswer": false,
+          "from": "w_carry#s1",
+          "rationale": "짐을 \"들고 나르다\"라서 손을 드는 데는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "take",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "take someone's hand는 누군가의 손을 \"잡다\"라서 손을 위로 든다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "give",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"주다\"라서 손을 든다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "손을 \"들다\"는 raise your hand다. 같은 \"들다\"라도 물건을 들고 옮기는 것은 carry다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0653_c2",
+      "type": "cloze_choice",
+      "target": "w_carry#s1",
+      "stem": {
+        "en": "Can you help me ____ these heavy boxes to the car?",
+        "ko": "이 무거운 상자들을 차까지 들고 가는 것 좀 도와줄래?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "carry",
+          "isAnswer": true,
+          "from": "w_carry#s1",
+          "rationale": "정답. carry는 물건을 들고 옮긴다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "raise",
+          "isAnswer": false,
+          "from": "w_raise#s2",
+          "rationale": "위로 \"올리다\"라서 차까지 옮긴다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "give",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"주다\"라서 to the car와 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hold",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"들고 있다\"일 뿐 옮긴다는 뜻이 없어 to the car와 맞지 않는다."
+        }
+      ],
+      "explanation": "짐을 들고 옮기는 것은 carry다. 같은 \"들다\"라도 손을 위로 드는 것은 raise your hand다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0653_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: take your hand에서 your는 상대방의 손을 가리키지만 이 명령문의 생략된 주어도 you이므로 남의 손을 잡는다는 해설을 그대로 적용할 수 없다. 남의 손을 잡는다는 일반적인 표현은 take someone's hand다.",
+          "response": "반영: take 해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "take 해설을 \"take someone's hand는 손을 잡다\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: take 해설을 \"take someone's hand는 손을 잡다\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0653_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: 차까지 드는 것은 이동 의미가 분명하지 않아 한국어가 어색하다. / W: give는 무생물인 차를 수령인으로 삼는 해석이 되어 쉽게 제거된다.",
+          "response": "일부: 번역 수정(들다를 살려 \"들고 가는\"). give W는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "번역을 \"차까지 들고 가는\"으로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 번역을 \"차까지 들고 가는\"으로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

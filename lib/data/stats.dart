@@ -70,6 +70,18 @@ class Stats extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// 설정 > 성적표 초기화.
+  Future<void> clear() async {
+    for (final t in [...byCause.values, ...byDifficulty.values]) {
+      t
+        ..total = 0
+        ..correct = 0;
+    }
+    days.clear();
+    notifyListeners();
+    await (await SharedPreferences.getInstance()).remove(_key);
+  }
+
   Future<void> record(
     Cause cause,
     Difficulty difficulty, {

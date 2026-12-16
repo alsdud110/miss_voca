@@ -1,0 +1,219 @@
+{
+  "id": "g_0683",
+  "title": "stem / avert",
+  "members": [
+    "w_stem#s1",
+    "w_avert#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"막다\"로 옮겨진다. stem은 이미 흐르거나 번지고 있는 것을 \"막다, 저지하다\"(stem the flow, stem the spread), avert는 재난·위기가 일어나기 전에 \"막다, 피하다\"(avert a disaster)이다.",
+  "comparison": [
+    {
+      "member": "w_stem#s1",
+      "point": "이미 진행 중인 흐름·확산을 막다 (stem the flow)"
+    },
+    {
+      "member": "w_avert#s1",
+      "point": "재난·위기가 일어나기 전에 막다 (avert a disaster)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0683_c1",
+      "type": "cloze_choice",
+      "target": "w_stem#s1",
+      "stem": {
+        "en": "The nurse pressed a towel to the cut to ____ the flow of blood.",
+        "ko": "간호사는 피를 멎게 하려고 상처에 수건을 대고 눌렀다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "stem",
+          "isAnswer": true,
+          "from": "w_stem#s1",
+          "rationale": "정답. stem the flow는 \"흐름을 막다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "avert",
+          "isAnswer": false,
+          "from": "w_avert#s1",
+          "rationale": "재난·위기가 일어나지 않게 \"막다\"라서 the flow와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "garner",
+          "isAnswer": false,
+          "from": "w_garner#s1",
+          "rationale": "지지·관심을 \"얻다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "reap",
+          "isAnswer": false,
+          "from": "w_reap#s1",
+          "rationale": "이익을 \"거두다\"라서 피의 흐름과 쓰지 않는다."
+        }
+      ],
+      "explanation": "the flow of blood와 짝지어 \"흐름을 막다\"는 stem이다. avert는 disaster·crisis와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0683_c2",
+      "type": "cloze_choice",
+      "target": "w_avert#s1",
+      "stem": {
+        "en": "The pilot's quick thinking narrowly ____ a disaster.",
+        "ko": "조종사의 재빠른 판단 덕에 아슬아슬하게 참사를 막았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "averted",
+          "isAnswer": true,
+          "from": "w_avert#s1",
+          "rationale": "정답. avert a disaster는 \"참사를 막다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "stemmed",
+          "isAnswer": false,
+          "from": "w_stem#s1",
+          "rationale": "이미 진행 중인 흐름·확산을 \"막다\"라서, 일어나기 전의 a disaster를 피했다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "mounted",
+          "isAnswer": false,
+          "from": "w_mount#s1",
+          "rationale": "캠페인을 \"벌이다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "cemented",
+          "isAnswer": false,
+          "from": "w_cement#s1",
+          "rationale": "관계를 \"굳히다\"라서 disaster와 쓰지 않는다."
+        }
+      ],
+      "explanation": "일어날 뻔한 disaster를 \"막다, 피하다\"는 avert다. stem은 the flow·the spread처럼 이미 진행 중인 것을 막을 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0683_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: ‘상처에 수건을 눌렀다’는 한국어가 어색하다. 수건을 상처에 대고 압박했다는 의미다. / W: garner와 reap은 출혈을 막는 처치와 의미상 거리가 멀어 쉽게 제거된다.",
+          "response": "일부: X7 번역 수정. W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "번역 수정(X7), 영어 pressed a towel on → to, 그룹 혼동 이유에서 stem을 진행 중인 흐름·확산 억제로 넓힘"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 번역 수정(X7), 영어 pressed a towel on → to, 그룹 혼동 이유에서 stem을 진행 중인 흐름·확산 억제로 넓힘"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0683_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: stem은 유체나 사람의 흐름 외에도 stem inflation, stem the spread of disease처럼 진행 중인 현상을 억제한다는 뜻으로 쓰인다. 흐르는 것에만 초점을 둔 해설은 두 동사의 실제 차이를 충분히 설명하지 못한다. / W: mounted와 cemented는 참사를 가까스로 막았다는 문맥에서 쉽게 제거된다.",
+          "response": "일부: X4 반영(stem은 진행 중인 흐름·확산을 막고 avert는 일어나기 전에 막는다로 고침). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "stem 해설·그룹 혼동 이유를 진행 중인 현상 억제로 고침(X4)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: stem 해설·그룹 혼동 이유를 진행 중인 현상 억제로 고침(X4)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

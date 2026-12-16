@@ -1,0 +1,213 @@
+{
+  "id": "g_0665",
+  "title": "beat / run",
+  "members": [
+    "w_beat#s3",
+    "w_run#s5"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어 \"뛰다\"는 run으로 외우지만 심장이 \"뛰다\"는 beat다. 거꾸로 run은 콧물이 \"흐르다\"에도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_beat#s3",
+      "point": "My heart beats.: 심장이 뛰다"
+    },
+    {
+      "member": "w_run#s5",
+      "point": "My nose is running.: 콧물이 흐르다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0665_c1",
+      "type": "cloze_choice",
+      "target": "w_beat#s3",
+      "stem": {
+        "en": "My heart ____ fast when I went up on stage.",
+        "ko": "무대에 올라가자 심장이 빠르게 뛰었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "beat",
+          "isAnswer": true,
+          "from": "w_beat#s3",
+          "rationale": "정답. 심장이 \"뛰다\"는 beat다."
+        },
+        {
+          "id": "b",
+          "text": "ran",
+          "isAnswer": false,
+          "from": "w_run#s5",
+          "rationale": "\"뛰다\"를 run으로 옮긴 오답이다. 심장에는 run을 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "hit",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"치다\"라서 심장이 뛴다는 뜻으로는 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "kicked",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "kick은 심장이 순간 쿵 하는 느낌에나 쓰고, 빠르게 뛴다는 뜻으로는 beat를 쓴다."
+        }
+      ],
+      "explanation": "심장이 \"뛰다\"는 beat다. 한국어 \"뛰다\"에 끌려 run을 쓰기 쉽다. run은 오히려 콧물이 흐를 때 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0665_c2",
+      "type": "cloze_choice",
+      "target": "w_run#s5",
+      "stem": {
+        "en": "My nose is ____ because I have a bad cold.",
+        "ko": "감기가 심해서 콧물이 흐른다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "running",
+          "isAnswer": true,
+          "from": "w_run#s5",
+          "rationale": "정답. My nose is running은 \"콧물이 흐른다\"다."
+        },
+        {
+          "id": "b",
+          "text": "beating",
+          "isAnswer": false,
+          "from": "w_beat#s3",
+          "rationale": "심장이 \"뛰다\"에 쓰고 코와는 짝이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "walking",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"걷다\"라서 콧물이 흐른다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "falling",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"떨어지다\"로 떠올리기 쉽지만 코가 주어일 때는 쓰지 않는다."
+        }
+      ],
+      "explanation": "콧물이 \"흐르다\"는 my nose is running이다. 주어가 콧물이 아니라 코(nose)인 점도 다르다. 심장이 뛸 때는 beat를 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0665_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: one's heart kicked는 놀람이나 긴장 등으로 심장이 갑자기 세게 뛰었다는 뜻의 서술 표현으로 쓰인다. kicked를 단순히 ‘차다’로만 풀이해 심장 박동에는 쓰지 않는다고 단정하면 부정확하다.",
+          "response": "반영: kicked 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "kicked 해설을 \"순간 쿵 하는 느낌에나 쓴다\"로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: kicked 해설을 \"순간 쿵 하는 느낌에나 쓴다\"로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0665_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: walking은 콧물이 흐른다는 뜻과 연결되는 단서가 전혀 없고 코가 걷는다는 해석도 비현실적이어서 즉시 제거된다.",
+          "response": "미반영: walking W는 뜻으로 지워지는 오답이라 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

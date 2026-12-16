@@ -1,0 +1,427 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0804 | indolent / insolent | 원인 spelling
+혼동 이유: indolent와 insolent는 세 번째 글자 d와 s만 다르다. indolent는 '게으른', insolent는 '무례한'이다.
+비교: indolent = 형용사: 게으른, 나태한 / insolent = 형용사: (윗사람에게) 무례한, 건방진
+
+[q_0804_m1] 뜻 고르기 · advanced
+문제: indolent
+  ★1. 게으른 — 정답. 힘든 일을 피하고 빈둥거리는 성질이다.
+   2. 무례한 — d 대신 s가 들어간 insolent의 뜻이다.
+   3. 관대한 — 철자가 닮은 indulgent(관대한)에서 떠올리기 쉬운 오답이다.
+   4. 지급 불능의 — 철자가 닮은 insolvent(지급 불능의)에서 떠올리기 쉬운 오답이다.
+해설: indolent는 일하기 싫어하고 빈둥거리는 '게으른'이다. 세 번째 글자만 s로 바꾼 insolent는 '무례한'이다.
+예문: The indolent clerk let the unanswered letters pile up for weeks. / 게으른 직원은 답장하지 않은 편지를 몇 주 동안 쌓아 두었다.
+
+[q_0804_m2] 뜻 고르기 · advanced
+문제: insolent
+  ★1. 무례한 — 정답. 윗사람에게 건방지고 버릇없이 구는 태도다.
+   2. 게으른 — s 대신 d가 들어간 indolent의 뜻이다.
+   3. 용해되지 않는 — insol-까지 철자가 같은 insoluble(용해되지 않는)에서 떠올리기 쉬운 오답이다.
+   4. 지급 불능의 — insol-까지 철자가 같은 insolvent(지급 불능의)에서 떠올리기 쉬운 오답이다.
+해설: insolent는 윗사람에게 건방지고 버릇없이 구는 '무례한'이다. s 대신 d가 들어간 indolent는 '게으른'이다.
+예문: The insolent student smirked and talked back to the principal. / 그 무례한 학생은 히죽거리며 교장에게 말대꾸했다.
+--------------------------------------------------------------------
+그룹 g_0805 | insidious / invidious | 원인 spelling
+혼동 이유: insidious와 invidious는 세 번째 글자 s와 v만 다르다. insidious는 눈에 띄지 않게 '서서히 퍼지는', invidious는 반감을 사는 '불공평한'이다.
+비교: insidious = 형용사: 눈에 띄지 않게 서서히 퍼지는, 은밀히 해로운 / invidious = 형용사: 차별적이어서 반감을 사는, 불공평한
+
+[q_0805_m1] 뜻 고르기 · advanced
+문제: insidious
+  ★1. 서서히 퍼지는 — 정답. 처음엔 드러나지 않다가 조금씩 해를 키우는 것이다.
+   2. 불공평한 — s 대신 v가 들어간 invidious의 뜻이다.
+   3. 통찰력 있는 — 앞 철자 ins-가 같은 insightful(통찰력 있는)에서 떠올리기 쉬운 오답이다.
+   4. 내부의 — 앞부분 insid-가 inside(안쪽)와 닮아 떠올리기 쉬운 오답이다.
+해설: insidious는 처음엔 눈에 띄지 않다가 조금씩 해를 키우는 '서서히 퍼지는'이다. s를 v로 바꾼 invidious는 '불공평한'이다.
+예문: Inflation is insidious, slowly eating away at people's savings. / 인플레이션은 서서히 퍼지며 사람들의 저축을 조금씩 갉아먹는다.
+
+[q_0805_c1] 빈칸 · advanced
+문제: Praising one child in front of the others is ____: it seems unfair and breeds resentment.
+번역: 다른 아이들 앞에서 한 아이만 칭찬하는 것은 불공평한 일이다. 공정해 보이지 않아 반감을 낳는다.
+  ★1. invidious — 정답. invidious는 차별적이어서 반감을 사는 '불공평한'이다.
+   2. insidious — 철자가 닮은 insidious는 '서서히 퍼지는'이라 '불공평해 보여 반감을 산다'는 설명과 맞지 않는다.
+   3. envious — envious는 '부러워하는'이라 사람의 감정을 나타낸다. 칭찬하는 행동을 설명하는 이 자리에는 맞지 않는다.
+   4. invincible — in-v-로 시작하는 invincible은 '무적의'라 이 문장의 뜻과 맞지 않는다.
+해설: 불공평해 보여 반감을 사는 일은 invidious다. 철자가 닮은 insidious는 '눈에 띄지 않게 서서히 퍼지는'이다.
+--------------------------------------------------------------------
+그룹 g_0806 | imprudent / impudent | 원인 spelling
+혼동 이유: imprudent와 impudent는 r 하나 차이다. imprudent는 prudent(신중한)의 반대인 '경솔한', impudent는 '뻔뻔한'이다.
+비교: imprudent = 형용사: 경솔한, 현명하지 못한(prudent의 반대) / impudent = 형용사: 뻔뻔한, 무례한
+
+[q_0806_m1] 뜻 고르기 · advanced
+문제: impudent
+  ★1. 뻔뻔한 — 정답. 부끄러운 줄 모르고 무례하게 구는 태도다.
+   2. 경솔한 — r이 들어간 imprudent의 뜻이다.
+   3. 무력한 — im-으로 시작하고 -ent로 끝나는 impotent(무력한)에서 떠올리기 쉬운 오답이다.
+   4. 참을성 없는 — imp-로 시작하는 impatient(참을성 없는)에서 떠올리기 쉬운 오답이다.
+해설: impudent는 부끄러운 줄 모르고 무례하게 구는 '뻔뻔한'이다. r이 들어간 imprudent는 '경솔한'이다.
+예문: The impudent boy laughed out loud while the teacher was scolding him. / 그 뻔뻔한 소년은 선생님이 꾸짖는 동안 소리 내어 웃었다.
+
+[q_0806_m2] 뜻 고르기 · advanced
+문제: imprudent
+  ★1. 경솔한 — 정답. 앞일을 따져 보지 않아 현명하지 못한 것이다.
+   2. 뻔뻔한 — r이 빠진 impudent의 뜻이다.
+   3. 불순한 — imp-로 시작하는 impure(불순한)에서 떠올리기 쉬운 오답이다.
+   4. 무력한 — im-으로 시작하고 -ent로 끝나는 impotent(무력한)에서 떠올리기 쉬운 오답이다.
+해설: imprudent는 prudent(신중한)에 im-이 붙어 앞일을 생각하지 않는 '경솔한'이다. r이 빠진 impudent는 '뻔뻔한'이다.
+예문: It would be imprudent to put all your savings into a single stock. / 저축한 돈을 전부 한 종목에 넣는 것은 경솔한 일이다.
+--------------------------------------------------------------------
+그룹 g_0807 | ordinance / ordnance | 원인 spelling
+혼동 이유: ordinance와 ordnance는 i 하나 차이다. ordinance는 '조례, 법령', ordnance는 대포·탄약 같은 '무기와 탄약'이다.
+비교: ordinance = 명사: 조례, 법령 / ordnance = 명사: 무기와 탄약, 군수품
+
+[q_0807_m1] 뜻 고르기 · advanced
+문제: ordnance
+  ★1. 무기와 탄약 — 정답. 대포·폭탄·탄약 같은 군수품을 통틀어 이른다.
+   2. 조례 — i가 들어간 ordinance의 뜻이다.
+   3. 명령 — 앞 철자가 같은 order(명령)에서 떠올리기 쉬운 오답이다.
+   4. 시련 — ord-로 시작하는 ordeal(시련)에서 떠올리기 쉬운 오답이다.
+해설: ordnance는 대포·폭탄·탄약 같은 '무기와 탄약'이다. i가 들어간 ordinance는 '조례, 법령'이다.
+예문: Bomb squads still find unexploded ordnance from the war. / 폭발물 처리반은 아직도 전쟁 때 터지지 않은 포탄을 찾아낸다.
+
+[q_0807_m2] 뜻 고르기 · advanced
+문제: ordinance
+  ★1. 조례 — 정답. 시·군 같은 지방 정부가 정한 규정이다.
+   2. 무기와 탄약 — i가 빠진 ordnance의 뜻이다.
+   3. 시련 — ord-로 시작하는 ordeal(시련)에서 떠올리기 쉬운 오답이다.
+   4. 장식품 — or-로 시작하고 -nament로 끝나 철자가 닮은 ornament(장식품)에서 떠올리기 쉬운 오답이다.
+해설: ordinance는 시·군 같은 지방 정부가 정한 규정인 '조례'다. i가 빠진 ordnance는 '무기와 탄약'이다.
+예문: A city ordinance bans smoking in public parks. / 시 조례는 공원에서 담배를 피우는 것을 금지한다.
+--------------------------------------------------------------------
+그룹 g_0808 | expiate / expatiate | 원인 spelling
+혼동 이유: expatiate는 expiate 가운데에 at이 더 들어간 철자다. expiate는 '속죄하다', expatiate는 '장황하게 늘어놓다'이다.
+비교: expiate = 동사: 속죄하다, 죄를 씻다 / expatiate = 동사: (expatiate on) 장황하게 늘어놓다
+
+[q_0808_m1] 뜻 고르기 · advanced
+문제: expiate
+  ★1. 속죄하다 — 정답. 잘못에 대한 대가를 치러 죄를 씻는 것이다.
+   2. 장황하게 늘어놓다 — 가운데에 at이 더 들어간 expatiate의 뜻이다.
+   3. 만료되다 — exp-로 시작하는 expire(만료되다)에서 떠올리기 쉬운 오답이다.
+   4. 추방하다 — 철자가 닮은 expatriate(국외로 추방하다)에서 떠올리기 쉬운 오답이다.
+해설: expiate는 잘못에 대한 대가를 치러 죄를 씻는 '속죄하다'다. 가운데에 at이 더 들어간 expatiate는 '장황하게 늘어놓다'이다.
+예문: He spent years trying to expiate his guilt over the accident. / 그는 그 사고에 대한 죄를 씻으려고 몇 년을 보냈다.
+
+[q_0808_m2] 뜻 고르기 · advanced
+문제: expatiate
+  ★1. 장황하게 늘어놓다 — 정답. 한 주제를 두고 길게 말하거나 쓰는 것이다.
+   2. 속죄하다 — at이 빠진 expiate의 뜻이다.
+   3. 추방하다 — 철자가 닮은 expatriate(국외로 추방하다)에서 떠올리기 쉬운 오답이다.
+   4. 신속히 처리하다 — exp-로 시작하는 expedite(신속히 처리하다)에서 떠올리기 쉬운 오답이다.
+해설: expatiate는 expatiate on ~ 형태로 어떤 주제를 길게 말하거나 쓰는 '장황하게 늘어놓다'이다. at이 빠진 expiate는 '속죄하다'다.
+예문: The professor expatiated on the topic for nearly two hours. / 교수는 그 주제를 두고 두 시간 가까이 장황하게 이야기했다.
+--------------------------------------------------------------------
+그룹 g_0809 | inveigh / inveigle | 원인 spelling
+혼동 이유: inveigh와 inveigle은 inveig-까지 같고 끝만 -h와 -le로 다르다. inveigh는 '맹렬히 비난하다', inveigle은 '감언이설로 꾀다'이다.
+비교: inveigh = 동사: (inveigh against) 맹렬히 비난하다 / inveigle = 동사: 감언이설로 꾀다, 꾀어서 ~하게 하다
+
+[q_0809_m1] 뜻 고르기 · advanced
+문제: inveigh
+  ★1. 맹렬히 비난하다 — 정답. inveigh against ~ 형태로 무엇을 거세게 비난하는 것이다.
+   2. 감언이설로 꾀다 — 끝이 -le인 inveigle의 뜻이다.
+   3. 조사하다 — inv-로 시작하는 investigate(조사하다)에서 떠올리기 쉬운 오답이다.
+   4. 무게를 재다 — 끝 철자 -eigh가 같은 weigh(무게를 재다)에서 떠올리기 쉬운 오답이다.
+해설: inveigh는 inveigh against ~ 형태로 '맹렬히 비난하다'이다. 끝이 -le인 inveigle은 '감언이설로 꾀다'이다.
+예문: Critics inveighed against the new tax for months. / 비평가들은 몇 달 동안 새 세금을 맹렬히 비난했다.
+
+[q_0809_m2] 뜻 고르기 · advanced
+문제: inveigle
+  ★1. 감언이설로 꾀다 — 정답. 달콤한 말이나 속임수로 꾀어 무엇을 하게 만드는 것이다.
+   2. 맹렬히 비난하다 — 끝이 -h인 inveigh의 뜻이다.
+   3. 활기를 북돋우다 — inv-로 시작하는 invigorate(활기를 북돋우다)에서 떠올리기 쉬운 오답이다.
+   4. 조사하다 — inv-로 시작하는 investigate(조사하다)에서 떠올리기 쉬운 오답이다.
+해설: inveigle은 달콤한 말이나 속임수로 꾀어 무엇을 하게 만드는 '감언이설로 꾀다'이다. 끝이 -h인 inveigh는 '맹렬히 비난하다'이다.
+예문: She inveigled her way into the party with a made-up story. / 그녀는 꾸며 낸 이야기로 사람들을 꾀어 파티에 들어갔다.
+--------------------------------------------------------------------
+그룹 g_0810 | flounder / founder | 원인 spelling
+혼동 이유: flounder와 founder는 l 하나 차이다. flounder는 '허우적거리다', 동사 founder는 '(배가) 침몰하다, (계획이) 실패하다'이다. 둘 다 일이 잘 안 풀리는 상황에 쓰여 더 헷갈린다.
+비교: flounder = 동사: 허우적거리다, 쩔쩔매다 / founder = 동사: (배가) 침몰하다, (계획이) 실패하다
+
+[q_0810_m1] 뜻 고르기 · advanced
+문제: founder
+  ★1. 침몰하다 — 정답. 배가 물이 차서 가라앉는 것이다. 계획이 '실패하다'라는 뜻으로도 쓴다.
+   2. 허우적거리다 — l이 들어간 flounder의 뜻이다.
+   3. 설립하다 — found(설립하다)에서 떠올리기 쉬운 오답이다. 명사 founder는 '설립자'지만 founder에 '설립하다'라는 뜻은 없다.
+   4. 번창하다 — fl-로 시작하는 flourish(번창하다)에서 떠올리기 쉬운 오답이다.
+해설: 동사 founder는 배가 '침몰하다'이고, 계획이 '실패하다'라는 뜻으로도 쓴다. l이 들어간 flounder는 '허우적거리다'이다.
+예문: The fishing boat foundered in heavy seas off the coast. / 그 어선은 앞바다의 거친 파도 속에서 침몰했다.
+
+[q_0810_m2] 뜻 고르기 · advanced
+문제: flounder
+  ★1. 허우적거리다 — 정답. 물이나 진흙 속에서 버둥거리는 것이고, 어찌할 바를 몰라 쩔쩔매는 데도 쓴다.
+   2. 침몰하다 — l이 빠진 founder의 동사 뜻이다.
+   3. 번창하다 — fl-로 시작하는 flourish(번창하다)에서 떠올리기 쉬운 오답이다.
+   4. 설립하다 — l을 빼면 닮은 found(설립하다)에서 떠올리기 쉬운 오답이다.
+해설: flounder는 물이나 진흙 속에서 '허우적거리다'이고, 어찌할 바를 몰라 쩔쩔매는 데도 쓴다. l이 빠진 동사 founder는 '침몰하다'다.
+예문: The horse floundered in the deep mud. / 말이 깊은 진흙 속에서 허우적거렸다.
+--------------------------------------------------------------------
+그룹 g_0811 | palatable / palpable | 원인 spelling
+혼동 이유: palatable과 palpable은 pal-로 시작해 -able로 끝나고 가운데 at과 p만 다르다. palatable은 '입맛에 맞는(받아들일 만한)', palpable은 손에 잡힐 듯 '뚜렷한'이다.
+비교: palatable = 형용사: 입맛에 맞는, (제안이) 받아들일 만한 / palpable = 형용사: 손에 잡힐 듯 뚜렷한
+
+[q_0811_m1] 뜻 고르기 · advanced
+문제: palpable
+  ★1. 뚜렷한 — 정답. 손으로 만져질 듯 분명하게 느껴지는 것이다.
+   2. 입맛에 맞는 — 가운데가 at인 palatable의 뜻이다.
+   3. 그럴듯한 — p로 시작하고 -ble로 끝나는 plausible(그럴듯한)에서 떠올리기 쉬운 오답이다.
+   4. 창백한 — pal-로 시작하는 pallid(창백한)에서 떠올리기 쉬운 오답이다.
+해설: palpable은 손에 잡힐 듯 분명하게 느껴지는 '뚜렷한'이다. 가운데가 at인 palatable은 '입맛에 맞는'이다.
+예문: The tension in the courtroom was palpable as the verdict was read. / 판결이 낭독되는 동안 법정 안의 긴장감이 뚜렷하게 느껴졌다.
+
+[q_0811_m2] 뜻 고르기 · advanced
+문제: palatable
+  ★1. 입맛에 맞는 — 정답. 음식이 먹을 만한 것이고, 제안이 '받아들일 만한'이라는 뜻으로도 쓴다.
+   2. 뚜렷한 — 가운데가 p인 palpable의 뜻이다.
+   3. 창백한 — pal-로 시작하는 pallid(창백한)에서 떠올리기 쉬운 오답이다.
+   4. 궁전 같은 — pala-로 시작하는 palatial(궁전 같은)에서 떠올리기 쉬운 오답이다.
+해설: palatable은 음식이 '입맛에 맞는'이고, 생각이나 제안이 '받아들일 만한'이라는 뜻으로도 쓴다. 가운데가 p인 palpable은 '뚜렷한'이다.
+예문: The hospital food was plain but perfectly palatable. / 병원 밥은 심심했지만 충분히 입맛에 맞았다.
+--------------------------------------------------------------------
+그룹 g_0812 | reprove / reprieve | 원인 spelling
+혼동 이유: reprove와 reprieve는 repr-까지 같고 그다음 o와 ie만 다르다. reprove는 '꾸짖다', reprieve는 처벌이나 고통의 '유예'다.
+비교: reprove = 동사: 꾸짖다, 나무라다 / reprieve = 명사: (처벌·고통의) 유예, 집행 유예
+
+[q_0812_m1] 뜻 고르기 · advanced
+문제: reprove
+  ★1. 꾸짖다 — 정답. 잘못을 나무라는 것으로, scold보다 격식 있는 말이다.
+   2. 유예하다 — 철자가 닮은 reprieve(유예, 동사로는 유예하다)에서 온 오답이다.
+   3. 증명하다 — 뒤 철자 -prove가 같은 prove(증명하다)에서 떠올리기 쉬운 오답이다.
+   4. 복제하다 — repr-로 시작하는 reproduce(복제하다)에서 떠올리기 쉬운 오답이다.
+해설: reprove는 잘못을 '꾸짖다'로, scold보다 격식 있는 말이다. 가운데가 ie인 reprieve는 처벌이나 고통의 '유예'다.
+예문: The coach gently reproved the players for arriving late. / 코치는 늦게 온 선수들을 부드럽게 꾸짖었다.
+
+[q_0812_m2] 뜻 고르기 · advanced
+문제: reprieve
+  ★1. 유예 — 정답. 처벌이나 고통을 잠시 미루는 것이다.
+   2. 꾸짖음 — 가운데가 o인 reprove(꾸짖다)에서 온 오답이다.
+   3. 보복 — repr-로 시작하는 reprisal(보복)에서 떠올리기 쉬운 오답이다.
+   4. 복제품 — repr-로 시작하는 reproduction(복제품)에서 떠올리기 쉬운 오답이다.
+해설: reprieve는 처벌이나 고통을 잠시 미루는 '유예'로, 사형 집행을 미루는 데도 쓴다. 가운데가 o인 reprove는 '꾸짖다'다.
+예문: The factory won a last-minute reprieve from closure. / 그 공장은 막판에 폐쇄 유예를 얻어 냈다.
+--------------------------------------------------------------------
+그룹 g_0813 | inure / immure | 원인 spelling
+혼동 이유: inure와 immure는 inure의 n 자리에 mm이 들어간 철자다. inure는 '(괴로운 것에) 익숙해지게 하다', immure는 '가두다'이다.
+비교: inure = 동사: (be inured to) 괴로운 것에 익숙해지게 하다 / immure = 동사: 가두다, 감금하다
+
+[q_0813_m1] 뜻 고르기 · advanced
+문제: inure
+  ★1. 익숙해지게 하다 — 정답. 고통이나 불편을 자주 겪어 무뎌지게 하는 것으로, 주로 be inured to ~로 쓴다.
+   2. 가두다 — n 자리에 mm이 들어간 immure의 뜻이다.
+   3. 보험에 들다 — 철자와 소리가 닮은 insure(보험에 들다)에서 떠올리기 쉬운 오답이다.
+   4. 다치게 하다 — 철자와 소리가 닮은 injure(다치게 하다)에서 떠올리기 쉬운 오답이다.
+해설: inure는 괴로운 일을 자주 겪어 '익숙해지게 하다'로, be inured to ~ 형태로 많이 쓴다. n 자리에 mm이 들어간 immure는 '가두다'다.
+예문: Years in the emergency room had inured her to the sight of blood. / 응급실에서 보낸 몇 년 동안 그녀는 피를 보는 데 익숙해졌다.
+
+[q_0813_m2] 뜻 고르기 · advanced
+문제: immure
+  ★1. 가두다 — 정답. 벽 안에 넣듯 사람을 가두는 것이다.
+   2. 익숙해지게 하다 — mm 대신 n이 들어간 inure의 뜻이다.
+   3. 성숙하게 하다 — -ure로 끝나는 mature(성숙하게 하다)에서 떠올리기 쉬운 오답이다.
+   4. 면역이 되게 하다 — imm-으로 시작하는 immunize(면역이 되게 하다)에서 떠올리기 쉬운 오답이다.
+해설: immure는 벽 안에 넣듯 '가두다'이다. mm 대신 n이 들어간 inure는 '익숙해지게 하다'이다.
+예문: The prisoner was immured in a tower for twenty years. / 그 죄수는 20년 동안 탑에 갇혀 있었다.
+--------------------------------------------------------------------
+그룹 g_0814 | complacent / complaisant | 원인 sound
+혼동 이유: complacent와 complaisant는 발음이 거의 같다. complacent는 '현실에 안주하는', complaisant는 남의 뜻을 잘 따르는 '고분고분한'이다.
+비교: complacent = 형용사: 현실에 안주하는, 자기만족에 빠진 / complaisant = 형용사: 고분고분한, 남의 뜻을 잘 따르는
+
+[q_0814_m1] 뜻 고르기 · advanced
+문제: complacent
+  ★1. 현실에 안주하는 — 정답. 지금 상태에 만족해 긴장을 늦추는 것이다.
+   2. 고분고분한 — 발음이 거의 같은 complaisant의 뜻이다.
+   3. 불평하는 — 앞 철자가 닮은 complain(불평하다)에서 떠올리기 쉬운 오답이다.
+   4. 공모한 — compl-로 시작하는 complicit(공모한)에서 떠올리기 쉬운 오답이다.
+해설: complacent는 지금 상태에 만족해 긴장을 늦추는 '현실에 안주하는'이다. 발음이 거의 같은 complaisant는 '고분고분한'이다.
+예문: After three easy wins, the team grew complacent and lost badly. / 세 번을 쉽게 이기고 나자 팀은 현실에 안주했고 결국 크게 졌다.
+
+[q_0814_m2] 뜻 고르기 · advanced
+문제: complaisant
+  ★1. 고분고분한 — 정답. 남의 뜻이나 부탁을 기꺼이 따르는 성질이다.
+   2. 현실에 안주하는 — 발음이 거의 같은 complacent의 뜻이다.
+   3. 불평하는 — 앞 철자가 닮은 complain(불평하다)에서 떠올리기 쉬운 오답이다.
+   4. 공모한 — compl-로 시작하는 complicit(공모한)에서 떠올리기 쉬운 오답이다.
+해설: complaisant는 남의 뜻이나 부탁을 기꺼이 따르는 '고분고분한'이다. 발음이 거의 같은 complacent는 '현실에 안주하는'이다.
+예문: The complaisant assistant agreed to every change the boss asked for. / 고분고분한 비서는 상사가 요구한 변경을 모두 받아들였다.
+--------------------------------------------------------------------
+그룹 g_0815 | precedence / precedent | 원인 sound
+혼동 이유: precedence와 precedents(precedent의 복수)는 발음이 거의 같다. precedence는 '우선함', precedent는 '선례'다.
+비교: precedence = 명사: 우선함, 우선순위(take precedence over) / precedent = 명사: 선례, 전례
+
+[q_0815_m1] 뜻 고르기 · advanced
+문제: precedent
+  ★1. 선례 — 정답. 뒤의 일에 기준이 되는 앞선 사례다.
+   2. 우선순위 — 복수 precedents와 발음이 거의 같은 precedence의 뜻이다.
+   3. 대통령 — 소리가 닮은 president(대통령)에서 떠올리기 쉬운 오답이다.
+   4. 전임자 — pre-로 시작하는 predecessor(전임자)에서 떠올리기 쉬운 오답이다.
+해설: precedent는 뒤의 일에 기준이 되는 앞선 사례인 '선례'다. 복수 precedents와 발음이 거의 같은 precedence는 '우선함'이다.
+예문: The court's ruling set a precedent for similar cases. / 법원의 판결은 비슷한 사건들의 선례가 되었다.
+
+[q_0815_c1] 빈칸 · advanced
+문제: In an emergency, patient safety must take ____ over cost.
+번역: 비상시에는 환자의 안전이 비용보다 우선해야 한다.
+  ★1. precedence — 정답. take precedence over는 '~보다 우선하다'다.
+   2. precedents — 발음이 거의 같은 precedents는 '선례들'이라 take ~ over 자리에 맞지 않는다.
+   3. presence — 소리가 닮은 presence는 '존재'라 take ~ over cost와 함께 뜻이 통하지 않는다.
+   4. presidents — 소리가 닮은 presidents는 '대통령들'이라 이 문장의 뜻과 맞지 않는다.
+해설: '~보다 우선하다'는 take precedence over다. 발음이 거의 같은 precedents는 precedent(선례)의 복수다.
+--------------------------------------------------------------------
+그룹 g_0816 | mantel / mantle | 원인 sound
+혼동 이유: mantel과 mantle은 발음이 같다. mantel은 '벽난로 선반', mantle은 '망토'이고 비유로 이어받는 '책임, 역할'에도 쓴다.
+비교: mantel = 명사: 벽난로 선반 / mantle = 명사: 망토, 비유로 이어받는 책임·역할(take up the mantle)
+
+[q_0816_m1] 뜻 고르기 · advanced
+문제: mantel
+  ★1. 벽난로 선반 — 정답. 벽난로 위에 붙은 선반으로, mantelpiece라고도 한다.
+   2. 망토 — 발음이 같은 mantle의 뜻이다.
+   3. 주문 — 앞 철자가 닮은 mantra(주문)에서 떠올리기 쉬운 오답이다.
+   4. 사마귀 — mant-로 시작하는 mantis(사마귀)에서 떠올리기 쉬운 오답이다.
+해설: mantel은 벽난로 위에 붙은 '벽난로 선반'이다. 발음이 같은 mantle은 '망토'이고 비유로 '이어받는 책임'에도 쓴다.
+예문: She placed the family photos on the mantel above the fireplace. / 그녀는 벽난로 위 선반에 가족사진을 올려 두었다.
+
+[q_0816_c1] 빈칸 · advanced
+문제: After her mother retired, she took up the ____ of running the family bakery.
+번역: 어머니가 은퇴한 뒤 그녀는 집안 빵집을 운영하는 책임을 이어받았다.
+  ★1. mantle — 정답. take up the mantle은 남의 역할이나 책임을 '이어받다'다.
+   2. mantel — 발음이 같은 mantel은 '벽난로 선반'이라 이어받는 책임이 되지 않는다.
+   3. mantra — 철자가 닮은 mantra는 '주문, 신조'라 빵집을 운영하는 일을 이어받는다는 뜻과 맞지 않는다.
+   4. mantis — mant-로 시작하는 mantis는 '사마귀'라 이 문장의 뜻과 맞지 않는다.
+해설: 남의 역할이나 책임을 이어받는 것은 take up the mantle이다. 발음이 같은 mantel은 '벽난로 선반'이다.
+--------------------------------------------------------------------
+그룹 g_0817 | augur / auger | 원인 sound
+혼동 이유: augur와 auger는 발음이 같다. augur는 augur well처럼 '징조가 되다', auger는 구멍을 뚫는 '나사송곳'이다.
+비교: augur = 동사: (augur well/ill) 좋은·나쁜 징조가 되다 / auger = 명사: 나사송곳
+
+[q_0817_m1] 뜻 고르기 · advanced
+문제: augur
+  ★1. 징조가 되다 — 정답. augur well/ill 형태로 앞일이 좋거나 나쁠 것을 보여 주는 것이다.
+   2. 나사송곳 — 발음이 같은 auger의 뜻이다.
+   3. 늘리다 — aug-로 시작하는 augment(늘리다)에서 떠올리기 쉬운 오답이다.
+   4. 감사하다 — au-로 시작하는 audit(회계를 감사하다)에서 떠올리기 쉬운 오답이다.
+해설: augur는 augur well/ill 형태로 좋거나 나쁜 '징조가 되다'이다. 발음이 같은 auger는 '나사송곳'이다.
+예문: The strong early sales augur well for the new phone. / 초반 판매가 좋은 것은 새 휴대폰에 좋은 징조다.
+
+[q_0817_c1] 빈칸 · advanced
+문제: Dark clouds over the stadium did not ____ well for the outdoor concert.
+번역: 경기장 위의 먹구름은 야외 공연에 좋은 징조가 아니었다.
+  ★1. augur — 정답. augur well for ~는 '~에 좋은 징조가 되다'다.
+   2. auger — 발음이 같은 auger는 '나사송곳'이라 well과 함께 징조를 나타내지 못한다.
+   3. augment — aug-로 시작하는 augment는 '늘리다'라 did not ~ well for 자리에 뜻이 통하지 않는다.
+   4. audit — au-로 시작하는 audit는 '감사하다'라 이 문장의 뜻과 맞지 않는다.
+해설: 좋은 징조가 되는 것은 augur well이다. 발음이 같은 auger는 '나사송곳'이다.
+--------------------------------------------------------------------
+그룹 g_0818 | climactic / climatic | 원인 sound
+혼동 이유: climactic과 climatic은 c 하나 차이이고 발음도 거의 같다. climactic은 climax에서 온 '절정의', climatic은 climate에서 온 '기후의'다.
+비교: climactic = 형용사: 절정의(climax) / climatic = 형용사: 기후의(climate)
+
+[q_0818_m1] 뜻 고르기 · advanced
+문제: climactic
+  ★1. 절정의 — 정답. climax(절정)의 형용사다.
+   2. 기후의 — c가 빠진 climatic의 뜻이다.
+   3. 임상의 — cli-로 시작하는 clinical(임상의)에서 떠올리기 쉬운 오답이다.
+   4. 등반의 — cli-로 시작하는 climbing(등반)에서 떠올리기 쉬운 오답이다.
+해설: climactic은 climax(절정)의 형용사로 '절정의'다. c가 빠진 climatic은 climate(기후)의 형용사 '기후의'다.
+예문: The climactic scene of the film takes place on a burning bridge. / 영화의 절정 장면은 불타는 다리 위에서 벌어진다.
+
+[q_0818_m2] 뜻 고르기 · advanced
+문제: climatic
+  ★1. 기후의 — 정답. climate(기후)의 형용사다.
+   2. 절정의 — c가 하나 더 들어간 climactic의 뜻이다.
+   3. 임상의 — cli-로 시작하는 clinical(임상의)에서 떠올리기 쉬운 오답이다.
+   4. 등반의 — cli-로 시작하는 climbing(등반)에서 떠올리기 쉬운 오답이다.
+해설: climatic은 climate(기후)의 형용사로 '기후의'다. c가 하나 더 들어간 climactic은 '절정의'다.
+예문: Scientists study climatic changes over thousands of years. / 과학자들은 수천 년에 걸친 기후 변화를 연구한다.
+--------------------------------------------------------------------
+그룹 g_0819 | populace / populous | 원인 sound
+혼동 이유: populace와 populous는 발음이 같다. populace는 명사 '대중', populous는 형용사 '인구가 많은'이다.
+비교: populace = 명사: 대중, 일반 사람들 / populous = 형용사: 인구가 많은
+
+[q_0819_m1] 뜻 고르기 · advanced
+문제: populace
+  ★1. 대중 — 정답. 한 나라나 지역의 일반 사람들이다.
+   2. 인구가 많은 — 발음이 같은 populous의 뜻이다.
+   3. 인기 있는 — 철자가 닮은 popular(인기 있는)에서 떠올리기 쉬운 오답이다.
+   4. 궁전 — 끝 철자 -lace가 같은 palace(궁전)에서 떠올리기 쉬운 오답이다.
+해설: populace는 한 나라나 지역의 일반 사람들인 '대중'이다. 발음이 같은 populous는 '인구가 많은'이다.
+예문: The new law was unpopular with the general populace. / 새 법은 일반 대중에게 인기가 없었다.
+
+[q_0819_m2] 뜻 고르기 · advanced
+문제: populous
+  ★1. 인구가 많은 — 정답. 사람이 많이 사는 것이다.
+   2. 대중 — 발음이 같은 populace의 뜻이다.
+   3. 인기 있는 — 철자가 닮은 popular(인기 있는)에서 떠올리기 쉬운 오답이다.
+   4. 구멍이 많은 — po-로 시작하고 -ous로 끝나는 porous(구멍이 많은)에서 떠올리기 쉬운 오답이다.
+해설: populous는 '인구가 많은'이다. 발음이 같은 populace는 명사 '대중'이고, 철자가 닮은 popular는 '인기 있는'이다.
+예문: India is one of the most populous countries in the world. / 인도는 세계에서 인구가 가장 많은 나라 가운데 하나다.
+--------------------------------------------------------------------
+그룹 g_0820 | tenor / tenure | 원인 sound
+혼동 이유: tenor와 tenure는 발음이 비슷하다. tenor는 말이나 글의 '취지'(테너라는 뜻도 있다), tenure는 '재임 기간'이다.
+비교: tenor = 명사: (말·글의) 취지, 대체적인 흐름 / tenure = 명사: 재임 기간, 종신 재직권
+
+[q_0820_m1] 뜻 고르기 · advanced
+문제: tenor
+  ★1. 취지 — 정답. 말이나 글이 전체적으로 말하려는 바다. 노래의 테너라는 뜻도 있다.
+   2. 재임 기간 — 발음이 비슷한 tenure의 뜻이다.
+   3. 세입자 — ten-으로 시작하는 tenant(세입자)에서 떠올리기 쉬운 오답이다.
+   4. 긴장 — ten-으로 시작하는 tension(긴장)에서 떠올리기 쉬운 오답이다.
+해설: tenor는 말이나 글의 대체적인 흐름인 '취지'다(노래의 테너라는 뜻도 있다). 발음이 비슷한 tenure는 '재임 기간'이다.
+예문: The tenor of his speech was that change was long overdue. / 그의 연설 취지는 변화가 이미 한참 늦었다는 것이었다.
+
+[q_0820_m2] 뜻 고르기 · advanced
+문제: tenure
+  ★1. 재임 기간 — 정답. 직위를 맡고 있는 기간이다.
+   2. 취지 — 발음이 비슷한 tenor의 뜻이다.
+   3. 세입자 — ten-으로 시작하는 tenant(세입자)에서 떠올리기 쉬운 오답이다.
+   4. 끈기 — ten-으로 시작하는 tenacity(끈기)에서 떠올리기 쉬운 오답이다.
+해설: tenure는 직위를 맡고 있는 '재임 기간'이고, 대학 교수의 '종신 재직권'도 뜻한다. 발음이 비슷한 tenor는 '취지'다.
+예문: During her tenure as mayor, the city built three new parks. / 그녀가 시장으로 재임하는 동안 시는 공원 세 곳을 새로 지었다.
+--------------------------------------------------------------------
+그룹 g_0821 | vile / vial | 원인 sound
+혼동 이유: vile과 vial은 발음이 비슷하다. vile은 '비열한, 지독히 불쾌한', vial은 약을 담는 '작은 유리병'이다.
+비교: vile = 형용사: 비열한, 지독히 불쾌한 / vial = 명사: (약을 담는) 작은 유리병
+
+[q_0821_m1] 뜻 고르기 · advanced
+문제: vile
+  ★1. 비열한 — 정답. 도덕적으로 몹시 나쁜 것이다. 냄새나 맛이 '지독히 불쾌한'이라는 뜻으로도 쓴다.
+   2. 작은 유리병 — 발음이 비슷한 vial의 뜻이다.
+   3. 필수적인 — vi-로 시작하는 vital(필수적인)에서 떠올리기 쉬운 오답이다.
+   4. 생생한 — vi-로 시작하는 vivid(생생한)에서 떠올리기 쉬운 오답이다.
+해설: vile은 도덕적으로 몹시 나쁜 '비열한'이고, 냄새나 맛이 '지독히 불쾌한'이라는 뜻으로도 쓴다. 발음이 비슷한 vial은 '작은 유리병'이다.
+예문: Spreading such vile lies about a colleague is unforgivable. / 동료에 대해 그런 비열한 거짓말을 퍼뜨리는 것은 용서할 수 없다.
+
+[q_0821_m2] 뜻 고르기 · advanced
+문제: vial
+  ★1. 작은 유리병 — 정답. 약이나 향수를 담는 작은 병이다.
+   2. 비열한 — 발음이 비슷한 vile의 뜻이다.
+   3. 덩굴 — vi-로 시작하는 vine(덩굴)에서 떠올리기 쉬운 오답이다.
+   4. 별장 — vi-로 시작하는 villa(별장)에서 떠올리기 쉬운 오답이다.
+해설: vial은 약이나 향수를 담는 '작은 유리병'이다. 발음이 비슷한 vile은 '비열한'이다.
+예문: The nurse drew the vaccine from a vial. / 간호사는 약병에서 백신을 뽑았다.

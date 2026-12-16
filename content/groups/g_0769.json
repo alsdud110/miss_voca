@@ -1,0 +1,220 @@
+{
+  "id": "g_0769",
+  "title": "sleight / slight",
+  "members": [
+    "w_sleight#s1",
+    "w_slight#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "sleight와 slight는 발음이 같다. sleight는 sleight of hand(손재주, 눈속임)처럼 '교묘한 솜씨'라는 명사이고, slight는 '약간의'다.",
+  "comparison": [
+    {
+      "member": "w_sleight#s1",
+      "point": "명사: 교묘한 솜씨(sleight of hand)"
+    },
+    {
+      "member": "w_slight#s1",
+      "point": "형용사: 약간의, 사소한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0769_m1",
+      "type": "meaning_choice",
+      "target": "w_sleight#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "교묘한 솜씨",
+          "isAnswer": true,
+          "from": "w_sleight#s1",
+          "rationale": "정답. 남이 알아채지 못하게 하는 능숙한 솜씨다."
+        },
+        {
+          "id": "b",
+          "text": "약간의",
+          "isAnswer": false,
+          "from": "w_slight#s1",
+          "rationale": "발음이 같은 slight의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "썰매",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sleigh(썰매)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "높이",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝 철자가 닮은 height(높이)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "sleight는 '교묘한 솜씨'라는 명사로, 주로 sleight of hand(손재주, 눈속임)로 쓴다. 발음이 같은 slight는 '약간의'다.",
+      "example": {
+        "en": "The magician's sleight of hand amazed everyone at the table.",
+        "ko": "마술사의 손재주에 식탁에 있던 모두가 놀랐다.",
+        "surface": "sleight"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0769_c1",
+      "type": "cloze_choice",
+      "target": "w_sleight#s1",
+      "stem": {
+        "en": "With a quick ____ of hand, the magician made the coin disappear.",
+        "ko": "마술사는 재빠른 손재주로 동전을 사라지게 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "sleight",
+          "isAnswer": true,
+          "from": "w_sleight#s1",
+          "rationale": "정답. sleight of hand는 '손재주, 눈속임'이다."
+        },
+        {
+          "id": "b",
+          "text": "slight",
+          "isAnswer": false,
+          "from": "w_slight#s1",
+          "rationale": "발음이 같은 slight는 '약간의'(명사로는 '무시, 모욕')라서 a quick ~ of hand 자리에 맞지 않는다. 손재주는 sleight of hand로만 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "sleigh",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sleigh는 '썰매'라서 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "slice",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 slice는 '조각'이라 동전을 사라지게 한 솜씨가 되지 않는다."
+        }
+      ],
+      "explanation": "마술사가 동전을 사라지게 한 손재주는 sleight of hand다. 발음이 같은 slight는 '약간의'다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0769_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X6: sleight를 단독으로 쓰는 용법은 존재하지만 The magician's sleight amazed everyone은 현대 일상 영어에서 상당히 드문 표현이다. 이 문맥에서는 sleight of hand가 훨씬 자연스럽다. / W: ② ‘약간의’만 형용사형이고 나머지는 명사여서 품사 차이가 두드러진다.",
+          "response": "일부: X6 예문을 sleight of hand로. W 미반영: '약간의'는 혼동 상대의 핵심 뜻이고, 품사로 지우려면 sleight가 명사임을 이미 알아야 한다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "X6 예문을 sleight of hand로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: X6 예문을 sleight of hand로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0769_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: slight에는 ‘무시, 모욕’이라는 명사 용법도 있으므로 형용사 ‘약간의’라는 설명만으로 명사 자리에 맞지 않는다고 설명하면 불완전하다. / W: ③ sleigh는 마술사의 손동작과 관련성이 매우 낮아 쉽게 제거된다.",
+          "response": "일부: X4 slight 명사 뜻을 해설에 넣음. W 미반영: sleigh는 뜻으로 지워지는 오답"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "X4 slight의 명사 뜻(무시, 모욕)을 해설에 넣고 sleight of hand만 맞다고 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: X4 slight의 명사 뜻(무시, 모욕)을 해설에 넣고 sleight of hand만 맞다고 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

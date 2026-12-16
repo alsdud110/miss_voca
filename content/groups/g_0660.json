@@ -1,0 +1,205 @@
+{
+  "id": "g_0660",
+  "title": "run / receive",
+  "members": [
+    "w_run#s4",
+    "w_receive#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로는 \"목욕물을 받다\", \"메일을 받다\"가 모두 \"받다\"다. 영어는 목욕물을 받는 것은 run a bath, 무엇이 내게 오는 것은 receive다.",
+  "comparison": [
+    {
+      "member": "w_run#s4",
+      "point": "run a bath: 욕조에 물을 받다"
+    },
+    {
+      "member": "w_receive#s1",
+      "point": "보내온 것을 받다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0660_c1",
+      "type": "cloze_choice",
+      "target": "w_run#s4",
+      "stem": {
+        "en": "Could you ____ a warm bath for the baby?",
+        "ko": "아기 목욕시키게 따뜻한 물 좀 받아 줄래?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "run",
+          "isAnswer": true,
+          "from": "w_run#s4",
+          "rationale": "정답. run a bath는 \"욕조에 물을 받다\"다."
+        },
+        {
+          "id": "b",
+          "text": "receive",
+          "isAnswer": false,
+          "from": "w_receive#s1",
+          "rationale": "\"받다\"를 그대로 옮긴 오답이다. 보내온 것을 받는 뜻이라 목욕물에는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "take",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "take a bath는 \"목욕하다\"라서 아기를 위해 물을 받는다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hold",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"붙잡다\"라서 bath와는 짝이 아니다."
+        }
+      ],
+      "explanation": "욕조에 물을 받는 것은 run a bath다. 한국어 \"받다\"에 끌려 receive를 쓰기 쉽다. receive는 메일·선물처럼 남이 보낸 것을 받을 때 쓴다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0660_c2",
+      "type": "cloze_choice",
+      "target": "w_receive#s1",
+      "stem": {
+        "en": "Did you ____ the email I sent you yesterday?",
+        "ko": "어제 내가 보낸 메일 받았어?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "receive",
+          "isAnswer": true,
+          "from": "w_receive#s1",
+          "rationale": "정답. 남이 보낸 메일을 받는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "run",
+          "isAnswer": false,
+          "from": "w_run#s4",
+          "rationale": "run은 목욕물을 \"받다\"에 쓰고 email과는 짝이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "take",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"받다\"로 떠올리기 쉽지만 보낸 메일이 도착해 받았다는 뜻으로는 receive나 get을 쓴다."
+        },
+        {
+          "id": "d",
+          "text": "hold",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"붙잡다\"라서 메일을 받는다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "보낸 메일을 받는 것은 receive다. 같은 \"받다\"라도 목욕물은 run a bath로 짝이 다르다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0660_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0660_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: take the email은 이메일을 가져다가 이용하거나 처리하는 상황에서 가능한 표현이다. take the email 자체를 쓰지 않는다는 설명은 지나치게 포괄적이다.",
+          "response": "반영: take 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "take 해설을 \"메일을 받았다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: take 해설을 \"메일을 받았다는 뜻으로는\"으로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

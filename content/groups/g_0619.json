@@ -1,0 +1,212 @@
+{
+  "id": "g_0619",
+  "title": "repel / propel / compel",
+  "members": [
+    "w_repel#s1",
+    "w_propel#s1",
+    "w_compel#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-pel(몰다)은 같고 앞만 다르다. re-(뒤로) 몰면 repel \"물리치다\", pro-(앞으로) 몰면 propel \"추진하다\", com-(강하게) 몰아붙이면 compel \"강요하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_repel#s1",
+      "point": "공격·벌레 등을 뒤로 밀어내다 (re- 뒤로)"
+    },
+    {
+      "member": "w_propel#s1",
+      "point": "앞으로 나아가게 하다 (pro- 앞으로)"
+    },
+    {
+      "member": "w_compel#s1",
+      "point": "억지로 하게 만들다 (com-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0619_m1",
+      "type": "meaning_choice",
+      "target": "w_repel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "물리치다",
+          "isAnswer": true,
+          "from": "w_repel#s1",
+          "rationale": "정답. 공격이나 벌레를 뒤로 밀어낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "추진하다",
+          "isAnswer": false,
+          "from": "w_propel#s1",
+          "rationale": "propel의 뜻이다. -pel이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "강요하다",
+          "isAnswer": false,
+          "from": "w_compel#s1",
+          "rationale": "compel의 뜻이다. -pel이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "폐지하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "repeal과 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "repel은 \"물리치다\"다. re-(뒤로) 밀어낸다는 뜻이다. pro-가 붙은 propel은 반대로 앞으로 \"추진하다\"다.",
+      "example": {
+        "en": "This spray repels mosquitoes for up to eight hours.",
+        "ko": "이 스프레이는 모기를 최대 여덟 시간 동안 쫓아 준다.",
+        "surface": "repels"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0619_m2",
+      "type": "meaning_choice",
+      "target": "w_propel#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "추진하다",
+          "isAnswer": true,
+          "from": "w_propel#s1",
+          "rationale": "정답. 힘을 가해 앞으로 나아가게 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "물리치다",
+          "isAnswer": false,
+          "from": "w_repel#s1",
+          "rationale": "repel의 뜻이다. -pel이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "(법·규칙으로) 강제하다",
+          "isAnswer": false,
+          "from": "w_compel#s1",
+          "rationale": "compel의 뜻이다. -pel이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "제안하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "propose와 pro-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "propel은 \"추진하다\", 곧 앞으로 밀고 나가게 하다다. 프로펠러(propeller)가 같은 말에서 왔다. re-가 붙은 repel은 \"물리치다\"다.",
+      "example": {
+        "en": "The boat is propelled by a small electric motor.",
+        "ko": "그 배는 작은 전기 모터로 움직인다.",
+        "surface": "propelled"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0619_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0619_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: propel은 비유적으로 사람을 어떤 행동으로 몰아가거나 행동하도록 강하게 떠민다는 뜻도 있다. 사전에서 force 또는 compel로 풀이되는 용법이 있어 3번 ‘강요하다’와 겹친다.",
+          "response": "반영: 오답을 \"(법·규칙으로) 강제하다\"로 구체화"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "propel의 \"(사람을) 몰아가다\" 뜻과 겹쳐 compel 오답을 \"(법·규칙으로) 강제하다\"로 구체화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: propel의 \"(사람을) 몰아가다\" 뜻과 겹쳐 compel 오답을 \"(법·규칙으로) 강제하다\"로 구체화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

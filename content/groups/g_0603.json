@@ -1,0 +1,198 @@
+{
+  "id": "g_0603",
+  "title": "inject / reject / eject",
+  "members": [
+    "w_inject#s1",
+    "w_reject#s1",
+    "w_eject#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -ject(던지다)로 끝나고 앞만 다르다. in-(안으로)이 붙은 inject는 \"주입하다\", re-(뒤로)가 붙은 reject는 \"거부하다\", e-(밖으로)가 붙은 eject는 \"내쫓다\"이다.",
+  "comparison": [
+    {
+      "member": "w_inject#s1",
+      "point": "안으로 넣다, 주입하다 (in-)"
+    },
+    {
+      "member": "w_reject#s1",
+      "point": "받아들이지 않다, 거부하다 (re-)"
+    },
+    {
+      "member": "w_eject#s1",
+      "point": "밖으로 내보내다, 내쫓다 (e-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0603_m1",
+      "type": "meaning_choice",
+      "target": "w_inject#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "주입하다",
+          "isAnswer": true,
+          "from": "w_inject#s1",
+          "rationale": "정답. 약이나 액체 따위를 안으로 넣는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "거부하다",
+          "isAnswer": false,
+          "from": "w_reject#s1",
+          "rationale": "reject의 뜻이다. -ject가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "내쫓다",
+          "isAnswer": false,
+          "from": "w_eject#s1",
+          "rationale": "eject의 뜻이다. e-(밖으로)라서 방향이 반대다."
+        },
+        {
+          "id": "d",
+          "text": "투사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "project와 -ject가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "inject는 \"주입하다\"다. in-이 \"안으로\"를 나타내 \"안으로 던져 넣다\"가 된다. 끝이 같은 eject는 반대로 \"내쫓다\"다.",
+      "example": {
+        "en": "The nurse injected the medicine into his arm.",
+        "ko": "간호사가 그의 팔에 약을 주사했다.",
+        "surface": "injected"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0603_m2",
+      "type": "meaning_choice",
+      "target": "w_reject#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "거부하다",
+          "isAnswer": true,
+          "from": "w_reject#s1",
+          "rationale": "정답. 제안이나 사람 따위를 받아들이지 않는다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "주입하다",
+          "isAnswer": false,
+          "from": "w_inject#s1",
+          "rationale": "inject의 뜻이다. -ject가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "내쫓다",
+          "isAnswer": false,
+          "from": "w_eject#s1",
+          "rationale": "eject의 뜻이다. 역시 -ject로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "투사하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "project와 -ject가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "reject는 \"거부하다, 거절하다\"다. 제안·지원자 따위를 받아들이지 않을 때 쓴다. 끝이 같은 inject는 \"주입하다\"다.",
+      "example": {
+        "en": "The committee rejected his proposal.",
+        "ko": "위원회는 그의 제안을 거부했다.",
+        "surface": "rejected"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0603_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0603_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

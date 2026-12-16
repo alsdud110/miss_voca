@@ -1,0 +1,222 @@
+{
+  "id": "g_0714",
+  "title": "loath / loathe",
+  "members": [
+    "w_loath#s1",
+    "w_loathe#s1"
+  ],
+  "primaryCause": "pos",
+  "secondaryCauses": [
+    "spelling"
+  ],
+  "difficulty": "advanced",
+  "confusionReason": "e 하나 차이다. loath는 형용사 \"꺼리는\"(be loath to ~), loathe는 동사 \"몹시 싫어하다\"이다. 끝소리는 loathe가 [ð]이고, loath는 보통 [θ]로 읽는다([ð]로 읽기도 한다).",
+  "comparison": [
+    {
+      "member": "w_loath#s1",
+      "point": "형용사: 꺼리는 (be loath to ~)"
+    },
+    {
+      "member": "w_loathe#s1",
+      "point": "동사: 몹시 싫어하다 (끝에 e)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0714_c1",
+      "type": "cloze_choice",
+      "target": "w_loathe#s1",
+      "stem": {
+        "en": "My brothers ____ spiders so much that they won't even look at a picture of one.",
+        "ko": "우리 형제들은 거미를 몹시 싫어해서 거미 사진조차 보려 하지 않는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "loathe",
+          "isAnswer": true,
+          "from": "w_loathe#s1",
+          "rationale": "정답. 주어 My brothers 뒤 동사 자리이고 \"몹시 싫어하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "loath",
+          "isAnswer": false,
+          "from": "w_loath#s1",
+          "rationale": "형용사 \"꺼리는\"이라 be동사 없이 목적어 spiders를 받는 동사 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "soothe",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝이 -the로 같은 \"달래다\"라서 사진조차 안 본다는 내용과 이어지지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "load",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"싣다\"라서 거미 사진을 안 본다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "주어 뒤 동사 자리이고, 사진조차 보지 않을 만큼 싫어한다는 내용이 단서다. 동사 \"몹시 싫어하다\"는 e로 끝나는 loathe이고, loath는 형용사 \"꺼리는\"이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0714_m1",
+      "type": "meaning_choice",
+      "target": "w_loath#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "꺼리는",
+          "isAnswer": true,
+          "from": "w_loath#s1",
+          "rationale": "정답. be loath to ~ 형태로 \"~하기를 꺼리다\"가 된다."
+        },
+        {
+          "id": "b",
+          "text": "몹시 싫어하다",
+          "isAnswer": false,
+          "from": "w_loathe#s1",
+          "rationale": "e가 붙은 동사 loathe의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "혐오스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "loathe에서 나온 loathsome(혐오스러운)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "게으른",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 sloth(나태)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "loath는 형용사 \"꺼리는\"으로, 주로 be loath to ~ 형태로 쓴다. e가 붙은 loathe는 동사 \"몹시 싫어하다\"이다.",
+      "example": {
+        "en": "He was loath to admit that he had made a mistake.",
+        "ko": "그는 자기가 실수했다고 인정하기를 꺼렸다.",
+        "surface": "loath"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0714_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4 soothe 어말 -othe 틀림, X5 loath [ð] 변이 발음, W load",
+          "response": "일부: X4·X5 반영. W(load)는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "soothe 설명을 \"끝이 -the로 같은\"으로, loath 끝소리 설명 완화(그룹), 번역 \"남동생들\"을 \"형제들\"로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: soothe 설명을 \"끝이 -the로 같은\"으로, loath 끝소리 설명 완화(그룹), 번역 \"남동생들\"을 \"형제들\"로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0714_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5 loath는 [ð]로도 발음",
+          "response": "반영: 그룹 혼동 이유 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유의 loath 끝소리를 \"보통 [θ], [ð]로도 읽는다\"로 완화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 혼동 이유의 loath 끝소리를 \"보통 [θ], [ð]로도 읽는다\"로 완화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

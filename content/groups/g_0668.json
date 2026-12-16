@@ -1,0 +1,207 @@
+{
+  "id": "g_0668",
+  "title": "pose / exert",
+  "members": [
+    "w_pose#s1",
+    "w_exert#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"가하다\"로 외우기 쉽다. pose는 위협·위험이 \"되다\"(pose a threat), exert는 압력·영향력을 \"가하다, 행사하다\"(exert pressure)이다.",
+  "comparison": [
+    {
+      "member": "w_pose#s1",
+      "point": "위협·위험이 되다 (pose a threat)"
+    },
+    {
+      "member": "w_exert#s1",
+      "point": "압력·힘을 가하다 (exert pressure on)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0668_c1",
+      "type": "cloze_choice",
+      "target": "w_pose#s1",
+      "stem": {
+        "en": "Rising sea levels ____ a serious threat to small island nations.",
+        "ko": "해수면 상승은 작은 섬나라들에 심각한 위협이 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "pose",
+          "isAnswer": true,
+          "from": "w_pose#s1",
+          "rationale": "정답. pose a threat to는 \"~에 위협이 되다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "exert",
+          "isAnswer": false,
+          "from": "w_exert#s1",
+          "rationale": "압력·힘을 \"가하다\"라서 threat와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "levy",
+          "isAnswer": false,
+          "from": "w_levy#s1",
+          "rationale": "세금을 \"부과하다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "lodge",
+          "isAnswer": false,
+          "from": "w_lodge#s1",
+          "rationale": "이의를 \"제기하다\"라서 threat와 쓰지 않는다."
+        }
+      ],
+      "explanation": "threat와 짝지어 \"위협이 되다\"는 pose다. exert는 pressure·influence와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0668_c2",
+      "type": "cloze_choice",
+      "target": "w_exert#s1",
+      "stem": {
+        "en": "Parents should not ____ too much pressure on their children to get top grades.",
+        "ko": "부모는 자녀에게 최고 점수를 받으라고 지나친 압박을 가해서는 안 된다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "exert",
+          "isAnswer": true,
+          "from": "w_exert#s1",
+          "rationale": "정답. exert pressure on은 \"~에게 압력을 가하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "pose",
+          "isAnswer": false,
+          "from": "w_pose#s1",
+          "rationale": "위협·문제가 \"되다\"라서 pressure와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "incur",
+          "isAnswer": false,
+          "from": "w_incur#s1",
+          "rationale": "빚·비용을 \"지다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "harbor",
+          "isAnswer": false,
+          "from": "w_harbor#s1",
+          "rationale": "의심을 \"품다\"라서 pressure on과 쓰지 않는다."
+        }
+      ],
+      "explanation": "pressure on과 짝지어 \"압력을 가하다\"는 exert다. pose는 threat·risk와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0668_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: levy와 lodge는 해수면 상승이라는 무생물 주어와 위협이라는 목적어를 함께 고려하면 쉽게 탈락한다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0668_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: incur와 harbor는 부모가 자녀에게 성적 압박을 가하는 상황에서 쉽게 탈락한다.",
+          "response": "W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

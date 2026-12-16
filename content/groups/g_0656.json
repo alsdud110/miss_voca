@@ -1,0 +1,219 @@
+{
+  "id": "g_0656",
+  "title": "take / give",
+  "members": [
+    "w_take#s2",
+    "w_give#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "한국어로는 시험을 \"보다\", 시험을 \"내다\"라고 하는데 영어는 학생이 치는 쪽은 take, 선생님이 내는 쪽은 give다. \"보다\"에 끌려 see를 쓰기 쉽다.",
+  "comparison": [
+    {
+      "member": "w_take#s2",
+      "point": "take a test: (학생이) 시험을 보다"
+    },
+    {
+      "member": "w_give#s2",
+      "point": "give a test: (선생님이) 시험을 내다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0656_c1",
+      "type": "cloze_choice",
+      "target": "w_take#s2",
+      "stem": {
+        "en": "I'm nervous because I have to ____ a math test tomorrow, and I haven't studied.",
+        "ko": "내일 수학 시험을 봐야 하는데 공부를 안 해서 불안하다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "take",
+          "isAnswer": true,
+          "from": "w_take#s2",
+          "rationale": "정답. take a test는 \"시험을 보다\"다."
+        },
+        {
+          "id": "b",
+          "text": "give",
+          "isAnswer": false,
+          "from": "w_give#s2",
+          "rationale": "give a test는 선생님이 \"시험을 내다\"라서 공부를 안 했다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "see",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보다\"를 그대로 옮긴 오답이다. see a test는 시험지를 눈으로 본다는 뜻일 뿐 시험을 친다는 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "watch",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지켜보다\"라서 시험을 친다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "시험을 \"보다\"는 take a test다. \"공부를 안 했다\"가 시험을 치는 학생이라는 단서다. 선생님이 시험을 내는 것은 give a test다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0656_c2",
+      "type": "cloze_choice",
+      "target": "w_give#s2",
+      "stem": {
+        "en": "Our teacher ____ a surprise quiz this morning, and none of us were ready.",
+        "ko": "선생님이 오늘 아침 깜짝 쪽지 시험을 내셨는데 우리 중 아무도 준비가 안 돼 있었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "gave",
+          "isAnswer": true,
+          "from": "w_give#s2",
+          "rationale": "정답. give a quiz(test)는 선생님이 \"시험을 내다\"다."
+        },
+        {
+          "id": "b",
+          "text": "took",
+          "isAnswer": false,
+          "from": "w_take#s2",
+          "rationale": "take a quiz는 시험을 \"보다\"라서, 선생님이 주어이고 우리가 준비가 안 됐다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "saw",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보다\"를 그대로 옮긴 오답이다. 시험을 낸다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "watched",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"지켜보다\"라서 시험을 낸다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "선생님이 시험을 \"내다\"는 give a test(quiz)다. 우리가 준비가 안 됐다는 말이 시험을 치는 쪽이 학생이라는 단서다. 학생이 시험을 \"보다\"는 take a test다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0656_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: see a test는 시험지나 시험 내용을 직접 본다는 뜻으로 쓸 수 있다. see a test라는 표현 자체가 없다는 설명은 틀리다.",
+          "response": "반영: see 해설 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "see 해설을 \"시험지를 본다는 뜻일 뿐 시험을 치는 뜻이 아니다\"로 한정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: see 해설을 \"시험지를 본다는 뜻일 뿐 시험을 치는 뜻이 아니다\"로 한정"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0656_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: saw는 saw us a surprise quiz라는 이중목적어 구조가 성립하지 않아 시험 관련 연어를 몰라도 쉽게 제거된다.",
+          "response": "반영: 이중목적어 없이 문장을 바꿈, held를 watched로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "give us a quiz 이중목적어 형태로 오답이 지워져 문장을 바꿈. hold a quiz도 쓰여 held를 watched로 교체"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C2"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: give us a quiz 이중목적어 형태로 오답이 지워져 문장을 바꿈. hold a quiz도 쓰여 held를 watched로 교체"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

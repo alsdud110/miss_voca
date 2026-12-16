@@ -11,18 +11,20 @@
 - **혼동 원인**: 왜 헷갈리는가. 그룹의 속성이다. 앱의 "카테고리"가 된다.
 - **문제 유형**: 어떻게 묻는가. 문제의 속성이다.
 
-## 2. 혼동 원인 (8종)
+## 2. 혼동 원인 (10종)
 
 | 코드 | 앱 표시명 | 정의 | 예 |
 |---|---|---|---|
 | `spelling` | 철자가 닮은 단어 | 어원이 다르거나 무관한데 철자가 비슷하다 | adapt / adopt / adept, quite / quiet |
 | `affix` | 끝이 다른 단어 | 같은 어근에 접사가 달라 뜻이 갈린다 | considerable / considerate, industrial / industrious, momentary / momentous |
+| `prefix` | 앞이 다른 단어 | 같은 어근에 접두사가 달라 뜻이 갈린다(D34) | prescribe / proscribe, precede / proceed, perspective / prospective |
 | `sound` | 소리가 닮은 단어 | 발음이 같거나 매우 비슷하다 | access / excess, principal / principle |
 | `nuance` | 뜻이 닮은 단어 | 한국어 뜻이 겹치지만 쓰임이 다르다 | imply / infer, rob / steal |
 | `polarity` | 반대로 아는 단어 | 접두사나 형태 때문에 뜻을 반대로 짐작한다 | invaluable, inflammable, priceless |
 | `konglish` | 콩글리시 | 한국에서 쓰는 뜻과 영어의 뜻이 다르다 | cunning, claim, talent |
 | `polysemy` | 뜻이 여러 개인 단어 | 아는 뜻 말고 다른 뜻으로 쓰인다 | address(다루다), fine(벌금), novel(참신한) |
 | `pos` | 품사가 헷갈리는 단어 | 형태가 비슷한데 품사나 뜻이 다르다 | hard / hardly, late / lately, advice / advise |
+| `collocation` | 함께 쓰는 말이 헷갈리는 단어 | 한국어로는 같은 말인데 영어에서 짝지어 쓰는 단어가 정해져 있다(D34). 빈칸형 위주 | make / do (a mistake), heavy / strong (rain), say / tell (the truth) |
 
 ### 2.1 기존 카테고리와의 대응
 
@@ -45,10 +47,10 @@
 2. 뜻을 반대로 짐작하는 것이 핵심이면 `polarity`
 3. 한 단어의 여러 뜻 사이의 혼동이면 `polysemy`
 4. 품사 차이가 핵심이면 `pos`
-5. 같은 어근에 접사만 다르면 `affix`
+5. 같은 어근에 접두사만 다르면 `prefix`, 접미사(끝)가 다르면 `affix`
 6. 발음이 같거나 거의 같으면 `sound`
 7. 어근이 다른데 철자가 비슷하면 `spelling`
-8. 형태는 다른데 한국어 뜻이 겹치면 `nuance`
+8. 형태는 다른데 한국어 뜻이 겹치면 `nuance`. 단, 뜻은 같은데 어느 단어와 짝지어 쓰는지가 핵심이면 `collocation`
 
 `nuance`는 범위가 넓어지기 쉽다. "안다고 착각하는 단어"인지가 불분명하면 싣지 않는다.
 

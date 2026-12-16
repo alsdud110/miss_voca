@@ -1,0 +1,207 @@
+{
+  "id": "g_0699",
+  "title": "condone / endorse",
+  "members": [
+    "w_condone#s1",
+    "w_endorse#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"받아들이다, 인정하다\"로 뭉뚱그려 외우기 쉽다. condone은 잘못을 눈감아 주는 것이고, endorse는 좋다고 나서서 밀어주는 것이다.",
+  "comparison": [
+    {
+      "member": "w_condone#s1",
+      "point": "잘못된 행동을 눈감아 주다"
+    },
+    {
+      "member": "w_endorse#s1",
+      "point": "사람·계획을 공개적으로 밀어주다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0699_m1",
+      "type": "meaning_choice",
+      "target": "w_condone#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "눈감아 주다",
+          "isAnswer": true,
+          "from": "w_condone#s1",
+          "rationale": "정답. 잘못인 줄 알면서도 눈감아 주는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "지지하다",
+          "isAnswer": false,
+          "from": "w_endorse#s1",
+          "rationale": "endorse의 뜻이다. condone은 잘못을 용인하는 것이지, 좋다고 공개적으로 밀어주는 것이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "규탄하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 같은 condemn의 뜻이다. 오히려 반대쪽 태도다."
+        },
+        {
+          "id": "d",
+          "text": "조의를 표하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 condole의 뜻이다."
+        }
+      ],
+      "explanation": "condone은 잘못된 행동을 알면서도 문제 삼지 않고 넘어가는 것이다. 보통 부정문으로 \"용납하지 않는다\"고 할 때 많이 쓴다. 좋다고 나서서 밀어주는 것은 endorse다.",
+      "example": {
+        "en": "The school does not condone bullying of any kind.",
+        "ko": "학교는 어떤 형태의 괴롭힘도 눈감아 주지 않는다.",
+        "surface": "condone"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0699_m2",
+      "type": "meaning_choice",
+      "target": "w_endorse#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "지지하다",
+          "isAnswer": true,
+          "from": "w_endorse#s1",
+          "rationale": "정답. 사람이나 계획을 공개적으로 밀어주는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "눈감아 주다",
+          "isAnswer": false,
+          "from": "w_condone#s1",
+          "rationale": "condone의 뜻이다. endorse는 눈감는 것이 아니라 드러내 놓고 찬성한다."
+        },
+        {
+          "id": "c",
+          "text": "견디다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 endure의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "시행하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 enforce의 뜻이다."
+        }
+      ],
+      "explanation": "endorse는 사람이나 계획을 좋다고 공개적으로 밝히며 밀어주는 것이다. 잘못을 알면서 눈감아 주는 것은 condone이다.",
+      "example": {
+        "en": "The newspaper endorsed her in the race for mayor.",
+        "ko": "그 신문은 시장 선거에서 그녀를 지지했다.",
+        "surface": "endorsed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0699_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: condone에는 잘못된 행동을 묵인한다는 뜻 외에 approve 또는 sanction의 의미도 사전에 등재되어 있다. 이 용법에서는 2번 ‘지지하다’와 의미가 겹친다.; X4: condone에는 적극적인 승인의 의미가 없다고 단정하기 어렵다.",
+          "response": "일부: X4 해설 수정. X3 미반영(사전의 approve 용법도 잘못을 용인하는 쪽이라 \"공개적으로 지지하다\"와 겹치지 않는다)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: condone의 \"용인하다\" 뜻을 인정해 오답 해설을 \"공개적으로 밀어주는 뜻은 없다\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: condone의 \"용인하다\" 뜻을 인정해 오답 해설을 \"공개적으로 밀어주는 뜻은 없다\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0699_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

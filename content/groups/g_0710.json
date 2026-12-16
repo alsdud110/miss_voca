@@ -1,0 +1,201 @@
+{
+  "id": "g_0710",
+  "title": "paraphrase / summarize",
+  "members": [
+    "w_paraphrase#s1",
+    "w_summarize#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"원문을 자기 말로 정리하는 것\"이라 헷갈린다. paraphrase는 뜻을 다른 표현으로 바꾸는 것이고, summarize는 핵심만 추려 짧게 줄이는 것이다.",
+  "comparison": [
+    {
+      "member": "w_paraphrase#s1",
+      "point": "같은 뜻을 다른 표현으로 바꾸다"
+    },
+    {
+      "member": "w_summarize#s1",
+      "point": "핵심만 추려 짧게 줄이다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0710_m1",
+      "type": "meaning_choice",
+      "target": "w_paraphrase#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "바꿔 말하다",
+          "isAnswer": true,
+          "from": "w_paraphrase#s1",
+          "rationale": "정답. 같은 뜻을 다른 표현으로 다시 말하는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "요약하다",
+          "isAnswer": false,
+          "from": "w_summarize#s1",
+          "rationale": "summarize의 뜻이다. paraphrase는 짧게 줄이는 것이 목적이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "인용하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "원문을 그대로 옮기는 quote의 뜻이다. 오히려 반대쪽이다."
+        },
+        {
+          "id": "d",
+          "text": "마비시키다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 paralyze의 뜻이다."
+        }
+      ],
+      "explanation": "paraphrase는 같은 내용을 다른 표현으로 바꿔 말하는 것으로, 길이가 꼭 줄지는 않는다. 핵심만 추려 짧게 줄이는 것은 summarize다.",
+      "example": {
+        "en": "Try to paraphrase the poem in your own words.",
+        "ko": "그 시를 네 말로 바꿔 말해 보아라.",
+        "surface": "paraphrase"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0710_c1",
+      "type": "cloze_choice",
+      "target": "w_summarize#s1",
+      "stem": {
+        "en": "Can you ____ the ten-page report in just three sentences?",
+        "ko": "열 쪽짜리 보고서를 딱 세 문장으로 요약해 줄 수 있니?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "summarize",
+          "isAnswer": true,
+          "from": "w_summarize#s1",
+          "rationale": "정답. 긴 보고서를 핵심만 추려 세 문장으로 줄이는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "paraphrase",
+          "isAnswer": false,
+          "from": "w_paraphrase#s1",
+          "rationale": "같은 뜻을 다른 말로 바꾸는 것이라, 열 쪽을 세 문장으로 줄인다는 문맥에는 summarize가 맞다."
+        },
+        {
+          "id": "c",
+          "text": "sympathize",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 \"공감하다\"라 보고서를 목적어로 받는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "symbolize",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 \"상징하다\"라 문장 뜻이 통하지 않는다."
+        }
+      ],
+      "explanation": "ten-page report와 just three sentences가 단서다. 긴 글을 핵심만 추려 줄이는 것은 summarize다. paraphrase는 길이보다 표현을 바꾸는 데 초점이 있다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0710_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0710_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: paraphrase the ten-page report in just three sentences도 자연스럽다. paraphrase는 다른 표현으로 다시 서술한다는 뜻이며 원문보다 짧게 바꾸는 것도 가능하다.; X4: 분량 축소가 요구된다는 사실만으로 paraphrase를 배제할 수 없다.",
+          "response": "반영(탈락): X3 인정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R02): paraphrase도 긴 글을 짧게 다른 말로 옮길 때 쓸 수 있어 summarize와 갈리지 않는다. 두 단어가 모두 들어가는 문맥이 많아 고쳐도 정답이 하나로 갈리지 않는다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R02): paraphrase도 긴 글을 짧게 다른 말로 옮길 때 쓸 수 있어 summarize와 갈리지 않는다. 두 단어가 모두 들어가는 문맥이 많아 고쳐도 정답이 하나로 갈리지 않는다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

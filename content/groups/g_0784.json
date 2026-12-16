@@ -1,0 +1,221 @@
+{
+  "id": "g_0784",
+  "title": "exploit (위업·착취하다)",
+  "members": [
+    "w_exploit#s1",
+    "w_exploit#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"착취하다, 이용하다\"로만 알기 쉽다. 명사 exploit는 대담하고 놀라운 행동, 곧 \"위업\"이라는 뜻이다(주로 복수형).",
+  "comparison": [
+    {
+      "member": "w_exploit#s1",
+      "point": "사람을 부당하게 부려 이익을 얻다 (동사)"
+    },
+    {
+      "member": "w_exploit#s2",
+      "point": "대담하고 놀라운 행동 (명사, 주로 exploits)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0784_m1",
+      "type": "meaning_choice",
+      "target": "w_exploit#s2",
+      "context": "Children love hearing about the brave exploits of the old sailor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "위업",
+          "isAnswer": true,
+          "from": "w_exploit#s2",
+          "rationale": "정답. 늙은 선원이 해낸 용감한 일들을 듣기 좋아한다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "착취",
+          "isAnswer": false,
+          "from": "w_exploit#s1",
+          "rationale": "아는 뜻 \"착취하다\"에서 온 함정이다. brave(용감한)와 함께 아이들이 듣고 싶어 하는 이야기로는 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "수출",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 export(수출)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "폭발",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 explosion(폭발)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "brave(용감한)가 꾸미는 복수 명사 exploits는 대담한 행동, 곧 \"위업\"이다. 이 문장에서는 brave가 붙어 선원의 활약을 좋게 말한다. 동사로 쓰는 \"착취하다\"와는 품사와 문맥으로 가른다.",
+      "example": {
+        "en": "He wrote a book about his exploits as a young pilot.",
+        "ko": "그는 젊은 조종사 시절 자신의 위업을 책으로 썼다.",
+        "surface": "exploits"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0784_m2",
+      "type": "meaning_choice",
+      "target": "w_exploit#s1",
+      "context": "The company exploited migrant workers, paying them almost nothing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "착취하다",
+          "isAnswer": true,
+          "from": "w_exploit#s1",
+          "rationale": "정답. 이주 노동자에게 거의 돈을 주지 않고 부렸다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "위업을 이루다",
+          "isAnswer": false,
+          "from": "w_exploit#s2",
+          "rationale": "명사 뜻 \"위업\"에서 온 함정이다. 노동자에게 거의 돈을 주지 않았다는 뒷부분과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "수출하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 export(수출하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "탐험하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 explore(탐험하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "목적어가 노동자이고 돈을 거의 주지 않았다는 말이 이어진다. 이때 exploit는 \"착취하다\"이다. 명사 exploits(위업)와는 품사와 문맥으로 가른다.",
+      "example": {
+        "en": "Some landlords exploit students by charging very high rent.",
+        "ko": "어떤 집주인들은 아주 비싼 집세를 받아 학생들을 착취한다.",
+        "surface": "exploit"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A7"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0784_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: 명사 exploits를 일률적으로 ‘칭찬하는 말’이라고 설명하는 것은 부정확하다. criminal exploits나 sexual exploits처럼 칭찬의 의미 없이도 쓰인다. / W: 3번 ‘수출’과 4번 ‘폭발’은 늙은 선원의 용감한 행동을 가리키는 문맥에서 쉽게 소거된다.",
+          "response": "일부: X4 반영. W(수출·폭발)는 철자 혼동 오답으로 뜻으로 지워지므로 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "\"칭찬하는 말\" 일반화를 이 문장 한정 설명으로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: \"칭찬하는 말\" 일반화를 이 문장 한정 설명으로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0784_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8: 이주 노동자에게 임금을 거의 주지 않았다는 설명이 정답을 직접 풀어 주므로 advanced로는 쉽다. / W: 2번 ‘위업을 이루다’와 4번 ‘탐험하다’는 노동자를 목적어로 하는 문맥에서 바로 소거된다.",
+          "response": "일부: X8 난이도 intermediate. W는 뜻으로 지워지는 오답이라 미반영(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "난이도 intermediate(기본 뜻 문항)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 난이도 intermediate(기본 뜻 문항)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

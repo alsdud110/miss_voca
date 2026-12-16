@@ -1,0 +1,220 @@
+{
+  "id": "g_0756",
+  "title": "corroborate / collaborate",
+  "members": [
+    "w_corroborate#s1",
+    "w_collaborate#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "corroborate와 collaborate는 co-로 시작해 -borate로 끝나고 앞부분만 corro-/colla-로 달라 철자가 닮았다. corroborate는 증거로 \"뒷받침하다\", collaborate는 함께 일하는 \"협력하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_corroborate#s1",
+      "point": "corro-: 증거·증언으로 사실임을 뒷받침하다"
+    },
+    {
+      "member": "w_collaborate#s1",
+      "point": "colla-: 함께 일하다, 협력하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0756_m1",
+      "type": "meaning_choice",
+      "target": "w_corroborate#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "뒷받침하다",
+          "isAnswer": true,
+          "from": "w_corroborate#s1",
+          "rationale": "정답. 증거나 증언으로 사실임을 확인해 준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "협력하다",
+          "isAnswer": false,
+          "from": "w_collaborate#s1",
+          "rationale": "철자가 닮은 collaborate의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "부식시키다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "corro-까지 같은 corrode(부식시키다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "상세히 말하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "-borate가 닮은 elaborate(상세히 말하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "corroborate는 증거나 증언으로 \"뒷받침하다\"이다. 철자가 닮은 collaborate는 \"협력하다\"이다.",
+      "example": {
+        "en": "Two witnesses corroborated her account of the accident.",
+        "ko": "두 목격자가 사고에 대한 그녀의 진술을 뒷받침했다.",
+        "surface": "corroborated"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0756_c1",
+      "type": "cloze_choice",
+      "target": "w_corroborate#s1",
+      "stem": {
+        "en": "The X-ray ____ the doctor's first guess: the bone really was broken.",
+        "ko": "엑스레이가 의사의 첫 짐작을 뒷받침했다. 뼈는 정말 부러져 있었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "corroborated",
+          "isAnswer": true,
+          "from": "w_corroborate#s1",
+          "rationale": "정답. 엑스레이가 의사의 짐작이 맞다고 확인해 주었다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "collaborated",
+          "isAnswer": false,
+          "from": "w_collaborate#s1",
+          "rationale": "\"협력했다\"라서 엑스레이가 짐작을 확인해 준다는 문장과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "corroded",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"부식시켰다\"라서 이 문장 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "celebrated",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"축하했다\"라서 이 문장 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "콜론 뒤의 the bone really was broken이 단서다. 검사 결과가 짐작이 맞다고 확인해 준 것이라 corroborated다. collaborate는 사람끼리 협력할 때 쓴다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A5"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0756_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: r/l 엇갈림 아님",
+          "response": "반영: corro-/colla-로 고침"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "r/l 자리 엇갈림 설명을 corro-/colla- 차이로 고침(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: r/l 자리 엇갈림 설명을 corro-/colla- 차이로 고침(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0756_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5 철자 설명, W celebrated",
+          "response": "일부: X5 반영. W는 뜻으로 지워지는 오답이라 미반영(contradicted는 짐작 내용에 따라 맞을 수 있어 X3 위험)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "r/l 자리 엇갈림 설명을 corro-/colla- 차이로 고침(그룹)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A5"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: r/l 자리 엇갈림 설명을 corro-/colla- 차이로 고침(그룹)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -62,4 +62,11 @@ class WrongNotes extends ChangeNotifier {
     }
     return _save();
   }
+
+  /// 설정 > 오답노트 초기화.
+  Future<void> clear() async {
+    entries.clear();
+    notifyListeners();
+    await (await SharedPreferences.getInstance()).remove(_key);
+  }
 }

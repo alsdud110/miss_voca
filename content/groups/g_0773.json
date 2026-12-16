@@ -1,0 +1,212 @@
+{
+  "id": "g_0773",
+  "title": "martial / marshal",
+  "members": [
+    "w_martial#s1",
+    "w_marshal#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "martial과 marshal은 발음이 같다. martial은 '전쟁의, 군사의'라는 형용사(martial law 계엄령), marshal은 사람·자원·근거를 '모아 정리하다'라는 동사다.",
+  "comparison": [
+    {
+      "member": "w_martial#s1",
+      "point": "형용사: 전쟁의, 군사의(martial law 계엄령)"
+    },
+    {
+      "member": "w_marshal#s1",
+      "point": "동사: 사람·자원·근거를 모아 정리하다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0773_m1",
+      "type": "meaning_choice",
+      "target": "w_marshal#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "모아 정리하다",
+          "isAnswer": true,
+          "from": "w_marshal#s1",
+          "rationale": "정답. 흩어진 사람·자원·근거를 체계적으로 모으는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "전쟁의",
+          "isAnswer": false,
+          "from": "w_martial#s1",
+          "rationale": "발음이 같은 martial의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "행진하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞소리가 닮은 march(행진하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "결혼시키다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞 철자가 닮은 marry(결혼시키다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "marshal은 근거·자원·사람을 '모아 정리하다'이다. 발음이 같은 martial은 '전쟁의, 군사의'다.",
+      "example": {
+        "en": "Lawyers need time to marshal their evidence before the trial.",
+        "ko": "변호사들은 재판 전에 증거를 모아 정리할 시간이 필요하다.",
+        "surface": "marshal"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0773_c1",
+      "type": "cloze_choice",
+      "target": "w_martial#s1",
+      "stem": {
+        "en": "After the riots, the army declared ____ law and closed the streets.",
+        "ko": "폭동이 일어나자 군은 계엄령을 선포하고 거리를 봉쇄했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "martial",
+          "isAnswer": true,
+          "from": "w_martial#s1",
+          "rationale": "정답. martial law는 '계엄령'이다."
+        },
+        {
+          "id": "b",
+          "text": "marshal",
+          "isAnswer": false,
+          "from": "w_marshal#s1",
+          "rationale": "발음이 같아 marshal law로 잘못 쓰기 쉽지만, 계엄령은 martial law다."
+        },
+        {
+          "id": "c",
+          "text": "marital",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 marital은 '결혼의'라서 이 문장의 뜻과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "partial",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "끝소리가 닮은 partial은 '부분적인'이라 계엄령을 뜻하지 않는다."
+        }
+      ],
+      "explanation": "군이 폭동 뒤에 선포하는 것은 martial law(계엄령)다. 발음이 같은 marshal은 '모아 정리하다'라는 동사다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A6"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0773_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: marshal one's arguments나 marshal evidence는 ‘논거를 체계적으로 정리하다’, ‘증거를 모아 정리하다’가 자연스럽다. ‘정리해 모으다’는 한국어 어순과 의미 전달이 어색하다. / W: ② ‘전쟁의’만 형용사이고 문맥에 to marshal her arguments가 제시되어 있어 핵심 혼동어를 품사만으로 제거할 수 있다.",
+          "response": "반영: 정답을 '모아 정리하다'로, 동사임을 드러내던 문맥 문장을 뺌"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "X7 정답을 '모아 정리하다'로(번역·그룹 설명 포함). W 동사임을 드러내던 문맥 문장을 뺌"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: X7 정답을 '모아 정리하다'로(번역·그룹 설명 포함). W 동사임을 드러내던 문맥 문장을 뺌"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0773_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "3차: 그룹 뜻 변경(모아 정리하다)에 맞춰 해설 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A6"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 3차: 그룹 뜻 변경(모아 정리하다)에 맞춰 해설 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,361 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0666 | wreak / sustain | 원인 collocation
+혼동 이유: 둘 다 피해·부상 이야기에 나와 "입히다"와 "입다"가 섞이기 쉽다. wreak는 남에게 혼란·피해·복수를 가하는 쪽(wreak havoc, wreak revenge), sustain은 부상·피해를 당하는 쪽(sustain injuries)이다.
+비교: wreak = 혼란·피해·복수를 가하다 (wreak havoc/revenge) / sustain = 부상·피해를 입다, 당하다 (sustain injuries)
+
+[q_0666_c1] 빈칸 · advanced
+문제: He swore he would ____ revenge on the men who burned his village.
+번역: 그는 마을을 불태운 자들에게 복수하겠다고 맹세했다.
+  ★1. wreak — 정답. wreak revenge on은 "~에게 복수하다"이다.
+   2. sustain — 부상·피해를 "입는" 쪽이라 revenge on과 짝이 맞지 않는다.
+   3. wage — war·campaign과 짝지어 "벌이다"라서 revenge와는 쓰지 않는다.
+   4. levy — 세금을 "부과하다"라서 문맥에 맞지 않는다.
+해설: revenge on과 짝지어 "복수하다"가 되는 동사는 wreak다. 피해를 "입는" 쪽인 sustain과 방향이 반대다.
+
+[q_0666_c2] 빈칸 · advanced
+문제: Two firefighters ____ minor injuries while fighting the blaze.
+번역: 소방관 두 명이 불을 끄다가 가벼운 부상을 입었다.
+  ★1. sustained — 정답. sustain injuries는 "부상을 입다"이다.
+   2. wreaked — 남에게 피해를 "입히는" 쪽이라 injuries와 짝이 맞지 않는다.
+   3. harbored — 의심·원한을 "품다"라서 부상과는 쓰지 않는다.
+   4. posed — 위협이 "되다"라서 문맥에 맞지 않는다.
+해설: 부상을 "입다"는 sustain injuries다. 남에게 피해를 입히는 wreak와 헷갈리지 않는다.
+--------------------------------------------------------------------
+그룹 g_0667 | wage / trigger | 원인 collocation
+혼동 이유: 한국어로 둘 다 "(전쟁·위기를) 일으키다"로 옮기기 쉽다. wage는 전쟁·캠페인을 오랫동안 "벌이다"(wage war), trigger는 어떤 일이 갑자기 시작되게 "촉발하다"(trigger a crisis)이다.
+비교: wage = 전쟁·캠페인을 계속 벌이다 (wage war) / trigger = 어떤 일을 갑자기 촉발하다 (trigger a crisis)
+
+[q_0667_c1] 빈칸 · advanced
+문제: The rebels have ____ war against the government for over ten years.
+번역: 반군은 10년 넘게 정부를 상대로 전쟁을 벌여 왔다.
+  ★1. waged — 정답. wage war against는 "~을 상대로 전쟁을 벌이다"이다.
+   2. triggered — 한순간에 "촉발하다"라서 for over ten years, war against와 어울리지 않는다.
+   3. wielded — 권력·무기를 "휘두르다"라서 war와 짝이 맞지 않는다.
+   4. lodged — 이의·항소를 "제기하다"라서 문맥에 맞지 않는다.
+해설: war against와 기간(for over ten years)이 함께 나오면 "전쟁을 벌이다"인 wage다. trigger는 일을 처음 촉발하는 한순간에 쓴다.
+
+[q_0667_c2] 빈칸 · advanced
+문제: The bank's sudden collapse ____ a global financial crisis.
+번역: 그 은행의 갑작스러운 파산이 세계 금융 위기를 촉발했다.
+  ★1. triggered — 정답. trigger a crisis는 "위기를 촉발하다"이다.
+   2. waged — war·campaign을 "벌이다"라서 crisis와 짝이 맞지 않는다.
+   3. exerted — 압력·힘을 "가하다"라서 crisis와는 쓰지 않는다.
+   4. cast — "던지다"라서 위기와 짝이 맞지 않는다.
+해설: 파산이 위기를 "촉발했다"이므로 trigger다. wage는 사람이 전쟁·캠페인을 벌일 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0668 | pose / exert | 원인 collocation
+혼동 이유: 한국어로 둘 다 "가하다"로 외우기 쉽다. pose는 위협·위험이 "되다"(pose a threat), exert는 압력·영향력을 "가하다, 행사하다"(exert pressure)이다.
+비교: pose = 위협·위험이 되다 (pose a threat) / exert = 압력·힘을 가하다 (exert pressure on)
+
+[q_0668_c1] 빈칸 · advanced
+문제: Rising sea levels ____ a serious threat to small island nations.
+번역: 해수면 상승은 작은 섬나라들에 심각한 위협이 된다.
+  ★1. pose — 정답. pose a threat to는 "~에 위협이 되다"이다.
+   2. exert — 압력·힘을 "가하다"라서 threat와 짝이 맞지 않는다.
+   3. levy — 세금을 "부과하다"라서 문맥에 맞지 않는다.
+   4. lodge — 이의를 "제기하다"라서 threat와 쓰지 않는다.
+해설: threat와 짝지어 "위협이 되다"는 pose다. exert는 pressure·influence와 짝을 이룬다.
+
+[q_0668_c2] 빈칸 · advanced
+문제: Parents should not ____ too much pressure on their children to get top grades.
+번역: 부모는 자녀에게 최고 점수를 받으라고 지나친 압박을 가해서는 안 된다.
+  ★1. exert — 정답. exert pressure on은 "~에게 압력을 가하다"이다.
+   2. pose — 위협·문제가 "되다"라서 pressure와 짝이 맞지 않는다.
+   3. incur — 빚·비용을 "지다"라서 문맥에 맞지 않는다.
+   4. harbor — 의심을 "품다"라서 pressure on과 쓰지 않는다.
+해설: pressure on과 짝지어 "압력을 가하다"는 exert다. pose는 threat·risk와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0669 | file / voice | 원인 collocation
+혼동 이유: 한국어로 둘 다 "제기하다"로 옮겨진다. file은 소송·신고처럼 공식 서류를 "내다"(file a lawsuit), voice는 우려·의견을 말로 "드러내다"(voice concerns)이다.
+비교: file = 소송·신고를 공식적으로 내다 (file a lawsuit) / voice = 우려·의견을 말로 드러내다 (voice concerns)
+
+[q_0669_c1] 빈칸 · advanced
+문제: The family decided to ____ a lawsuit against the hospital.
+번역: 그 가족은 병원을 상대로 소송을 제기하기로 했다.
+  ★1. file — 정답. file a lawsuit는 "소송을 제기하다"이다.
+   2. voice — 생각을 말로 "표하다"라서 lawsuit와 짝이 맞지 않는다.
+   3. allay — 불안을 "가라앉히다"라서 문맥에 맞지 않는다.
+   4. wield — 권력을 "휘두르다"라서 lawsuit와 쓰지 않는다.
+해설: lawsuit와 짝지어 "소송을 제기하다"는 file이다. voice는 concerns·opinions처럼 말로 드러내는 것과 짝을 이룬다.
+
+[q_0669_c2] 빈칸 · advanced
+문제: Several parents stood up and ____ their concerns about the new school policy.
+번역: 몇몇 학부모가 일어나서 새 학교 방침에 대한 우려를 표했다.
+  ★1. voiced — 정답. voice concerns는 "우려를 표하다"이다.
+   2. filed — 소송·신고서를 "내다"라서 일어나서 말하는 장면과 맞지 않는다.
+   3. bridged — 격차를 "메우다"라서 문맥에 맞지 않는다.
+   4. levied — 세금을 "부과하다"라서 concerns와 쓰지 않는다.
+해설: 일어나서 우려를 말로 "표했다"이므로 voice다. file은 lawsuit·complaint 같은 공식 서류와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0670 | bear / strike | 원인 collocation
+혼동 이유: 한국어로 둘 다 "맺다"라서 헷갈린다. bear는 열매·결실을 "맺다"(bear fruit), strike는 거래·협정을 "맺다, 성사시키다"(strike a deal)이다.
+비교: bear = 열매·결실을 맺다 (bear fruit) / strike = 거래·협정을 맺다 (strike a deal)
+
+[q_0670_c1] 빈칸 · advanced
+문제: After years of hard work, their research finally ____ fruit.
+번역: 수년간의 노력 끝에 그들의 연구가 마침내 결실을 맺었다.
+  ★1. bore — 정답. bear fruit는 "결실을 맺다"이다. bear의 과거형은 bore다.
+   2. struck — 거래·협정을 "맺다"라서 fruit와 짝이 맞지 않는다.
+   3. forged — 관계·동맹을 "다지다"라서 fruit와 쓰지 않는다.
+   4. cast — "던지다"라서 결실과 짝이 맞지 않는다.
+해설: fruit와 짝지어 "결실을 맺다"는 bear다. strike는 deal·agreement와 짝을 이룬다.
+
+[q_0670_c2] 빈칸 · advanced
+문제: After weeks of talks, the two companies finally ____ a deal.
+번역: 몇 주간의 협상 끝에 두 회사는 마침내 거래를 맺었다.
+  ★1. struck — 정답. strike a deal은 "거래를 맺다, 합의를 보다"이다.
+   2. bore — 열매·결실을 "맺다"라서 deal과 짝이 맞지 않는다.
+   3. wielded — 권력을 "휘두르다"라서 문맥에 맞지 않는다.
+   4. levied — 세금을 "부과하다"라서 deal과 쓰지 않는다.
+해설: deal과 짝지어 "거래를 맺다"는 strike다. bear는 fruit와 짝지어 결실을 맺을 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0671 | heed / abide | 원인 collocation
+혼동 이유: 한국어로 둘 다 "(말·규칙을) 따르다"로 옮겨진다. heed는 경고·충고를 바로 목적어로 받아 "귀담아듣다"(heed a warning), abide는 by와 함께 규칙·법을 "지키다"(abide by the rules)이다.
+비교: heed = 경고·충고를 귀담아듣다 (heed a warning) / abide = 규칙·법을 지키다 (abide by the rules)
+
+[q_0671_c1] 빈칸 · advanced
+문제: Climbers who failed to ____ the storm warning were trapped on the mountain.
+번역: 폭풍 경고를 귀담아듣지 않은 등반객들은 산에 고립되었다.
+  ★1. heed — 정답. heed a warning은 "경고를 귀담아듣다"이다.
+   2. abide — "지키다" 뜻일 때 by와 함께 써서 이 자리에 맞지 않는다.
+   3. allay — 불안을 "가라앉히다"라서 warning과 짝이 맞지 않는다.
+   4. curb — 지출 등을 "억제하다"라서 문맥에 맞지 않는다.
+해설: warning을 바로 받아 "귀담아듣다"는 heed다. abide는 by와 함께 규칙을 지킬 때 쓴다.
+
+[q_0671_c2] 빈칸 · advanced
+문제: Everyone who joins the club must ____ by its rules.
+번역: 동호회에 가입하는 사람은 모두 규칙을 지켜야 한다.
+  ★1. abide — 정답. abide by the rules는 "규칙을 지키다"이다.
+   2. heed — 경고·충고를 바로 목적어로 받아서 by와 함께 쓰지 않는다.
+   3. bear — "견디다"라서 by와 짝지어 규칙을 지킨다는 뜻이 되지 않는다.
+   4. wield — 권력을 "휘두르다"라서 문맥에 맞지 않는다.
+해설: 빈칸 뒤 by its rules와 짝을 이루는 것은 abide다. heed는 by 없이 경고·충고를 바로 받는다.
+--------------------------------------------------------------------
+그룹 g_0672 | foot / incur | 원인 collocation
+혼동 이유: 둘 다 돈 부담과 짝지어 나와 "(비용을) 물다"로 뭉뚱그려 외우기 쉽다. foot은 계산서를 "대다, 치르다"(foot the bill), incur는 자기 행동 때문에 빚·비용을 "떠안게 되다"(incur debt)이다.
+비교: foot = 비용을 대다, 계산을 치르다 (foot the bill) / incur = 빚·비용을 떠안게 되다 (incur debt)
+
+[q_0672_c1] 빈칸 · advanced
+문제: Her parents offered to ____ the bill for the wedding.
+번역: 그녀의 부모님이 결혼식 비용을 대겠다고 나섰다.
+  ★1. foot — 정답. foot the bill은 "비용을 대다"이다.
+   2. incur — 자기 행동 때문에 빚·비용을 "떠안게 되다"라서 남이 비용을 대겠다고 나서는 문맥과 맞지 않는다.
+   3. levy — 세금을 "부과하다"라서 bill과 짝이 맞지 않는다.
+   4. bridge — 격차를 "메우다"라서 문맥에 맞지 않는다.
+해설: bill과 짝지어 "비용을 대다"는 foot이다. incur는 debt·costs와 짝지어 자기가 떠안게 될 때 쓴다.
+
+[q_0672_c2] 빈칸 · advanced
+문제: The city ____ a huge debt to build the new stadium.
+번역: 시는 새 경기장을 짓느라 막대한 빚을 졌다.
+  ★1. incurred — 정답. incur a debt는 "빚을 지다"이다.
+   2. footed — bill과 짝지어 "비용을 대다"라서 debt와 짝이 맞지 않는다.
+   3. harbored — 의심을 "품다"라서 문맥에 맞지 않는다.
+   4. posed — 위협이 "되다"라서 debt와 쓰지 않는다.
+해설: debt와 짝지어 "빚을 지다"는 incur다. foot은 bill과 짝지어 남이나 자기가 계산을 치를 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0673 | cast / harbor (doubt) | 원인 collocation
+혼동 이유: 둘 다 doubt(의심)와 짝지어 나온다. cast doubt on은 남들이 "의심하게 만들다", harbor doubts는 자기 마음속에 의심을 "품다"이다. 의심을 던지는 쪽과 품는 쪽을 섞기 쉽다.
+비교: cast = ~에 의문을 던지다 (cast doubt on) / harbor = 마음속에 의심을 품다 (harbor doubts)
+
+[q_0673_c1] 빈칸 · advanced
+문제: Deep down, she still ____ some doubts about moving abroad.
+번역: 마음속 깊이 그녀는 해외 이주에 대해 여전히 의심을 품고 있다.
+  ★1. harbors — 정답. harbor doubts는 "마음속에 의심을 품다"이다.
+   2. casts — 다른 대상에 의문을 "던지는" 것이라 deep down(마음속 깊이)과 맞지 않는다.
+   3. foots — 비용을 "대다"라서 문맥에 맞지 않는다.
+   4. levies — 세금을 "부과하다"라서 doubts와 쓰지 않는다.
+해설: deep down과 함께 자기 마음속에 의심을 "품다"는 harbor다. cast doubt on은 남들이 의심하게 만드는 쪽이다.
+
+[q_0673_c2] 빈칸 · advanced
+문제: The new study ____ doubt on the drug's safety.
+번역: 새 연구는 그 약의 안전성에 의문을 던진다.
+  ★1. casts — 정답. cast doubt on은 "~에 의문을 던지다"이다.
+   2. harbors — 자기가 의심을 "품다"라서 doubt on과 짝이 맞지 않는다.
+   3. poses — 위협이 "되다"라서 doubt on과 쓰지 않는다.
+   4. curbs — "억제하다"라서 문맥에 맞지 않는다.
+해설: doubt on과 짝지어 "의문을 던지다"는 cast다. harbor는 사람이 마음속에 의심을 품을 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0674 | bridge / fulfill | 원인 collocation
+혼동 이유: 한국어 "메우다"와 "채우다"가 비슷해서 섞이기 쉽다. bridge는 둘 사이의 격차를 "메우다"(bridge the gap), fulfill은 조건·요건·의무를 "채우다, 충족하다"(fulfill requirements)이다.
+비교: bridge = 둘 사이의 격차를 메우다 (bridge the gap) / fulfill = 조건·요건을 충족하다 (fulfill requirements)
+
+[q_0674_c1] 빈칸 · advanced
+문제: The program aims to ____ the gap between rich and poor students.
+번역: 이 프로그램은 부유한 학생과 가난한 학생 사이의 격차를 메우는 것을 목표로 한다.
+  ★1. bridge — 정답. bridge the gap은 "격차를 메우다"이다.
+   2. fulfill — 조건·요건을 "충족하다"라서 gap between과 짝이 맞지 않는다.
+   3. wield — 권력을 "휘두르다"라서 문맥에 맞지 않는다.
+   4. levy — 세금을 "부과하다"라서 gap과 쓰지 않는다.
+해설: the gap between A and B와 짝지어 "격차를 메우다"는 bridge다. fulfill은 requirements·duty와 짝을 이룬다.
+
+[q_0674_c2] 빈칸 · advanced
+문제: Applicants must ____ all the requirements to be considered for the job.
+번역: 지원자는 그 일자리에 고려되려면 모든 요건을 충족해야 한다.
+  ★1. fulfill — 정답. fulfill requirements는 "요건을 충족하다"이다.
+   2. bridge — 둘 사이의 격차를 "메우다"라서 requirements와 짝이 맞지 않는다.
+   3. wage — 전쟁을 "벌이다"라서 문맥에 맞지 않는다.
+   4. cast — "던지다"라서 requirements와 쓰지 않는다.
+해설: requirements와 짝지어 "요건을 충족하다"는 fulfill이다. bridge는 gap과 짝지어 격차를 메울 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0675 | curb / allay | 원인 collocation
+혼동 이유: 한국어로 둘 다 "누그러뜨리다, 억제하다"처럼 옮겨진다. curb는 지출·물가처럼 커지는 것을 "억제하다"(curb inflation), allay는 두려움·우려 같은 감정을 "가라앉히다"(allay fears)이다.
+비교: curb = 지출·물가가 커지지 않게 억제하다 (curb inflation) / allay = 두려움·우려를 가라앉히다 (allay concerns)
+
+[q_0675_c1] 빈칸 · advanced
+문제: The central bank raised interest rates to ____ inflation.
+번역: 중앙은행은 물가 상승을 억제하려고 금리를 올렸다.
+  ★1. curb — 정답. curb inflation은 "물가 상승을 억제하다"이다.
+   2. allay — 두려움·우려 같은 감정을 "가라앉히다"라서 inflation과 짝이 맞지 않는다.
+   3. foot — 비용을 "대다"라서 문맥에 맞지 않는다.
+   4. voice — 우려를 "표하다"라서 inflation과 쓰지 않는다.
+해설: inflation과 짝지어 "억제하다"는 curb다. allay는 fears·concerns 같은 감정과 짝을 이룬다.
+
+[q_0675_c2] 빈칸 · advanced
+문제: The company issued a statement to ____ customers' concerns about data safety.
+번역: 그 회사는 데이터 안전에 대한 고객들의 우려를 가라앉히려고 성명을 냈다.
+  ★1. allay — 정답. allay concerns는 "우려를 가라앉히다"이다.
+   2. curb — 지출·물가처럼 커지는 것을 "억제하다"라서 concerns와 짝이 맞지 않는다.
+   3. harbor — 의심을 "품다"라서 성명을 낸 목적과 맞지 않는다.
+   4. wage — 전쟁을 "벌이다"라서 문맥에 맞지 않는다.
+해설: concerns와 짝지어 "우려를 가라앉히다"는 allay다. curb는 inflation·spending과 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0676 | address / deliver | 원인 collocation
+혼동 이유: 한국어로 둘 다 "연설하다"로 외우기 쉽다. address는 청중을 바로 목적어로 받아 "~에게 연설하다"(address the nation), deliver는 연설 자체를 목적어로 받아 "(연설을) 하다"(deliver a speech)이다.
+비교: address = 청중에게 연설하다 (address the nation) / deliver = 연설을 하다 (deliver a speech)
+
+[q_0676_c1] 빈칸 · advanced
+문제: The president will ____ the nation on television tonight.
+번역: 대통령은 오늘 밤 텔레비전으로 국민에게 연설할 것이다.
+  ★1. address — 정답. address the nation은 "국민에게 연설하다"이다.
+   2. deliver — 연설 자체(speech)를 목적어로 받아서 the nation과 짝이 맞지 않는다.
+   3. voice — 우려·의견을 "표하다"라서 the nation과 쓰지 않는다.
+   4. render — "(어떤 상태로) 만들다"라서 문맥에 맞지 않는다.
+해설: 청중(the nation)을 바로 받아 "~에게 연설하다"는 address다. deliver는 speech를 목적어로 받는다.
+
+[q_0676_c2] 빈칸 · advanced
+문제: She ____ a moving speech at the graduation ceremony.
+번역: 그녀는 졸업식에서 감동적인 연설을 했다.
+  ★1. delivered — 정답. deliver a speech는 "연설을 하다"이다.
+   2. addressed — 청중을 목적어로 받아 연설하는 것이라 a speech와 짝이 맞지 않는다.
+   3. cast — "던지다"라서 speech와 쓰지 않는다.
+   4. struck — 거래를 "맺다"라서 문맥에 맞지 않는다.
+해설: speech를 목적어로 받아 "연설을 하다"는 deliver다. address는 청중을 목적어로 받는다.
+--------------------------------------------------------------------
+그룹 g_0677 | strike / wreak | 원인 collocation
+혼동 이유: 한국어로 둘 다 "(공포·혼란을) 일으키다"로 옮겨진다. strike는 fear와 짝지어 "공포를 안기다"(strike fear into), wreak는 havoc·damage와 짝지어 "혼란·피해를 일으키다"(wreak havoc)이다.
+비교: strike = 공포를 불러일으키다 (strike fear into) / wreak = 혼란·피해를 일으키다 (wreak havoc)
+
+[q_0677_c1] 빈칸 · advanced
+문제: The howling of the wolves ____ fear into the villagers' hearts.
+번역: 늑대들의 울음소리가 마을 사람들의 마음에 공포를 불러일으켰다.
+  ★1. struck — 정답. strike fear into는 "~에게 공포를 안기다"이다.
+   2. wreaked — havoc·damage와 짝지어 쓰여서 fear into와 짝이 맞지 않는다.
+   3. posed — 위협이 "되다"라서 fear into와 쓰지 않는다.
+   4. harbored — 의심을 "품다"라서 문맥에 맞지 않는다.
+해설: fear into와 짝지어 "공포를 불러일으키다"는 strike다. wreak는 havoc과 짝지어 혼란을 일으킬 때 쓴다.
+
+[q_0677_c2] 빈칸 · advanced
+문제: Heavy snow ____ havoc on the city's roads this morning.
+번역: 오늘 아침 폭설이 도시 도로에 큰 혼란을 일으켰다.
+  ★1. wreaked — 정답. wreak havoc on은 "~에 큰 혼란을 일으키다"이다.
+   2. struck — fear와 짝지어 공포를 안길 때 쓰여서 havoc과 짝이 맞지 않는다.
+   3. waged — 전쟁을 "벌이다"라서 havoc과 쓰지 않는다.
+   4. filed — 소송을 "제기하다"라서 문맥에 맞지 않는다.
+해설: havoc과 짝지어 "혼란을 일으키다"는 wreak다. strike는 fear와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0678 | cast / wield | 원인 collocation
+혼동 이유: 한국어로 둘 다 "(투표권·권력을) 행사하다"로 옮길 수 있다. cast는 표를 "던지다"(cast a vote), wield는 권력·영향력을 "휘두르다"(wield power)이다.
+비교: cast = 표를 던지다 (cast a vote) / wield = 권력을 휘두르다 (wield power)
+
+[q_0678_c1] 빈칸 · advanced
+문제: Millions of citizens ____ their votes in yesterday's election.
+번역: 어제 선거에서 수백만 명의 시민이 표를 던졌다.
+  ★1. cast — 정답. cast a vote는 "표를 던지다, 투표하다"이다. 과거형도 cast다.
+   2. wielded — 권력·무기를 "휘두르다"라서 votes와 짝이 맞지 않는다.
+   3. levied — 세금을 "부과하다"라서 문맥에 맞지 않는다.
+   4. bridged — 격차를 "메우다"라서 votes와 쓰지 않는다.
+해설: votes와 짝지어 "표를 던지다"는 cast다. wield는 power와 짝지어 권력을 휘두를 때 쓴다.
+
+[q_0678_c2] 빈칸 · advanced
+문제: For decades, the general ____ enormous power behind the scenes.
+번역: 수십 년 동안 그 장군은 막후에서 엄청난 권력을 휘둘렀다.
+  ★1. wielded — 정답. wield power는 "권력을 휘두르다"이다.
+   2. cast — 표를 "던지다"라서 power와 짝이 맞지 않는다.
+   3. footed — 비용을 "대다"라서 문맥에 맞지 않는다.
+   4. allayed — 불안을 "가라앉히다"라서 power와 쓰지 않는다.
+해설: power와 짝지어 "권력을 휘두르다"는 wield다. cast는 vote와 짝을 이룬다.
+--------------------------------------------------------------------
+그룹 g_0679 | lodge / pose | 원인 collocation
+혼동 이유: 한국어로 둘 다 "제기하다"로 옮겨진다. lodge는 항의·이의·항소를 공식 기관에 "내다"(lodge an appeal), pose는 질문·문제를 "던지다"(pose a question)이다.
+비교: lodge = 항의·항소를 공식적으로 내다 (lodge an appeal) / pose = 질문을 던지다 (pose a question)
+
+[q_0679_c1] 빈칸 · advanced
+문제: The lawyer ____ an appeal against the court's ruling.
+번역: 변호사는 법원 판결에 불복해 항소를 제기했다.
+  ★1. lodged — 정답. lodge an appeal은 "항소를 제기하다"이다.
+   2. posed — 질문을 "던지다"라서 an appeal과 짝이 맞지 않는다.
+   3. wielded — 권력을 "휘두르다"라서 문맥에 맞지 않는다.
+   4. allayed — 불안을 "가라앉히다"라서 appeal과 쓰지 않는다.
+해설: appeal과 짝지어 "항소를 제기하다"는 lodge다. pose는 question과 짝을 이룬다.
+
+[q_0679_c2] 빈칸 · advanced
+문제: The little girl ____ a question that none of the adults could answer.
+번역: 그 어린 소녀는 어른 누구도 답하지 못하는 질문을 던졌다.
+  ★1. posed — 정답. pose a question은 "질문을 던지다"이다.
+   2. lodged — 항의·항소를 기관에 "내다"라서 소녀가 질문하는 장면과 맞지 않는다.
+   3. wreaked — 혼란을 "일으키다"라서 question과 쓰지 않는다.
+   4. footed — 비용을 "대다"라서 문맥에 맞지 않는다.
+해설: question과 짝지어 "질문을 던지다"는 pose다. lodge는 complaint·appeal을 공식적으로 낼 때 쓴다.
+--------------------------------------------------------------------
+그룹 g_0680 | levy / file | 원인 collocation
+혼동 이유: 둘 다 세금 이야기에 나와 헷갈린다. levy는 정부가 세금을 "매기다, 부과하다"(levy a tax), file은 개인이 신고서 같은 서류를 "내다"(file a tax return)이다.
+비교: levy = 정부가 세금을 부과하다 (levy a tax) / file = 신고서를 제출하다 (file a tax return)
+
+[q_0680_c1] 빈칸 · advanced
+문제: The city plans to ____ a new tax on plastic bags.
+번역: 시는 비닐봉지에 새 세금을 부과할 계획이다.
+  ★1. levy — 정답. levy a tax on은 "~에 세금을 부과하다"이다.
+   2. file — 신고서를 "제출하다"라서 새 세금을 매기는 문맥과 맞지 않는다.
+   3. sustain — 부상을 "입다"라서 문맥에 맞지 않는다.
+   4. heed — 경고를 "귀담아듣다"라서 tax와 쓰지 않는다.
+해설: tax on과 짝지어 "세금을 부과하다"는 levy다. file은 tax return(신고서)과 짝을 이룬다.
+
+[q_0680_c2] 빈칸 · advanced
+문제: You must ____ your tax return by the end of May.
+번역: 5월 말까지 세금 신고서를 제출해야 한다.
+  ★1. file — 정답. file a tax return은 "세금 신고서를 제출하다"이다.
+   2. levy — 정부가 세금을 "부과하다"라서 tax return과 짝이 맞지 않는다.
+   3. bridge — 격차를 "메우다"라서 문맥에 맞지 않는다.
+   4. curb — "억제하다"라서 tax return과 쓰지 않는다.
+해설: tax return과 짝지어 "신고서를 제출하다"는 file이다. levy는 정부가 세금을 매길 때 쓴다.

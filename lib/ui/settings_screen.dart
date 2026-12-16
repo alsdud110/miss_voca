@@ -3,6 +3,8 @@ import 'package:package_info_plus/package_info_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content.dart';
+import '../data/stats.dart';
+import '../data/wrong_notes.dart';
 import '../theme/tokens.dart';
 import 'error_report.dart';
 import 'motion.dart';
@@ -13,8 +15,60 @@ const privacyPolicyUrl = 'https://alsdud110.github.io/miss_voca/privacy/';
 /// 설정 탭(문서 02 2절).
 // TODO(PART 2): 화면 모드(시스템·라이트·다크). TODO(PART 6): 광고 제거 구매·구매 복원.
 class SettingsScreen extends StatelessWidget {
-  const SettingsScreen({super.key, required this.content});
+  const SettingsScreen({
+    super.key,
+    required this.content,
+    required this.notes,
+    required this.stats,
+  });
   final Content content;
+  final WrongNotes notes;
+  final Stats stats;
+
+  /// 되돌릴 수 없으니 팝업으로 한 번 더 묻고 지운다.
+  Future<void> _reset(
+    BuildContext context,
+    String what,
+    Future<void> Function() clear,
+  ) async {
+    final ok = await showAppPopup<bool>(
+      context,
+      (c) => Padding(
+        padding: const EdgeInsets.fromLTRB(Gap.l, Gap.l, Gap.l, Gap.m),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('$what를 초기화할까요?', style: AppText.title),
+            const SizedBox(height: Gap.s),
+            Text('지운 기록은 되돌릴 수 없어요.', style: AppText.body),
+            const SizedBox(height: Gap.l),
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton(
+                    onPressed: () => Navigator.of(c).pop(false),
+                    child: const Text('취소'),
+                  ),
+                ),
+                const SizedBox(width: Gap.s),
+                Expanded(
+                  child: FilledButton(
+                    key: const Key('reset-confirm'),
+                    onPressed: () => Navigator.of(c).pop(true),
+                    child: const Text('초기화'),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+    if (ok != true) return;
+    await clear();
+    if (context.mounted) showAppSnack(context, '$what를 초기화했어요');
+  }
 
   Future<void> _open(BuildContext context, Uri uri, String fallback) async {
     final ok = await launchUrl(
@@ -52,6 +106,18 @@ class SettingsScreen extends StatelessWidget {
               showLicensePage(context: context, applicationName: '미스보카'),
         ),
         const SizedBox(height: Gap.xl),
+        Text('학습 기록', style: AppText.title),
+        _Row(
+          '오답노트 초기화',
+          key: const Key('reset-notes'),
+          onTap: () => _reset(context, '오답노트', notes.clear),
+        ),
+        _Row(
+          '성적표 초기화',
+          key: const Key('reset-stats'),
+          onTap: () => _reset(context, '성적표', stats.clear),
+        ),
+        const SizedBox(height: Gap.xl),
         Text('출처', style: AppText.title),
         const SizedBox(height: Gap.s),
         // TODO(발음 기호 추가 시): CMUdict 출처·라이선스를 여기에 적는다(D14).
@@ -78,7 +144,7 @@ class SettingsScreen extends StatelessWidget {
 }
 
 class _Row extends StatelessWidget {
-  const _Row(this.label, {this.value, this.onTap});
+  const _Row(this.label, {super.key, this.value, this.onTap});
   final String label;
   final String? value;
   final VoidCallback? onTap;

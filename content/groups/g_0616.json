@@ -1,0 +1,212 @@
+{
+  "id": "g_0616",
+  "title": "subvert / invert / convert",
+  "members": [
+    "w_subvert#s1",
+    "w_invert#s1",
+    "w_convert#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-vert(돌리다)는 같고 앞만 다르다. sub-(아래에서) 뒤엎으면 subvert \"전복하다\", in-(안쪽으로) 뒤집으면 invert \"뒤집다\", con-(완전히) 바꾸면 convert \"전환하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_subvert#s1",
+      "point": "체제·권위를 몰래 무너뜨리다 (sub- 아래에서)"
+    },
+    {
+      "member": "w_invert#s1",
+      "point": "위아래나 순서를 거꾸로 하다 (in-)"
+    },
+    {
+      "member": "w_convert#s1",
+      "point": "다른 형태·용도로 바꾸다 (con-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0616_m1",
+      "type": "meaning_choice",
+      "target": "w_subvert#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "(체제를) 전복하다",
+          "isAnswer": true,
+          "from": "w_subvert#s1",
+          "rationale": "정답. 정부나 체제를 밑에서부터 무너뜨린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "위아래를 뒤집다",
+          "isAnswer": false,
+          "from": "w_invert#s1",
+          "rationale": "invert의 뜻이다. 둘 다 \"뒤엎는\" 느낌이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "전환하다",
+          "isAnswer": false,
+          "from": "w_convert#s1",
+          "rationale": "convert의 뜻이다. -vert가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "되돌아가다",
+          "isAnswer": false,
+          "from": "w_revert#s1",
+          "rationale": "revert의 뜻이다. -vert가 같아 떠올리기 쉽다."
+        }
+      ],
+      "explanation": "subvert는 \"(체제를) 전복하다\"다. sub-(아래에서) 흔들어 무너뜨린다는 느낌이다. 물건의 위아래를 뒤집는 invert와 다르다.",
+      "example": {
+        "en": "The rebels tried to subvert the government.",
+        "ko": "반군은 정부를 전복하려 했다.",
+        "surface": "subvert"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0616_m2",
+      "type": "meaning_choice",
+      "target": "w_invert#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "위아래를 뒤집다",
+          "isAnswer": true,
+          "from": "w_invert#s1",
+          "rationale": "정답. 위아래나 순서를 거꾸로 한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "(체제를) 전복하다",
+          "isAnswer": false,
+          "from": "w_subvert#s1",
+          "rationale": "subvert의 뜻이다. 둘 다 \"뒤엎는\" 느낌이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "(다른 용도로) 바꾸다",
+          "isAnswer": false,
+          "from": "w_convert#s1",
+          "rationale": "convert의 뜻이다. -vert가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "d",
+          "text": "우회시키다",
+          "isAnswer": false,
+          "from": "w_divert#s1",
+          "rationale": "divert의 뜻이다. -vert가 같아 떠올리기 쉽다."
+        }
+      ],
+      "explanation": "invert는 \"위아래를 뒤집다\"다. 물건이나 순서를 거꾸로 할 때 쓴다. 체제를 무너뜨리는 subvert, 다른 것으로 바꾸는 convert와 다르다.",
+      "example": {
+        "en": "Invert the cake onto a plate and let it cool.",
+        "ko": "케이크를 접시 위에 뒤집어 놓고 식혀라.",
+        "surface": "Invert"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0616_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0616_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: invert에는 전기 분야에서 직류를 교류로 전환한다는 뜻도 있다. 3번 ‘전환하다’가 지나치게 포괄적이어서 이 뜻을 포함한다.",
+          "response": "반영: 오답을 \"(다른 용도로) 바꾸다\"로 구체화"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "invert의 직류→교류 전환 뜻과 겹쳐 convert 오답을 \"(다른 용도로) 바꾸다\"로 구체화"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: invert의 직류→교류 전환 뜻과 겹쳐 convert 오답을 \"(다른 용도로) 바꾸다\"로 구체화"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

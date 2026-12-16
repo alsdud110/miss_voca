@@ -1,0 +1,200 @@
+{
+  "id": "g_0815",
+  "title": "precedence / precedent",
+  "members": [
+    "w_precedence#s1",
+    "w_precedent#s1"
+  ],
+  "primaryCause": "sound",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "precedence와 precedents(precedent의 복수)는 발음이 거의 같다. precedence는 '우선함', precedent는 '선례'다.",
+  "comparison": [
+    {
+      "member": "w_precedence#s1",
+      "point": "명사: 우선함, 우선순위(take precedence over)"
+    },
+    {
+      "member": "w_precedent#s1",
+      "point": "명사: 선례, 전례"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0815_m1",
+      "type": "meaning_choice",
+      "target": "w_precedent#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "선례",
+          "isAnswer": true,
+          "from": "w_precedent#s1",
+          "rationale": "정답. 뒤의 일에 기준이 되는 앞선 사례다."
+        },
+        {
+          "id": "b",
+          "text": "우선순위",
+          "isAnswer": false,
+          "from": "w_precedence#s1",
+          "rationale": "복수 precedents와 발음이 거의 같은 precedence의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "대통령",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 president(대통령)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "전임자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "pre-로 시작하는 predecessor(전임자)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "precedent는 뒤의 일에 기준이 되는 앞선 사례인 '선례'다. 복수 precedents와 발음이 거의 같은 precedence는 '우선함'이다.",
+      "example": {
+        "en": "The court's ruling set a precedent for similar cases.",
+        "ko": "법원의 판결은 비슷한 사건들의 선례가 되었다.",
+        "surface": "precedent"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0815_c1",
+      "type": "cloze_choice",
+      "target": "w_precedence#s1",
+      "stem": {
+        "en": "In an emergency, patient safety must take ____ over cost.",
+        "ko": "비상시에는 환자의 안전이 비용보다 우선해야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "precedence",
+          "isAnswer": true,
+          "from": "w_precedence#s1",
+          "rationale": "정답. take precedence over는 '~보다 우선하다'다."
+        },
+        {
+          "id": "b",
+          "text": "precedents",
+          "isAnswer": false,
+          "from": "w_precedent#s1",
+          "rationale": "발음이 거의 같은 precedents는 '선례들'이라 take ~ over 자리에 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "presence",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 presence는 '존재'라 take ~ over cost와 함께 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "presidents",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "소리가 닮은 presidents는 '대통령들'이라 이 문장의 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "'~보다 우선하다'는 take precedence over다. 발음이 거의 같은 precedents는 precedent(선례)의 복수다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 B1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0815_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 B1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0815_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W presidents 의미상 제외",
+          "response": "미반영: 뜻으로 지워지는 오답(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 B1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

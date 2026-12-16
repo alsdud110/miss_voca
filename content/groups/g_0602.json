@@ -1,0 +1,198 @@
+{
+  "id": "g_0602",
+  "title": "extract / distract / subtract",
+  "members": [
+    "w_extract#s1",
+    "w_distract#s1",
+    "w_subtract#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "intermediate",
+  "confusionReason": "모두 -tract(끌다)로 끝나고 앞만 다르다. ex-(밖으로)가 붙은 extract는 \"추출하다\", dis-(떨어져)가 붙은 distract는 \"주의를 딴 데로 돌리다\", sub-(아래로)가 붙은 subtract는 \"(수를) 빼다\"이다.",
+  "comparison": [
+    {
+      "member": "w_extract#s1",
+      "point": "밖으로 뽑아내다, 추출하다 (ex-)"
+    },
+    {
+      "member": "w_distract#s1",
+      "point": "주의를 다른 쪽으로 끌어가다 (dis-)"
+    },
+    {
+      "member": "w_subtract#s1",
+      "point": "수를 빼다 (sub-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0602_m1",
+      "type": "meaning_choice",
+      "target": "w_extract#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "추출하다",
+          "isAnswer": true,
+          "from": "w_extract#s1",
+          "rationale": "정답. 안에 든 것을 뽑아낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "주의를 딴 데로 돌리다",
+          "isAnswer": false,
+          "from": "w_distract#s1",
+          "rationale": "distract의 뜻이다. -tract가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "끌어당기다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "attract와 -tract가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "계약하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "contract와 -tract가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "extract는 \"추출하다, 뽑아내다\"다. ex-가 \"밖으로\"를 나타내 \"밖으로 끌어내다\"가 된다. 끝이 같은 distract는 \"주의를 딴 데로 돌리다\"다.",
+      "example": {
+        "en": "Oil is extracted from olives by pressing them.",
+        "ko": "올리브를 눌러 짜서 기름을 추출한다.",
+        "surface": "extracted"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0602_m2",
+      "type": "meaning_choice",
+      "target": "w_distract#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "주의를 딴 데로 돌리다",
+          "isAnswer": true,
+          "from": "w_distract#s1",
+          "rationale": "정답. 하던 일에서 주의를 다른 쪽으로 끌어간다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "추출하다",
+          "isAnswer": false,
+          "from": "w_extract#s1",
+          "rationale": "extract의 뜻이다. -tract가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "(수를) 빼다",
+          "isAnswer": false,
+          "from": "w_subtract#s1",
+          "rationale": "subtract의 뜻이다. 역시 -tract로 끝난다."
+        },
+        {
+          "id": "d",
+          "text": "끌어당기다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "attract와 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "distract는 \"주의를 딴 데로 돌리다\"다. dis-가 \"떨어져\"를 나타내 주의를 다른 쪽으로 끌어간다는 뜻이 된다. 끝이 같은 attract는 \"끌어당기다\", extract는 \"추출하다\"다.",
+      "example": {
+        "en": "The noise from the street distracted me from my homework.",
+        "ko": "거리 소음 때문에 숙제에 집중하지 못했다.",
+        "surface": "distracted"
+      },
+      "difficulty": "intermediate",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P2"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0602_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0602_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P2"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "id": "g_0681",
+  "title": "exercise / waive",
+  "members": [
+    "w_exercise#s1",
+    "w_waive#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 right(권리)와 함께 자주 보여서 헷갈린다. exercise a right는 권리를 \"행사하다\", waive a right는 권리를 \"포기하다\"로 뜻이 반대다. exercise는 주의를 \"기울이다\"(exercise caution)에도, waive는 요금·조건을 \"면제하다\"(waive a fee)에도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_exercise#s1",
+      "point": "주의를 기울이다, 권리를 행사하다 (exercise caution)"
+    },
+    {
+      "member": "w_waive#s2",
+      "point": "요금·조건을 면제하다 (waive a fee)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0681_c1",
+      "type": "cloze_choice",
+      "target": "w_exercise#s1",
+      "stem": {
+        "en": "Hikers should ____ extreme caution when crossing the river after heavy rain.",
+        "ko": "폭우 뒤에 강을 건널 때 등산객은 각별히 주의를 기울여야 한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "exercise",
+          "isAnswer": true,
+          "from": "w_exercise#s1",
+          "rationale": "정답. exercise caution은 \"주의를 기울이다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "waive",
+          "isAnswer": false,
+          "from": "w_waive#s2",
+          "rationale": "요금·조건을 \"면제하다\"라서 caution과 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "garner",
+          "isAnswer": false,
+          "from": "w_garner#s1",
+          "rationale": "지지·관심을 \"얻다\"라서 caution과 쓰지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "hone",
+          "isAnswer": false,
+          "from": "w_hone#s1",
+          "rationale": "솜씨를 \"갈고닦다\"라서 문맥에 맞지 않는다."
+        }
+      ],
+      "explanation": "caution과 짝지어 \"주의를 기울이다\"는 exercise다. waive는 fee·requirement와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0681_c2",
+      "type": "cloze_choice",
+      "target": "w_waive#s2",
+      "stem": {
+        "en": "The hotel agreed to ____ the cancellation fee because of the storm.",
+        "ko": "호텔은 폭풍 때문에 취소 수수료를 면제해 주기로 했다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "waive",
+          "isAnswer": true,
+          "from": "w_waive#s2",
+          "rationale": "정답. waive a fee는 \"요금을 면제하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "exercise",
+          "isAnswer": false,
+          "from": "w_exercise#s1",
+          "rationale": "주의·권리를 \"기울이다, 행사하다\"라서 fee와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "hone",
+          "isAnswer": false,
+          "from": "w_hone#s1",
+          "rationale": "솜씨를 \"갈고닦다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "sow",
+          "isAnswer": false,
+          "from": "w_sow#s2",
+          "rationale": "불화를 \"일으키다\"라서 fee와 쓰지 않는다."
+        }
+      ],
+      "explanation": "fee와 짝지어 \"면제하다\"는 waive다. exercise는 caution·right와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0681_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: 혼동의 핵심인 waive a right는 ‘권리를 포기하다’인데 혼동 이유에서 waive의 면제 의미만 설명해 두 동사가 right와 결합할 때의 차이가 빠졌다. / W: garner와 hone은 extreme caution과 의미상 거리가 멀어 쉽게 제거된다.",
+          "response": "일부: X5 반영(혼동 이유에 권리 행사·포기 차이 명시). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유에 exercise a right(행사)와 waive a right(포기)의 차이를 넣음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 혼동 이유에 exercise a right(행사)와 waive a right(포기)의 차이를 넣음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0681_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: 두 동사가 right와 결합해 헷갈린다고 하면서 waive a right의 ‘권리를 포기하다’라는 뜻을 설명하지 않았다. / W: hone과 sow는 취소 수수료를 처리하는 상황에서 쉽게 제거된다.",
+          "response": "일부: X5 반영(혼동 이유에 권리 행사·포기 차이 명시). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "그룹 혼동 이유에 exercise a right(행사)와 waive a right(포기)의 차이를 넣음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 그룹 혼동 이유에 exercise a right(행사)와 waive a right(포기)의 차이를 넣음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

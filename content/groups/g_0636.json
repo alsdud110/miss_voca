@@ -1,0 +1,208 @@
+{
+  "id": "g_0636",
+  "title": "watch / look",
+  "members": [
+    "w_watch#s1",
+    "w_look#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"보다\"다. 움직이는 화면을 지켜보는 TV는 watch, 무언가에 눈을 돌려 볼 때는 look at으로 짝을 짓는다.",
+  "comparison": [
+    {
+      "member": "w_watch#s1",
+      "point": "watch TV: 움직이는 것을 지켜보다"
+    },
+    {
+      "member": "w_look#s1",
+      "point": "look at ~: ~을 쳐다보다(at이 필요)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0636_c1",
+      "type": "cloze_choice",
+      "target": "w_watch#s1",
+      "stem": {
+        "en": "We ____ TV together after dinner every night.",
+        "ko": "우리는 매일 밤 저녁을 먹고 함께 TV를 본다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "watch",
+          "isAnswer": true,
+          "from": "w_watch#s1",
+          "rationale": "정답. TV를 보는 것은 watch TV라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "look",
+          "isAnswer": false,
+          "from": "w_look#s1",
+          "rationale": "\"보다\"에서 온 함정이다. look은 at 없이 TV를 목적어로 받지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "see",
+          "isAnswer": false,
+          "from": "w_see#s2",
+          "rationale": "\"보다\"라서 떠올리기 쉽지만 TV를 시청한다는 뜻으로 see TV라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "show",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보여 주다\"라서 TV를 함께 본다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "TV처럼 움직이는 화면을 지켜볼 때는 watch를 쓴다. look은 at과 함께 무언가에 눈을 돌릴 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0636_c2",
+      "type": "cloze_choice",
+      "target": "w_look#s1",
+      "stem": {
+        "en": "Hey, ____ at this photo of my new puppy!",
+        "ko": "야, 우리 집 새 강아지 사진 좀 봐!"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "look",
+          "isAnswer": true,
+          "from": "w_look#s1",
+          "rationale": "정답. 무언가에 눈을 돌려 보라고 할 때는 look at이다."
+        },
+        {
+          "id": "b",
+          "text": "watch",
+          "isAnswer": false,
+          "from": "w_watch#s1",
+          "rationale": "\"보다\"에서 온 함정이다. watch는 at과 짝을 짓지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "see",
+          "isAnswer": false,
+          "from": "w_see#s2",
+          "rationale": "\"보다\"라서 떠올리기 쉽지만 see는 at과 짝을 짓지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "show",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"보여 주다\"라서 at과 짝을 짓지 않는다."
+        }
+      ],
+      "explanation": "빈칸 뒤 at이 단서다. \"~을 보다\"에서 at과 짝을 짓는 것은 look이다. watch는 at 없이 TV·경기처럼 움직이는 것을 지켜볼 때 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0636_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: show는 보는 사람과 보여 주는 사람의 역할이 반대라서 주어진 번역과 문맥에서 쉽게 제외된다.",
+          "response": "미반영: show W는 품사·문형 단서가 아니라 뜻으로 지워지는 오답은 출제 의도라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0636_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: show는 사진을 보라는 요청과 의미상 거리가 멀고 뒤의 at과도 맞지 않아 쉽게 제외된다.",
+          "response": "탈락(R10): show W와 별개로, 오답 셋이 모두 빈칸 뒤 at 하나로 지워져 전치사 문법 문제가 됨"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R10): 오답 셋이 빈칸 뒤 at 하나로만 지워지는 전치사 문법 문제다(연어 구별이 아님)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R10): 오답 셋이 빈칸 뒤 at 하나로만 지워지는 전치사 문법 문제다(연어 구별이 아님)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

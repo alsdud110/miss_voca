@@ -1,0 +1,207 @@
+{
+  "id": "g_0614",
+  "title": "persecute / prosecute",
+  "members": [
+    "w_persecute#s1",
+    "w_prosecute#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-secute(따라가다)는 같고 앞만 per-/pro-로 다르다. per-(끝까지) 쫓아다니며 괴롭히면 persecute \"박해하다\", pro-(앞으로) 소송을 밀고 나가면 prosecute \"기소하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_persecute#s1",
+      "point": "종교·인종 등을 이유로 괴롭히다, 박해하다 (per-)"
+    },
+    {
+      "member": "w_prosecute#s1",
+      "point": "범죄 혐의로 재판에 넘기다, 기소하다 (pro-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0614_m1",
+      "type": "meaning_choice",
+      "target": "w_persecute#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "박해하다",
+          "isAnswer": true,
+          "from": "w_persecute#s1",
+          "rationale": "정답. 믿음이나 출신을 이유로 계속 괴롭힌다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "기소하다",
+          "isAnswer": false,
+          "from": "w_prosecute#s1",
+          "rationale": "prosecute의 뜻이다. per-와 pro-의 철자가 닮아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "처형하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "execute와 -ecute가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "인내하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "persevere와 per-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "persecute는 \"박해하다\"다. per-(끝까지) 쫓아다니며 괴롭힌다는 데서 왔다. 철자가 닮은 prosecute는 \"기소하다\"다.",
+      "example": {
+        "en": "The group was persecuted for its religious beliefs.",
+        "ko": "그 집단은 종교적 신념 때문에 박해를 받았다.",
+        "surface": "persecuted"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0614_m2",
+      "type": "meaning_choice",
+      "target": "w_prosecute#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "기소하다",
+          "isAnswer": true,
+          "from": "w_prosecute#s1",
+          "rationale": "정답. 범죄 혐의로 재판에 넘긴다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "박해하다",
+          "isAnswer": false,
+          "from": "w_persecute#s1",
+          "rationale": "persecute의 뜻이다. 철자가 거의 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "처형하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "execute와 -ecute가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "번영하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "prosper와 pros-가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "prosecute는 \"기소하다\"다. 검사(prosecutor)도 같은 말에서 나왔다. 철자가 닮은 persecute는 \"박해하다\"다.",
+      "example": {
+        "en": "The company was prosecuted for dumping waste into the river.",
+        "ko": "그 회사는 강에 폐기물을 버린 혐의로 기소되었다.",
+        "surface": "prosecuted"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0614_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: per-와 pro-는 한 글자 차이가 아니다. 두 번째와 세 번째 글자가 모두 다르다.",
+          "response": "반영: 해설 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "per-/pro-가 \"한 글자 차이\"라는 오류를 \"철자가 닮아\"로 고침"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: per-/pro-가 \"한 글자 차이\"라는 오류를 \"철자가 닮아\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0614_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "g_0639",
+  "title": "big / large",
+  "members": [
+    "w_big#s1",
+    "w_large#s2"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"큰\"이다. 형·언니는 big brother/sister로 굳어 있고, 옷 치수 \"라지\"는 large다. 바꿔 쓰면 어색하다.",
+  "comparison": [
+    {
+      "member": "w_big#s1",
+      "point": "big brother/sister: 손위 형제"
+    },
+    {
+      "member": "w_large#s2",
+      "point": "in a large: 라지 사이즈로"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0639_c1",
+      "type": "cloze_choice",
+      "target": "w_big#s1",
+      "stem": {
+        "en": "My ____ brother is three years older than me.",
+        "ko": "우리 형은 나보다 세 살 많다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "big",
+          "isAnswer": true,
+          "from": "w_big#s1",
+          "rationale": "정답. 손위 형제는 big brother/sister라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "large",
+          "isAnswer": false,
+          "from": "w_large#s2",
+          "rationale": "\"큰\"에서 온 함정이다. 형을 large brother라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "high",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"높은\"이라 나이·지위가 높다는 데서 떠올릴 수 있지만 high brother라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "wide",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"넓은\"이라 사람의 손위를 나타내지 않는다."
+        }
+      ],
+      "explanation": "\"older than me\"가 단서다. 손위 형제는 big brother로 굳어 있다. large도 \"큰\"이지만 형제에는 쓰지 않고 옷 치수(large) 같은 데 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "rejected"
+    },
+    {
+      "id": "q_0639_c2",
+      "type": "cloze_choice",
+      "target": "w_large#s2",
+      "stem": {
+        "en": "This shirt is a medium. Do you have it in a ____?",
+        "ko": "이 셔츠는 미디엄이네요. 라지 사이즈 있나요?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "large",
+          "isAnswer": true,
+          "from": "w_large#s2",
+          "rationale": "정답. 옷 치수 라지는 large다. in a large는 \"라지 사이즈로\"다."
+        },
+        {
+          "id": "b",
+          "text": "big",
+          "isAnswer": false,
+          "from": "w_big#s1",
+          "rationale": "\"큰\"에서 온 함정이다. 옷 치수 이름으로 big을 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "wide",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"넓은\"이라 옷 치수 이름이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "high",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"높은\"이라 옷 치수 이름이 아니다."
+        }
+      ],
+      "explanation": "앞의 a medium이 단서다. 옷 치수는 small·medium·large로 부른다. big도 \"큰\"이지만 치수 이름으로 쓰지 않는다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "rejected",
+  "history": {
+    "q_0639_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: My large brother is three years older than me는 체격이 큰 형제가 자신보다 세 살 많다는 뜻으로 성립한다. 뒤의 나이 정보가 체격에 대한 수식을 배제하지 않는다. / X4: large를 형제에게 쓰지 않는다는 설명은 부정확하다. 손위라는 뜻을 나타내지 않는다고 한정해야 한다. / W: high와 wide는 손위 형제라는 의미와 연관성이 약하다.",
+          "response": "탈락(R02): 지적 맞음. My large brother는 체격이 큰 형으로 성립한다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R02): large brother가 체격이 큰 형으로 성립한다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R02): large brother가 체격이 큰 형으로 성립한다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0639_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: high는 셔츠의 일반적인 치수 명칭과 관련성이 거의 없어 쉽게 제외된다.",
+          "response": "탈락(R01): high W와 별개로, 옷 치수 라지가 외래어라 large를 고를 수밖에 없다(혼동 요소 없음)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R01): 옷 치수 \"라지\"가 외래어로 굳어 big과 헷갈릴 요소가 없다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R01): 옷 치수 \"라지\"가 외래어로 굳어 big과 헷갈릴 요소가 없다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

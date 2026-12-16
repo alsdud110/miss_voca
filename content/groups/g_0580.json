@@ -1,0 +1,193 @@
+{
+  "id": "g_0580",
+  "title": "income / outcome",
+  "members": [
+    "w_income#s1",
+    "w_outcome#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 come 앞에 붙은 말만 다르다. in(안으로) 들어오는 것인 income은 \"소득\", out(밖으로) 나오는 것인 outcome은 \"결과\"이다.",
+  "comparison": [
+    {
+      "member": "w_income#s1",
+      "point": "들어오는 돈 (in + come)"
+    },
+    {
+      "member": "w_outcome#s1",
+      "point": "일이 끝나 나온 것 (out + come)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0580_m1",
+      "type": "meaning_choice",
+      "target": "w_income#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "소득",
+          "isAnswer": true,
+          "from": "w_income#s1",
+          "rationale": "정답. 일하거나 투자해서 들어오는 돈이다."
+        },
+        {
+          "id": "b",
+          "text": "결과",
+          "isAnswer": false,
+          "from": "w_outcome#s1",
+          "rationale": "outcome의 뜻이다. come이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "지출",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "돈과 관련돼 떠올리기 쉬운 오답이다. 나가는 돈은 expense라고 한다."
+        },
+        {
+          "id": "d",
+          "text": "도착",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "come(오다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "income은 \"소득\"이다. 안으로(in) 들어오는(come) 돈이다. 앞만 다른 outcome은 \"결과\"다.",
+      "example": {
+        "en": "Her monthly income is enough to pay the rent.",
+        "ko": "그녀의 월 소득은 집세를 내기에 충분하다.",
+        "surface": "income"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0580_m2",
+      "type": "meaning_choice",
+      "target": "w_outcome#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "결과",
+          "isAnswer": true,
+          "from": "w_outcome#s1",
+          "rationale": "정답. 일이나 경기가 끝나고 나온 결과다."
+        },
+        {
+          "id": "b",
+          "text": "소득",
+          "isAnswer": false,
+          "from": "w_income#s1",
+          "rationale": "income의 뜻이다. come이 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "출구",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "out(밖)에서 떠올리기 쉬운 오답이다. 출구는 exit이라고 한다."
+        },
+        {
+          "id": "d",
+          "text": "원인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "결과와 짝을 이루는 말이라 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "outcome은 \"결과\"다. 밖으로(out) 나온(come) 것이다. 앞만 다른 income은 \"소득\"이다.",
+      "example": {
+        "en": "Nobody could guess the outcome of the game.",
+        "ko": "아무도 그 경기의 결과를 짐작할 수 없었다.",
+        "surface": "outcome"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0580_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0580_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

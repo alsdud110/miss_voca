@@ -1,0 +1,221 @@
+{
+  "id": "g_0707",
+  "title": "verdict / sentence",
+  "members": [
+    "w_verdict#s1",
+    "w_sentence#s2"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "둘 다 \"판결\"과 엮여 헷갈린다. verdict는 배심원단 등이 사건에 대해 내리는 판단(형사재판에서는 유죄인지 무죄인지)이고, sentence는 유죄가 정해진 뒤 내리는 벌이다.",
+  "comparison": [
+    {
+      "member": "w_verdict#s1",
+      "point": "사건에 대한 판단(형사재판에서는 유죄·무죄)"
+    },
+    {
+      "member": "w_sentence#s2",
+      "point": "유죄로 정해진 뒤 받는 벌(징역 몇 년 등)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0707_m1",
+      "type": "meaning_choice",
+      "target": "w_verdict#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "평결",
+          "isAnswer": true,
+          "from": "w_verdict#s1",
+          "rationale": "정답. 배심원단 등이 사건에 대해 내리는 판단으로, 형사재판에서는 유죄인지 무죄인지를 정한다."
+        },
+        {
+          "id": "b",
+          "text": "형벌",
+          "isAnswer": false,
+          "from": "w_sentence#s2",
+          "rationale": "sentence의 뜻이다. verdict는 벌 자체가 아니라 유죄·무죄 같은 판단이다."
+        },
+        {
+          "id": "c",
+          "text": "검증",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 verification의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "증언",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 법정에서 쓰는 testimony의 뜻이다."
+        }
+      ],
+      "explanation": "verdict는 배심원단 등이 사건에 대해 내리는 판단으로, 형사재판에서는 유죄인지 무죄인지를 정한다. 유죄가 정해진 뒤 정하는 벌(징역 몇 년 등)은 sentence다.",
+      "example": {
+        "en": "After two days, the jury reached a verdict of not guilty.",
+        "ko": "이틀 뒤 배심원단은 무죄 평결을 내렸다.",
+        "surface": "verdict"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0707_m2",
+      "type": "meaning_choice",
+      "target": "w_sentence#s2",
+      "context": "He received a light sentence because it was his first crime.",
+      "options": [
+        {
+          "id": "a",
+          "text": "형벌",
+          "isAnswer": true,
+          "from": "w_sentence#s2",
+          "rationale": "정답. 첫 범죄라 가벼운 벌을 받았다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "평결",
+          "isAnswer": false,
+          "from": "w_verdict#s1",
+          "rationale": "verdict의 뜻이다. 이 형사재판 문맥에서 light는 받은 벌의 정도를 말하므로 평결이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "증언",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "같은 법정에서 쓰는 testimony의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "순서",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "앞부분이 닮은 sequence의 뜻이다."
+        }
+      ],
+      "explanation": "문장의 a light sentence는 \"가벼운 벌\"이다. 가볍다·무겁다로 말하는 것은 형벌(sentence)이고, verdict는 유죄인지 무죄인지 같은 판단이다.",
+      "example": {
+        "en": "The judge gave him a sentence of five years in prison.",
+        "ko": "판사는 그에게 징역 5년의 형벌을 내렸다.",
+        "surface": "sentence"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0707_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: 2번 해설의 ‘무죄’는 문제에 제시되지 않고 예문에만 등장한다.; X5: verdict는 민사 사건의 책임 여부나 손해배상액 등에 관한 평결에도 쓰인다. 유죄·무죄 판단으로만 정의하면 범위가 지나치게 좁다.",
+          "response": "반영: 오답 해설·정의 범위 수정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 예문의 \"무죄\"를 근거로 든 오답 해설 수정, verdict를 형사재판 유죄·무죄로만 한정하지 않게 고침(그룹·해설)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 예문의 \"무죄\"를 근거로 든 오답 해설 수정, verdict를 형사재판 유죄·무죄로만 한정하지 않게 고침(그룹·해설)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0707_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: verdict가 언제나 유죄·무죄만을 판단한다는 전제는 부정확하다. 민사재판의 배상액 평결도 verdict라고 한다.; X5: 그룹의 혼동 이유와 비교에 형사재판이라는 범위 제한이 필요하다.",
+          "response": "반영: 형사재판 문맥으로 한정"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: verdict 범위 단정을 형사재판 문맥으로 한정(그룹·해설)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: verdict 범위 단정을 형사재판 문맥으로 한정(그룹·해설)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

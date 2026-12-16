@@ -1,0 +1,206 @@
+{
+  "id": "g_0704",
+  "title": "lenient / generous",
+  "members": [
+    "w_lenient#s1",
+    "w_generous#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"관대한\"이라 헷갈린다. lenient는 잘못을 엄하게 다루지 않는 것이고, generous는 아낌없이 내주는 것이다.",
+  "comparison": [
+    {
+      "member": "w_lenient#s1",
+      "point": "처벌·평가를 엄하지 않게 하는"
+    },
+    {
+      "member": "w_generous#s1",
+      "point": "돈·시간·마음을 아끼지 않고 내주는"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0704_m1",
+      "type": "meaning_choice",
+      "target": "w_lenient#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "너그럽게 봐주는",
+          "isAnswer": true,
+          "from": "w_lenient#s1",
+          "rationale": "정답. 잘못이나 규칙 위반을 엄하게 다루지 않는 것이다."
+        },
+        {
+          "id": "b",
+          "text": "아낌없이 베푸는",
+          "isAnswer": false,
+          "from": "w_generous#s1",
+          "rationale": "generous의 뜻이다. lenient는 무언가를 내준다는 뜻이 아니다."
+        },
+        {
+          "id": "c",
+          "text": "기울어진",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 lean(기울다)에서 떠올리기 쉬운 함정이다."
+        },
+        {
+          "id": "d",
+          "text": "깡마른",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "형용사 lean(마른)에서 떠올리기 쉬운 함정이다."
+        }
+      ],
+      "explanation": "lenient는 잘못이나 규칙 위반을 엄하게 다루지 않고 너그럽게 봐주는 것이다. 한국어로 둘 다 \"관대한\"이지만, 아낌없이 내주는 것은 generous다.",
+      "example": {
+        "en": "The judge was lenient and let him off with a warning.",
+        "ko": "판사는 너그럽게 봐주어 그를 경고만 하고 풀어 주었다.",
+        "surface": "lenient"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0704_c1",
+      "type": "cloze_choice",
+      "target": "w_generous#s1",
+      "stem": {
+        "en": "He is ____ with his time and always helps his neighbors move.",
+        "ko": "그는 시간을 아낌없이 내주어 이웃이 이사할 때마다 늘 돕는다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "generous",
+          "isAnswer": true,
+          "from": "w_generous#s1",
+          "rationale": "정답. generous with his time은 시간을 아낌없이 내준다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "lenient",
+          "isAnswer": false,
+          "from": "w_lenient#s1",
+          "rationale": "잘못을 엄하게 다루지 않는다는 뜻이라, 시간을 내준다는 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "general",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"일반적인\"이라 사람의 성품을 나타내지 못한다."
+        },
+        {
+          "id": "d",
+          "text": "genuine",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 \"진짜의\"라 with his time과 뜻이 이어지지 않는다."
+        }
+      ],
+      "explanation": "always helps his neighbors move가 단서다. 자기 시간을 아낌없이 내주는 것은 generous다. lenient는 잘못을 너그럽게 봐주는 것이다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0704_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: 3번과 4번이 모두 lean에서 파생한 함정이며 lenient와 철자 유사성이 낮다. 두 선택지를 한꺼번에 제거하기 쉽다.",
+          "response": "미반영: lean 함정 두 개는 뜻으로 지워지는 오답(형태 단서 아님)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0704_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 3차: 쉬운 정답(generous)이라 intermediate로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 3차: 쉬운 정답(generous)이라 intermediate로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "g_0737",
+  "title": "noisome / noisy",
+  "members": [
+    "w_noisome#s1",
+    "w_noisy#s1"
+  ],
+  "primaryCause": "spelling",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "noise와 철자가 닮아 \"시끄러운\"으로 짐작하기 쉽다. 실제 noisome은 소리와 관계없이 \"악취가 나는, 불쾌한\"이다.",
+  "comparison": [
+    {
+      "member": "w_noisome#s1",
+      "point": "냄새가 고약한, 불쾌한"
+    },
+    {
+      "member": "w_noisy#s1",
+      "point": "소리가 큰, 시끄러운"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0737_m1",
+      "type": "meaning_choice",
+      "target": "w_noisome#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "악취가 나는",
+          "isAnswer": true,
+          "from": "w_noisome#s1",
+          "rationale": "정답. 냄새가 고약하고 불쾌하다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "시끄러운",
+          "isAnswer": false,
+          "from": "w_noisy#s1",
+          "rationale": "noise와 닮은 철자에서 짐작한 함정이다. noisy의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "수다스러운",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"소리가 많은\"으로 짐작해 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "소문이 자자한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "noise가 \"소문을 퍼뜨리다\"라는 동사로도 쓰여 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "noisome은 \"악취가 나는, 불쾌한\"이다. noise와 닮았지만 소리와는 관계가 없다. \"시끄러운\"은 noisy다.",
+      "example": {
+        "en": "The noisome garbage had been sitting in the sun for days.",
+        "ko": "악취가 나는 쓰레기가 며칠째 햇볕 아래 놓여 있었다.",
+        "surface": "noisome"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0737_c1",
+      "type": "cloze_choice",
+      "target": "w_noisome#s1",
+      "stem": {
+        "en": "We held our noses as we walked past the ____ swamp.",
+        "ko": "우리는 악취가 나는 늪을 지나가며 코를 막았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "noisome",
+          "isAnswer": true,
+          "from": "w_noisome#s1",
+          "rationale": "정답. 냄새가 고약해서 코를 막았다는 흐름이다."
+        },
+        {
+          "id": "b",
+          "text": "noisy",
+          "isAnswer": false,
+          "from": "w_noisy#s1",
+          "rationale": "\"시끄러운\"이라 코를 막았다는 내용과 이어지지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "lonesome",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"외로운\"이라 -some이 같지만 코를 막은 이유가 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "wholesome",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"건전한, 몸에 좋은\"이라 코를 막았다는 내용과 맞지 않는다."
+        }
+      ],
+      "explanation": "held our noses(코를 막았다)가 단서다. 냄새가 고약한 것은 noisome이고, noisy는 소리가 시끄럽다는 뜻이다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0737_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8: ‘악취가 나는’과 ‘시끄러운’은 반대 의미가 아니다. noise와의 철자 유사성이 핵심 혼동 원인이다.",
+          "response": "반영: noisy는 반대 뜻이 아니므로 원인을 spelling으로"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "원인 분류 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 원인 polarity→spelling(X8)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0737_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X8: noisome과 noisy의 혼동은 의미의 반전보다 철자 유사성에서 발생한다. / W: lonesome과 wholesome은 코를 막는 상황과 의미상 거리가 멀어 쉽게 제거된다.",
+          "response": "일부: X8 반영(원인 spelling). W(lonesome·wholesome)는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "원인 분류 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 그룹 원인 polarity→spelling(X8)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

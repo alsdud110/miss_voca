@@ -1,0 +1,206 @@
+{
+  "id": "g_0778",
+  "title": "champion (옹호하다·옹호자)",
+  "members": [
+    "w_champion#s1",
+    "w_champion#s2",
+    "w_champion#s3"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"챔피언, 우승자\"로만 알기 쉽다. champion은 동사로 \"옹호하다\", 명사로 어떤 주장을 앞장서 지지하는 \"옹호자\"라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_champion#s1",
+      "point": "경기의 우승자"
+    },
+    {
+      "member": "w_champion#s2",
+      "point": "주장·집단을 앞장서 지지하다 (동사)"
+    },
+    {
+      "member": "w_champion#s3",
+      "point": "주장을 앞장서 지지하는 사람 (a champion of ~)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0778_m1",
+      "type": "meaning_choice",
+      "target": "w_champion#s2",
+      "context": "For years she has championed the rights of disabled workers, raising money for their cause.",
+      "options": [
+        {
+          "id": "a",
+          "text": "옹호하다",
+          "isAnswer": true,
+          "from": "w_champion#s2",
+          "rationale": "정답. 장애인 노동자의 권리를 위해 돈을 모으며 앞장서 지지해 왔다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "우승하다",
+          "isAnswer": false,
+          "from": "w_champion#s1",
+          "rationale": "아는 뜻 \"우승자\"에서 온 함정이다. 권리(rights)를 목적어로 우승한다는 것은 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "경쟁하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "champion에서 경기를 떠올려 고르기 쉽지만 champion의 뜻이 아니다."
+        },
+        {
+          "id": "d",
+          "text": "무시하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "그들을 위해 돈을 모았다는 뒷부분과 맞지 않는다. champion의 뜻도 아니다."
+        }
+      ],
+      "explanation": "목적어가 rights(권리)이고 그들을 위해 돈을 모았다는 말이 이어진다. 동사 champion은 \"옹호하다\"이다. 아는 뜻 \"우승자\"와 달리 경기와 상관이 없다.",
+      "example": {
+        "en": "The mayor championed a plan to build more parks.",
+        "ko": "시장은 공원을 더 짓자는 계획을 옹호했다.",
+        "surface": "championed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0778_m2",
+      "type": "meaning_choice",
+      "target": "w_champion#s3",
+      "context": "As a lifelong champion of free speech, he defended even writers he disliked.",
+      "options": [
+        {
+          "id": "a",
+          "text": "옹호자",
+          "isAnswer": true,
+          "from": "w_champion#s3",
+          "rationale": "정답. 표현의 자유를 지지해서 싫어하는 작가까지 감쌌다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "우승자",
+          "isAnswer": false,
+          "from": "w_champion#s1",
+          "rationale": "아는 뜻 \"우승자\"에서 온 함정이다. 표현의 자유의 우승자는 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "비평가",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "of 뒤 대상을 평가하는 사람으로 떠올리기 쉽지만, 싫어하는 작가까지 감쌌다는 뒷부분과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "도전자",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "champion에서 경기를 떠올려 고르기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "a champion of + 가치는 그 가치를 앞장서 지키는 \"옹호자\"이다. 싫어하는 작가까지 감쌌다는 말이 단서다. 경기의 \"우승자\"와는 문맥으로 가른다.",
+      "example": {
+        "en": "She became a strong champion of animal welfare.",
+        "ko": "그녀는 동물 복지의 든든한 옹호자가 되었다.",
+        "surface": "champion"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A7"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0778_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "W: 4번 ‘무시하다’는 권리를 위해 모금했다는 명시적인 단서와 정면으로 배치되고 champion과의 형태상 혼동 근거도 없다.",
+          "response": "미반영: 무시하다는 뜻으로 지워지는 오답(출제 의도). 쟁취하다로 바꾸면 championed the rights와 겹칠 수 있다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0778_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

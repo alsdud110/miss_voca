@@ -32,11 +32,11 @@ lib/
   data/stats.dart            성적 합계·연속 학습일(shared_preferences, D29)
   ui/report_screen.dart      성적표 탭
   ui/error_report.dart       문제 오류 신고 메일(D30)
-  ads/ads.dart               광고(D33): 결과 배너 ResultBanner, 3번에 1번 전면 광고. release만 실제 ID
-  ui/share_screen.dart       공유 이미지(문제 카드·점수 카드, 9:16·1:1, share_plus, D32)
+  ads/ads.dart               광고(D33·D36): 배너 AdBanner(결과 화면 아래·문제 화면 맨 위), 2번에 1번 전면 광고(D37). release만 실제 ID
+  ui/share_screen.dart       공유 이미지(문제 카드·점수 카드, 9:16·1:1, share_plus, D32) + 설치 링크 글(installLink → docs/get/, D38)
   ui/nav.dart                하단 탭 번호 homeTab(결과 화면 → 오답노트로 이동)
   ui/speech.dart             발음 듣기(flutter_tts, D31) SpeakButton
-  ui/settings_screen.dart    설정 탭: 문의, 개인정보처리방침, 오픈소스 라이선스, 출처, 버전
+  ui/settings_screen.dart    설정 탭: 문의, 개인정보처리방침, 오픈소스 라이선스, 오답노트·성적표 초기화(팝업 확인), 출처, 버전
 assets/data/                 앱 번들 데이터 (manifest/words/groups/questions.json). `dart run tool/export.dart`로 생성
 test/                        content(번들 구조), deck(출제 규칙·골든·분포), app_flow(위젯 흐름, test/fixtures/sample 예시 6문제로 돈다)
 ```
@@ -49,7 +49,7 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - **문제·그룹·단어 ID는 한 번 배포되면 바꾸거나 재사용하지 않는다.**
 - 앱 번들에는 구조 검증을 통과한(`struct_passed`) 문제만 들어간다(D26, 사람 승인 단계 없음). `drafted`·`rejected`는 넣지 않는다. 이력·검수 필드는 번들에 넣지 않는다.
 - 한국어 뜻·해설·예문은 직접 쓴다. 상용 사전 문구를 옮기지 않는다(D13, D15).
-- 광고는 결과 화면에서만. 풀이·해설 도중 금지.
+- 광고는 결과 화면과 문제 화면 맨 위 배너만(D36). 전면 광고는 풀이·해설 도중 금지. 선택지·버튼 근처에 광고를 두지 않는다.
 - 패키지를 추가하면 이유를 MASTER_PLAN 의사결정 표에 남긴다.
 
 ## 현재 상태 (2026-12-11, 뼈대)
@@ -63,8 +63,8 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - 아이콘·다크 모드 없음(PART 2).
 
 ## 스토어 자료
-- Google Play: 앱 ID 4973908097173442696, 내부 테스트 출시·비공개 테스트 검토 제출(2026-12-13). 업로드 키는 android/key.properties·upload-keystore.jks(git 제외, 백업 필요). 기록은 docs/store/listing.md 7절
-- App Store Connect: 앱 ID 6846686943, 1.0 (1) 업로드·메타데이터·스크린샷 입력 완료, 심사 제출 전(2026-12-13). 기록은 docs/store/listing.md 6절
+- Google Play: 앱 ID 4973908097173442696, 비공개 테스트(Alpha) 1.0.1 (3) 검토 제출(2026-12-16). 업로드 키는 android/key.properties·upload-keystore.jks(git 제외, 백업 필요). 기록은 docs/store/listing.md 7절
+- App Store Connect: 앱 ID 6846686943, 1.0.1 (3) 심사 제출(2026-12-16, 1.0 (1) 제출은 취소). 기록은 docs/store/listing.md 6절
 - 개인정보처리방침: `docs/privacy/index.html`(한·영). GitHub Pages(main, /docs)로 `https://alsdud110.github.io/miss_voca/privacy/`에 게시. 다른 앱과 같은 방식
 - app-ads.txt는 계정 공용 `https://alsdud110.github.io/app-ads.txt`에 이미 있다
 - `docs/store/`: listing.md(스토어 문구·개인정보 항목 작성 안), screenshots/ios·android
@@ -87,6 +87,9 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - 현재(2026-12-11): 527그룹·1054문제 struct_passed(시범 22문제 + 대량 생성 16배치, gen-v1, 지침 content/GENERATION_BRIEF.md). Claude 자체 검수(round2) 반영 → 1048문제 struct_passed(105 수정, 6 탈락). 사람 검수 전. 결과 content/review/round2/claude/SUMMARY.md. 복수 정답 기준은 D24. 출처 확인(2단계, `history.sources`)과 사람 검수가 남았다. 다음 할 일은 HTML 검수 도구(D19)와 내보내기 스크립트.
 - GPT 2차 공개 검수(round3, 2026-12-11) 반영: 1048문제 점검, 418건 지적 → 반영 251·일부 59·미반영 106·탈락 2(q_0069_c1, q_0372_c1). 현재 1046 struct_passed, 9 rejected. W는 품사·대명사·숫자 단서로만 지워질 때만 반영. 처리표 content/review/round3/apply_*.md.
 - GPT 3차 재검수(round4, 수정본 336문항): 60건 지적 → 반영 20·일부 5·미반영 27·탈락 8(q_0078_c1, q_0269_c1, q_0444_c1, q_0464_c1, q_0472_c1, q_0476_c1, q_0510_c1, q_0524_c1). 처리표 content/review/round4/apply_*.md. 이후 대표 지시로 round4에서 고친 25문항은 파일에서 삭제(미배포라 가능, 이 ID들은 재사용 금지: q_0008_c1 q_0014_c1 q_0018_c1 q_0053_c1 q_0068_c1 q_0078_m1 q_0103_c1 q_0156_m1 q_0177_c1 q_0188_m1 q_0197_c1 q_0301_c1 q_0304_m1 q_0371_c1 q_0386_m1 q_0403_m1 q_0403_m2 q_0404_c1 q_0444_m1 q_0458_m1 q_0479_m1 q_0479_c1 q_0489_c1 q_0515_m1 q_0565_c1). 현재 1013 struct_passed, 17 rejected. 살아 있는 문항이 없는 그룹 6개(g_0078, g_0188, g_0304, g_0403, g_0444, g_0479)는 내보내기에서 빼야 한다.
+
+- **round5 (2026-12-16, D34)**: 혼동 원인 `prefix`(앞이 다른 단어)·`collocation`(함께 쓰는 말이 헷갈리는 단어) 추가(10종). g_0576~g_0695 생성(gen-v2, 지침 content/GENERATION_BRIEF_v2.md) → Codex 공개 검수(`codex exec`, 문서·지적 content/review/round5/<배치>.txt·_codex.jsonl) → Claude 3차 검수(content/review/round5/BRIEF.md, 반영표 apply_*.md). 225문제 struct_passed, 15 탈락. prefix 초34·중36·고36, collocation 초35·중38·고46. 내보내기 dataVersion 0.2.0(단어 1095·그룹 635·문제 1238). 사람 검수 전.
+- **round6 (2026-12-16, 고급 보충)**: 대표 지시로 고급 약 400개 목표. g_0696~g_0821 생성(gen-v3, 지침 content/GENERATION_BRIEF_v3.md, 배치 A1~A8·B1) → Codex 공개 검수 → Claude 3차 검수(content/review/round6/BRIEF.md, apply_*.md). 247문제 struct_passed. 고급은 207 → 424. 내보내기 dataVersion 0.3.0(단어 1307·그룹 760·문제 1485). V13(멤버 조합 중복)은 rejected 그룹을 빼고 본다. 사람 검수 전.
 
 ## 다음 세션 인계 (2026-12-11)
 - GPT 2차 검수 반영 완료. 새로 쓴 문장·교체 오답(약 310문항, round3 이력에 rev 증가)은 사람 검수 때 우선 확인.

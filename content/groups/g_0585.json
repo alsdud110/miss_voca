@@ -1,0 +1,206 @@
+{
+  "id": "g_0585",
+  "title": "import / export",
+  "members": [
+    "w_import#s1",
+    "w_export#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 -port(나르다)로 끝나고 앞만 다르다. im-(안으로) 들여오는 import는 \"수입하다\", ex-(밖으로) 내보내는 export는 \"수출하다\"이다.",
+  "comparison": [
+    {
+      "member": "w_import#s1",
+      "point": "나라 안으로 들여오다 (im-)"
+    },
+    {
+      "member": "w_export#s1",
+      "point": "나라 밖으로 내보내다 (ex-)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0585_m1",
+      "type": "meaning_choice",
+      "target": "w_import#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "수입하다",
+          "isAnswer": true,
+          "from": "w_import#s1",
+          "rationale": "정답. 다른 나라에서 물건을 들여온다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "수출하다",
+          "isAnswer": false,
+          "from": "w_export#s1",
+          "rationale": "export의 뜻이다. -port가 같아 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "지지하다",
+          "isAnswer": false,
+          "from": "w_support#s1",
+          "rationale": "support의 뜻이다. -port가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "보고하다",
+          "isAnswer": false,
+          "from": "w_report#s1",
+          "rationale": "report의 뜻이다. -port가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "import는 \"수입하다\"다. im-이 \"안으로\"를 나타낸다. 앞만 다른 export는 \"수출하다\"다.",
+      "example": {
+        "en": "Korea imports most of its oil from other countries.",
+        "ko": "한국은 석유 대부분을 다른 나라에서 수입한다.",
+        "surface": "imports"
+      },
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0585_c1",
+      "type": "cloze_choice",
+      "target": "w_export#s1",
+      "stem": {
+        "en": "Farmers here grow more apples than they can eat, so they ____ them to other countries.",
+        "ko": "이곳 농부들은 자기들이 먹을 수 있는 양보다 사과를 더 많이 재배해서 남는 사과를 다른 나라에 수출한다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "export",
+          "isAnswer": true,
+          "from": "w_export#s1",
+          "rationale": "정답. 남는 사과를 다른 나라로(to other countries) 내보낸다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "import",
+          "isAnswer": false,
+          "from": "w_import#s1",
+          "rationale": "\"수입하다\"라서 남는 사과를 다른 나라로 보낸다는 흐름과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "support",
+          "isAnswer": false,
+          "from": "w_support#s1",
+          "rationale": "\"지지하다\"라서 사과를 다른 나라로 보낸다는 뜻이 되지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "report",
+          "isAnswer": false,
+          "from": "w_report#s1",
+          "rationale": "\"보고하다\"라서 사과를 다른 나라로 보낸다는 뜻이 되지 않는다."
+        }
+      ],
+      "explanation": "남는 사과를 다른 나라로 내보내므로 export가 맞다. ex-가 \"밖으로\"이고, im-이 붙은 import는 \"수입하다\"다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0585_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0585_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: ‘먹을 수 있는 것보다 사과를 더 많이 길러서’는 비교 대상과 어휘 선택이 어색하다. 사과의 생산량을 말할 때는 ‘재배하다’가 자연스럽다. / W: support와 report는 사과를 다른 나라로 보내는 문맥에서 쉽게 제거된다.",
+          "response": "일부: X7 반영(번역 수정). W 미반영: 의미로 지워지는 오답은 출제 의도(-port 철자 함정)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "번역 수정(\"재배해서\", \"남는 사과를\"). W 미반영"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: 번역을 \"먹을 수 있는 양보다 ~ 재배해서\"로 고침"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

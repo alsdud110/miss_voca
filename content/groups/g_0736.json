@@ -1,0 +1,207 @@
+{
+  "id": "g_0736",
+  "title": "nonplussed / unfazed",
+  "members": [
+    "w_nonplussed#s1",
+    "w_unfazed#s1"
+  ],
+  "primaryCause": "polarity",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "non-(아님)이 붙어 있어 \"동요하지 않는, 태연한\"으로 짐작하기 쉽다. 표준 뜻은 반대로 \"어리둥절한, 당황한\"이다. 북미 구어에서 \"태연한\"으로 쓰는 경우도 있어 문맥으로 가린다.",
+  "comparison": [
+    {
+      "member": "w_nonplussed#s1",
+      "point": "뜻밖의 일에 어리둥절한"
+    },
+    {
+      "member": "w_unfazed#s1",
+      "point": "동요하지 않고 태연한"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0736_m1",
+      "type": "meaning_choice",
+      "target": "w_nonplussed#s1",
+      "context": "The strange question left him nonplussed; he had no idea how to answer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "어리둥절한",
+          "isAnswer": true,
+          "from": "w_nonplussed#s1",
+          "rationale": "정답. 뜻밖의 질문에 어떻게 답할지 몰라 당황한 상태다."
+        },
+        {
+          "id": "b",
+          "text": "태연한",
+          "isAnswer": false,
+          "from": "w_unfazed#s1",
+          "rationale": "non-을 부정으로 읽어 \"흔들리지 않는\"으로 짐작한 함정이다. 뒤에 답을 몰랐다는 말과 맞지 않는다. unfazed의 뜻이다."
+        },
+        {
+          "id": "c",
+          "text": "자신만만한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"더할(plus) 것 없이 충분한\"으로 짐작해 떠올리기 쉬운 오답이다. 답을 몰랐다는 말과 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "흡족한",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "plus를 \"좋은 것\"으로 읽어 떠올리기 쉬운 오답이다. 이 문장의 뜻과 맞지 않는다."
+        }
+      ],
+      "explanation": "이 문장의 nonplussed는 \"어리둥절한\"이다. 어떻게 답할지 몰랐다는 뒤 내용이 단서다. non-이 있다고 \"태연한\"으로 읽으면 뜻이 반대가 된다. 그 뜻은 unfazed다.",
+      "example": {
+        "en": "She looked nonplussed when the waiter brought a dish she had never ordered.",
+        "ko": "웨이터가 주문하지도 않은 요리를 가져오자 그녀는 어리둥절한 표정을 지었다.",
+        "surface": "nonplussed"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0736_m2",
+      "type": "meaning_choice",
+      "target": "w_unfazed#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "태연한",
+          "isAnswer": true,
+          "from": "w_unfazed#s1",
+          "rationale": "정답. 어려운 일에도 당황하지 않는 상태다."
+        },
+        {
+          "id": "b",
+          "text": "어리둥절한",
+          "isAnswer": false,
+          "from": "w_nonplussed#s1",
+          "rationale": "nonplussed의 뜻이다. 둘 다 부정을 나타내는 non-·un-으로 시작해 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "겁에 질린",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "faze(당황하게 하다)만 보고 un-을 놓쳐 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "단계적인",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "faze와 발음이 같은 phase(단계)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "unfazed는 \"태연한, 동요하지 않는\"이다. faze(당황하게 하다)에 un-이 붙은 말이다. 반대로 nonplussed는 표준 뜻이 \"어리둥절한\"이다.",
+      "example": {
+        "en": "The pilot remained unfazed even when the storm shook the plane.",
+        "ko": "폭풍이 비행기를 뒤흔들 때도 조종사는 태연했다.",
+        "surface": "unfazed"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A4"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0736_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0736_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: nonplussed는 라틴어 non plus(더 이상 나아갈 수 없음)에서 유래한 nonplus의 분사형이다. unfazed와 마찬가지로 영어 부정 접두사가 붙어 만들어졌다고 설명하면 부정확하다. / W: 4번 ‘단계적인’은 나머지 감정·심리 상태를 나타내는 선택지와 범주가 달라 쉽게 제거된다.",
+          "response": "일부: X5 반영(\"부정 접두사\"를 \"부정을 나타내는 non-·un-\"으로). W(단계적인)는 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "선택지 해설 표현 수정"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A4"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: nonplussed 선택지 해설의 \"부정 접두사\" 표현 수정(X5)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

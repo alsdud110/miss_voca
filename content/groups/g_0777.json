@@ -1,0 +1,221 @@
+{
+  "id": "g_0777",
+  "title": "qualify (자격을 얻다·단서를 달다)",
+  "members": [
+    "w_qualify#s1",
+    "w_qualify#s2"
+  ],
+  "primaryCause": "polysemy",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "\"자격을 얻다\"로만 알기 쉽다. qualify는 말이나 주장에 조건을 붙여 범위를 좁히는 \"단서를 달다\"라는 뜻으로도 쓴다.",
+  "comparison": [
+    {
+      "member": "w_qualify#s1",
+      "point": "시험·경기를 통과해 자격을 얻다 (qualify for)"
+    },
+    {
+      "member": "w_qualify#s2",
+      "point": "말·주장에 조건을 붙여 범위를 좁히다"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0777_m1",
+      "type": "meaning_choice",
+      "target": "w_qualify#s2",
+      "context": "He praised the plan but qualified his support by saying the cost was too high.",
+      "options": [
+        {
+          "id": "a",
+          "text": "단서를 달다",
+          "isAnswer": true,
+          "from": "w_qualify#s2",
+          "rationale": "정답. 지지는 하되 \"비용이 너무 높다\"는 조건을 붙였다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "자격을 얻다",
+          "isAnswer": false,
+          "from": "w_qualify#s1",
+          "rationale": "아는 뜻 \"자격을 얻다\"에서 온 함정이다. 여기서 qualify는 his support를 목적어로 받아 그 지지에 조건을 붙인다. 자격을 얻는다는 뜻으로는 문장이 통하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "강조하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "but 뒤에 비용 걱정이 이어지므로 지지를 강조했다고 보기 어렵다. qualify의 뜻도 아니다."
+        },
+        {
+          "id": "d",
+          "text": "수량화하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 quantify(수량화하다)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "칭찬은 했지만(but) 비용이 높다는 말로 지지에 조건을 붙였다. 이때 qualify는 \"단서를 달다\"이다. qualify for처럼 시험·경기를 통과하는 \"자격을 얻다\"와 다르다.",
+      "example": {
+        "en": "She qualified her answer with \"as far as I know.\"",
+        "ko": "그녀는 \"내가 아는 한\"이라는 말로 대답에 단서를 달았다.",
+        "surface": "qualified"
+      },
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0777_m2",
+      "type": "meaning_choice",
+      "target": "w_qualify#s1",
+      "context": "Our team needs one more win to qualify for the World Cup.",
+      "options": [
+        {
+          "id": "a",
+          "text": "자격을 얻다",
+          "isAnswer": true,
+          "from": "w_qualify#s1",
+          "rationale": "정답. 한 번 더 이기면 월드컵 본선에 나갈 자격을 얻는다는 문맥이다."
+        },
+        {
+          "id": "b",
+          "text": "단서를 달다",
+          "isAnswer": false,
+          "from": "w_qualify#s2",
+          "rationale": "qualify의 다른 뜻이지만 말·주장에 조건을 붙일 때 쓴다. 이 문맥과 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "수량화하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 quantify(수량화하다)에서 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "품질을 높이다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 quality(품질)에서 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "qualify for + 대회는 경기를 통과해 그 대회에 나갈 \"자격을 얻다\"이다. 말에 조건을 붙이는 \"단서를 달다\"와는 목적어와 문맥이 다르다.",
+      "example": {
+        "en": "Only students with at least a B average qualify for the scholarship.",
+        "ko": "평균 B 이상인 학생만 장학금을 받을 자격을 얻는다.",
+        "surface": "qualify"
+      },
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A7"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0777_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: 2번은 his support를 자격을 얻는 주체로 잘못 분석했다. 문장의 주어는 He이고 his support는 타동사 qualified의 목적어다.",
+          "response": "반영: b 해설을 목적어 구조로 고침"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "b 해설: his support를 목적어로 받는 구조로 바로잡음"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: b 해설: his support를 목적어로 받는 구조로 바로잡음"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0777_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: a B average에 원문에 없는 ‘이상’이 번역에 추가됐다. / X8: 월드컵 출전과 한 번의 추가 승리라는 단서로 기본 의미를 바로 고를 수 있어 advanced로는 쉽다. / W: 3번과 4번은 월드컵 출전 문맥에서 바로 소거된다.",
+          "response": "일부: X7 예문 수정·X8 난이도 intermediate. W는 뜻으로 지워지는 오답이라 미반영(출제 의도)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "예문에 at least 추가(번역의 \"이상\"과 맞춤), 난이도 intermediate"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A7"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 예문에 at least 추가(번역의 \"이상\"과 맞춤), 난이도 intermediate"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

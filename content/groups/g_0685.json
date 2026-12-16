@@ -1,0 +1,209 @@
+{
+  "id": "g_0685",
+  "title": "stage / tender",
+  "members": [
+    "w_stage#s1",
+    "w_tender#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 \"(시위를) 하다\", \"(사표를) 내다\"처럼 쉬운 말로 옮겨져 영어 짝을 놓치기 쉽다. stage는 시위·파업을 \"벌이다\"(stage a protest), tender는 사표를 \"내다\"(tender one's resignation)이다.",
+  "comparison": [
+    {
+      "member": "w_stage#s1",
+      "point": "시위·파업을 벌이다 (stage a protest)"
+    },
+    {
+      "member": "w_tender#s1",
+      "point": "사표를 내다 (tender one's resignation)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0685_c1",
+      "type": "cloze_choice",
+      "target": "w_stage#s1",
+      "stem": {
+        "en": "Thousands of workers ____ a protest outside the factory to demand higher pay.",
+        "ko": "수천 명의 노동자가 임금 인상을 요구하며 공장 밖에서 시위를 벌였다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "staged",
+          "isAnswer": true,
+          "from": "w_stage#s1",
+          "rationale": "정답. stage a protest는 \"시위를 벌이다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "tendered",
+          "isAnswer": false,
+          "from": "w_tender#s1",
+          "rationale": "사표를 \"내다\"라서 공장 밖에서 벌이는 protest와 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "garnered",
+          "isAnswer": false,
+          "from": "w_garner#s1",
+          "rationale": "지지·관심을 \"얻다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "honed",
+          "isAnswer": false,
+          "from": "w_hone#s1",
+          "rationale": "솜씨를 \"갈고닦다\"라서 protest와 쓰지 않는다."
+        }
+      ],
+      "explanation": "protest와 짝지어 \"시위를 벌이다\"는 stage다. tender는 resignation과 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    },
+    {
+      "id": "q_0685_c2",
+      "type": "cloze_choice",
+      "target": "w_tender#s1",
+      "stem": {
+        "en": "After the scandal, the minister ____ his resignation to the prime minister.",
+        "ko": "추문이 터지자 그 장관은 총리에게 사표를 냈다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "tendered",
+          "isAnswer": true,
+          "from": "w_tender#s1",
+          "rationale": "정답. tender one's resignation은 \"사표를 내다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "staged",
+          "isAnswer": false,
+          "from": "w_stage#s1",
+          "rationale": "시위·파업을 \"벌이다\"라서 resignation과 짝이 맞지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "waived",
+          "isAnswer": false,
+          "from": "w_waive#s2",
+          "rationale": "요금을 \"면제하다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "reaped",
+          "isAnswer": false,
+          "from": "w_reap#s1",
+          "rationale": "이익을 \"거두다\"라서 resignation과 쓰지 않는다."
+        }
+      ],
+      "explanation": "resignation과 짝지어 \"사표를 내다\"는 tender다. stage는 protest·strike와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "rejected"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3b"
+  },
+  "status": "rejected",
+  "history": {
+    "q_0685_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X9: stage와 tender는 의미·형태가 유사하지 않고 제시된 한국어 뜻도 ‘벌이다’와 ‘내다’로 구별된다. 쉬운 한국어로 옮겨진다는 이유만으로 두 단어 사이의 특정 혼동을 설명하기 어렵다. / W: honed는 공장 밖에서 벌이는 집단 시위와 의미상 거리가 멀다.",
+          "response": "탈락(R01): X9 동의, stage/tender는 혼동 요소가 없다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R01): stage와 tender는 뜻·형태·짝 명사가 겹치지 않아 혼동 요소가 약하고 연어 단순 암기가 된다(Codex X9 동의, 생성 담당 걱정 항목)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R01): stage와 tender는 뜻·형태·짝 명사가 겹치지 않아 혼동 요소가 약하고 연어 단순 암기가 된다(Codex X9 동의, 생성 담당 걱정 항목)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0685_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: stage는 사건을 의도적으로 연출하거나 꾸민다는 뜻도 있어 stage one's resignation이라는 결합 자체는 가능하다. 이 문장의 to the prime minister가 공식 제출 의미를 뒷받침한다. / X9: stage와 tender를 특별히 혼동할 이유가 제시되지 않아 개별 연어 암기 문제가 된다. / W: reaped는 사표를 총리에게 제출하는 문맥에서 쉽게 제거된다.",
+          "response": "탈락(R01): X9 동의, stage/tender는 혼동 요소가 없다"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R01): stage와 tender는 뜻·형태·짝 명사가 겹치지 않아 혼동 요소가 약하고 연어 단순 암기가 된다(Codex X9 동의, 생성 담당 걱정 항목)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R01): stage와 tender는 뜻·형태·짝 명사가 겹치지 않아 혼동 요소가 약하고 연어 단순 암기가 된다(Codex X9 동의, 생성 담당 걱정 항목)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

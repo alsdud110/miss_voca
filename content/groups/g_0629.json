@@ -1,0 +1,193 @@
+{
+  "id": "g_0629",
+  "title": "abjure / adjure",
+  "members": [
+    "w_abjure#s1",
+    "w_adjure#s1"
+  ],
+  "primaryCause": "prefix",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "-jure(맹세하다)는 같고 앞만 ab-/ad-로 다르다. ab-(떨어져) 맹세하고 떠나면 abjure \"(신념을) 버리다\", ad-(~에게) 맹세로 호소하면 adjure \"간청하다\"이다. b와 d 한 글자 차이다.",
+  "comparison": [
+    {
+      "member": "w_abjure#s1",
+      "point": "신념·주장을 공식적으로 버리다 (ab- 떨어져)"
+    },
+    {
+      "member": "w_adjure#s1",
+      "point": "엄숙하게 간청하다 (ad- ~에게)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0629_m1",
+      "type": "meaning_choice",
+      "target": "w_abjure#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "(신념을) 버리다",
+          "isAnswer": true,
+          "from": "w_abjure#s1",
+          "rationale": "정답. 신념이나 주장을 공식적으로 버린다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "간청하다",
+          "isAnswer": false,
+          "from": "w_adjure#s1",
+          "rationale": "adjure의 뜻이다. b와 d 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "위증하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "perjure와 -jure가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "(마술로) 불러내다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "conjure와 -jure가 같아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "abjure는 \"(신념을) 버리다\"다. ab-(떨어져) 맹세하고 떠난다는 뜻이다. 한 글자 다른 adjure는 \"간청하다\"다.",
+      "example": {
+        "en": "He was forced to abjure his political beliefs.",
+        "ko": "그는 정치적 신념을 버리도록 강요받았다.",
+        "surface": "abjure"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0629_m2",
+      "type": "meaning_choice",
+      "target": "w_adjure#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "간청하다",
+          "isAnswer": true,
+          "from": "w_adjure#s1",
+          "rationale": "정답. 엄숙하게 간청한다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "(신념을) 버리다",
+          "isAnswer": false,
+          "from": "w_abjure#s1",
+          "rationale": "abjure의 뜻이다. b와 d 한 글자 차이라 섞이기 쉽다."
+        },
+        {
+          "id": "c",
+          "text": "위증하다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "perjure와 -jure가 같아 떠올리기 쉬운 오답이다."
+        },
+        {
+          "id": "d",
+          "text": "판결을 내리다",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "adjudicate와 앞 철자가 닮아 떠올리기 쉬운 오답이다."
+        }
+      ],
+      "explanation": "adjure는 \"간청하다\"다. 엄숙하게 무엇을 해 달라고 할 때 쓰는 격식 있는 말이다. 한 글자 다른 abjure는 \"(신념을) 버리다\"다.",
+      "example": {
+        "en": "She adjured him to tell the truth.",
+        "ko": "그녀는 그에게 진실을 말해 달라고 간청했다.",
+        "surface": "adjured"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 P3"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0629_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0629_m2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 P3"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

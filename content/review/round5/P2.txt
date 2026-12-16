@@ -1,0 +1,427 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0594 | succeed / exceed | 원인 prefix
+혼동 이유: 둘 다 -ceed로 끝나고 앞만 다르다. ex-(밖으로, 넘어)가 붙은 exceed는 "초과하다", suc-(sub-, 뒤에)가 붙은 succeed는 원래 "뒤를 잇다"에서 "성공하다"로 뜻이 넓어졌다.
+비교: succeed = 성공하다 (뒤를 잇다 뜻도 있다, suc-) / exceed = 한도·기대를 넘다, 초과하다 (ex-)
+
+[q_0594_m1] 뜻 고르기 · intermediate
+문제: exceed
+  ★1. 초과하다 — 정답. 정해진 양이나 한도를 넘는다는 뜻이다.
+   2. 성공하다 — succeed의 뜻이다. 끝 -ceed가 같아 섞이기 쉽다.
+   3. 진행하다 — proceed의 뜻이다. 역시 -ceed로 끝나 떠올리기 쉬운 오답이다.
+   4. 양보하다 — concede와 -cede가 닮아 떠올리기 쉬운 오답이다.
+해설: exceed는 "초과하다, 넘다"다. ex-가 "밖으로, 넘어서"를 나타낸다. 끝이 같은 succeed는 "성공하다"다.
+예문: The cost of the repairs exceeded our budget. / 수리비가 우리 예산을 넘어섰다.
+
+[q_0594_c1] 빈칸 · intermediate
+문제: After three failed attempts, he finally ____ in passing the driving test.
+번역: 세 번 떨어진 끝에 그는 마침내 운전면허 시험에 합격했다.
+  ★1. succeeded — 정답. succeed in ~ing는 "~하는 데 성공하다"이다.
+   2. exceeded — "초과하다"라서 실패 끝에 해냈다는 문맥과 맞지 않는다.
+   3. proceeded — "진행하다"라서 시험에 붙는 데 해냈다는 문맥과 맞지 않는다.
+   4. preceded — "앞서다"라서 문맥에 맞지 않는다.
+해설: 세 번 실패한 끝에 해냈다는 흐름이고, succeed in ~ing가 "~하는 데 성공하다"다. 끝이 같은 exceed는 "넘다, 초과하다"라서 맞지 않는다.
+--------------------------------------------------------------------
+그룹 g_0595 | perspective / prospective / retrospective | 원인 prefix
+혼동 이유: 모두 -spective(보다)로 끝나고 앞만 다르다. per-(꿰뚫어)가 붙은 perspective는 명사 "관점", pro-(앞으로)가 붙은 prospective는 "장래의", retro-(뒤로)가 붙은 retrospective는 "회고하는"이다.
+비교: perspective = 명사: 관점, 시각 (per-) / prospective = 형용사: 장래의, ~이 될 예정인 (pro-) / retrospective = 형용사: 지난 일을 돌아보는 (retro-)
+
+[q_0595_m1] 뜻 고르기 · intermediate
+문제: prospective
+  ★1. 장래의 — 정답. 앞으로 그렇게 될 사람이나 일에 쓴다. prospective buyer는 "구매 예정자"다.
+   2. 회고하는 — retrospective의 뜻이다. retro-는 "뒤로"라서 방향이 반대다.
+   3. 신중한 — circumspect와 -spect가 같아 떠올리기 쉬운 오답이다.
+   4. 각각의 — respective와 끝이 닮아 떠올리기 쉬운 오답이다.
+해설: prospective는 "장래의, ~이 될 예정인"이다. pro-가 "앞으로"를 나타낸다. 철자가 닮은 perspective는 명사 "관점", retrospective는 "회고하는"이다.
+예문: The school holds a tour for prospective students every spring. / 그 학교는 매년 봄 입학 예정 학생들을 위한 견학을 연다.
+
+[q_0595_c1] 빈칸 · intermediate
+문제: Living abroad for a year gave me a whole new ____ on my own culture.
+번역: 1년 동안 외국에 살면서 우리 문화를 완전히 새로운 관점으로 보게 되었다.
+  ★1. perspective — 정답. a new perspective on은 "~에 대한 새로운 관점"이다.
+   2. prospective — 형용사 "장래의"라서 a whole new 뒤 명사 자리에 맞지 않는다.
+   3. retrospective — 명사로 쓰면 "회고전"이라 "~을 보는 시각"이라는 문맥과 맞지 않는다.
+   4. respective — 형용사 "각각의"라서 명사 자리에 맞지 않는다.
+해설: a whole new ____ on 자리에는 "관점"이라는 명사가 필요하다. per-가 붙은 perspective가 "관점"이고, pro-가 붙은 prospective는 형용사 "장래의"다.
+--------------------------------------------------------------------
+그룹 g_0596 | conceive / perceive / deceive | 원인 prefix
+혼동 이유: 모두 -ceive(잡다)로 끝나고 앞만 다르다. con-(함께)이 붙은 conceive는 생각을 "구상하다", per-(꿰뚫어)가 붙은 perceive는 "인지하다", deceive는 "속이다"이다.
+비교: conceive = 생각·계획을 구상하다, 임신하다 (con-) / perceive = 감각이나 마음으로 알아차리다 (per-) / deceive = 남을 속이다 (de-)
+
+[q_0596_m1] 뜻 고르기 · intermediate
+문제: perceive
+  ★1. 인지하다 — 정답. 보거나 느껴서 알아차린다는 뜻이다.
+   2. 구상하다 — conceive의 뜻이다. -ceive가 같아 섞이기 쉽다.
+   3. 속이다 — deceive의 뜻이다. 역시 -ceive로 끝난다.
+   4. 받다 — receive의 뜻이다. 가장 익숙한 -ceive 단어라 떠올리기 쉽다.
+해설: perceive는 "인지하다, 알아차리다"다. per-는 "꿰뚫어, 완전히"를 나타낸다. 끝이 같은 conceive는 "구상하다", deceive는 "속이다"다.
+예문: Dogs can perceive sounds that humans cannot hear. / 개는 사람이 듣지 못하는 소리를 알아차릴 수 있다.
+
+[q_0596_m2] 뜻 고르기 · intermediate
+문제: conceive  (문맥: The idea for the app was first conceived during a long train ride.)
+  ★1. 구상하다 — 정답. 계획이나 생각을 처음 떠올려 만든다는 뜻이다.
+   2. 인지하다 — perceive의 뜻이다. 철자가 닮아 섞이기 쉽다.
+   3. 속이다 — deceive의 뜻이다. -ceive가 같아 떠올리기 쉽다.
+   4. 숨기다 — conceal과 con-이 같아 떠올리기 쉬운 오답이다.
+해설: conceive는 생각이나 계획을 "구상하다"다. 아이를 "임신하다"라는 뜻도 있다. 철자가 닮은 perceive는 "인지하다"다.
+예문: She conceived a plan to turn the old factory into a library. / 그녀는 낡은 공장을 도서관으로 바꾸는 계획을 구상했다.
+--------------------------------------------------------------------
+그룹 g_0597 | insist / persist / resist | 원인 prefix
+혼동 이유: 모두 -sist(서다)로 끝나고 앞만 다르다. in-(위에)이 붙은 insist는 "주장하다", per-(끝까지)가 붙은 persist는 "지속되다", re-(맞서)가 붙은 resist는 "저항하다"이다.
+비교: insist = 강하게 주장하다, 우기다 (in-) / persist = 끈질기게 계속되다 (per-) / resist = 맞서 버티다, 저항하다 (re-)
+
+[q_0597_m1] 뜻 고르기 · intermediate
+문제: persist  (문맥: If the pain persists, you should see a doctor.)
+  ★1. 지속되다 — 정답. 없어지지 않고 끈질기게 계속된다는 뜻이다.
+   2. 주장하다 — insist의 뜻이다. -sist가 같아 섞이기 쉽다.
+   3. 저항하다 — resist의 뜻이다. 역시 -sist로 끝난다.
+   4. 돕다 — assist와 -sist가 같아 떠올리기 쉬운 오답이다.
+해설: persist는 "지속되다, 끈질기게 계속되다"다. 사람이 주어면 "끝까지 버티다"로도 쓴다. 끝이 같은 insist는 "주장하다", resist는 "저항하다"다.
+예문: The rain persisted for three days. / 비가 사흘 동안 그치지 않고 계속되었다.
+
+[q_0597_m2] 뜻 고르기 · intermediate
+문제: insist
+  ★1. 주장하다 — 정답. 남이 뭐라 해도 강하게 말하거나 요구한다는 뜻이다.
+   2. 지속되다 — persist의 뜻이다. -sist가 같아 섞이기 쉽다.
+   3. 저항하다 — resist의 뜻이다. 역시 -sist로 끝난다.
+   4. 이루어지다 — consist와 -sist가 같아 떠올리기 쉬운 오답이다. consist of는 "~로 이루어지다"다.
+해설: insist는 "주장하다, 우기다"다. insist on은 "~을 고집하다"로 쓴다. 끝이 같은 persist는 "지속되다", resist는 "저항하다"다.
+예문: He insisted that he had locked the door. / 그는 문을 분명히 잠갔다고 주장했다.
+--------------------------------------------------------------------
+그룹 g_0598 | impose / expose | 원인 prefix
+혼동 이유: 둘 다 -pose(놓다)로 끝나고 앞만 다르다. im-(위에)이 붙은 impose는 세금·규칙을 "부과하다", ex-(밖으로)가 붙은 expose는 "노출시키다"이다.
+비교: impose = 세금·규칙·벌을 지우다, 부과하다 (im-) / expose = 밖으로 드러내다, 노출시키다 (ex-)
+
+[q_0598_m1] 뜻 고르기 · intermediate
+문제: impose
+  ★1. 부과하다 — 정답. 세금·규칙·벌 따위를 지운다는 뜻이다.
+   2. 노출시키다 — expose의 뜻이다. -pose가 같아 섞이기 쉽다.
+   3. 반대하다 — oppose의 뜻이다. 역시 -pose로 끝난다.
+   4. 작곡하다 — compose와 -pose가 같아 떠올리기 쉬운 오답이다.
+해설: impose는 세금·규칙 따위를 "부과하다"다. im-이 "위에"를 나타내 "얹어 지우다"로 기억하면 쉽다. 끝이 같은 expose는 "노출시키다"다.
+예문: The city imposed a new tax on plastic bags. / 시는 비닐봉지에 새 세금을 부과했다.
+
+[q_0598_m2] 뜻 고르기 · intermediate
+문제: expose
+  ★1. 노출시키다 — 정답. 가려진 것을 드러내거나 위험 따위에 내놓는다는 뜻이다.
+   2. 부과하다 — impose의 뜻이다. -pose가 같아 섞이기 쉽다.
+   3. 제안하다 — propose의 뜻이다. 역시 -pose로 끝난다.
+   4. 처분하다 — dispose와 -pose가 같아 떠올리기 쉬운 오답이다. dispose of는 "~을 처분하다"다.
+해설: expose는 "노출시키다, 드러내다"다. ex-가 "밖으로"를 나타낸다. 끝이 같은 impose는 "부과하다"다.
+예문: Don't expose your skin to strong sunlight for too long. / 강한 햇볕에 피부를 너무 오래 노출하지 마라.
+--------------------------------------------------------------------
+그룹 g_0599 | propose / oppose / suppose | 원인 prefix
+혼동 이유: 모두 -pose(놓다)로 끝나고 앞만 다르다. pro-(앞에)가 붙은 propose는 "제안하다", op-(맞서)가 붙은 oppose는 "반대하다", sup-(아래에)가 붙은 suppose는 "가정하다"이다.
+비교: propose = 의견을 앞에 내놓다, 제안하다 (pro-) / oppose = 맞서다, 반대하다 (op-) / suppose = 그렇다고 치다, 가정하다 (sup-)
+
+[q_0599_m1] 뜻 고르기 · intermediate
+문제: propose
+  ★1. 제안하다 — 정답. 계획이나 의견을 내놓는다는 뜻이다.
+   2. 반대하다 — oppose의 뜻이다. 철자가 닮았지만 뜻은 거의 반대다.
+   3. 가정하다 — suppose의 뜻이다. -pose가 같아 섞이기 쉽다.
+   4. 작곡하다 — compose와 -pose가 같아 떠올리기 쉬운 오답이다.
+해설: propose는 "제안하다"다. pro-가 "앞에"를 나타내 의견을 앞에 내놓는다는 뜻이 된다. 끝이 같은 oppose는 정반대인 "반대하다"다.
+예문: She proposed a new plan to reduce waste. / 그녀는 쓰레기를 줄일 새 계획을 제안했다.
+
+[q_0599_m2] 뜻 고르기 · intermediate
+문제: oppose
+  ★1. 반대하다 — 정답. 어떤 생각이나 계획에 맞선다는 뜻이다.
+   2. 제안하다 — propose의 뜻이다. 철자가 닮아 섞이기 쉽다.
+   3. 가정하다 — suppose의 뜻이다. -pose가 같아 떠올리기 쉽다.
+   4. 노출시키다 — expose의 뜻이다. 역시 -pose로 끝난다.
+해설: oppose는 "반대하다"다. op-가 "맞서"를 나타낸다. 철자가 닮은 propose는 "제안하다"라서 뜻이 거의 반대다.
+예문: Many residents opposed the plan to build a new airport. / 많은 주민이 새 공항 건설 계획에 반대했다.
+--------------------------------------------------------------------
+그룹 g_0600 | inflict / afflict | 원인 prefix
+혼동 이유: 둘 다 -flict(치다)로 끝나고 앞만 다르다. in-(위에)이 붙은 inflict는 피해·고통을 "가하다"(inflict A on B), af-가 붙은 afflict는 병·문제가 사람을 "괴롭히다"이다.
+비교: inflict = 피해·고통을 누구에게 가하다 (inflict A on B) / afflict = 병·문제가 사람을 괴롭히다 (사람이 목적어)
+
+[q_0600_c1] 빈칸 · intermediate
+문제: The storm ____ serious damage on the small fishing villages.
+번역: 폭풍은 작은 어촌 마을들에 큰 피해를 입혔다.
+  ★1. inflicted — 정답. inflict A on B는 "B에게 A(피해·고통)를 가하다"이다.
+   2. afflicted — afflict는 사람이나 집단을 목적어로 받아 "괴롭히다"라서 damage on 짜임과 맞지 않는다.
+   3. conflicted — "충돌하다"라서 damage를 목적어로 받는 이 문장과 맞지 않는다.
+   4. affected — "영향을 주다"라서 피해를 ~에 가한다는 짜임과 맞지 않는다.
+해설: damage on 짜임이 단서다. 피해를 "가하다"는 inflict A on B로 쓴다. 철자가 닮은 afflict는 병·문제가 사람을 "괴롭히다"라서 사람이 목적어로 온다.
+
+[q_0600_m1] 뜻 고르기 · intermediate
+문제: afflict  (문맥: Millions of people around the world are afflicted by malaria.)
+  ★1. 괴롭히다 — 정답. 병이나 문제가 사람을 시달리게 한다는 뜻이다.
+   2. 가하다 — inflict의 뜻이다. inflict는 피해를 누구에게 입히는 쪽이다.
+   3. 충돌하다 — conflict와 -flict가 같아 떠올리기 쉬운 오답이다.
+   4. 부풀리다 — inflate와 앞이 닮아 떠올리기 쉬운 오답이다.
+해설: afflict는 병·가난 따위가 사람을 "괴롭히다"다. be afflicted by(with) 꼴로 자주 쓴다. 철자가 닮은 inflict는 피해를 "가하다"다.
+예문: The region has been afflicted by drought for years. / 그 지역은 몇 년째 가뭄에 시달리고 있다.
+--------------------------------------------------------------------
+그룹 g_0601 | emigrate / immigrate | 원인 prefix
+혼동 이유: 둘 다 migrate(이주하다)에 접두사만 붙었다. e-(밖으로)가 붙은 emigrate는 자기 나라에서 "이민 가다", im-(안으로)이 붙은 immigrate는 다른 나라로 "이민 오다"이다. 같은 이주를 어느 나라 쪽에서 보느냐가 다르다.
+비교: emigrate = 자기 나라를 떠나 이민 가다 (e- 밖으로) / immigrate = 다른 나라에 들어와 이민 오다 (im- 안으로)
+
+[q_0601_m1] 뜻 고르기 · intermediate
+문제: emigrate
+  ★1. 이민 가다 — 정답. 자기 나라를 떠나 다른 나라로 옮겨 산다는 뜻이다.
+   2. 이민 오다 — immigrate의 뜻이다. 들어오는 나라 쪽에서 본 말이다.
+   3. 제거하다 — eliminate와 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+   4. 모방하다 — imitate와 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: emigrate는 자기 나라를 떠나 "이민 가다"다. e-(ex-)가 "밖으로"를 나타낸다. 철자가 닮은 immigrate는 다른 나라로 "이민 오다"다.
+예문: His family emigrated from Ireland when he was ten. / 그가 열 살 때 그의 가족은 아일랜드를 떠나 이민을 갔다.
+
+[q_0601_m2] 뜻 고르기 · intermediate
+문제: immigrate
+  ★1. 이민 오다 — 정답. 다른 나라에서 들어와 산다는 뜻이다.
+   2. 이민 가다 — emigrate의 뜻이다. 떠나는 나라 쪽에서 본 말이다.
+   3. 통합하다 — integrate와 끝 -grate가 같아 떠올리기 쉬운 오답이다.
+   4. 모방하다 — imitate와 im-이 같아 떠올리기 쉬운 오답이다.
+해설: immigrate는 다른 나라에서 "이민 오다"다. im-(in-)이 "안으로"를 나타낸다. 철자가 닮은 emigrate는 "이민 가다"다.
+예문: Many workers immigrate to Canada each year. / 해마다 많은 노동자가 캐나다로 이민 온다.
+--------------------------------------------------------------------
+그룹 g_0602 | extract / distract / subtract | 원인 prefix
+혼동 이유: 모두 -tract(끌다)로 끝나고 앞만 다르다. ex-(밖으로)가 붙은 extract는 "추출하다", dis-(떨어져)가 붙은 distract는 "주의를 딴 데로 돌리다", sub-(아래로)가 붙은 subtract는 "(수를) 빼다"이다.
+비교: extract = 밖으로 뽑아내다, 추출하다 (ex-) / distract = 주의를 다른 쪽으로 끌어가다 (dis-) / subtract = 수를 빼다 (sub-)
+
+[q_0602_m1] 뜻 고르기 · intermediate
+문제: extract
+  ★1. 추출하다 — 정답. 안에 든 것을 뽑아낸다는 뜻이다.
+   2. 주의를 딴 데로 돌리다 — distract의 뜻이다. -tract가 같아 섞이기 쉽다.
+   3. 끌어당기다 — attract와 -tract가 같아 떠올리기 쉬운 오답이다.
+   4. 계약하다 — contract와 -tract가 같아 떠올리기 쉬운 오답이다.
+해설: extract는 "추출하다, 뽑아내다"다. ex-가 "밖으로"를 나타내 "밖으로 끌어내다"가 된다. 끝이 같은 distract는 "주의를 딴 데로 돌리다"다.
+예문: Oil is extracted from olives by pressing them. / 올리브를 눌러 짜서 기름을 추출한다.
+
+[q_0602_m2] 뜻 고르기 · intermediate
+문제: distract
+  ★1. 주의를 딴 데로 돌리다 — 정답. 하던 일에서 주의를 다른 쪽으로 끌어간다는 뜻이다.
+   2. 추출하다 — extract의 뜻이다. -tract가 같아 섞이기 쉽다.
+   3. (수를) 빼다 — subtract의 뜻이다. 역시 -tract로 끝난다.
+   4. 끌어당기다 — attract와 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: distract는 "주의를 딴 데로 돌리다"다. dis-가 "떨어져"를 나타내 주의를 다른 쪽으로 끌어간다는 뜻이 된다. 끝이 같은 attract는 "끌어당기다", extract는 "추출하다"다.
+예문: The noise from the street distracted me from my homework. / 거리 소음 때문에 숙제에 집중하지 못했다.
+--------------------------------------------------------------------
+그룹 g_0603 | inject / reject / eject | 원인 prefix
+혼동 이유: 모두 -ject(던지다)로 끝나고 앞만 다르다. in-(안으로)이 붙은 inject는 "주입하다", re-(뒤로)가 붙은 reject는 "거부하다", e-(밖으로)가 붙은 eject는 "내쫓다"이다.
+비교: inject = 안으로 넣다, 주입하다 (in-) / reject = 받아들이지 않다, 거부하다 (re-) / eject = 밖으로 내보내다, 내쫓다 (e-)
+
+[q_0603_m1] 뜻 고르기 · intermediate
+문제: inject
+  ★1. 주입하다 — 정답. 약이나 액체 따위를 안으로 넣는다는 뜻이다.
+   2. 거부하다 — reject의 뜻이다. -ject가 같아 섞이기 쉽다.
+   3. 내쫓다 — eject의 뜻이다. e-(밖으로)라서 방향이 반대다.
+   4. 투사하다 — project와 -ject가 같아 떠올리기 쉬운 오답이다.
+해설: inject는 "주입하다"다. in-이 "안으로"를 나타내 "안으로 던져 넣다"가 된다. 끝이 같은 eject는 반대로 "내쫓다"다.
+예문: The nurse injected the medicine into his arm. / 간호사가 그의 팔에 약을 주사했다.
+
+[q_0603_m2] 뜻 고르기 · intermediate
+문제: reject
+  ★1. 거부하다 — 정답. 제안이나 사람 따위를 받아들이지 않는다는 뜻이다.
+   2. 주입하다 — inject의 뜻이다. -ject가 같아 섞이기 쉽다.
+   3. 내쫓다 — eject의 뜻이다. 역시 -ject로 끝난다.
+   4. 투사하다 — project와 -ject가 같아 떠올리기 쉬운 오답이다.
+해설: reject는 "거부하다, 거절하다"다. 제안·지원자 따위를 받아들이지 않을 때 쓴다. 끝이 같은 inject는 "주입하다"다.
+예문: The committee rejected his proposal. / 위원회는 그의 제안을 거부했다.
+--------------------------------------------------------------------
+그룹 g_0604 | diffuse / infuse / confuse | 원인 prefix
+혼동 이유: 모두 -fuse(붓다)로 끝나고 앞만 다르다. dif-(흩어)가 붙은 diffuse는 "확산시키다", in-(안으로)이 붙은 infuse는 "불어넣다", con-(함께)이 붙은 confuse는 "혼란스럽게 하다"이다.
+비교: diffuse = 널리 퍼뜨리다, 확산시키다 (dif-) / infuse = 안에 스며들게 하다, 불어넣다 (in-) / confuse = 뒤섞어 혼란스럽게 하다 (con-)
+
+[q_0604_m1] 뜻 고르기 · intermediate
+문제: diffuse
+  ★1. 확산시키다 — 정답. 빛·열·정보 따위를 널리 퍼뜨린다는 뜻이다.
+   2. 불어넣다 — infuse의 뜻이다. -fuse가 같아 섞이기 쉽다.
+   3. 혼란스럽게 하다 — confuse의 뜻이다. 역시 -fuse로 끝난다.
+   4. 거절하다 — refuse의 뜻이다. -fuse가 같은 익숙한 단어라 떠올리기 쉽다.
+해설: diffuse는 빛·열·정보 따위를 "확산시키다, 퍼뜨리다"다. dif-(dis-)가 "흩어"를 나타낸다. 끝이 같은 infuse는 "불어넣다"다.
+예문: The fan helps diffuse the heat around the room. / 선풍기는 방 안의 열을 고루 퍼뜨리는 데 도움이 된다.
+
+[q_0604_m2] 뜻 고르기 · intermediate
+문제: infuse  (문맥: The new coach infused the team with confidence.)
+  ★1. 불어넣다 — 정답. 생각이나 느낌을 안에 스며들게 한다는 뜻이다.
+   2. 확산시키다 — diffuse의 뜻이다. -fuse가 같아 섞이기 쉽다.
+   3. 혼란스럽게 하다 — confuse의 뜻이다. 역시 -fuse로 끝난다.
+   4. 거절하다 — refuse의 뜻이다. -fuse가 같은 익숙한 단어라 떠올리기 쉽다.
+해설: infuse는 생각·느낌을 "불어넣다"다. in-이 "안으로"를 나타내 "안에 부어 넣다"가 된다. 끝이 같은 diffuse는 "확산시키다"다.
+예문: Her speech infused the students with hope. / 그녀의 연설은 학생들에게 희망을 불어넣었다.
+--------------------------------------------------------------------
+그룹 g_0605 | evolve / revolve / involve | 원인 prefix
+혼동 이유: 모두 -volve(굴리다)로 끝나고 앞만 다르다. e-(밖으로)가 붙은 evolve는 "진화하다", re-(되돌아)가 붙은 revolve는 "회전하다", in-(안으로)이 붙은 involve는 "수반하다"이다.
+비교: evolve = 서서히 발전하다, 진화하다 (e-) / revolve = 돌다, 회전하다 (re-) / involve = 안에 포함하다, 수반하다 (in-)
+
+[q_0605_m1] 뜻 고르기 · intermediate
+문제: evolve
+  ★1. 진화하다 — 정답. 오랜 시간에 걸쳐 서서히 변하고 발전한다는 뜻이다.
+   2. 회전하다 — revolve의 뜻이다. -volve가 같아 섞이기 쉽다.
+   3. 수반하다 — involve의 뜻이다. 역시 -volve로 끝난다.
+   4. 해결하다 — resolve와 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: evolve는 "진화하다, 서서히 발전하다"다. e-가 "밖으로"를 나타내 "펼쳐져 나오다"에서 뜻이 왔다. 끝이 같은 revolve는 "회전하다"다.
+예문: Birds evolved from small dinosaurs. / 새는 작은 공룡에서 진화했다.
+
+[q_0605_m2] 뜻 고르기 · intermediate
+문제: revolve
+  ★1. 회전하다 — 정답. 어떤 것을 중심으로 빙빙 돈다는 뜻이다.
+   2. 진화하다 — evolve의 뜻이다. -volve가 같아 섞이기 쉽다.
+   3. 수반하다 — involve의 뜻이다. 역시 -volve로 끝난다.
+   4. 반란을 일으키다 — revolt와 앞 철자가 같아 떠올리기 쉬운 오답이다.
+해설: revolve는 "회전하다, ~을 중심으로 돌다"다. revolve around는 "~을 중심으로 돌아가다"로도 쓴다. 끝이 같은 evolve는 "진화하다"다.
+예문: The Earth revolves around the Sun. / 지구는 태양 주위를 돈다.
+--------------------------------------------------------------------
+그룹 g_0606 | retain / obtain / detain | 원인 prefix
+혼동 이유: 모두 -tain(붙잡다)으로 끝나고 앞만 다르다. re-(뒤에)가 붙은 retain은 "보유하다", ob-가 붙은 obtain은 "얻다", de-가 붙은 detain은 사람을 붙잡아 두는 "구금하다"이다.
+비교: retain = 가진 것을 잃지 않고 지니다 (re-) / obtain = 새로 손에 넣다, 얻다 (ob-) / detain = 사람을 붙잡아 두다, 구금하다 (de-)
+
+[q_0606_m1] 뜻 고르기 · intermediate
+문제: retain
+  ★1. 보유하다 — 정답. 가진 것을 잃지 않고 계속 지닌다는 뜻이다.
+   2. 얻다 — obtain의 뜻이다. -tain이 같아 섞이기 쉽다.
+   3. 구금하다 — detain의 뜻이다. 역시 -tain으로 끝난다.
+   4. 달성하다 — attain의 뜻이다. -tain이 같아 떠올리기 쉽다.
+해설: retain은 "보유하다, 잃지 않고 유지하다"다. re-가 "뒤에"를 나타내 "뒤에 붙잡아 두다"가 된다. 끝이 같은 obtain은 새로 "얻다"라서 방향이 다르다.
+예문: The town has retained its old charm. / 그 마을은 옛 정취를 그대로 간직하고 있다.
+
+[q_0606_m2] 뜻 고르기 · intermediate
+문제: detain
+  ★1. 구금하다 — 정답. 사람을 가지 못하게 붙잡아 둔다는 뜻이다.
+   2. 보유하다 — retain의 뜻이다. -tain이 같아 섞이기 쉽다.
+   3. 얻다 — obtain의 뜻이다. 역시 -tain으로 끝난다.
+   4. 담고 있다 — contain과 -tain이 같아 떠올리기 쉬운 오답이다.
+해설: detain은 사람을 "구금하다, 붙잡아 두다"다. 조사나 지연 때문에 못 가게 잡아 둘 때 쓴다. 끝이 같은 retain은 "보유하다"다.
+예문: The police detained two men for questioning. / 경찰은 조사를 위해 남자 두 명을 구금했다.
+--------------------------------------------------------------------
+그룹 g_0607 | implement / supplement / complement | 원인 prefix
+혼동 이유: 모두 -plement(채우다)로 끝나고 앞만 다르다. im-이 붙은 implement는 계획을 "시행하다", sup-이 붙은 supplement는 모자란 것을 "보충하다", com-(함께)이 붙은 complement는 서로 "보완하다"이다.
+비교: implement = 계획·정책을 실제로 시행하다 (im-) / supplement = 모자란 것을 덧붙여 보충하다 (sup-) / complement = 서로 모자란 점을 채워 보완하다 (com-)
+
+[q_0607_m1] 뜻 고르기 · intermediate
+문제: implement
+  ★1. 시행하다 — 정답. 계획이나 정책을 실제로 실행한다는 뜻이다.
+   2. 보충하다 — supplement의 뜻이다. -plement가 같아 섞이기 쉽다.
+   3. 보완하다 — complement의 뜻이다. 역시 -plement로 끝난다.
+   4. 칭찬하다 — compliment의 뜻이다. complement와 소리가 같아 함께 떠올리기 쉽다.
+해설: implement는 계획·정책을 "시행하다"다. 명사로는 "도구"라는 뜻이다. 끝이 같은 supplement는 "보충하다", complement는 "보완하다"다.
+예문: The school will implement the new rules next month. / 학교는 다음 달에 새 규칙을 시행한다.
+
+[q_0607_m2] 뜻 고르기 · intermediate
+문제: supplement  (문맥: He supplements his income by driving a taxi at night.)
+  ★1. 보충하다 — 정답. 모자란 것을 덧붙여 채운다는 뜻이다.
+   2. 시행하다 — implement의 뜻이다. -plement가 같아 섞이기 쉽다.
+   3. 칭찬하다 — compliment의 뜻이다. 철자가 닮아 떠올리기 쉽다.
+   4. 대체하다 — supplant와 sup-이 같아 떠올리기 쉬운 오답이다.
+해설: supplement는 모자란 것을 덧붙여 "보충하다"다. 명사로는 "보충제"다. 끝이 같은 implement는 "시행하다"다.
+예문: She supplements her diet with vitamins. / 그녀는 비타민으로 부족한 영양을 보충한다.
+--------------------------------------------------------------------
+그룹 g_0608 | aspire / expire / inspire / conspire | 원인 prefix
+혼동 이유: 모두 -spire(숨 쉬다)로 끝나고 앞만 다르다. a-가 붙은 aspire는 "열망하다", ex-(밖으로)가 붙은 expire는 숨이 다하듯 "만료되다", in-(안으로)이 붙은 inspire는 "영감을 주다", con-(함께)이 붙은 conspire는 "공모하다"이다.
+비교: aspire = 무엇이 되기를 열망하다 (a-) / expire = 기한이 다해 만료되다 (ex-) / inspire = 남에게 영감을 주다 (in-) / conspire = 몰래 함께 꾸미다, 공모하다 (con-)
+
+[q_0608_m1] 뜻 고르기 · intermediate
+문제: aspire
+  ★1. 열망하다 — 정답. 무엇이 되거나 이루기를 간절히 바란다는 뜻이다.
+   2. 영감을 주다 — inspire의 뜻이다. -spire가 같아 섞이기 쉽다.
+   3. 만료되다 — expire의 뜻이다. 역시 -spire로 끝난다.
+   4. 공모하다 — conspire의 뜻이다. -spire가 같아 떠올리기 쉽다.
+해설: aspire는 "열망하다"다. aspire to(~을 꿈꾸다) 꼴로 자주 쓴다. 끝이 같은 inspire는 남에게 "영감을 주다"다.
+예문: She aspires to become a doctor. / 그녀는 의사가 되기를 열망한다.
+
+[q_0608_m2] 뜻 고르기 · intermediate
+문제: expire
+  ★1. 만료되다 — 정답. 정해진 기한이 다한다는 뜻이다.
+   2. 열망하다 — aspire의 뜻이다. -spire가 같아 섞이기 쉽다.
+   3. 영감을 주다 — inspire의 뜻이다. 역시 -spire로 끝난다.
+   4. 땀을 흘리다 — perspire와 -spire가 같아 떠올리기 쉬운 오답이다.
+해설: expire는 기한이 다해 "만료되다"다. ex-가 "밖으로"를 나타내 숨이 다 빠져나간다는 데서 뜻이 왔다. 끝이 같은 aspire는 "열망하다"다.
+예문: My passport expires next month. / 내 여권은 다음 달에 만료된다.
+--------------------------------------------------------------------
+그룹 g_0609 | resume / consume / assume | 원인 prefix
+혼동 이유: 모두 -sume(취하다)로 끝나고 앞만 다르다. re-(다시)가 붙은 resume은 "재개하다", con-이 붙은 consume은 "소비하다", as-가 붙은 assume은 "가정하다"이다. 명사 résumé(이력서) 때문에 resume의 동사 뜻을 놓치기 쉽다.
+비교: resume = 멈췄던 일을 다시 시작하다 (re-) / consume = 다 써 버리다, 소비하다 (con-) / assume = 사실이라고 여기다, 가정하다 (as-)
+
+[q_0609_m1] 뜻 고르기 · intermediate
+문제: resume
+  ★1. 재개하다 — 정답. 멈췄던 일을 다시 시작한다는 뜻이다.
+   2. 소비하다 — consume의 뜻이다. -sume이 같아 섞이기 쉽다.
+   3. 가정하다 — assume의 뜻이다. 역시 -sume으로 끝난다.
+   4. 이력서를 쓰다 — 명사 résumé(이력서)와 철자가 같아 떠올리기 쉬운 오답이다.
+해설: resume은 멈췄던 일을 "재개하다"다. re-가 "다시"를 나타낸다. 명사 résumé(이력서)와 철자가 같지만 동사로는 이 뜻이다. 끝이 같은 consume은 "소비하다"다.
+예문: The game resumed after a short rain delay. / 비로 잠시 멈췄던 경기가 다시 시작되었다.
+
+[q_0609_m2] 뜻 고르기 · intermediate
+문제: consume
+  ★1. 소비하다 — 정답. 에너지·시간·물건 따위를 써서 없앤다는 뜻이다.
+   2. 재개하다 — resume의 뜻이다. -sume이 같아 섞이기 쉽다.
+   3. 가정하다 — assume의 뜻이다. 역시 -sume으로 끝난다.
+   4. 추정하다 — presume과 -sume이 같아 떠올리기 쉬운 오답이다.
+해설: consume은 "소비하다"다. 음식을 "먹다", 시간을 "잡아먹다"로도 쓴다. 끝이 같은 resume은 "재개하다", assume은 "가정하다"다.
+예문: This old fridge consumes a lot of electricity. / 이 낡은 냉장고는 전기를 많이 소비한다.
+--------------------------------------------------------------------
+그룹 g_0610 | defer / confer / refer | 원인 prefix
+혼동 이유: 모두 -fer(나르다)로 끝나고 앞만 다르다. de-(떨어져)가 붙은 defer는 "미루다", con-(함께)이 붙은 confer는 "수여하다, 협의하다", re-가 붙은 refer는 "언급하다"이다.
+비교: defer = 뒤로 미루다, 연기하다 (de-) / confer = 학위·상을 수여하다, 협의하다 (con-) / refer = 언급하다, 참조하다 (re-)
+
+[q_0610_m1] 뜻 고르기 · intermediate
+문제: defer
+  ★1. 미루다 — 정답. 일을 나중으로 연기한다는 뜻이다.
+   2. 언급하다 — refer의 뜻이다. -fer가 같아 섞이기 쉽다.
+   3. 수여하다 — confer의 뜻이다. 역시 -fer로 끝난다.
+   4. 추론하다 — infer의 뜻이다. -fer가 같아 떠올리기 쉽다.
+해설: defer는 "미루다, 연기하다"다. defer to는 "~의 뜻에 따르다"로도 쓴다. 끝이 같은 refer는 "언급하다", confer는 "수여하다"다.
+예문: They decided to defer the meeting until next week. / 그들은 회의를 다음 주로 미루기로 했다.
+
+[q_0610_m2] 뜻 고르기 · intermediate
+문제: confer  (문맥: The university conferred an honorary degree on the scientist.)
+  ★1. 수여하다 — 정답. 학위·상·권한 따위를 준다는 뜻이다.
+   2. 미루다 — defer의 뜻이다. -fer가 같아 섞이기 쉽다.
+   3. 언급하다 — refer의 뜻이다. 역시 -fer로 끝난다.
+   4. 선호하다 — prefer와 -fer가 같아 떠올리기 쉬운 오답이다.
+해설: confer A on B는 "B에게 A를 수여하다"다. 학위·상·권한 따위에 쓰고, 목적어 없이 쓰면 "협의하다"다. 끝이 같은 defer는 "미루다"다.
+예문: The king conferred the title of knight on him. / 왕은 그에게 기사 작위를 수여했다.
+--------------------------------------------------------------------
+그룹 g_0611 | assure / ensure | 원인 prefix
+혼동 이유: 둘 다 sure(확실한)에 접두사만 붙었다. as-가 붙은 assure는 사람에게 "장담하다"(assure you that), en-(~하게 만들다)이 붙은 ensure는 일이 반드시 되도록 "확실히 하다"이다.
+비교: assure = 사람에게 틀림없다고 말하다, 장담하다 (as-) / ensure = 일이 반드시 그렇게 되게 하다 (en-)
+
+[q_0611_c1] 빈칸 · intermediate
+문제: I ____ you that your package will arrive by Friday.
+번역: 소포가 금요일까지 꼭 도착한다고 장담합니다.
+  ★1. assure — 정답. assure 사람 that은 "~에게 …라고 장담하다"이다.
+   2. ensure — "확실히 하다"는 보통 사람을 바로 목적어로 두지 않고 ensure that ~으로 쓴다.
+   3. insure — "보험에 들다"라서 문맥에 맞지 않는다.
+   4. measure — "측정하다"라서 문맥에 맞지 않는다. -sure 철자만 같다.
+해설: 빈칸 뒤에 사람(you)과 that절이 온다. 사람에게 틀림없다고 말하는 것은 assure다. ensure는 사람 없이 ensure that ~으로 쓴다.
+
+[q_0611_m1] 뜻 고르기 · intermediate
+문제: ensure
+  ★1. 확실히 하다 — 정답. 일이 반드시 그렇게 되도록 한다는 뜻이다.
+   2. 장담하다 — assure의 뜻이다. assure는 사람에게 말로 확신을 주는 쪽이다.
+   3. 보험에 들다 — insure의 뜻이다. 소리가 같아 섞이기 쉽다.
+   4. 측정하다 — measure와 -sure가 같아 떠올리기 쉬운 오답이다.
+해설: ensure는 일이 반드시 그렇게 되도록 "확실히 하다"다. en-이 "~하게 만들다"를 나타낸다. 철자가 닮은 assure는 사람에게 "장담하다"다.
+예문: Please ensure that all the windows are closed. / 창문이 모두 닫혀 있도록 해 주세요.

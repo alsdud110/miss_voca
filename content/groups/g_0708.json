@@ -1,0 +1,206 @@
+{
+  "id": "g_0708",
+  "title": "revenue / profit",
+  "members": [
+    "w_revenue#s1",
+    "w_profit#s1"
+  ],
+  "primaryCause": "nuance",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "한국어로 둘 다 \"수익\"이라 부르기도 해 헷갈린다. revenue는 비용을 빼기 전 들어온 돈 전체이고, profit은 비용을 빼고 남은 돈이다.",
+  "comparison": [
+    {
+      "member": "w_revenue#s1",
+      "point": "비용을 빼기 전 들어온 돈 전체(매출)"
+    },
+    {
+      "member": "w_profit#s1",
+      "point": "비용을 빼고 남은 돈(이윤)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0708_m1",
+      "type": "meaning_choice",
+      "target": "w_revenue#s1",
+      "context": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "매출",
+          "isAnswer": true,
+          "from": "w_revenue#s1",
+          "rationale": "정답. 비용을 빼기 전에 들어온 돈 전체다."
+        },
+        {
+          "id": "b",
+          "text": "이윤",
+          "isAnswer": false,
+          "from": "w_profit#s1",
+          "rationale": "profit의 뜻이다. 비용을 빼고 남은 돈은 revenue가 아니다."
+        },
+        {
+          "id": "c",
+          "text": "복수",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "철자가 닮은 revenge의 뜻이다."
+        },
+        {
+          "id": "d",
+          "text": "행사장",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "단어 끝 venue(행사장)에서 떠올리기 쉬운 함정이다."
+        }
+      ],
+      "explanation": "revenue는 비용을 빼기 전에 들어온 돈 전체(매출·수입)다. 비용을 빼고 남은 돈은 profit이다.",
+      "example": {
+        "en": "The company's revenue rose, but its costs rose even faster.",
+        "ko": "그 회사의 매출은 늘었지만 비용은 그보다 더 빨리 늘었다.",
+        "surface": "revenue"
+      },
+      "difficulty": "advanced",
+      "rev": 1,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0708_c1",
+      "type": "cloze_choice",
+      "target": "w_profit#s1",
+      "stem": {
+        "en": "Sales were high, but after paying all its costs, the shop made almost no ____.",
+        "ko": "매출은 높았지만, 비용을 모두 제하고 나니 가게에 남은 이윤이 거의 없었다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "profit",
+          "isAnswer": true,
+          "from": "w_profit#s1",
+          "rationale": "정답. 비용을 빼고 남은 돈이 거의 없었다는 뜻이다."
+        },
+        {
+          "id": "b",
+          "text": "revenue",
+          "isAnswer": false,
+          "from": "w_revenue#s1",
+          "rationale": "들어온 돈 전체라서, 판매가 많았다는 앞말과 부딪친다."
+        },
+        {
+          "id": "c",
+          "text": "prophet",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "발음이 같은 \"예언자\"라 문장 뜻이 통하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "refund",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"환불\"이라 비용을 내고 남은 돈을 가리키지 못한다."
+        }
+      ],
+      "explanation": "Sales were high와 after paying all its costs가 단서다. 비용을 빼고 남은 돈은 profit이다. revenue는 비용을 빼기 전 들어온 돈 전체다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "고급 보충 배치 A1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0708_m1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 1,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "pass",
+          "notes": ""
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0708_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v3",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X7: ‘판매는 많았지만’은 어색하다. Sales were high는 ‘매출은 높았지만’ 또는 ‘판매량은 많았지만’이 자연스럽다.; W: prophet은 동음어이지만 비용을 공제하고 남는 금액을 묻는 문맥에서 즉시 제거된다.",
+          "response": "일부: X7 반영. W(prophet)는 발음 함정으로 뜻으로 지워지는 오답이라 미반영"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "round6 반영: 번역 \"판매는 많았지만\"을 \"매출은 높았지만\"으로, 쉬운 정답(profit)이라 intermediate로"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "고급 보충 배치 A1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round6 반영: 번역 \"판매는 많았지만\"을 \"매출은 높았지만\"으로, 쉬운 정답(profit)이라 intermediate로"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

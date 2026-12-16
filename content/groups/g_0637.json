@@ -1,0 +1,214 @@
+{
+  "id": "g_0637",
+  "title": "fast / quick",
+  "members": [
+    "w_fast#s1",
+    "w_quick#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "basic",
+  "confusionReason": "둘 다 한국어로 \"빠른\"이다. 잠깐이면 끝나는 일에는 quick을 써서 \"잠깐 얘기 좀 하자\"는 have a quick word라고 한다. fast는 주로 움직이는 속도에 쓴다.",
+  "comparison": [
+    {
+      "member": "w_fast#s1",
+      "point": "a fast car: 속도가 빠른 차"
+    },
+    {
+      "member": "w_quick#s1",
+      "point": "a quick word: 잠깐 하는 이야기"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0637_c1",
+      "type": "cloze_choice",
+      "target": "w_fast#s1",
+      "stem": {
+        "en": "Burgers and fries are typical ____ food.",
+        "ko": "햄버거와 감자튀김은 대표적인 패스트푸드다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "fast",
+          "isAnswer": true,
+          "from": "w_fast#s1",
+          "rationale": "정답. 패스트푸드는 fast food로 굳어 있다."
+        },
+        {
+          "id": "b",
+          "text": "quick",
+          "isAnswer": false,
+          "from": "w_quick#s1",
+          "rationale": "\"빠른\"이라 떠올리기 쉽지만 패스트푸드를 quick food라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "early",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빨리·일찍\"에서 온 함정이다. early food라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "rapid",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빠른\"이라 떠올릴 수 있지만 rapid food라고 하지 않는다."
+        }
+      ],
+      "explanation": "패스트푸드는 fast food로 굳은 말이다. quick도 \"빠른\"이지만 이 자리에 쓰지 않는다. quick은 a quick question처럼 잠깐이면 끝나는 일에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 1,
+      "status": "rejected"
+    },
+    {
+      "id": "q_0637_c2",
+      "type": "cloze_choice",
+      "target": "w_quick#s1",
+      "stem": {
+        "en": "Can I have a ____ word with you after class?",
+        "ko": "수업 끝나고 잠깐 얘기 좀 할 수 있을까?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "quick",
+          "isAnswer": true,
+          "from": "w_quick#s1",
+          "rationale": "정답. 잠깐 이야기하는 것은 have a quick word라고 한다."
+        },
+        {
+          "id": "b",
+          "text": "fast",
+          "isAnswer": false,
+          "from": "w_fast#s1",
+          "rationale": "\"빠른\"에서 온 함정이다. fast는 움직이는 속도에 쓰고 a fast word라고 하지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "speedy",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빠른\"이라 떠올릴 수 있지만 a speedy word라고 하지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "rapid",
+          "isAnswer": false,
+          "from": null,
+          "rationale": "\"빠른\"이라 떠올릴 수 있지만 rapid는 rapid growth처럼 변화의 속도에 쓴다. a rapid word라고 하지 않는다."
+        }
+      ],
+      "explanation": "잠깐 이야기하는 것은 have a quick word다. quick은 걸리는 시간이 짧은 일에 붙고, fast는 a fast car처럼 움직이는 속도에 쓴다.",
+      "example": null,
+      "difficulty": "basic",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C1"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0637_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": null,
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X5: 그룹 설명에서 a quick question과 a fast question을 바꿔 쓰지 않는다고 단정했지만 a fast question도 실제 회화에서 쓰인다. / W: early는 음식의 조리·제공 속도와 관련이 없어 쉽게 제외된다.",
+          "response": "탈락(R01): 그룹 설명의 단정은 고쳤으나, 패스트푸드가 외래어로 굳어 있어 fast를 고를 수밖에 없다(혼동 요소 없음)"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 1,
+          "at": "2026-12-16",
+          "verdict": "rejected",
+          "notes": "탈락(R01): 패스트푸드가 한국어 외래어로 굳어 있어 quick과 헷갈릴 요소가 없다"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "탈락(R01): 패스트푸드가 한국어 외래어로 굳어 있어 quick과 헷갈릴 요소가 없다"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0637_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X3: Can I ask you a fast question?은 짧게 질문해도 되느냐는 뜻으로 실제 미국 영어 회화에서 쓰인다. / X4: fast question이라고 하지 않는다는 단정은 틀리다. / X5: 그룹의 두 표현을 바꿔 쓰지 않는다는 설명도 지나치게 절대적이다. / W: early는 앞의 부정관사 a만으로 제외할 수 있다.",
+          "response": "반영: a fast question도 회화에서 쓰여 문장을 have a quick word(잠깐 얘기하다)로 바꿈. early(관사 a로 지워짐)는 speedy로 교체"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "fast question 복수 정답 → 문장을 a quick word로 교체, early→speedy(관사 단서)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C1"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: fast question 복수 정답 → 문장을 a quick word로 교체, early→speedy(관사 단서)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}

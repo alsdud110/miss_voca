@@ -1,0 +1,427 @@
+# 미스보카 신규 문항 검수 (prefix·collocation)
+
+새로 만든 문항이다. 처음 보는 것처럼 엄격히 점검하라. 특히 collocation 빈칸은 오답을 빈칸에 넣어 미국·영국 표준 영어 어느 쪽에서든 자연스러우면 X3이다.
+
+너는 한국 수험생용 "헷갈리는 영단어" 문제의 검수자다. 아래 문제마다 정답(★), 선택지별 해설, 혼동 이유, 예문과 번역이 있다.
+기준은 현대 표준 영어다. 사전에 폐어·고어로 표시된 뜻은 제외하고, 사전에 실린 논란 용법은 포함한다.
+
+점검 항목
+X1 단어가 실제 영어이고 품사가 맞는가
+X2 정답의 한국어 뜻이 정확한가
+X3 복수 정답 가능성 (뜻 고르기: 타깃 단어가 오답 뜻으로도 쓰이는가 / 빈칸: 오답을 넣어도 말이 되는가)
+X4 오답 해설이 사실인가 (예외 있는 문법을 단정하지 않는가)
+X5 혼동 이유·어원 설명이 사실인가
+X6 영어 문장이 문법적이고 자연스러운가
+X7 한국어 번역·선택지가 자연스럽고 정확한가
+X8 혼동 원인 분류와 난이도가 타당한가
+X9 특정 단어와의 혼동을 겨냥하는가 (단순 암기·순수 문법 문제가 아닌가)
+W  보자마자 지워지는 약한 오답이 있는가
+
+출력 규칙
+- 문제가 없는 문항은 출력하지 마라. 하나라도 걸리는 문항만, 한 줄에 하나씩:
+  {"id":"q_0000_m1","fail":["X3"],"notes":["X3: 구체적 근거"],"fix":"고친다면 어떻게(선택)"}
+- 근거 없는 지적은 쓰지 마라. 특히 X3은 실제 사전 뜻이나 실제 쓰임을 근거로 든다.
+- 답이 길어 끊기면 내가 "이어서"라고 보낸다. 이어서 쓸 때 이미 쓴 문항은 반복하지 마라.
+- 전부 끝나면 마지막 줄에 {"checked":점검한 문항 수,"reported":출력한 문항 수} 를 출력하라.
+
+원인 코드: spelling 철자 유사 / affix 끝(접미사)이 다름 / prefix 앞(접두사)이 다름 / sound 소리 유사 / nuance 뜻이 닮음 / polarity 뜻을 반대로 앎 / konglish 콩글리시 / polysemy 다의어 / pos 품사 / collocation 함께 쓰는 말(연어)
+문제 유형: 뜻 고르기(영어 단어의 한국어 뜻 고르기) / 빈칸(영어 문장 빈칸에 들어갈 단어 고르기)
+
+====================================================================
+
+--------------------------------------------------------------------
+그룹 g_0576 | include / exclude | 원인 prefix
+혼동 이유: 둘 다 -clude(닫다)로 끝나고 앞만 다르다. in-(안으로)이 붙은 include는 "포함하다", ex-(밖으로)가 붙은 exclude는 "제외하다"이다.
+비교: include = 안에 넣어 함께 세다 (in-) / exclude = 밖으로 빼다 (ex-)
+
+[q_0576_m1] 뜻 고르기 · basic
+문제: exclude
+  ★1. 제외하다 — 정답. 어떤 것을 빼고 셈한다는 뜻이다.
+   2. 포함하다 — include의 뜻이다. -clude가 같아 섞이기 쉽다.
+   3. 결론짓다 — conclude와 -clude가 같아 떠올리기 쉬운 오답이다.
+   4. 닫다 — -clude가 "닫다"와 관련돼 떠올리기 쉬운 오답이다.
+해설: exclude는 "제외하다"다. ex-가 "밖으로"를 나타낸다. 앞만 다른 include는 "포함하다"다.
+예문: This price excludes tax, so you will pay a little more. / 이 가격은 세금을 제외한 것이라 조금 더 내게 된다.
+
+[q_0576_c1] 빈칸 · basic
+문제: Don't worry about food. The tour price will ____ lunch and snacks.
+번역: 음식 걱정은 하지 마. 여행 가격에 점심과 간식이 포함될 거야.
+  ★1. include — 정답. 음식 걱정을 안 해도 되는 이유는 가격에 점심이 들어 있기 때문이다.
+   2. exclude — "제외하다"라서 음식 걱정을 하지 말라는 앞 문장과 맞지 않는다.
+   3. conclude — "결론짓다, 끝내다"라서 점심을 목적어로 받는 이 문장과 맞지 않는다.
+   4. preclude — "불가능하게 하다"라서 문장의 뜻과 맞지 않는다.
+해설: 앞 문장이 음식 걱정을 하지 말라고 하니 가격에 점심이 "들어 있다"가 맞다. in-(안으로)의 include를 쓰고, ex-(밖으로)의 exclude는 반대 뜻이다.
+--------------------------------------------------------------------
+그룹 g_0577 | inhale / exhale | 원인 prefix
+혼동 이유: 둘 다 -hale(숨 쉬다)로 끝나고 앞만 다르다. in-(안으로)이 붙은 inhale은 "숨을 들이쉬다", ex-(밖으로)가 붙은 exhale은 "숨을 내쉬다"이다.
+비교: inhale = 공기를 몸 안으로 (in-) / exhale = 공기를 몸 밖으로 (ex-)
+
+[q_0577_m1] 뜻 고르기 · basic
+문제: inhale
+  ★1. 숨을 들이쉬다 — 정답. 공기를 몸 안으로 들이마신다는 뜻이다.
+   2. 숨을 내쉬다 — exhale의 뜻이다. 앞만 달라 섞이기 쉽다.
+   3. 숨을 참다 — 숨쉬기와 관련돼 떠올리기 쉬운 오답이다. hold one's breath라고 한다.
+   4. 한숨을 쉬다 — 숨쉬기와 관련돼 떠올리기 쉬운 오답이다. sigh라고 한다.
+해설: inhale은 "숨을 들이쉬다"다. in-이 "안으로"를 나타낸다. 앞만 다른 exhale은 "숨을 내쉬다"다.
+예문: Inhale slowly through your nose and count to four. / 코로 천천히 숨을 들이쉬면서 넷까지 세라.
+
+[q_0577_c1] 빈칸 · basic
+문제: Breathe in through your nose, then ____ through your mouth to let the air out.
+번역: 코로 숨을 들이쉰 다음, 입으로 숨을 내쉬어 공기를 내보내라.
+  ★1. exhale — 정답. to let the air out(공기를 내보내다)이 숨을 내쉰다는 단서다.
+   2. inhale — "숨을 들이쉬다"라서 공기를 내보낸다는 뒷부분과 맞지 않는다.
+   3. exhaust — "지치게 하다, 다 써 버리다"라서 문장의 뜻과 맞지 않는다.
+   4. exclaim — "외치다"라서 공기를 내보내는 호흡 동작과 맞지 않는다.
+해설: 숨을 들이쉰 다음 공기를 내보내는 동작이라 exhale이 맞다. ex-가 "밖으로"이고, in-이 붙은 inhale은 반대로 "들이쉬다"다.
+--------------------------------------------------------------------
+그룹 g_0578 | interior / exterior | 원인 prefix
+혼동 이유: 끝이 -terior로 같고 앞만 다르다. in-은 "안", ex-는 "밖"과 관련돼 interior는 "내부", exterior는 "외부"이다.
+비교: interior = 건물·물건의 안쪽 (in-) / exterior = 건물·물건의 바깥쪽 (ex-)
+
+[q_0578_m1] 뜻 고르기 · basic
+문제: exterior
+  ★1. 외부 — 정답. 건물이나 물건의 바깥 부분이다.
+   2. 내부 — interior의 뜻이다. 끝이 같아 섞이기 쉽다.
+   3. 실내 장식 — 한국에서 "인테리어"를 실내 장식으로 써서 떠올리기 쉬운 오답이다.
+   4. 극단 — extreme과 ex-가 같아 떠올리기 쉬운 오답이다.
+해설: exterior는 "외부"다. ex-가 "밖"을 나타낸다. 끝이 같은 interior는 "내부"다.
+예문: We painted the exterior of the house white. / 우리는 집 외부를 흰색으로 칠했다.
+
+[q_0578_c1] 빈칸 · basic
+문제: It was raining hard, so we stayed in the warm ____ of the café.
+번역: 비가 세차게 와서 우리는 카페의 따뜻한 실내에 머물렀다.
+  ★1. interior — 정답. 비를 피해 머문 곳이니 카페의 안쪽이다.
+   2. exterior — "외부"라서 비를 피해 머물렀다는 뜻과 맞지 않는다.
+   3. inferior — "아랫사람, 열등한 것"이라 장소를 나타낼 수 없다.
+   4. interval — "간격, 쉬는 시간"이라 장소를 나타낼 수 없다.
+해설: 비를 피해 머문 곳은 카페의 안쪽이라 interior가 맞다. in-은 "안", 앞만 다른 exterior는 "외부"다.
+--------------------------------------------------------------------
+그룹 g_0579 | internal / external | 원인 prefix
+혼동 이유: 끝이 -ternal로 같고 앞만 다르다. in-은 "안", ex-는 "밖"과 관련돼 internal은 "내부의", external은 "외부의"이다.
+비교: internal = 안쪽의, 안에서 생긴 (in-) / external = 바깥쪽의, 밖에서 온 (ex-)
+
+[q_0579_m1] 뜻 고르기 · basic
+문제: internal
+  ★1. 내부의 — 정답. 안쪽에 있거나 안에서 생긴 것을 말한다.
+   2. 외부의 — external의 뜻이다. 끝이 같아 섞이기 쉽다.
+   3. 국제적인 — international과 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+   4. 영원한 — eternal과 끝 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: internal은 "내부의"다. in-이 "안"을 나타낸다. 앞만 다른 external은 "외부의"다.
+예문: The doctor said there was no internal bleeding. / 의사는 내부 출혈은 없다고 말했다.
+
+[q_0579_c1] 빈칸 · basic
+문제: The problem was not inside the computer. It came from an ____ device.
+번역: 문제는 컴퓨터 안에 있지 않았다. 외부 장치에서 생긴 것이었다.
+  ★1. external — 정답. not inside the computer(컴퓨터 안이 아니다)가 단서다.
+   2. internal — "내부의"라서 컴퓨터 안이 아니라는 앞 문장과 맞지 않는다.
+   3. eternal — "영원한"이라 장치를 꾸미기에 뜻이 통하지 않는다.
+   4. extreme — "극단적인"이라 장치를 꾸미기에 뜻이 통하지 않는다.
+해설: 문제가 컴퓨터 안이 아닌 곳에서 왔으니 external이 맞다. ex-는 "밖", 앞만 다른 internal은 "내부의"다.
+--------------------------------------------------------------------
+그룹 g_0580 | income / outcome | 원인 prefix
+혼동 이유: 둘 다 come 앞에 붙은 말만 다르다. in(안으로) 들어오는 것인 income은 "소득", out(밖으로) 나오는 것인 outcome은 "결과"이다.
+비교: income = 들어오는 돈 (in + come) / outcome = 일이 끝나 나온 것 (out + come)
+
+[q_0580_m1] 뜻 고르기 · basic
+문제: income
+  ★1. 소득 — 정답. 일하거나 투자해서 들어오는 돈이다.
+   2. 결과 — outcome의 뜻이다. come이 같아 섞이기 쉽다.
+   3. 지출 — 돈과 관련돼 떠올리기 쉬운 오답이다. 나가는 돈은 expense라고 한다.
+   4. 도착 — come(오다)에서 떠올리기 쉬운 오답이다.
+해설: income은 "소득"이다. 안으로(in) 들어오는(come) 돈이다. 앞만 다른 outcome은 "결과"다.
+예문: Her monthly income is enough to pay the rent. / 그녀의 월 소득은 집세를 내기에 충분하다.
+
+[q_0580_m2] 뜻 고르기 · basic
+문제: outcome
+  ★1. 결과 — 정답. 일이나 경기가 끝나고 나온 결과다.
+   2. 소득 — income의 뜻이다. come이 같아 섞이기 쉽다.
+   3. 출구 — out(밖)에서 떠올리기 쉬운 오답이다. 출구는 exit이라고 한다.
+   4. 원인 — 결과와 짝을 이루는 말이라 떠올리기 쉬운 오답이다.
+해설: outcome은 "결과"다. 밖으로(out) 나온(come) 것이다. 앞만 다른 income은 "소득"이다.
+예문: Nobody could guess the outcome of the game. / 아무도 그 경기의 결과를 짐작할 수 없었다.
+--------------------------------------------------------------------
+그룹 g_0581 | invent / prevent / event | 원인 prefix
+혼동 이유: 세 단어 모두 -vent(오다)를 품고 앞만 다르다. pre-(먼저)가 붙은 prevent는 "막다", in-이 붙은 invent는 "발명하다", e-(밖으로)가 붙은 event는 "사건"이다.
+비교: invent = 없던 것을 새로 만들어 내다 / prevent = 먼저 손을 써서 막다 (pre-) / event = 밖으로 일어난 일, 사건 (e-)
+
+[q_0581_m1] 뜻 고르기 · basic
+문제: prevent
+  ★1. 막다 — 정답. 어떤 일이 일어나지 않게 한다는 뜻이다.
+   2. 발명하다 — invent의 뜻이다. -vent가 같아 섞이기 쉽다.
+   3. 앞서다 — precede의 뜻이다. pre-가 같아 떠올리기 쉬운 오답이다.
+   4. 예측하다 — predict와 pre-가 같아 떠올리기 쉬운 오답이다.
+해설: prevent는 "막다"다. pre-가 "먼저"를 나타낸다. -vent가 같은 invent는 "발명하다"다.
+예문: Wearing a helmet can prevent serious injuries. / 헬멧을 쓰면 심각한 부상을 막을 수 있다.
+
+[q_0581_c1] 빈칸 · basic
+문제: Who was the first person to ____ the telephone and make the first call?
+번역: 전화기를 처음 발명하고 첫 통화를 한 사람은 누구였을까?
+  ★1. invent — 정답. 없던 전화기를 처음 만들어 냈다는 뜻이다.
+   2. prevent — "막다"라서 첫 통화를 했다는 뒷부분과 맞지 않는다.
+   3. invest — "투자하다"라서 전화기를 목적어로 받으면 뜻이 통하지 않는다.
+   4. intend — "의도하다"라서 전화기를 목적어로 받으면 뜻이 통하지 않는다.
+해설: 없던 전화기를 처음 만든 사람을 묻고 있어 invent가 맞다. -vent가 같은 prevent는 "막다"다.
+--------------------------------------------------------------------
+그룹 g_0582 | produce / reduce / introduce | 원인 prefix
+혼동 이유: 세 단어 모두 -duce(이끌다)로 끝나고 앞만 다르다. pro-(앞으로)의 produce는 "생산하다", re-(뒤로)의 reduce는 "줄이다", intro-(안으로)의 introduce는 "소개하다"이다.
+비교: produce = 만들어 내다 (pro-) / reduce = 양·크기를 줄이다 (re-) / introduce = 사람·것을 처음 알게 하다 (intro-)
+
+[q_0582_m1] 뜻 고르기 · basic
+문제: reduce
+  ★1. 줄이다 — 정답. 양이나 크기를 작게 한다는 뜻이다.
+   2. 생산하다 — produce의 뜻이다. -duce가 같아 섞이기 쉽다.
+   3. 소개하다 — introduce의 뜻이다. -duce가 같아 섞이기 쉽다.
+   4. 추론하다 — deduce와 -duce가 같아 떠올리기 쉬운 오답이다.
+해설: reduce는 "줄이다"다. 같은 -duce로 끝나도 produce는 "생산하다", introduce는 "소개하다"다.
+예문: We should reduce the amount of plastic we use. / 우리는 쓰는 플라스틱 양을 줄여야 한다.
+
+[q_0582_c1] 빈칸 · basic
+문제: This factory can ____ about 500 cars a day.
+번역: 이 공장은 하루에 자동차를 약 500대 생산할 수 있다.
+  ★1. produce — 정답. 공장(factory)과 하루 생산량이 단서다.
+   2. reduce — "줄이다"라서 공장이 자동차 500대를 줄인다는 말은 뜻이 통하지 않는다.
+   3. introduce — "소개하다"라서 공장의 하루 생산량을 말하는 문장과 맞지 않는다.
+   4. induce — "유도하다"라서 자동차를 목적어로 받으면 뜻이 통하지 않는다.
+해설: 공장이 하루에 만들어 내는 양을 말하므로 produce가 맞다. 앞만 다른 reduce는 "줄이다", introduce는 "소개하다"다.
+--------------------------------------------------------------------
+그룹 g_0583 | expect / inspect / respect / suspect | 원인 prefix
+혼동 이유: 네 단어 모두 -spect(보다)를 품고 앞만 다르다. in-(안을) 보는 inspect는 "검사하다", re-(다시) 보는 respect는 "존경하다", sus-(아래에서) 보는 suspect는 "의심하다", ex-(밖을) 내다보는 expect는 "예상하다"이다.
+비교: expect = 앞일을 내다보다 (ex-) / inspect = 안을 자세히 들여다보다 (in-) / respect = 우러러보다 (re-) / suspect = 미심쩍게 보다 (sus-)
+
+[q_0583_m1] 뜻 고르기 · basic
+문제: inspect
+  ★1. 검사하다 — 정답. 안을 자세히 들여다보며 살핀다는 뜻이다.
+   2. 존경하다 — respect의 뜻이다. -spect가 같아 섞이기 쉽다.
+   3. 의심하다 — suspect의 뜻이다. -spect가 같아 섞이기 쉽다.
+   4. 예상하다 — expect의 뜻이다. -pect가 같아 섞이기 쉽다.
+해설: inspect는 "검사하다"다. in-이 "안을"을 나타낸다. 같은 -spect의 respect는 "존경하다", suspect는 "의심하다"다.
+예문: A worker came to inspect the gas pipes. / 가스관을 검사하러 직원이 왔다.
+
+[q_0583_m2] 뜻 고르기 · basic
+문제: respect
+  ★1. 존경하다 — 정답. 훌륭하다고 여겨 우러러본다는 뜻이다.
+   2. 검사하다 — inspect의 뜻이다. -spect가 같아 섞이기 쉽다.
+   3. 의심하다 — suspect의 뜻이다. -spect가 같아 섞이기 쉽다.
+   4. 예상하다 — expect의 뜻이다. -pect가 같아 섞이기 쉽다.
+해설: respect는 "존경하다"다. 같은 -spect로 끝나도 inspect는 "검사하다", suspect는 "의심하다"다.
+예문: The students respect their teacher because she is always fair. / 학생들은 늘 공정한 선생님을 존경한다.
+--------------------------------------------------------------------
+그룹 g_0584 | express / impress / depress | 원인 prefix
+혼동 이유: 세 단어 모두 press(누르다)에 앞만 다르다. ex-(밖으로) 밀어내는 express는 "표현하다", im-(안으로) 눌러 새기는 impress는 "감명을 주다", de-(아래로) 누르는 depress는 "우울하게 하다"이다.
+비교: express = 생각·감정을 밖으로 드러내다 (ex-) / impress = 마음에 깊이 새기다 (im-) / depress = 기분을 가라앉히다 (de-)
+
+[q_0584_m1] 뜻 고르기 · basic
+문제: impress
+  ★1. 감명을 주다 — 정답. 마음에 깊은 인상을 남긴다는 뜻이다.
+   2. 표현하다 — express의 뜻이다. press가 같아 섞이기 쉽다.
+   3. 우울하게 하다 — depress의 뜻이다. press가 같아 섞이기 쉽다.
+   4. 억누르다 — suppress와 press가 같아 떠올리기 쉬운 오답이다.
+해설: impress는 "감명을 주다"다. im-(안으로) 눌러 새긴다는 데서 왔다. 같은 press의 express는 "표현하다"다.
+예문: Her speech impressed everyone in the room. / 그녀의 연설은 방에 있던 모두에게 감명을 주었다.
+
+[q_0584_m2] 뜻 고르기 · basic
+문제: depress
+  ★1. 우울하게 하다 — 정답. 기분을 가라앉게 만든다는 뜻이다.
+   2. 감명을 주다 — impress의 뜻이다. press가 같아 섞이기 쉽다.
+   3. 표현하다 — express의 뜻이다. press가 같아 섞이기 쉽다.
+   4. 압축하다 — compress와 press가 같아 떠올리기 쉬운 오답이다.
+해설: depress는 "우울하게 하다"다. de-(아래로) 누른다는 데서 왔다. 같은 press의 impress는 "감명을 주다"다.
+예문: Rainy days always depress me a little. / 비 오는 날은 늘 나를 조금 우울하게 한다.
+--------------------------------------------------------------------
+그룹 g_0585 | import / export | 원인 prefix
+혼동 이유: 둘 다 -port(나르다)로 끝나고 앞만 다르다. im-(안으로) 들여오는 import는 "수입하다", ex-(밖으로) 내보내는 export는 "수출하다"이다.
+비교: import = 나라 안으로 들여오다 (im-) / export = 나라 밖으로 내보내다 (ex-)
+
+[q_0585_m1] 뜻 고르기 · basic
+문제: import
+  ★1. 수입하다 — 정답. 다른 나라에서 물건을 들여온다는 뜻이다.
+   2. 수출하다 — export의 뜻이다. -port가 같아 섞이기 쉽다.
+   3. 지지하다 — support의 뜻이다. -port가 같아 떠올리기 쉬운 오답이다.
+   4. 보고하다 — report의 뜻이다. -port가 같아 떠올리기 쉬운 오답이다.
+해설: import는 "수입하다"다. im-이 "안으로"를 나타낸다. 앞만 다른 export는 "수출하다"다.
+예문: Korea imports most of its oil from other countries. / 한국은 석유 대부분을 다른 나라에서 수입한다.
+
+[q_0585_c1] 빈칸 · basic
+문제: Farmers here grow more apples than they can eat, so they ____ them to other countries.
+번역: 이곳 농부들은 먹을 수 있는 것보다 사과를 더 많이 길러서 다른 나라에 수출한다.
+  ★1. export — 정답. 남는 사과를 다른 나라로(to other countries) 내보낸다는 뜻이다.
+   2. import — "수입하다"라서 남는 사과를 다른 나라로 보낸다는 흐름과 맞지 않는다.
+   3. support — "지지하다"라서 사과를 다른 나라로 보낸다는 뜻이 되지 않는다.
+   4. report — "보고하다"라서 사과를 다른 나라로 보낸다는 뜻이 되지 않는다.
+해설: 남는 사과를 다른 나라로 내보내므로 export가 맞다. ex-가 "밖으로"이고, im-이 붙은 import는 "수입하다"다.
+--------------------------------------------------------------------
+그룹 g_0586 | support / report | 원인 prefix
+혼동 이유: 둘 다 -port(나르다)로 끝나고 앞만 다르다. sup-(아래에서) 받치는 support는 "지지하다", re-(되돌려) 가져가는 report는 "보고하다"이다.
+비교: support = 아래에서 받쳐 주다 (sup-) / report = 알아낸 것을 전하다 (re-)
+
+[q_0586_m1] 뜻 고르기 · basic
+문제: report
+  ★1. 보고하다 — 정답. 알아낸 것이나 결과를 전한다는 뜻이다.
+   2. 지지하다 — support의 뜻이다. -port가 같아 섞이기 쉽다.
+   3. 수출하다 — export의 뜻이다. -port가 같아 떠올리기 쉬운 오답이다.
+   4. 수송하다 — transport와 -port가 같아 떠올리기 쉬운 오답이다.
+해설: report는 "보고하다"다. 같은 -port로 끝나도 support는 "지지하다", export는 "수출하다"다.
+예문: I have to report the results to my boss by Friday. / 금요일까지 상사에게 결과를 보고해야 한다.
+
+[q_0586_c1] 빈칸 · basic
+문제: My parents always ____ my dream of becoming a singer.
+번역: 부모님은 가수가 되겠다는 내 꿈을 늘 지지해 주신다.
+  ★1. support — 정답. 꿈(my dream)을 응원하고 받쳐 준다는 뜻이다.
+   2. report — "보고하다"라서 꿈을 목적어로 받으면 뜻이 통하지 않는다.
+   3. import — "수입하다"라서 꿈을 목적어로 받으면 뜻이 통하지 않는다.
+   4. export — "수출하다"라서 꿈을 목적어로 받으면 뜻이 통하지 않는다.
+해설: 부모님이 꿈을 응원해 준다는 뜻이라 support가 맞다. 앞만 다른 report는 "보고하다"다.
+--------------------------------------------------------------------
+그룹 g_0587 | protect / detect | 원인 prefix
+혼동 이유: 둘 다 -tect(덮다)로 끝나고 앞만 다르다. pro-(앞에서) 덮어 주는 protect는 "보호하다", de-(벗겨 내어) 덮개를 여는 detect는 "탐지하다"이다.
+비교: protect = 덮어서 지키다 (pro-) / detect = 숨은 것을 찾아내다 (de-)
+
+[q_0587_m1] 뜻 고르기 · basic
+문제: detect
+  ★1. 탐지하다 — 정답. 숨어 있거나 잘 안 보이는 것을 찾아낸다는 뜻이다.
+   2. 보호하다 — protect의 뜻이다. -tect가 같아 섞이기 쉽다.
+   3. 방어하다 — defend와 de-가 같아 떠올리기 쉬운 오답이다.
+   4. 덮다 — -tect가 "덮다"와 관련돼 떠올리기 쉬운 오답이다.
+해설: detect는 "탐지하다"다. de-(벗겨 내다)에 덮개를 연다는 뜻이 담겼다. 앞만 다른 protect는 "보호하다"다.
+예문: This machine can detect smoke and sound an alarm. / 이 기계는 연기를 탐지해 경보를 울릴 수 있다.
+
+[q_0587_c1] 빈칸 · basic
+문제: Wear sunglasses to ____ your eyes from strong sunlight.
+번역: 강한 햇빛으로부터 눈을 보호하려면 선글라스를 써라.
+  ★1. protect — 정답. protect A from B는 "B로부터 A를 보호하다"다.
+   2. detect — "탐지하다"라서 햇빛을 막는 선글라스와 맞지 않는다.
+   3. project — "비추다, 계획하다"라서 문장의 뜻과 맞지 않는다.
+   4. reflect — "반사하다"라서 눈을 목적어로 받으면 뜻이 통하지 않는다.
+해설: 선글라스는 햇빛으로부터 눈을 지켜 주므로 protect가 맞다. 앞만 다른 detect는 "탐지하다"다.
+--------------------------------------------------------------------
+그룹 g_0588 | pretend / intend | 원인 prefix
+혼동 이유: 둘 다 -tend(뻗다)로 끝나고 앞만 다르다. pre-(앞에) 내세우는 pretend는 "~인 척하다", in-(~쪽으로) 마음을 향하는 intend는 "의도하다"이다.
+비교: pretend = 사실이 아닌데 그런 것처럼 굴다 (pre-) / intend = 마음먹고 하려고 하다 (in-)
+
+[q_0588_m1] 뜻 고르기 · basic
+문제: pretend
+  ★1. ~인 척하다 — 정답. 사실이 아닌데 그런 것처럼 군다는 뜻이다.
+   2. 의도하다 — intend의 뜻이다. -tend가 같아 섞이기 쉽다.
+   3. 참석하다 — attend의 뜻이다. -tend가 같아 떠올리기 쉬운 오답이다.
+   4. 연장하다 — extend의 뜻이다. -tend가 같아 떠올리기 쉬운 오답이다.
+해설: pretend는 "~인 척하다"다. 같은 -tend로 끝나도 intend는 "의도하다"다.
+예문: He pretended to be asleep when his mom came in. / 엄마가 들어오자 그는 자는 척했다.
+
+[q_0588_m2] 뜻 고르기 · basic
+문제: intend
+  ★1. 의도하다 — 정답. 마음먹고 어떤 일을 하려고 한다는 뜻이다.
+   2. ~인 척하다 — pretend의 뜻이다. -tend가 같아 섞이기 쉽다.
+   3. 참석하다 — attend의 뜻이다. -tend가 같아 떠올리기 쉬운 오답이다.
+   4. 연장하다 — extend의 뜻이다. -tend가 같아 떠올리기 쉬운 오답이다.
+해설: intend는 "의도하다"다. 같은 -tend로 끝나도 pretend는 "~인 척하다"다.
+예문: I didn't intend to hurt your feelings. / 네 기분을 상하게 할 의도는 없었어.
+--------------------------------------------------------------------
+그룹 g_0589 | attend / extend | 원인 prefix
+혼동 이유: 둘 다 -tend(뻗다)로 끝나고 앞만 다르다. at-(~에) 가는 attend는 "참석하다", ex-(밖으로) 늘이는 extend는 "연장하다"이다.
+비교: attend = 모임·수업에 가다 (at-) / extend = 기간·길이를 늘이다 (ex-)
+
+[q_0589_m1] 뜻 고르기 · basic
+문제: extend
+  ★1. 연장하다 — 정답. 기간이나 길이를 늘인다는 뜻이다.
+   2. 참석하다 — attend의 뜻이다. -tend가 같아 섞이기 쉽다.
+   3. 의도하다 — intend의 뜻이다. -tend가 같아 떠올리기 쉬운 오답이다.
+   4. ~인 척하다 — pretend의 뜻이다. -tend가 같아 떠올리기 쉬운 오답이다.
+해설: extend는 "연장하다"다. ex-가 "밖으로"를 나타낸다. 앞만 다른 attend는 "참석하다"다.
+예문: The library extended its opening hours during exam week. / 도서관은 시험 기간에 운영 시간을 연장했다.
+
+[q_0589_c1] 빈칸 · basic
+문제: More than 200 people will ____ the wedding on Saturday.
+번역: 토요일 결혼식에 200명 넘는 사람이 참석할 것이다.
+  ★1. attend — 정답. 사람들(people)이 결혼식(the wedding)에 간다는 뜻이다.
+   2. extend — "연장하다"라서 하객이 결혼식을 늘인다는 말이 되어 뜻이 통하지 않는다.
+   3. intend — "의도하다"라서 결혼식을 목적어로 받으면 뜻이 통하지 않는다.
+   4. pretend — "~인 척하다"라서 결혼식을 목적어로 받으면 뜻이 통하지 않는다.
+해설: 하객들이 결혼식에 가는 것이니 attend가 맞다. 앞만 다른 extend는 "연장하다"다.
+--------------------------------------------------------------------
+그룹 g_0590 | admit / submit / permit | 원인 prefix
+혼동 이유: 세 단어 모두 -mit(보내다)로 끝나고 앞만 다르다. ad-(~로) 들여보내는 admit는 "인정하다", sub-(아래에) 내놓는 submit는 "제출하다", per-(통과해) 보내는 permit은 "허락하다"이다.
+비교: admit = 잘못·사실을 받아들이다 (ad-) / submit = 서류·과제를 내다 (sub-) / permit = 해도 된다고 하다 (per-)
+
+[q_0590_m1] 뜻 고르기 · basic
+문제: permit
+  ★1. 허락하다 — 정답. 어떤 일을 해도 된다고 한다는 뜻이다.
+   2. 인정하다 — admit의 뜻이다. -mit가 같아 섞이기 쉽다.
+   3. 제출하다 — submit의 뜻이다. -mit가 같아 섞이기 쉽다.
+   4. 저지르다 — commit과 -mit가 같아 떠올리기 쉬운 오답이다.
+해설: permit은 "허락하다"다. 같은 -mit로 끝나도 admit는 "인정하다", submit는 "제출하다"다.
+예문: The school does not permit students to use phones in class. / 그 학교는 학생들이 수업 중에 휴대폰을 쓰는 것을 허락하지 않는다.
+
+[q_0590_c1] 빈칸 · basic
+문제: Please ____ your homework to the teacher by Friday.
+번역: 금요일까지 선생님께 숙제를 제출하세요.
+  ★1. submit — 정답. 숙제를 선생님께 낸다는 뜻이다.
+   2. admit — "인정하다"라서 숙제를 선생님께 낸다는 뜻이 되지 않는다.
+   3. permit — "허락하다"라서 숙제를 목적어로 받으면 뜻이 통하지 않는다.
+   4. commit — "저지르다"라서 숙제를 목적어로 받으면 뜻이 통하지 않는다.
+해설: 숙제를 기한까지 선생님께 내는 것이라 submit가 맞다. 앞만 다른 admit는 "인정하다", permit은 "허락하다"다.
+--------------------------------------------------------------------
+그룹 g_0591 | review / preview / interview | 원인 prefix
+혼동 이유: 세 단어 모두 view(보다)에 앞만 다르다. re-(다시) 보는 review는 "복습하다", pre-(미리) 보는 preview는 "미리 보다", inter-(서로 마주) 보는 interview는 "면접하다"이다.
+비교: review = 배운 것을 다시 보다 (re-) / preview = 나오기 전에 먼저 보다 (pre-) / interview = 마주 앉아 묻고 답하다 (inter-)
+
+[q_0591_m1] 뜻 고르기 · basic
+문제: preview
+  ★1. 미리 보다 — 정답. 정식으로 보기 전에 먼저 본다는 뜻이다.
+   2. 복습하다 — review의 뜻이다. view가 같아 섞이기 쉽다.
+   3. 면접하다 — interview의 뜻이다. view가 같아 섞이기 쉽다.
+   4. 막다 — prevent의 뜻이다. pre-가 같아 떠올리기 쉬운 오답이다.
+해설: preview는 "미리 보다"다. pre-가 "미리"를 나타낸다. 같은 view의 review는 "복습하다"다.
+예문: You can preview the first chapter before buying the book. / 책을 사기 전에 첫 장을 미리 볼 수 있다.
+
+[q_0591_m2] 뜻 고르기 · basic
+문제: interview
+  ★1. 면접하다 — 정답. 마주 앉아 묻고 답하며 사람을 평가한다는 뜻이다.
+   2. 복습하다 — review의 뜻이다. view가 같아 섞이기 쉽다.
+   3. 미리 보다 — preview의 뜻이다. view가 같아 섞이기 쉽다.
+   4. 개입하다 — intervene과 inter-가 같아 떠올리기 쉬운 오답이다.
+해설: interview는 "면접하다"다. inter-(서로)가 마주 본다는 뜻을 담는다. 같은 view의 review는 "복습하다"다.
+예문: The manager interviewed three people for the job. / 매니저는 그 일자리에 지원한 세 사람을 면접했다.
+--------------------------------------------------------------------
+그룹 g_0592 | inform / reform / transform | 원인 prefix
+혼동 이유: 세 단어 모두 form(형태)에 앞만 다르다. in-이 붙은 inform은 "알리다", re-(다시) 만드는 reform은 "개혁하다", trans-(넘어) 바꾸는 transform은 "변형시키다"이다.
+비교: inform = 소식·사실을 전하다 (in-) / reform = 제도를 고쳐 새롭게 하다 (re-) / transform = 모양·성질을 완전히 바꾸다 (trans-)
+
+[q_0592_m1] 뜻 고르기 · basic
+문제: reform
+  ★1. 개혁하다 — 정답. 제도나 방식을 고쳐 새롭게 한다는 뜻이다.
+   2. 알리다 — inform의 뜻이다. form이 같아 섞이기 쉽다.
+   3. 순응하다 — conform의 뜻이다. form이 같아 떠올리기 쉬운 오답이다.
+   4. 공연하다 — perform과 끝 철자 -form이 같아 떠올리기 쉬운 오답이다.
+해설: reform은 "개혁하다"다. re-(다시)가 붙어 고쳐 새롭게 만든다는 뜻이다. 앞만 다른 inform은 "알리다"다.
+예문: The government plans to reform the tax system. / 정부는 세금 제도를 개혁할 계획이다.
+
+[q_0592_m2] 뜻 고르기 · basic
+문제: inform
+  ★1. 알리다 — 정답. 소식이나 사실을 전한다는 뜻이다.
+   2. 개혁하다 — reform의 뜻이다. form이 같아 섞이기 쉽다.
+   3. 변형시키다 — transform의 뜻이다. form이 같아 섞이기 쉽다.
+   4. 공연하다 — perform과 끝 철자 -form이 같아 떠올리기 쉬운 오답이다.
+해설: inform은 "알리다"다. 같은 form이 들어가도 reform은 "개혁하다", transform은 "변형시키다"다.
+예문: Please inform us if you change your address. / 주소가 바뀌면 저희에게 알려 주세요.
+--------------------------------------------------------------------
+그룹 g_0593 | increase / decrease | 원인 prefix
+혼동 이유: 둘 다 -crease(자라다)로 끝나고 앞만 달라 철자로는 잘 구분되지 않는다. in-이 붙은 increase는 "증가하다", de-(아래로)가 붙은 decrease는 "감소하다"이다.
+비교: increase = 수·양이 늘다 (in-) / decrease = 수·양이 줄다 (de-)
+
+[q_0593_m1] 뜻 고르기 · basic
+문제: decrease
+  ★1. 감소하다 — 정답. 수나 양이 줄어든다는 뜻이다.
+   2. 증가하다 — increase의 뜻이다. -crease가 같아 섞이기 쉽다.
+   3. 주름지다 — crease(주름)와 철자가 같아 떠올리기 쉬운 오답이다.
+   4. 창조하다 — create와 앞 철자가 닮아 떠올리기 쉬운 오답이다.
+해설: decrease는 "감소하다"다. de-가 "아래로"를 나타낸다. 앞만 다른 increase는 "증가하다"다.
+예문: The number of students in the village has decreased. / 그 마을의 학생 수가 감소했다.
+
+[q_0593_c1] 빈칸 · basic
+문제: As more people moved to the city, its population began to ____ quickly.
+번역: 더 많은 사람이 도시로 이사 오면서 인구가 빠르게 증가하기 시작했다.
+  ★1. increase — 정답. 사람이 더 많이(more people) 이사 왔다는 것이 단서다.
+   2. decrease — "감소하다"라서 사람이 더 많이 이사 왔다는 앞부분과 맞지 않는다.
+   3. crease — "주름지다"라서 인구를 주어로 받으면 뜻이 통하지 않는다.
+   4. cease — "그치다"라서 인구가 그친다는 말은 뜻이 통하지 않는다.
+해설: 사람이 더 많이 이사 왔으니 인구는 늘었다. 그래서 increase가 맞고, 앞만 다른 decrease는 "감소하다"다.

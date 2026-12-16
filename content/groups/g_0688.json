@@ -1,0 +1,219 @@
+{
+  "id": "g_0688",
+  "title": "lay / place",
+  "members": [
+    "w_lay#s2",
+    "w_place#s1"
+  ],
+  "primaryCause": "collocation",
+  "secondaryCauses": [],
+  "difficulty": "advanced",
+  "confusionReason": "기본 뜻이 둘 다 \"놓다\"라서 헷갈린다. lay는 기초·토대를 \"닦다\"(lay the foundations), place는 주문을 \"하다\"(place an order)이다.",
+  "comparison": [
+    {
+      "member": "w_lay#s2",
+      "point": "기초·토대를 닦다 (lay the foundations)"
+    },
+    {
+      "member": "w_place#s1",
+      "point": "주문을 하다 (place an order)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_0688_c1",
+      "type": "cloze_choice",
+      "target": "w_lay#s2",
+      "stem": {
+        "en": "These early experiments ____ the foundations of modern genetics.",
+        "ko": "이 초기 실험들이 현대 유전학의 기초를 닦았다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "laid",
+          "isAnswer": true,
+          "from": "w_lay#s2",
+          "rationale": "정답. lay the foundations는 \"기초를 닦다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "placed",
+          "isAnswer": false,
+          "from": "w_place#s1",
+          "rationale": "주문을 \"하다\"처럼 쓰이고, 학문의 기초를 닦는다는 비유적 표현에는 lay를 쓴다."
+        },
+        {
+          "id": "c",
+          "text": "mounted",
+          "isAnswer": false,
+          "from": "w_mount#s1",
+          "rationale": "캠페인을 \"벌이다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "tendered",
+          "isAnswer": false,
+          "from": "w_tender#s1",
+          "rationale": "사표를 \"내다\"라서 foundations와 쓰지 않는다."
+        }
+      ],
+      "explanation": "학문의 기초를 \"닦다\"라는 비유적 표현은 lay the foundations다. place는 an order와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "advanced",
+      "rev": 2,
+      "status": "struct_passed"
+    },
+    {
+      "id": "q_0688_c2",
+      "type": "cloze_choice",
+      "target": "w_place#s1",
+      "stem": {
+        "en": "You can ____ an order online and pick it up at the store.",
+        "ko": "온라인으로 주문하고 매장에서 찾아갈 수 있다."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "place",
+          "isAnswer": true,
+          "from": "w_place#s1",
+          "rationale": "정답. place an order는 \"주문을 하다\"이다."
+        },
+        {
+          "id": "b",
+          "text": "lay",
+          "isAnswer": false,
+          "from": "w_lay#s2",
+          "rationale": "기초를 \"닦다\"처럼 쓰여 상품 주문에는 쓰지 않는다."
+        },
+        {
+          "id": "c",
+          "text": "stage",
+          "isAnswer": false,
+          "from": "w_stage#s1",
+          "rationale": "시위를 \"벌이다\"라서 문맥에 맞지 않는다."
+        },
+        {
+          "id": "d",
+          "text": "grant",
+          "isAnswer": false,
+          "from": "w_grant#s1",
+          "rationale": "요청을 \"들어주다\"라서 손님이 주문하는 문맥과 맞지 않는다."
+        }
+      ],
+      "explanation": "order와 짝지어 \"주문을 하다\"는 place다. lay는 the foundations와 짝을 이룬다.",
+      "example": null,
+      "difficulty": "intermediate",
+      "rev": 2,
+      "status": "struct_passed"
+    }
+  ],
+  "candidate": {
+    "foundIn": [
+      "own"
+    ],
+    "note": "추가 생성 배치 C3b"
+  },
+  "status": "struct_passed",
+  "history": {
+    "q_0688_c1": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: place는 기초 구조물을 특정 위치에 설치하거나 놓는 문자적 의미로 foundations와 결합할 수 있다. 여기서 부적절한 이유는 학문의 기초를 닦는 비유적 연어이기 때문이다. / W: tendered는 초기 실험이 현대 유전학의 토대를 형성했다는 문맥에서 쉽게 제거된다.",
+          "response": "일부: X4 placed 해설을 비유적 연어 기준으로 고침. W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "placed 해설을 비유적 연어 기준으로 고침(X4)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: placed 해설을 비유적 연어 기준으로 고침(X4)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    },
+    "q_0688_c2": {
+      "generation": {
+        "by": "claude",
+        "model": "claude-opus-5-5",
+        "promptVersion": "gen-v2",
+        "at": "2026-12-16"
+      },
+      "sources": [],
+      "structCheck": {
+        "rev": 2,
+        "passed": true,
+        "toolVersion": "0.1.0",
+        "at": "2026-12-16"
+      },
+      "reviews": [
+        {
+          "by": "codex",
+          "kind": "external_open",
+          "rev": 1,
+          "at": "2026-12-16",
+          "notes": "X4: lay an order는 영국 의회에서 명령을 공식 제출하는 lay an order before Parliament 등의 용법이 있다. 일반적인 상품 주문이라는 의미로 한정해야 한다. / X8: 일상적인 온라인 쇼핑 상황의 기본 연어 place an order를 묻고 오답도 쉽게 제거되어 advanced로 보기 어렵다. / W: stage와 grant는 고객이 온라인으로 상품을 주문하고 매장에서 수령하는 상황과 거리가 멀다.",
+          "response": "일부: X4 lay 해설 한정, X8 반영(난이도 intermediate). W 미반영: 뜻으로 지워지는 오답은 출제 의도"
+        },
+        {
+          "by": "claude",
+          "kind": "third_review",
+          "rev": 2,
+          "at": "2026-12-16",
+          "verdict": "fixed",
+          "notes": "lay 해설을 상품 주문으로 한정(X4), 난이도 intermediate(X8)"
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "추가 생성 배치 C3b"
+        },
+        {
+          "rev": 2,
+          "at": "2026-12-16",
+          "by": "claude",
+          "summary": "round5 반영: lay 해설을 상품 주문으로 한정(X4), 난이도 intermediate(X8)"
+        }
+      ],
+      "approval": null,
+      "reports": []
+    }
+  }
+}
