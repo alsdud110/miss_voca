@@ -24,6 +24,7 @@ lib/
   data/content.dart          assets/data/*.json 로딩
   quiz/deck.dart             출제: 선택지 섞기, 오늘의 5문제(StableRng+stableHash), 조건별 무작위
   ui/paper.dart              시험지 머리말(ExamHeader), 이중 괘선, ①②③④
+  ui/fit_text.dart           FitWordsText(단어 중간 줄바꿈 금지, 긴 단어는 글자 축소)·LabelValueRow(이름·값 한 줄, 안 들어가면 값을 아래 줄로)
   ui/home_screen.dart        홈: 오늘의 5문제, 자유 퀴즈, 난이도별, 헷갈리는 이유별
   ui/quiz_screen.dart        문제 화면(답 고르면 채점 + 하단 바 해설 보기·다음, D25) + 해설 시트
   ui/result_screen.dart      점수, 틀린 문제
@@ -43,6 +44,7 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 
 ## 지켜야 할 규칙
 - 화면에 보이는 긴 한국어 설명(해설·혼동 이유·선택지 해설·비교 포인트·예문 번역)은 `keepWords()`(models.dart)로 단어 단위 줄바꿈을 한다. 모델 파싱 때 적용돼 있다.
+- 기기 글자 크기는 1.3배까지만 따른다(app.dart). 좁은 칸의 짧은 글(선택지·단어·이름표)은 `FitWordsText`, 이름+값 줄은 `LabelValueRow`를 쓴다. `test/wrap_test.dart`가 320~390pt·큰 글자에서 단어 중간 줄바꿈을 잡는다(앱 글꼴을 실제로 올려 잰다).
 - **선택지 순서는 데이터에 저장하지 않는다.** 출제 때 섞는다(D12). 풀이 기록에는 화면 번호가 아니라 선택지 ID(a~d)를 저장한다.
 - **오늘의 5문제는 모든 기기에서 같아야 한다.** `dart:math Random(seed)`나 `String.hashCode`를 쓰지 않는다. `StableRng`(mulberry32)·`stableHash`(FNV-1a)만 쓴다. `deck_test`의 골든 값이 깨지면 알고리즘이 바뀐 것이다.
 - 문제의 그룹 ID는 별도 필드 없이 문제 ID에서 얻는다(`q_0012_m1` → `g_0012`).

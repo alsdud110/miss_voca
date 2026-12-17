@@ -181,7 +181,10 @@ class _ShareCard extends StatelessWidget {
             children: [
               const ExamHeader(title: '헷갈리는 영단어', left: '영어 영역'),
               const SizedBox(height: Gap.m),
-              Text(instructionOf(dealt.question), style: AppText.body),
+              Text(
+                keepWords(instructionOf(dealt.question)),
+                style: AppText.body,
+              ),
               const SizedBox(height: Gap.s),
               PromptBox(content: content, question: dealt.question),
               const SizedBox(height: Gap.m),
@@ -189,7 +192,7 @@ class _ShareCard extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: Gap.xs),
                   child: Text(
-                    '${circled(k)}  ${o.text}',
+                    keepWords('${circled(k)}  ${o.text}'),
                     style: AppText.option,
                   ),
                 ),

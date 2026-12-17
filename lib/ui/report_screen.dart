@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/models.dart';
 import '../data/stats.dart';
 import '../theme/tokens.dart';
+import 'fit_text.dart';
 import 'paper.dart';
 import 'pen.dart';
 
@@ -85,14 +86,13 @@ class _Line extends StatelessWidget {
     decoration: const BoxDecoration(
       border: Border(bottom: BorderSide(color: Palette.rule)),
     ),
-    child: Row(
-      children: [
-        Expanded(child: Text(label, style: AppText.body)),
-        const SizedBox(width: Gap.s),
-        Flexible(
-          child: Text(value, textAlign: TextAlign.right, style: AppText.label),
-        ),
-      ],
+    padding: const EdgeInsets.symmetric(vertical: Gap.xs),
+    alignment: Alignment.centerLeft,
+    child: LabelValueRow(
+      label: label,
+      value: value,
+      labelStyle: AppText.body,
+      valueStyle: AppText.label,
     ),
   );
 }

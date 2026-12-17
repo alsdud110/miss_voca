@@ -246,27 +246,50 @@ class _CauseRow extends StatelessWidget {
         decoration: const BoxDecoration(
           border: Border(bottom: BorderSide(color: Palette.rule)),
         ),
-        // 이름은 제 폭만 쓰고(너무 길면 폭의 60%에서 줄바꿈), 점선이 남은 칸을 채워 문제 수를 오른쪽 끝에 붙인다.
+        // 이름은 제 폭만 쓰고, 점선이 남은 칸을 채워 문제 수를 오른쪽 끝에 붙인다.
+        // 이름이 길면(큰 글자) 번호·문제 수·최소 점선 자리를 뺀 폭에서 띄어쓰기 단위로 줄을 바꾼다.
         child: LayoutBuilder(
-          builder: (context, box) => Row(
-            children: [
-              SizedBox(
-                width: Gap.l,
-                child: Text('$number.', style: AppText.label),
-              ),
-              ConstrainedBox(
-                constraints: BoxConstraints(maxWidth: box.maxWidth * 0.6),
-                child: Text(
-                  label,
-                  style: AppText.body.copyWith(
-                    color: muted ? Palette.faded : Palette.ink,
+          builder: (context, box) {
+            final countText = '$count문제';
+            final countPainter = TextPainter(
+              text: TextSpan(text: countText, style: AppText.caption),
+              textDirection: TextDirection.ltr,
+              textScaler: MediaQuery.textScalerOf(context),
+              maxLines: 1,
+            )..layout();
+            final countWidth = countPainter.width;
+            countPainter.dispose();
+            const numberWidth = Gap.xl;
+            const minDots = Gap.l + Gap.s * 2; // 점선 최소 길이 + 양옆 여백
+            return Row(
+              children: [
+                SizedBox(
+                  width: numberWidth,
+                  child: Text(
+                    '$number.',
+                    style: AppText.label,
+                    maxLines: 1,
+                    softWrap: false,
                   ),
                 ),
-              ),
-              const Expanded(child: _DotLeader()),
-              Text('$count문제', style: AppText.caption),
-            ],
-          ),
+                ConstrainedBox(
+                  constraints: BoxConstraints(
+                    maxWidth:
+                        (box.maxWidth - numberWidth - countWidth - minDots)
+                            .clamp(0, box.maxWidth),
+                  ),
+                  child: Text(
+                    keepWords(label),
+                    style: AppText.body.copyWith(
+                      color: muted ? Palette.faded : Palette.ink,
+                    ),
+                  ),
+                ),
+                const Expanded(child: _DotLeader()),
+                Text(countText, style: AppText.caption),
+              ],
+            );
+          },
         ),
       ),
     );

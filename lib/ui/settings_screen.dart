@@ -3,6 +3,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content.dart';
+import '../data/models.dart';
 import '../data/stats.dart';
 import '../data/wrong_notes.dart';
 import '../theme/tokens.dart';
@@ -122,8 +123,10 @@ class SettingsScreen extends StatelessWidget {
         const SizedBox(height: Gap.s),
         // TODO(발음 기호 추가 시): CMUdict 출처·라이선스를 여기에 적는다(D14).
         Text(
-          '단어 뜻, 해설, 예문과 번역은 미스보카가 직접 썼습니다. '
-          '글꼴은 네이버 나눔명조와 나눔손글씨 펜(SIL Open Font License 1.1)을 씁니다.',
+          keepWords(
+            '단어 뜻, 해설, 예문과 번역은 미스보카가 직접 썼습니다. '
+            '글꼴은 네이버 나눔명조와 나눔손글씨 펜(SIL Open Font License 1.1)을 씁니다.',
+          ),
           style: AppText.body,
         ),
         const SizedBox(height: Gap.xl),

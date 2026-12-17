@@ -4,6 +4,7 @@ import '../ads/ads.dart';
 import '../data/content.dart';
 import '../data/models.dart';
 import '../theme/tokens.dart';
+import 'fit_text.dart';
 import 'paper.dart';
 import 'nav.dart';
 import 'quiz_screen.dart';
@@ -82,7 +83,7 @@ class ResultScreen extends StatelessWidget {
                 child: Row(
                   children: [
                     Expanded(
-                      child: Text(
+                      child: FitWordsText(
                         content.words[a.dealt.question.targetWordId]?.lemma ??
                             a.dealt.question.id,
                         style: AppText.label.copyWith(fontSize: 17),
@@ -90,7 +91,7 @@ class ResultScreen extends StatelessWidget {
                     ),
                     const SizedBox(width: Gap.s),
                     Expanded(
-                      child: Text(
+                      child: FitWordsText(
                         _meaning(a.dealt.question),
                         textAlign: TextAlign.right,
                         style: AppText.body,
