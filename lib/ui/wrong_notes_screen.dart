@@ -7,6 +7,7 @@ import '../data/wrong_notes.dart';
 import '../quiz/deck.dart';
 import '../theme/tokens.dart';
 import 'motion.dart';
+import 'fit_text.dart';
 import 'pen.dart';
 import 'quiz_screen.dart';
 
@@ -37,7 +38,7 @@ class WrongNotesScreen extends StatelessWidget {
                 shrinkWrap: true,
                 padding: const EdgeInsets.fromLTRB(Gap.m, Gap.m, Gap.m, Gap.s),
                 children: [
-                  Text(g.title, style: AppText.headline),
+                  FitWordsText(g.title, style: AppText.headline),
                   const SizedBox(height: Gap.s),
                   Text(g.confusionReason, style: AppText.body),
                   const SizedBox(height: Gap.m),
@@ -157,7 +158,7 @@ class _NoteRow extends StatelessWidget {
         children: [
           Expanded(
             child: Text(
-              title,
+              keepWords(title),
               style: AppText.body.copyWith(fontWeight: FontWeight.w800),
             ),
           ),

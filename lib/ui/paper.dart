@@ -27,11 +27,19 @@ class ExamHeader extends StatelessWidget {
           child: Row(
             children: [
               if (left != null) box(left!),
+              // 기기 글자 크기가 커도 제목은 한 줄로 두고, 넘치면 글자를 줄인다.
               Expanded(
-                child: Text(
-                  title,
-                  textAlign: TextAlign.center,
-                  style: AppText.headline,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: Gap.s),
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      title,
+                      maxLines: 1,
+                      textAlign: TextAlign.center,
+                      style: AppText.headline,
+                    ),
+                  ),
                 ),
               ),
               if (right != null) box(right!),

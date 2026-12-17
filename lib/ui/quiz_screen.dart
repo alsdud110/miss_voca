@@ -9,6 +9,7 @@ import '../quiz/deck.dart';
 import '../theme/tokens.dart';
 import 'error_report.dart';
 import 'motion.dart';
+import 'fit_text.dart';
 import 'paper.dart';
 import 'pen.dart';
 import 'result_screen.dart';
@@ -186,7 +187,7 @@ class _QuizScreenState extends State<QuizScreen> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     TypewriterText(
-                      '${_i + 1}. ${instructionOf(q)}',
+                      keepWords('${_i + 1}. ${instructionOf(q)}'),
                       key: ValueKey('prompt-${q.id}'),
                       style: AppText.body.copyWith(fontSize: 17),
                       perChar: const Duration(milliseconds: 28),
@@ -319,7 +320,7 @@ class _OptionRow extends StatelessWidget {
           style: AppText.option.copyWith(fontWeight: FontWeight.w400),
         ),
         const SizedBox(width: Gap.m),
-        Flexible(child: Text(option.text, style: AppText.option)),
+        Flexible(child: FitWordsText(option.text, style: AppText.option)),
       ],
     );
     if (isAnswer) {
@@ -344,16 +345,18 @@ class _OptionRow extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
+              // 글자가 커서 "← 함정!"이 옆에 안 들어가면 다음 줄로 내린다
+              // (같은 줄에 억지로 두면 선택지 단어가 좁아져 글자 단위로 끊긴다).
+              Wrap(
+                spacing: Gap.m,
+                crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
-                  Flexible(child: line),
-                  if (wrongPick) ...[
-                    const SizedBox(width: Gap.m),
+                  line,
+                  if (wrongPick)
                     const PopText(
                       delay: Duration(milliseconds: 260),
                       child: Text('← 함정!', style: AppText.penNote),
                     ),
-                  ],
                 ],
               ),
               // 왜 함정인지: 고른 선택지의 해설을 빨간펜으로 적는다.
@@ -453,7 +456,7 @@ class _Explanation extends StatelessWidget {
                   Flexible(
                     child: Padding(
                       padding: const EdgeInsets.only(bottom: Gap.xs),
-                      child: Text(
+                      child: FitWordsText(
                         '정답 ${circled(ans)} ${q.answer.text}',
                         style: AppText.label,
                       ),
@@ -589,13 +592,13 @@ class ComparisonRows extends StatelessWidget {
             children: [
               SizedBox(
                 width: 120,
-                child: Text(
+                child: FitWordsText(
                   content.wordOf(c.member)?.lemma ?? c.member,
                   style: AppText.label.copyWith(fontSize: 16),
                 ),
               ),
               if (content.wordOf(c.member) case final w?) SpeakButton(w.lemma),
-              Expanded(child: Text(c.point, style: AppText.body)),
+              Expanded(child: FitWordsText(c.point, style: AppText.body)),
             ],
           ),
         ),

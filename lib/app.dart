@@ -24,12 +24,16 @@ class MissVocaApp extends StatelessWidget {
     theme: buildTheme(),
     // TODO(PART 2): 다크 모드 테마. 설정의 화면 모드(시스템·라이트·다크)와 연결한다.
     // 아이패드처럼 넓은 화면에서는 시험지 한 장 폭으로 가운데에 둔다.
-    builder: (context, child) => ColoredBox(
-      color: Palette.paper,
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 640),
-          child: child,
+    // 기기 글자 크기는 따르되 1.3배까지만. 그 이상은 시험지 레이아웃이 깨진다.
+    builder: (context, child) => MediaQuery.withClampedTextScaling(
+      maxScaleFactor: 1.3,
+      child: ColoredBox(
+        color: Palette.paper,
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 640),
+            child: child,
+          ),
         ),
       ),
     ),
