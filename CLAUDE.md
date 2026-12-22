@@ -65,8 +65,8 @@ test/                        content(번들 구조), deck(출제 규칙·골든�
 - 아이콘·다크 모드 없음(PART 2).
 
 ## 스토어 자료
-- Google Play: 앱 ID 4973908097173442696, 비공개 테스트(Alpha) 1.0.1 (3) 검토 제출(2026-12-16). 업로드 키는 android/key.properties·upload-keystore.jks(git 제외, 백업 필요). 기록은 docs/store/listing.md 7절
-- App Store Connect: 앱 ID 6846686943, 1.0.1 (3) 심사 제출(2026-12-16, 1.0 (1) 제출은 취소). 기록은 docs/store/listing.md 6절
+- Google Play: 앱 ID 4973908097173442696, 비공개 테스트(Alpha) 1.0.3 (5) 검토 제출(2026-12-22, 1.0.2 (4)는 심사 완료). 업로드 키는 android/key.properties·upload-keystore.jks(git 제외, 백업 필요). 기록은 docs/store/listing.md 7절
+- App Store Connect: 앱 ID 6846686943, 1.0.1 (3) 출시됨(READY_FOR_SALE), 1.0.2 (4) 심사 제출(2026-12-22). 기록은 docs/store/listing.md 6절
 - 개인정보처리방침: `docs/privacy/index.html`(한·영). GitHub Pages(main, /docs)로 `https://alsdud110.github.io/miss_voca/privacy/`에 게시. 다른 앱과 같은 방식
 - app-ads.txt는 계정 공용 `https://alsdud110.github.io/app-ads.txt`에 이미 있다
 - `docs/store/`: listing.md(스토어 문구·개인정보 항목 작성 안), screenshots/ios·android

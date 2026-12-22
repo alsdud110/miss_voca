@@ -32,6 +32,26 @@ void main() {
     );
   });
 
+  testWidgets('답을 고르면 진동: 정답은 가볍게, 오답은 길게', (tester) async {
+    final haptics = <Object?>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      SystemChannels.platform,
+      (c) async {
+        if (c.method == 'HapticFeedback.vibrate') haptics.add(c.arguments);
+        return null;
+      },
+    );
+    await _boot(tester);
+    await tester.tap(find.byKey(const Key('today-start')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('option-0')));
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pumpAndSettle();
+    final wrong = find.byKey(const Key('trap-note')).evaluate().isNotEmpty;
+    expect(haptics, [wrong ? null : 'HapticFeedbackType.lightImpact']);
+    await _drain(tester);
+  });
+
   testWidgets('홈 → 오늘의 5문제 → 채점·해설 → 결과 → 홈', (tester) async {
     final content = loadSample();
     await tester.pumpWidget(MissVocaApp(loader: () async => content));

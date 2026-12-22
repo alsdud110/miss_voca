@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../ads/ads.dart';
 import '../data/content.dart';
@@ -64,6 +65,8 @@ class _QuizScreenState extends State<QuizScreen> {
     if (_graded != null) return;
     final a = Answered(_cur, o.id);
     setState(() => _answers.add(a));
+    // 정답은 가볍게, 오답은 길게. heavyImpact는 Android에서 lightImpact보다 약해서(TICK) vibrate를 쓴다.
+    a.correct ? HapticFeedback.lightImpact() : HapticFeedback.vibrate();
     final q = _cur.question;
     widget.notes?.record(q.id, correct: a.correct);
     widget.stats?.record(
