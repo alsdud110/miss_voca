@@ -201,3 +201,18 @@ affect와 effect, 정말 구분하나요? 안다고 착각한 영단어를 찾�
 - 변경: 답을 고르면 진동(D39, 정답 lightImpact·오답 vibrate).
 - release APK 에뮬레이터에서 오늘의 5문제·자유 퀴즈 풀이, FATAL 0. 진동 로그(dumpsys vibrator_manager): 정답 CLICK 3회·오답 HEAVY_CLICK 7회.
 - AAB(업로드 키 SHA256 03:C5:…:4F:57, sha256 앞 16자 7df9cae3a2721816) → 비공개 테스트(Alpha) 5 (1.0.3), 출시 노트 입력, 검토 제출.
+
+### 1.0.3 (5) — 2026-12-23 (iOS)
+- 1.0.2 (4) 심사 완료(reviewSubmission 59bb… COMPLETE, 자동 출시) 확인 후 진행.
+- 버전 eaba0242-a274-49a1-aaed-91f58f379521 생성, 새로운 기능(ko) "- 답을 고르면 진동으로 알려 줘요(정답은 짧게, 오답은 길게)", 빌드 5(6e447153…, VALID) 연결.
+- reviewSubmission d0bfc49a-96b0-41ab-b003-00e1c2d88de0 제출 → WAITING_FOR_REVIEW.
+- 2026-12-23 승인(대표 확인).
+
+### 1.0.4 (6) — 2026-12-25 (Android만)
+- 변경: 설정에 "답을 고르면 진동" 켜기/끄기(D40).
+- release APK 에뮬레이터 실행 FATAL 0. 진동 끔 → 앱 재시작 → 오답 선택 시 진동 기록 그대로(15→15), 다시 켬 → 진동 기록 +1(16).
+- AAB(업로드 키 SHA256 03:C5:…:4F:57, sha256 앞 16자 cd49c48a80573420) → 비공개 테스트(Alpha) 6 (1.0.4), 출시 노트 "- 설정에서 답을 고를 때 진동을 끌 수 있어요", 게시 개요에서 검토 제출.
+
+### 1.0.4 (6) — 2026-12-25 (iOS)
+- 1.0.3 (5) READY_FOR_SALE 확인. 빌드 6 업로드(xcodebuild exportArchive, 처리 약 10분) → 버전 63790073-f6d9-4aba-9871-db1677855d59, 새로운 기능(ko) "- 설정에서 답을 고를 때 진동을 끌 수 있어요", 빌드 9e5868c3… 연결.
+- reviewSubmission 332de1a4-8ab5-4cb5-96c0-6484a512a46f 제출 → WAITING_FOR_REVIEW.

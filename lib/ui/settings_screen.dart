@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content.dart';
 import '../data/models.dart';
+import '../data/prefs.dart';
 import '../data/stats.dart';
 import '../data/wrong_notes.dart';
 import '../theme/tokens.dart';
@@ -106,6 +107,15 @@ class SettingsScreen extends StatelessWidget {
           onTap: () =>
               showLicensePage(context: context, applicationName: '미스보카'),
         ),
+        ValueListenableBuilder(
+          valueListenable: hapticsOn,
+          builder: (context, on, _) => _Row(
+            '답을 고르면 진동',
+            key: const Key('haptics-toggle'),
+            trailing: Switch(value: on, onChanged: setHaptics),
+            onTap: () => setHaptics(!on),
+          ),
+        ),
         const SizedBox(height: Gap.xl),
         Text('학습 기록', style: AppText.title),
         _Row(
@@ -147,9 +157,10 @@ class SettingsScreen extends StatelessWidget {
 }
 
 class _Row extends StatelessWidget {
-  const _Row(this.label, {super.key, this.value, this.onTap});
+  const _Row(this.label, {super.key, this.value, this.trailing, this.onTap});
   final String label;
   final String? value;
+  final Widget? trailing;
   final VoidCallback? onTap;
 
   @override
@@ -164,7 +175,8 @@ class _Row extends StatelessWidget {
         children: [
           Expanded(child: Text(label, style: AppText.body)),
           if (value != null) Text(value!, style: AppText.label),
-          if (onTap != null)
+          ?trailing,
+          if (onTap != null && trailing == null)
             const Icon(Icons.chevron_right, color: Palette.faded),
         ],
       ),

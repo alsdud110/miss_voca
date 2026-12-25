@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'data/prefs.dart';
 import 'data/content.dart';
 import 'data/stats.dart';
 import 'data/wrong_notes.dart';
@@ -104,6 +105,7 @@ class _HomeShellState extends State<HomeShell> {
   void initState() {
     super.initState();
     homeTab.value = 0;
+    loadPrefs();
     homeTab.addListener(_onTab);
     if (widget.content.manifest.sample) {
       WidgetsBinding.instance.addPostFrameCallback((_) {

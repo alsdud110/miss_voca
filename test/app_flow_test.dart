@@ -52,6 +52,32 @@ void main() {
     await _drain(tester);
   });
 
+  testWidgets('설정에서 진동을 끄면 답을 골라도 진동하지 않고, 다시 열어도 꺼져 있다', (tester) async {
+    final haptics = <Object?>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      SystemChannels.platform,
+      (c) async {
+        if (c.method == 'HapticFeedback.vibrate') haptics.add(c.arguments);
+        return null;
+      },
+    );
+    await _boot(tester);
+    await tester.tap(find.text('설정'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('haptics-toggle')));
+    await tester.pumpAndSettle();
+    expect((await SharedPreferences.getInstance()).getBool('haptics'), false);
+    await tester.tap(find.text('홈'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('today-start')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('option-0')));
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pumpAndSettle();
+    expect(haptics, isEmpty);
+    await _drain(tester);
+  });
+
   testWidgets('홈 → 오늘의 5문제 → 채점·해설 → 결과 → 홈', (tester) async {
     final content = loadSample();
     await tester.pumpWidget(MissVocaApp(loader: () async => content));

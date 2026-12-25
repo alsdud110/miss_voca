@@ -173,6 +173,7 @@ PART 0 ──→ PART 1 ──┬──→ PART 3 ──→ PART 4 ──┬─�
 | D37 | **전면 광고 빈도를 퀴즈 3번에 1번 → 2번에 1번으로 바꾼다.** 위치(결과 직전)는 D33 그대로 | 소유자 결정(수익) | 2026-12-16 |
 | D38 | **공유(점수·문제) 때 이미지와 함께 설치 링크 글을 보낸다.** 링크는 `https://alsdud110.github.io/miss_voca/get/`(docs/get/index.html) 하나로, 받는 기기가 iOS면 App Store, Android면 Google Play로 바로 보내고 PC에서는 버튼 두 개를 보여 준다 | 소유자 결정(받은 사람도 설치해 풀어 보게). 외부 단축 링크 서비스 없이 기존 GitHub Pages로 처리 | 2026-12-16 |
 | D39 | **답을 고르면 진동한다.** 정답은 가볍게(lightImpact), 오답은 길게(vibrate). heavyImpact는 Android에서 lightImpact보다 약하게(TICK) 나와 쓰지 않는다. Flutter 기본 HapticFeedback만 쓰고 패키지·권한·앱 설정은 추가하지 않는다. 끄기는 기기의 터치 진동 설정을 따른다 | 소유자 결정. 비공개 테스트 중 가벼운 개선 배포 | 2026-12-22 |
+| D40 | **설정에 "답을 고르면 진동" 켜기/끄기를 둔다.** 기본은 켬. shared_preferences `haptics`(bool)에 저장하고 `data/prefs.dart`의 hapticsOn으로 읽는다. D39의 "앱 설정은 추가하지 않는다"를 바꾼다 | 소유자 결정. 진동이 싫은 사용자용 | 2026-12-25 |
 
 ## 6. 미해결 위험 요소
 
